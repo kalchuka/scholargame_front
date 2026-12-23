@@ -1,0 +1,177 @@
+import { style } from '../ui/style';
+import type { WorldScene } from '../scenes/WorldScene';
+
+export function createAudioControls(this: WorldScene) {
+  this.soundButton = this.add.text(18, 126, '', {
+    ...style(16), backgroundColor: '#fff4d6', padding: { x: 8, y: 6 }
+  }).setOrigin(0, 0.5).setScrollFactor(0).setDepth(5);
+  const sound = this.sound;
+  if (!('context' in sound)) {
+    this.soundButton.setText('Som indisponível');
+    return;
+  }
+  this.soundButton.setInteractive({ useHandCursor: true }).on('pointerup', () => this.toggleSound());
+  this.updateSoundButton();
+  if (!this.cache.audio.exists('forest-music') || !this.cache.audio.exists('forest-ambience')) {
+    throw new Error('Could not load the forest audio');
+  }
+  const music = sound.add('forest-music', { loop: true, volume: 0.12 });
+  const ambience = sound.add('forest-ambience', { loop: true, volume: 0.06 });
+  if (!music.play() || !ambience.play()) {
+    music.destroy(); ambience.destroy();
+    throw new Error('Could not start the forest audio');
+  }
+  this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+    music.destroy();
+    ambience.destroy();
+  });
+}
+
+export function updateSoundButton(this: WorldScene, muted = this.sound.mute) {
+  const shortcut = this.sys.game.device.input.touch ? '' : ' (M)';
+  this.soundButton.setText(`Som: ${muted ? 'desligado' : 'ligado'}${shortcut}`);
+}
+
+export function toggleSound(this: WorldScene) {
+  if (!('context' in this.sound)) return;
+  const muted = !this.sound.mute;
+  this.sound.setMute(muted);
+  this.updateSoundButton(muted);
+}
+
+export function tone(this: WorldScene, freq: number, at: number) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.mute) return;
+  const ctx = sound.context;
+  const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + at;
+  o.frequency.value = freq; g.gain.setValueAtTime(0.15, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+  o.connect(g).connect(sound.destination); o.start(t); o.stop(t + 0.2);
+}
+
+export function playFootstep(this: WorldScene) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  if (this.footstepBuffers.length === 0) {
+    for (let step = 0; step < 4; step++) {
+      const buffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * 0.13), ctx.sampleRate);
+      const samples = buffer.getChannelData(0);
+      let low = 0, mid = 0;
+      for (let i = 0; i < samples.length; i++) {
+        const time = i / ctx.sampleRate, noise = Math.random() * 2 - 1;
+        low += 0.08 * (noise - low);
+        mid += 0.3 * (noise - mid);
+        const envelope = Math.min(time / 0.009, 1) * Math.exp(-time * 28);
+        samples[i] = envelope * (low * 0.9 + (mid - low) * 0.16);
+      }
+      this.footstepBuffers.push(buffer);
+    }
+  }
+  const source = ctx.createBufferSource(), gain = ctx.createGain();
+  source.buffer = this.footstepBuffers[this.footstepIndex];
+  this.footstepIndex = (this.footstepIndex + 1) % this.footstepBuffers.length;
+  source.playbackRate.value = 0.97 + Math.random() * 0.06;
+  gain.gain.value = 0.16 + Math.random() * 0.04;
+  source.connect(gain).connect(sound.destination);
+  source.start();
+}
+
+export function playSwordSwish(this: WorldScene) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  if (!this.swordBuffer) {
+    const buffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * 0.18), ctx.sampleRate);
+    const samples = buffer.getChannelData(0);
+    for (let i = 0; i < samples.length; i++) samples[i] = Math.random() * 2 - 1;
+    this.swordBuffer = buffer;
+  }
+  const source = ctx.createBufferSource(), filter = ctx.createBiquadFilter(), gain = ctx.createGain();
+  const time = ctx.currentTime;
+  source.buffer = this.swordBuffer;
+  filter.type = 'bandpass'; filter.Q.value = 0.8;
+  filter.frequency.setValueAtTime(700, time);
+  filter.frequency.exponentialRampToValueAtTime(2500, time + 0.07);
+  filter.frequency.exponentialRampToValueAtTime(1000, time + 0.18);
+  gain.gain.setValueAtTime(0, time);
+  gain.gain.linearRampToValueAtTime(0.11, time + 0.045);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.18);
+  source.connect(filter).connect(gain).connect(sound.destination);
+  source.start(time);
+}
+
+export function playWoodBreak(this: WorldScene) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  if (!this.woodBreakBuffer) {
+    const buffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * 0.3), ctx.sampleRate);
+    const samples = buffer.getChannelData(0);
+    const cracks = [0, 0.045, 0.11, 0.17, 0.22];
+    let filtered = 0;
+    for (let i = 0; i < samples.length; i++) {
+      const time = i / ctx.sampleRate;
+      const noise = Math.random() * 2 - 1;
+      filtered += 0.28 * (noise - filtered);
+      const envelope = cracks.reduce((sum, start, index) =>
+        sum + (time >= start ? Math.exp(-(time - start) * 70) * (1 - index * 0.13) : 0), 0);
+      samples[i] = (filtered * 0.8 + noise * 0.2) * envelope +
+        Math.sin(time * Math.PI * 2 * 170) * Math.exp(-time * 28) * 0.35;
+    }
+    this.woodBreakBuffer = buffer;
+  }
+  const source = ctx.createBufferSource(), gain = ctx.createGain();
+  source.buffer = this.woodBreakBuffer;
+  gain.gain.value = 0.2;
+  source.connect(gain).connect(sound.destination);
+  source.start();
+}
+
+export function playGateCreak(this: WorldScene) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  const time = ctx.currentTime;
+  const osc = ctx.createOscillator(), lfo = ctx.createOscillator();
+  const lfoGain = ctx.createGain(), filter = ctx.createBiquadFilter(), gain = ctx.createGain();
+  osc.type = 'sawtooth';
+  osc.frequency.setValueAtTime(145, time);
+  osc.frequency.exponentialRampToValueAtTime(220, time + 0.35);
+  osc.frequency.exponentialRampToValueAtTime(175, time + 0.65);
+  lfo.frequency.value = 26;
+  lfoGain.gain.value = 18;
+  lfo.connect(lfoGain).connect(osc.frequency);
+  filter.type = 'bandpass';
+  filter.frequency.setValueAtTime(520, time);
+  filter.Q.value = 3.2;
+  gain.gain.setValueAtTime(0.001, time);
+  gain.gain.linearRampToValueAtTime(0.09, time + 0.08);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.68);
+  osc.connect(filter).connect(gain).connect(sound.destination);
+  osc.start(time); lfo.start(time);
+  osc.stop(time + 0.7); lfo.stop(time + 0.7);
+}
+
+export function playSkid(this: WorldScene, shush = false) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  if (!this.skidBuffer) {
+    const buffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * 0.22), ctx.sampleRate);
+    const samples = buffer.getChannelData(0);
+    for (let i = 0; i < samples.length; i++) samples[i] = Math.random() * 2 - 1;
+    this.skidBuffer = buffer;
+  }
+  const source = ctx.createBufferSource(), filter = ctx.createBiquadFilter(), gain = ctx.createGain();
+  const time = ctx.currentTime;
+  source.buffer = this.skidBuffer;
+  filter.type = 'bandpass'; filter.Q.value = shush ? 0.6 : 0.9;
+  filter.frequency.setValueAtTime(shush ? 3200 : 1500, time);
+  if (!shush) filter.frequency.exponentialRampToValueAtTime(800, time + 0.22);
+  gain.gain.setValueAtTime(0, time);
+  gain.gain.linearRampToValueAtTime(shush ? 0.055 : 0.07, time + 0.025);
+  if (shush) gain.gain.setValueAtTime(0.055, time + 0.1);
+  gain.gain.exponentialRampToValueAtTime(0.001, time + 0.22);
+  source.connect(filter).connect(gain).connect(sound.destination);
+  source.start(time);
+}

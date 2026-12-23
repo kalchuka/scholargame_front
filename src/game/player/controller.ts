@@ -1,0 +1,126 @@
+import Phaser from 'phaser';
+import { CONFIG as C } from '../../config';
+import { SHIELD_KNOCKBACK_SPEED } from '../activities/shield';
+import type { WorldScene } from '../scenes/WorldScene';
+
+export function updatePlayer(this: WorldScene, dt: number) {
+  if (this.burrowTrapped) return;
+  const held = { l: false, r: false, j: false, a: false, s: false, drop: false };
+  for (const q of this.input.manager.pointers) if (q.isDown)
+    for (const b of this.pads) if (Phaser.Math.Distance.Between(q.x, q.y, b.x, 485) < 45) held[b.k] = true;
+  const k = this.keys, b = this.p.body as Phaser.Physics.Arcade.Body;
+  const drop = held.drop || k.F.isDown;
+  const dropped = drop && !this.wasDrop && !!this.carriedFood;
+  if (dropped) this.dropFood();
+  this.wasDrop = drop;
+  this.updateSorting();
+  this.dropButton?.setVisible(!!this.carriedFood);
+  const left = held.l || k.LEFT.isDown || k.A.isDown, right = held.r || k.RIGHT.isDown || k.D.isDown;
+  const jump = held.j || k.UP.isDown || k.SPACE.isDown;
+  const attack = held.a || k.J.isDown;
+  const defending = held.s || k.K.isDown;
+  this.updateShield(dt, defending);
+  const knockedBack = this.time.now < this.shieldKnockbackUntil;
+  if (knockedBack) this.p.setAccelerationX(0).setVelocityX(-SHIELD_KNOCKBACK_SPEED);
+  else {
+    if (this.shieldKnockbackUntil) {
+      this.shieldKnockbackUntil = 0;
+      this.p.setVelocityX(0);
+    }
+    this.p.setAccelerationX(left === right ? 0 : left ? -C.accel : C.accel);
+  }
+  if (left !== right) this.p.setFlipX(left);
+  const ground = b.blocked.down || b.touching.down;
+  if (ground && this.time.now >= this.burrowSafeUntil) {
+    const hole = this.bugBurrows.find(item => Math.abs(this.p.x - item.x) < 24);
+    if (hole) {
+      const stepDir = b.velocity.x > 10 ? -1 : b.velocity.x < -10 ? 1 : (this.p.flipX ? 1 : -1);
+      const respawnX = Phaser.Math.Clamp(hole.x + stepDir * 72, 40, this.physics.world.bounds.width - 40);
+      this.burrowTrapped = true;
+      this.p.setCollideWorldBounds(false).setVisible(true).setMask(hole.mask);
+      this.carryingSprite.setVisible(false);
+      this.defendingSprite.setVisible(false);
+      b.setAllowGravity(false).setVelocity(0, 0).setAcceleration(0, 0);
+      this.p.anims.stop();
+      this.p.setTexture('character-idle', 0);
+      this.burrowPuff(hole.x);
+      this.tone(240, 0); this.tone(160, 0.12);
+      this.tweens.add({
+        targets: this.p,
+        x: hole.x,
+        y: C.floorY + 58,
+        duration: 400,
+        ease: 'Quad.easeIn',
+        onComplete: () => {
+          // Immediately place the character two steps away from the hole, then flash white twice before resuming control.
+          this.p.clearMask();
+          this.p.setCollideWorldBounds(true).setPosition(respawnX, C.floorY - 37).setVisible(true);
+          b.setAllowGravity(true);
+          this.tone(440, 0);
+          this.p.setTintFill(0xffffff);
+          this.time.delayedCall(120, () => this.p.clearTint());
+          this.time.delayedCall(240, () => this.p.setTintFill(0xffffff));
+          this.time.delayedCall(360, () => {
+            this.p.clearTint();
+            this.burrowSafeUntil = this.time.now + 800;
+            this.burrowTrapped = false;
+          });
+        }
+      });
+      return;
+    }
+  }
+  this.coyote = ground ? C.coyoteMs : this.coyote - dt;
+  this.buffer = jump && !this.wasJump ? C.bufferMs : this.buffer - dt;
+  if (this.buffer > 0 && this.coyote > 0) { this.p.setVelocityY(-C.jump); this.buffer = this.coyote = 0; }
+  if (!jump && this.wasJump && b.velocity.y < 0) this.p.setVelocityY(b.velocity.y * C.jumpCut);
+  this.wasJump = jump;
+  const airborne = !ground || b.velocity.y < -1;
+  const skid = !knockedBack && ground && b.velocity.y >= 0 && left !== right &&
+    (left ? b.velocity.x : -b.velocity.x) > C.speed * 0.6;
+  if (skid && !this.skidding) this.playSkid();
+  this.skidding = skid;
+  const attacking = this.p.anims.isPlaying && this.p.anims.currentAnim?.key === 'character-attack';
+  if (attack && !this.wasAttack && !attacking) this.p.play('character-attack');
+  this.wasAttack = attack;
+  if (this.p.anims.isPlaying && this.p.anims.currentAnim?.key === 'character-attack') {
+    this.lastRunFrame = null;
+  } else if (knockedBack) {
+    this.lastRunFrame = null;
+    this.p.anims.stop();
+    this.p.setTexture('character-idle', 0);
+  } else if (airborne) {
+    this.lastRunFrame = null;
+    this.p.anims.stop();
+    this.p.setTexture('character', 0);
+  } else if (Math.abs(b.velocity.x) > 10) {
+    this.p.play('character-run', true);
+    const frame = this.p.anims.currentFrame?.textureFrame ?? null;
+    // Frames 1 and 5 show the planted foot in the running sprite sheet.
+    if (!knockedBack && (frame === 1 || frame === 5) && frame !== this.lastRunFrame) this.playFootstep();
+    this.lastRunFrame = frame;
+  } else {
+    this.lastRunFrame = null;
+    this.p.play('character-idle', true);
+  }
+  const carrying = !!this.carriedFood;
+  const activeKey = this.p.anims.isPlaying ? this.p.anims.currentAnim?.key : undefined;
+  const activeFrame = Number(this.p.anims.currentFrame?.textureFrame ?? 0);
+  this.p.setVisible(!carrying && !defending);
+  this.carryingSprite.setVisible(carrying && !defending).setFlipX(this.p.flipX);
+  this.defendingSprite.setVisible(defending).setFlipX(this.p.flipX);
+  if (defending) {
+    const shieldTexture = carrying ? 'character-carry-shield' : 'character-shield';
+    this.defendingSprite.setTexture(shieldTexture, activeKey === 'character-run' ? activeFrame : 0);
+  } else if (carrying) {
+    if (activeKey === 'character-attack') {
+      this.carryingSprite.setTexture('character-carry-attack', activeFrame);
+    } else if (activeKey === 'character-run') {
+      this.carryingSprite.setTexture('character-carry', activeFrame);
+    } else if (airborne) {
+      this.carryingSprite.setTexture('character-carry', 0);
+    } else {
+      this.carryingSprite.setTexture('character-carry-idle', activeKey === 'character-idle' ? activeFrame : 0);
+    }
+  }
+}

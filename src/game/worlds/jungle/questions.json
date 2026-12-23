@@ -1,0 +1,93 @@
+[
+  {
+    "type": "multiple-choice", "id": "red-planet",
+    "question": "Which planet is known as the Red Planet?",
+    "answers": [
+      {"label": "Venus", "correct": false, "message": "Venus has thick clouds and is the hottest planet. Try again!"},
+      {"label": "Mars", "correct": true, "message": "Mars is red because of iron oxide in its soil."},
+      {"label": "Jupiter", "correct": false, "message": "Jupiter is the largest planet, a gas giant. Try again!"}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "largest-planet",
+    "question": "Which planet is the largest in the Solar System?",
+    "answers": [
+      {"label": "Saturn", "correct": false, "message": "Saturn is famous for its rings, but Jupiter is larger."},
+      {"label": "Neptune", "correct": false, "message": "Neptune is an ice giant. Jupiter is the largest planet."},
+      {"label": "Jupiter", "correct": true, "message": "Jupiter is the largest planet in the Solar System."}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "closest-planet",
+    "question": "Which planet is closest to the Sun?",
+    "answers": [
+      {"label": "Mercury", "correct": true, "message": "Mercury is the closest planet to the Sun."},
+      {"label": "Earth", "correct": false, "message": "Earth is the third planet from the Sun."},
+      {"label": "Venus", "correct": false, "message": "Venus is the second planet from the Sun."}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "protein-food",
+    "question": "Which food is not a significant source of protein?",
+    "answers": [
+      {"label": "Chicken", "correct": false, "message": "Chicken is a significant source of protein."},
+      {"label": "Egg", "correct": false, "message": "Eggs are a significant source of protein."},
+      {"label": "Apple", "correct": true, "message": "An apple is not a significant source of protein."}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "home-planet",
+    "question": "Which planet do we live on?",
+    "answers": [
+      {"label": "Mars", "correct": false, "message": "We live on Earth, not Mars."},
+      {"label": "Earth", "correct": true, "message": "We live on planet Earth."},
+      {"label": "Venus", "correct": false, "message": "We live on Earth, not Venus."}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "solar-star",
+    "question": "What is the star of our Solar System?",
+    "answers": [
+      {"label": "Moon", "correct": false, "message": "The Moon is a natural satellite."},
+      {"label": "Sun", "correct": true, "message": "The Sun is the star of our Solar System."},
+      {"label": "Mars", "correct": false, "message": "Mars is a planet."}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "rings",
+    "question": "Which planet has prominent rings?",
+    "answers": [
+      {"label": "Saturn", "correct": true, "message": "Saturn is known for its rings."},
+      {"label": "Earth", "correct": false, "message": "Saturn is known for its rings."},
+      {"label": "Mercury", "correct": false, "message": "Saturn is known for its rings."}
+    ]
+  },
+  {
+    "type": "multiple-choice", "id": "earth-satellite",
+    "question": "What is Earth's natural satellite?",
+    "answers": [
+      {"label": "Sun", "correct": false, "message": "The Sun is a star."},
+      {"label": "Venus", "correct": false, "message": "Venus is a planet."},
+      {"label": "Moon", "correct": true, "message": "The Moon is Earth's natural satellite."}
+    ]
+  },
+  {
+    "type": "true-false", "id": "earth-orbit",
+    "statement": "Earth orbits the Sun.", "truth": true,
+    "explanation": "Earth orbits the Sun; the statement is true."
+  },
+  {
+    "type": "true-false", "id": "sun-planet",
+    "statement": "The Sun is a planet.", "truth": false,
+    "explanation": "The Sun is a star, not a planet."
+  },
+  {
+    "type": "sorting", "id": "food-groups",
+    "question": "Sort the foods into the correct chests!",
+    "categories": ["Fruit", "Protein"],
+    "items": [
+      {"id": "apple", "label": "Apple", "category": "Fruit", "explanation": "An apple is a fruit."},
+      {"id": "egg", "label": "Egg", "category": "Protein", "explanation": "An egg is a significant source of protein."}
+    ]
+  }
+]

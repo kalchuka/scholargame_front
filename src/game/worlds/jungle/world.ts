@@ -1,0 +1,25 @@
+import questions from './questions.json';
+import forest from './assets/forest.png';
+import fallenLog from './assets/fallen-log.png';
+import logStep from './assets/log-step.png';
+import dragonForward from './assets/dragon-forward.png';
+import dragonBackward from './assets/dragon-backward.png';
+import dragonIdle from './assets/dragon-idle.png';
+import dragonFire from './assets/dragon-fire.png';
+import carrySack from './assets/carry-sack.png';
+import sortingChest from './assets/sorting-chest.png';
+import answerBricks from './assets/answer-bricks.png';
+import answerBugMoving from './assets/answer-bug-moving.png';
+import answerBugCorrect from './assets/answer-bug-correct.png';
+import answerBugOther from './assets/answer-bug-other.png';
+import bugBurrow from './assets/bug-burrow.png';
+import forestMusic from './assets/bamboo-forest.mp3?no-inline';
+import forestAmbience from './assets/forest-ambience.mp3?no-inline';
+
+export { questions };
+export const jungleAssets = {
+  forest, fallenLog, logStep, dragonForward, dragonBackward, dragonIdle, dragonFire,
+  carrySack, sortingChest, answerBricks, answerBugMoving, answerBugCorrect, answerBugOther, bugBurrow,
+  forestMusic, forestAmbience
+};
+export const BUG_SPEED = 75;
