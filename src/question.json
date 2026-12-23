@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "answers": [
+      {"label":"Venus","correct":false,"message":"Venus has thick clouds and is the hottest planet. Try again!"},
+      {"label":"Mars","correct":true,"message":"Well done! Mars is red because of iron oxide in its soil."},
+      {"label":"Jupiter","correct":false,"message":"Jupiter is the largest planet, a gas giant. Try again!"}
+    ]
+  },
+  {
+    "question": "Which planet is the largest in the Solar System?",
+    "answers": [
+      {"label":"Saturn","correct":false,"message":"Saturn is famous for its rings, but Jupiter is larger."},
+      {"label":"Neptune","correct":false,"message":"Neptune is an ice giant. Jupiter is the largest planet."},
+      {"label":"Jupiter","correct":true,"message":"Excellent! Jupiter is the largest planet in the Solar System."}
+    ]
+  },
+  {
+    "question": "Which planet is closest to the Sun?",
+    "answers": [
+      {"label":"Mercury","correct":true,"message":"Correct! Mercury is the closest planet to the Sun."},
+      {"label":"Earth","correct":false,"message":"Earth is the third planet from the Sun."},
+      {"label":"Venus","correct":false,"message":"Venus is the second planet from the Sun."}
+    ]
+  }
+]
