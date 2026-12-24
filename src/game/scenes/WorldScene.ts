@@ -152,6 +152,7 @@ export class WorldScene extends Phaser.Scene {
     this.load.image('jungle-stream', jungleAssets.jungleStream);
     this.load.image('lily-pad', jungleAssets.lilyPad);
     this.load.image('stepping-stone', jungleAssets.steppingStone);
+    this.load.image('jungle-pit', jungleAssets.junglePit);
   }
   create() {
     const bank = parseQuestionBank(questions);

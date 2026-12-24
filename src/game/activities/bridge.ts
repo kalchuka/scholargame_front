@@ -34,79 +34,94 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
   const pulleyX = offset + 544;
   const pulleyY = 236;
 
-  // Jungle ravine cutting across the dirt walk path.
-  const chasm = this.add.graphics().setDepth(0.35);
-  chasm.fillStyle(0x162118).fillRect(ravineLeftX, C.floorY - 8, RAVINE_WIDTH, 82);
-  chasm.fillStyle(0x223326).fillRect(ravineLeftX + 12, C.floorY - 2, RAVINE_WIDTH - 24, 76);
-  chasm.fillStyle(0x2f4837, 0.55).fillRect(ravineLeftX + 26, C.floorY + 14, RAVINE_WIDTH - 52, 56);
-  // Rocky cliff banks & moss ledges on left and right edges of the ravine.
-  for (const edgeX of [ravineLeftX, ravineRightX]) {
-    const dir = edgeX === ravineLeftX ? -1 : 1;
-    chasm.fillStyle(0x5c422c).fillRoundedRect(edgeX + (dir < 0 ? -18 : -4), C.floorY - 10, 22, 84, 5)
-      .lineStyle(2, INK).strokeRoundedRect(edgeX + (dir < 0 ? -18 : -4), C.floorY - 10, 22, 84, 5);
-    chasm.fillStyle(0x588a3a).fillEllipse(edgeX + dir * 4, C.floorY - 9, 24, 9);
-  }
+  // Deep painterly jungle pit cutting across the dirt walk path.
+  this.add.image(ravineLeftX + RAVINE_WIDTH / 2, C.floorY + 10, 'jungle-pit')
+    .setDisplaySize(RAVINE_WIDTH + 60, 96).setDepth(0.35);
 
-  // Sturdy timber pulley post standing on the near bank.
+  // Tropical bamboo-log pulley tower standing on the near bank (distinct segmented golden-green bamboo culms!).
+  const drawBambooLog = (g: Phaser.GameObjects.Graphics, x: number, y: number, len: number, thick: number, vertical: boolean) => {
+    const base = 0x7c8f3b, hi = 0xb4c25e, sh = 0x4c5e22, node = 0x384617;
+    if (vertical) {
+      g.fillStyle(base).fillRoundedRect(x - thick / 2, y, thick, len, 4);
+      g.fillStyle(hi).fillRect(x - thick * 0.28, y + 2, thick * 0.34, len - 4);
+      g.fillStyle(sh).fillRect(x + thick * 0.22, y + 2, thick * 0.26, len - 4);
+      g.lineStyle(2, INK).strokeRoundedRect(x - thick / 2, y, thick, len, 4);
+      for (let ny = y + 36; ny < y + len - 18; ny += 38) {
+        g.lineStyle(3, node).lineBetween(x - thick / 2 - 1, ny, x + thick / 2 + 1, ny);
+        g.lineStyle(1.4, 0xd8e38a).lineBetween(x - thick / 2 + 2, ny + 2.5, x + thick / 2 - 2, ny + 2.5);
+      }
+    } else {
+      g.fillStyle(base).fillRoundedRect(x, y - thick / 2, len, thick, 4);
+      g.fillStyle(hi).fillRect(x + 2, y - thick * 0.28, len - 4, thick * 0.34);
+      g.fillStyle(sh).fillRect(x + 2, y + thick * 0.22, len - 4, thick * 0.26);
+      g.lineStyle(2, INK).strokeRoundedRect(x, y - thick / 2, len, thick, 4);
+      for (let nx = x + 32; nx < x + len - 16; nx += 34) {
+        g.lineStyle(3, node).lineBetween(nx, y - thick / 2 - 1, nx, y + thick / 2 + 1);
+        g.lineStyle(1.4, 0xd8e38a).lineBetween(nx + 2.5, y - thick / 2 + 2, nx + 2.5, y + thick / 2 - 2);
+      }
+    }
+  };
+
   const post = this.add.graphics().setDepth(0.8);
-  post.fillStyle(0x6b4326).fillRect(pulleyX - 8, pulleyY - 16, 16, C.floorY - pulleyY + 18)
-    .lineStyle(2, INK).strokeRect(pulleyX - 8, pulleyY - 16, 16, C.floorY - pulleyY + 18);
-  // Horizontal top beam holding the pulley wheel out over the plate & ravine.
-  post.fillStyle(0x7c502e).fillRoundedRect(plateX - 18, pulleyY - 14, 96, 16, 3)
-    .lineStyle(2, INK).strokeRoundedRect(plateX - 18, pulleyY - 14, 96, 16, 3);
-  // Far bank anchor post.
-  post.fillStyle(0x6b4326).fillRect(ravineRightX - 4, C.floorY - 56, 14, 58)
-    .lineStyle(2, INK).strokeRect(ravineRightX - 4, C.floorY - 56, 14, 58);
+  drawBambooLog(post, pulleyX, pulleyY - 14, C.floorY - pulleyY + 18, 18, true);
+  drawBambooLog(post, plateX - 20, pulleyY - 6, 102, 16, false);
+  // Diagonal bamboo corner brace & vine lashing at the joint.
+  post.lineStyle(6, 0x6c7f31).lineBetween(pulleyX - 2, pulleyY + 34, pulleyX - 32, pulleyY - 4);
+  post.lineStyle(2, INK).lineBetween(pulleyX - 4, pulleyY + 34, pulleyX - 34, pulleyY - 4);
+  post.lineStyle(3, 0x3b5e22).lineBetween(pulleyX - 10, pulleyY - 16, pulleyX + 10, pulleyY + 4)
+    .lineBetween(pulleyX + 10, pulleyY - 16, pulleyX - 10, pulleyY + 4);
+  // Far bank bamboo anchor post.
+  drawBambooLog(post, ravineRightX + 4, C.floorY - 58, 62, 16, true);
 
-  // Spinning wooden pulley wheel.
+  // Spinning spoked bamboo & hardwood pulley wheel.
   const wheel = this.add.container(pulleyX, pulleyY).setDepth(1.2);
   const wheelG = this.add.graphics();
-  wheelG.fillStyle(0x8e5c34).fillCircle(0, 0, 17).lineStyle(2.5, INK).strokeCircle(0, 0, 17);
-  wheelG.lineStyle(2, 0x3b2412).lineBetween(-14, 0, 14, 0).lineBetween(0, -14, 0, 14);
-  wheelG.fillStyle(0xd2ab78).fillCircle(0, 0, 5).lineStyle(1.5, INK).strokeCircle(0, 0, 5);
+  wheelG.fillStyle(0x9ea84c).fillCircle(0, 0, 18).lineStyle(2.5, INK).strokeCircle(0, 0, 18);
+  wheelG.fillStyle(0x63732c).fillCircle(0, 0, 12).lineStyle(1.8, INK).strokeCircle(0, 0, 12);
+  wheelG.lineStyle(2.4, 0x354015).lineBetween(-13, 0, 13, 0).lineBetween(0, -13, 0, 13);
+  wheelG.fillStyle(0xdbe494).fillCircle(0, 0, 4.5).lineStyle(1.5, INK).strokeCircle(0, 0, 4.5);
   wheel.add(wheelG);
 
-  // Wooden counterweight plate suspended from the pulley.
+  // Woven bamboo counterweight tray suspended from the pulley.
   const plateBaseY = C.floorY - 28;
   const plate = this.add.container(plateX, plateBaseY).setDepth(1.1);
   const plateG = this.add.graphics();
-  plateG.fillStyle(0x8b5a34).fillRoundedRect(-36, -6, 72, 14, 4)
-    .lineStyle(2.5, INK).strokeRoundedRect(-36, -6, 72, 14, 4);
-  plateG.lineStyle(2.5, 0xc49b61).lineBetween(-26, -6, 0, -24).lineBetween(26, -6, 0, -24);
+  drawBambooLog(plateG, -36, 1, 72, 14, false);
+  plateG.lineStyle(2.5, 0x4c7c32).lineBetween(-26, -6, 0, -24).lineBetween(26, -6, 0, -24);
   const plateHint = this.add.text(0, 16, 'DROP', { ...style(12, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 4, y: 1 } }).setOrigin(0.5);
   const placedSack = this.add.image(0, -6, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48).setVisible(false);
   plate.add([plateG, placedSack, plateHint]);
 
-  // Wooden drawbridge pivoted at the left ravine bank (starts raised at -82°, lowers to 0° across the chasm).
+  // Lashed bamboo drawbridge pivoted at the left ravine bank (starts raised at -82°, lowers to 0° across the pit).
   const bridgePivotX = ravineLeftX + 2;
   const bridgePivotY = C.floorY - 2;
   const bridgeContainer = this.add.container(bridgePivotX, bridgePivotY).setAngle(-82).setDepth(1.0);
   const bridgeG = this.add.graphics();
-  // Two longitudinal log rails + lashed wooden deck planks.
-  bridgeG.fillStyle(0x633d22).fillRoundedRect(0, -7, RAVINE_WIDTH, 14, 4)
-    .lineStyle(2, INK).strokeRoundedRect(0, -7, RAVINE_WIDTH, 14, 4);
+  drawBambooLog(bridgeG, 0, 0, RAVINE_WIDTH, 14, false);
   for (let px = 6; px < RAVINE_WIDTH - 10; px += 22) {
-    bridgeG.fillStyle(px % 44 === 6 ? 0x93633b : 0x825430)
-      .fillRoundedRect(px, -10, 18, 16, 2)
-      .lineStyle(1.8, INK).strokeRoundedRect(px, -10, 18, 16, 2);
+    bridgeG.fillStyle(px % 44 === 6 ? 0x9aa84c : 0x7e8f38)
+      .fillRoundedRect(px, -10, 18, 16, 3)
+      .lineStyle(1.8, INK).strokeRoundedRect(px, -10, 18, 16, 3);
   }
   bridgeContainer.add(bridgeG);
 
-  // Dynamic taut ropes connecting counterweight plate -> pulley wheel -> drawbridge tip.
-  const ropes = this.add.graphics().setDepth(0.95);
+  // Green vine ropes ('answer-vine' sprite) connecting counterweight plate -> pulley wheel -> drawbridge tip.
+  const makeVineSegment = () => this.add.image(0, 0, 'answer-vine').setOrigin(0.5, 0).setDepth(0.95);
+  const ropePlate = makeVineSegment();
+  const ropeTop = makeVineSegment();
+  const ropeBridge = makeVineSegment();
+  const placeVine = (img: Phaser.GameObjects.Image, x1: number, y1: number, x2: number, y2: number) => {
+    const len = Math.max(4, Math.hypot(x2 - x1, y2 - y1));
+    img.setPosition(x1, y1).setRotation(Math.atan2(y2 - y1, x2 - x1) - Math.PI / 2);
+    img.setDisplaySize(img.width * 0.36, len);
+  };
   const redrawRopes = () => {
-    ropes.clear();
     const rad = Phaser.Math.DegToRad(bridgeContainer.angle);
     const tipX = bridgePivotX + Math.cos(rad) * (RAVINE_WIDTH * 0.72);
     const tipY = bridgePivotY + Math.sin(rad) * (RAVINE_WIDTH * 0.72);
-    ropes.lineStyle(4, 0x4b321b);
-    ropes.lineBetween(plate.x, plate.y - 24, plate.x, pulleyY);
-    ropes.lineBetween(plate.x, pulleyY, pulleyX, pulleyY);
-    ropes.lineBetween(pulleyX + 6, pulleyY, tipX, tipY);
-    ropes.lineStyle(1.8, 0xc8a368);
-    ropes.lineBetween(plate.x, plate.y - 24, plate.x, pulleyY);
-    ropes.lineBetween(plate.x, pulleyY, pulleyX, pulleyY);
-    ropes.lineBetween(pulleyX + 6, pulleyY, tipX, tipY);
+    placeVine(ropePlate, plate.x, pulleyY, plate.x, plate.y - 22);
+    placeVine(ropeTop, plate.x, pulleyY, pulleyX, pulleyY);
+    placeVine(ropeBridge, pulleyX + 6, pulleyY, tipX, tipY);
   };
   redrawRopes();
 
