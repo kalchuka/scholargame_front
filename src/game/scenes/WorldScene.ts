@@ -11,6 +11,7 @@ import { createPlatforms } from '../activities/platforms';
 import { createMushrooms } from '../activities/mushrooms';
 import { createBridge, updateBridge } from '../activities/bridge';
 import type { BridgeEncounter } from '../activities/bridge';
+import { createStream } from '../activities/stream';
 import { createShield, updateShield } from '../activities/shield';
 import type { ShieldEncounter } from '../activities/shield';
 import { createGuardian } from '../activities/guardian';
@@ -96,6 +97,7 @@ export class WorldScene extends Phaser.Scene {
   createMushrooms = createMushrooms;
   createBridge = createBridge;
   updateBridge = updateBridge;
+  createStream = createStream;
   createShield = createShield;
   updateShield = updateShield;
   createGuardian = createGuardian;
@@ -144,27 +146,31 @@ export class WorldScene extends Phaser.Scene {
     this.load.image('hud-score-panel', jungleAssets.hudScorePanel);
     this.load.image('gold-coin', jungleAssets.goldCoin);
     this.load.image('answer-rope', jungleAssets.answerRope);
+    this.load.image('rope-tie', jungleAssets.ropeTie);
     this.load.image('answer-vine', jungleAssets.answerVine);
     this.load.image('answer-sign', jungleAssets.answerSign);
+    this.load.image('jungle-stream', jungleAssets.jungleStream);
+    this.load.image('lily-pad', jungleAssets.lilyPad);
+    this.load.image('stepping-stone', jungleAssets.steppingStone);
   }
   create() {
     const bank = parseQuestionBank(questions);
     this.activityPlan = createQuestionPlan(bank);
-    // Pin rope-pulley bridge to section 1 (index 0) and mushrooms to section 2 (index 1) for easy testing.
-    const bridgeIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+    // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) for easy testing.
+    const streamIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+    if (streamIdx !== -1) {
+      const picked = this.activityPlan[streamIdx];
+      if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
+        this.activityPlan.splice(streamIdx, 1);
+        this.activityPlan.unshift({ kind: 'stream', question: picked.question });
+      }
+    }
+    const bridgeIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
     if (bridgeIdx !== -1) {
       const picked = this.activityPlan[bridgeIdx];
       if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
         this.activityPlan.splice(bridgeIdx, 1);
-        this.activityPlan.unshift({ kind: 'bridge', question: picked.question });
-      }
-    }
-    const mushroomIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
-    if (mushroomIdx !== -1) {
-      const picked = this.activityPlan[mushroomIdx];
-      if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
-        this.activityPlan.splice(mushroomIdx, 1);
-        this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'mushrooms', question: picked.question });
+        this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'bridge', question: picked.question });
       }
     }
     this.totalQuestions = countQuestions(bank);
@@ -327,6 +333,7 @@ export class WorldScene extends Phaser.Scene {
         case 'platforms': this.createPlatforms(activity.question, index); break;
         case 'mushrooms': this.createMushrooms(activity.question, index); break;
         case 'bridge': this.createBridge(activity.question, index); break;
+        case 'stream': this.createStream(activity.question, index); break;
         case 'guardian': this.createGuardian(activity.questions, index); break;
         case 'shield': this.createShield(activity.question, index); break;
         case 'sorting': this.createSorting(activity.question, index); break;

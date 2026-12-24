@@ -60,11 +60,7 @@ export function createObstacles(this: WorldScene) {
     this.physics.add.existing(hit, true);
     const collider = this.physics.add.collider(this.p, hit);
     if (obstacle.key === 'fallen-log') {
-      const hint = this.logs.length === 0
-        ? this.add.text(obstacle.x, C.floorY - 95, 'Hit logs 5 times for +0.5 points',
-          { ...style(16), backgroundColor: '#fff4d6', padding: { x: 7, y: 4 } }).setOrigin(0.5)
-        : undefined;
-      this.logs.push({ x: obstacle.x, hits: 0, view, hit, collider, hint });
+      this.logs.push({ x: obstacle.x, hits: 0, view, hit, collider });
     }
   }
 }

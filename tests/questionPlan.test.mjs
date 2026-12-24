@@ -33,7 +33,7 @@ test('plans every question once, choosing compatible activities and shuffling ch
       } else {
         seen.push(activity.question.id);
       }
-      if (['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge'].includes(activity.kind)) {
+      if (['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge', 'stream'].includes(activity.kind)) {
         const answer = activity.question.answers.find(item => item.correct);
         assert.ok(answer);
         if (activity.question.id === 'red-planet') {
@@ -46,7 +46,7 @@ test('plans every question once, choosing compatible activities and shuffling ch
     assert.equal(seen.length, bank.length);
     assert.deepEqual(new Set(seen), new Set(bank.map(question => question.id)));
   }
-  assert.deepEqual(kinds, new Set(['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge', 'guardian', 'shield', 'sorting']));
+  assert.deepEqual(kinds, new Set(['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge', 'stream', 'guardian', 'shield', 'sorting']));
   assert.ok(orders.size > 1);
   assert.ok(positions.size > 1);
   assert.equal(categoryOrders.size, 2);
