@@ -8,6 +8,7 @@ import { createObstacles, hitLogs, createVines } from '../worlds/jungle/obstacle
 import { createSorting, dropFood, updateSorting } from '../activities/sorting';
 import type { Food, Chest } from '../activities/sorting';
 import { createPlatforms } from '../activities/platforms';
+import { createMushrooms } from '../activities/mushrooms';
 import { createShield, updateShield } from '../activities/shield';
 import type { ShieldEncounter } from '../activities/shield';
 import { createGuardian } from '../activities/guardian';
@@ -89,6 +90,7 @@ export class WorldScene extends Phaser.Scene {
   dropFood = dropFood;
   updateSorting = updateSorting;
   createPlatforms = createPlatforms;
+  createMushrooms = createMushrooms;
   createShield = createShield;
   updateShield = updateShield;
   createGuardian = createGuardian;
@@ -143,8 +145,16 @@ export class WorldScene extends Phaser.Scene {
   create() {
     const bank = parseQuestionBank(questions);
     this.activityPlan = createQuestionPlan(bank);
-    // Place a multiple-choice fire-spitter (shield) encounter in the second section (index 1) for testing.
-    const choiceIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice' && a.question.answers.length === 3);
+    // Pin bouncing mushrooms to section 1 (index 0) and fire-spitter to section 2 (index 1) for easy testing.
+    const mushroomIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+    if (mushroomIdx !== -1) {
+      const picked = this.activityPlan[mushroomIdx];
+      if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
+        this.activityPlan.splice(mushroomIdx, 1);
+        this.activityPlan.unshift({ kind: 'mushrooms', question: picked.question });
+      }
+    }
+    const choiceIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice' && a.question.answers.length === 3);
     if (choiceIdx !== -1) {
       const picked = this.activityPlan[choiceIdx];
       if (picked.kind !== 'guardian' && picked.kind !== 'sorting') {
@@ -310,6 +320,7 @@ export class WorldScene extends Phaser.Scene {
         case 'ropes': this.createQuestion(activity.question, index); break;
         case 'bugs': this.createBugQuestion(activity.question, index); break;
         case 'platforms': this.createPlatforms(activity.question, index); break;
+        case 'mushrooms': this.createMushrooms(activity.question, index); break;
         case 'guardian': this.createGuardian(activity.questions, index); break;
         case 'shield': this.createShield(activity.question, index); break;
         case 'sorting': this.createSorting(activity.question, index); break;

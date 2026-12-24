@@ -112,15 +112,22 @@ export function updateShield(this: WorldScene, dt: number, defending: boolean) {
       }
       continue;
     }
-    if (shield.x > this.p.x + 25) continue;
     const player = this.p.body as Phaser.Physics.Arcade.Body;
-    if (player.bottom < C.floorY - 58) {
+    // Only mark as evaded once the fireball has completely passed behind the player without touching them.
+    if (shield.x + 28 < player.left) {
       shield.evaded = true;
       shield.nextShot = this.time.now + 1200;
       pickNextShot();
       shield.message.setText('Missed! Watch the next fireball.');
       continue;
     }
+    const fireY = shield.object.y;
+    const hitPlayer =
+      shield.x + 28 >= player.left &&
+      shield.x - 28 <= player.right &&
+      fireY + 22 >= player.top &&
+      fireY - 22 <= player.bottom;
+    if (!hitPlayer) continue;
     const embers = this.add.sprite(shield.x, shield.object.y, 'dragon-fire', 3)
       .setOrigin(0.35, 0.5).setDisplaySize(FIRE_SIZE, FIRE_SIZE).setDepth(2.1);
     this.tweens.add({ targets: embers, alpha: 0, duration: 200, onComplete: () => embers.destroy() });
