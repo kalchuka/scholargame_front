@@ -59,10 +59,10 @@ export function playFootstep(this: WorldScene) {
       let low = 0, mid = 0;
       for (let i = 0; i < samples.length; i++) {
         const time = i / ctx.sampleRate, noise = Math.random() * 2 - 1;
-        low += 0.08 * (noise - low);
-        mid += 0.3 * (noise - mid);
-        const envelope = Math.min(time / 0.009, 1) * Math.exp(-time * 28);
-        samples[i] = envelope * (low * 0.9 + (mid - low) * 0.16);
+        low += 0.05 * (noise - low);
+        mid += 0.18 * (noise - mid);
+        const envelope = Math.min(time / 0.022, 1) * Math.exp(-time * 32);
+        samples[i] = envelope * (low * 0.95 + (mid - low) * 0.05);
       }
       this.footstepBuffers.push(buffer);
     }
@@ -70,8 +70,8 @@ export function playFootstep(this: WorldScene) {
   const source = ctx.createBufferSource(), gain = ctx.createGain();
   source.buffer = this.footstepBuffers[this.footstepIndex];
   this.footstepIndex = (this.footstepIndex + 1) % this.footstepBuffers.length;
-  source.playbackRate.value = 0.97 + Math.random() * 0.06;
-  gain.gain.value = 0.16 + Math.random() * 0.04;
+  source.playbackRate.value = 0.94 + Math.random() * 0.06;
+  gain.gain.value = 0.135 + Math.random() * 0.045;
   source.connect(gain).connect(sound.destination);
   source.start();
 }

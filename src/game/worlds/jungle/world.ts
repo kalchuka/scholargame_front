@@ -16,6 +16,7 @@ import bugBurrow from './assets/bug-burrow.png';
 import hudScorePanel from './assets/hud-score-panel.png';
 import goldCoin from './assets/gold-coin.png';
 import answerRope from './assets/answer-rope.png';
+import answerVine from './assets/answer-vine.png';
 import answerSign from './assets/answer-sign.png';
 import forestMusic from './assets/bamboo-forest.mp3?no-inline';
 import forestAmbience from './assets/forest-ambience.mp3?no-inline';
@@ -24,7 +25,7 @@ export { questions };
 export const jungleAssets = {
   forest, fallenLog, logStep, dragonForward, dragonBackward, dragonIdle, dragonFire,
   carrySack, sortingChest, answerBricks, answerBugMoving, answerBugCorrect, answerBugOther, bugBurrow,
-  hudScorePanel, goldCoin, answerRope, answerSign,
+  hudScorePanel, goldCoin, answerRope, answerVine, answerSign,
   forestMusic, forestAmbience
 };
 export const BUG_SPEED = 75;

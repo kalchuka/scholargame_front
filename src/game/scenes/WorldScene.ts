@@ -137,6 +137,7 @@ export class WorldScene extends Phaser.Scene {
     this.load.image('hud-score-panel', jungleAssets.hudScorePanel);
     this.load.image('gold-coin', jungleAssets.goldCoin);
     this.load.image('answer-rope', jungleAssets.answerRope);
+    this.load.image('answer-vine', jungleAssets.answerVine);
     this.load.image('answer-sign', jungleAssets.answerSign);
   }
   create() {

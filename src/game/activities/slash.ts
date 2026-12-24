@@ -14,19 +14,10 @@ export function createAnswerTarget(this: WorldScene, x: number, labelText: strin
   let label: Phaser.GameObjects.Text | undefined;
 
   const drawRope = (length: number, startY = 0) => {
-    if (look === 'rope') {
-      const img = this.add.image(0, -startY, 'answer-rope').setOrigin(0.5, 0).setScale(0.5);
-      img.setCrop(0, startY * 2, img.width, Math.max(2, length * 2));
-      return img;
-    }
-    const rope = this.add.graphics();
-    rope.lineStyle(8, 0x285e2d).lineBetween(0, 0, 0, length);
-    rope.lineStyle(2, 0x6fae4f).lineBetween(-1, 0, -1, length);
-    rope.fillStyle(0x519b45);
-    for (let y = 30; y < length - 10; y += 55) {
-      rope.fillEllipse(y % 110 < 55 ? -13 : 13, y, 24, 11);
-    }
-    return rope;
+    const key = look === 'vine' ? 'answer-vine' : 'answer-rope';
+    const img = this.add.image(0, -startY, key).setOrigin(0.5, 0).setScale(0.5);
+    img.setCrop(0, startY * 2, img.width, Math.max(2, length * 2));
+    return img;
   };
   const makeSign = (length: number) => {
     // Anchor near the top-center rope knot so the hanging rope flows directly into the knot.

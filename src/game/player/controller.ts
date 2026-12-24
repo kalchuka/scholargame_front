@@ -128,7 +128,9 @@ export function updatePlayer(this: WorldScene, dt: number) {
   } else if (airborne) {
     this.lastRunFrame = null;
     this.p.anims.stop();
-    this.p.setTexture('character', 0);
+    // Expressive velocity-driven jump pose: rising (frame 3, sword up), apex (frame 2), descending (frame 7, boots down).
+    const jumpFrame = b.velocity.y < -120 ? 3 : b.velocity.y > 120 ? 7 : 2;
+    this.p.setTexture('character', jumpFrame);
   } else if (Math.abs(b.velocity.x) > 10) {
     this.p.play('character-run', true);
     const frame = this.p.anims.currentFrame?.textureFrame ?? null;
@@ -139,12 +141,14 @@ export function updatePlayer(this: WorldScene, dt: number) {
     this.lastRunFrame = null;
     this.p.play('character-idle', true);
   }
+  const lean = airborne ? Phaser.Math.Clamp(b.velocity.y / 90, -6, 6) * (this.p.flipX ? -1 : 1) : 0;
+  this.p.setAngle(lean);
   const carrying = !!this.carriedFood;
   const activeKey = this.p.anims.isPlaying ? this.p.anims.currentAnim?.key : undefined;
   const activeFrame = Number(this.p.anims.currentFrame?.textureFrame ?? 0);
   this.p.setVisible(!carrying && !defending);
-  this.carryingSprite.setVisible(carrying && !defending).setFlipX(this.p.flipX);
-  this.defendingSprite.setVisible(defending).setFlipX(this.p.flipX);
+  this.carryingSprite.setVisible(carrying && !defending).setFlipX(this.p.flipX).setAngle(lean);
+  this.defendingSprite.setVisible(defending).setFlipX(this.p.flipX).setAngle(lean);
   if (defending) {
     const shieldTexture = carrying ? 'character-carry-shield' : 'character-shield';
     this.defendingSprite.setTexture(shieldTexture, activeKey === 'character-run' ? activeFrame : 0);
