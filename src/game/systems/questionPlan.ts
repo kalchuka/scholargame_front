@@ -9,7 +9,7 @@ export type Question = ChoiceQuestion | TrueFalseQuestion | SortingQuestion;
 export type Activity =
   | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms'; question: ChoiceQuestion }
   | { kind: 'guardian'; questions: ChoiceQuestion[] }
-  | { kind: 'shield'; question: TrueFalseQuestion }
+  | { kind: 'shield'; question: TrueFalseQuestion | ChoiceQuestion }
   | { kind: 'sorting'; question: SortingQuestion };
 
 function assert(condition: unknown, message: string): asserts condition {

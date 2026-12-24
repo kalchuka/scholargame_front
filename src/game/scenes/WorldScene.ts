@@ -13,7 +13,7 @@ import type { ShieldEncounter } from '../activities/shield';
 import { createGuardian } from '../activities/guardian';
 import { createAnswerTarget, hitSlashTargets } from '../activities/slash';
 import type { SlashTarget } from '../systems/slashTargets';
-import { recordMistake, reward, completeActivity, updateResult } from '../systems/scoring';
+import { recordMistake, reward, flyCoinToHud, completeActivity, updateResult } from '../systems/scoring';
 import { parseQuestionBank, createQuestionPlan, countQuestions } from '../systems/questionPlan';
 import { bugBurrowPosition, BURROW_DEPTH } from '../systems/bugBurrows';
 import type { Activity } from '../systems/questionPlan';
@@ -25,8 +25,20 @@ export class WorldScene extends Phaser.Scene {
   carryingSprite!: Phaser.GameObjects.Sprite;
   defendingSprite!: Phaser.GameObjects.Sprite;
   rewardGlow!: Phaser.GameObjects.Image;
+  playerAura!: Phaser.GameObjects.Image;
+  playerShadow!: Phaser.GameObjects.Image;
+  isMobile = false;
   soundButton!: Phaser.GameObjects.Text;
   result!: Phaser.GameObjects.Text; scoreText!: Phaser.GameObjects.Text;
+  scoreHud!: Phaser.GameObjects.Container;
+  scoreCoin!: Phaser.GameObjects.Image;
+  scoreGlow!: Phaser.GameObjects.Image;
+  questionHud!: Phaser.GameObjects.Container;
+  questionHudTitle!: Phaser.GameObjects.Text;
+  questionHudHint!: Phaser.GameObjects.Text;
+  questionHudFeedback!: Phaser.GameObjects.Text;
+  sectionHeaders = new Map<number, { question: string; hint: string; feedback: string }>();
+  activeSection = -1;
   activityPlan: Activity[] = []; totalQuestions = 0;
   activityAnswers = new Set<string>();
   mistakes = new Map<string, { question: string; explanation: string }>();
@@ -41,7 +53,7 @@ export class WorldScene extends Phaser.Scene {
   platformSteps: { sprite: Phaser.Physics.Arcade.Sprite; startX: number; range: number; speed: number }[] = [];
   shields: ShieldEncounter[] = [];
   shieldKnockbackUntil = 0;
-  bugs: { sprite: Phaser.Physics.Arcade.Sprite; label: Phaser.GameObjects.Text;
+  bugs: { sprite: Phaser.Physics.Arcade.Sprite; label: Phaser.GameObjects.Text; shadow: Phaser.GameObjects.Image;
     left: number; right: number; state: { resolved: boolean }; visibility: number }[] = [];
   bugBurrows: { x: number; mask: Phaser.Display.Masks.GeometryMask }[] = [];
   burrowTrapped = false;
@@ -54,10 +66,17 @@ export class WorldScene extends Phaser.Scene {
   woodBreakBuffer?: AudioBuffer;
   skidBuffer?: AudioBuffer; skidding = false;
   lastRunFrame: string | number | null = null;
-  pads: { x: number; k: 'l' | 'r' | 'j' | 'a' | 's' | 'drop' }[] = [
-    { x: 60, k: 'l' }, { x: 160, k: 'r' }, { x: 565, k: 'drop' },
-    { x: 665, k: 's' }, { x: 765, k: 'a' }, { x: 865, k: 'j' }
+  pads: { x: number; y: number; k: 'j' | 'a' | 's' | 'drop' }[] = [
+    { x: 788, y: 396, k: 'drop' },
+    { x: 702, y: 482, k: 's' },
+    { x: 788, y: 476, k: 'a' },
+    { x: 878, y: 466, k: 'j' }
   ];
+  stick?: {
+    baseX: number; baseY: number; radius: number;
+    pointerId: number | null; valueX: number;
+    knob: Phaser.GameObjects.Arc;
+  };
   questionHeader = questionHeader;
   createQuestion = createQuestion;
   createBrickQuestion = createBrickQuestion;
@@ -77,6 +96,7 @@ export class WorldScene extends Phaser.Scene {
   hitSlashTargets = hitSlashTargets;
   recordMistake = recordMistake;
   reward = reward;
+  flyCoinToHud = flyCoinToHud;
   completeActivity = completeActivity;
   updateResult = updateResult;
   createAudioControls = createAudioControls;
@@ -114,14 +134,28 @@ export class WorldScene extends Phaser.Scene {
     this.load.spritesheet('answer-bug-correct', jungleAssets.answerBugCorrect, { frameWidth: 352, frameHeight: 352 });
     this.load.spritesheet('answer-bug-other', jungleAssets.answerBugOther, { frameWidth: 352, frameHeight: 352 });
     this.load.spritesheet('bug-burrow', jungleAssets.bugBurrow, { frameWidth: 280, frameHeight: 100 });
+    this.load.image('hud-score-panel', jungleAssets.hudScorePanel);
+    this.load.image('gold-coin', jungleAssets.goldCoin);
+    this.load.image('answer-rope', jungleAssets.answerRope);
+    this.load.image('answer-sign', jungleAssets.answerSign);
   }
   create() {
     const bank = parseQuestionBank(questions);
     this.activityPlan = createQuestionPlan(bank);
+    // Place a multiple-choice fire-spitter (shield) encounter in the second section (index 1) for testing.
+    const choiceIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice' && a.question.answers.length === 3);
+    if (choiceIdx !== -1) {
+      const picked = this.activityPlan[choiceIdx];
+      if (picked.kind !== 'guardian' && picked.kind !== 'sorting') {
+        this.activityPlan.splice(choiceIdx, 1);
+        this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'shield', question: picked.question });
+      }
+    }
     this.totalQuestions = countQuestions(bank);
     this.activityAnswers.clear(); this.mistakes.clear();
+    this.sectionHeaders.clear(); this.activeSection = -1;
     this.streak = this.coins = 0;
-    this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined;
+    this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined; this.stick = undefined;
     this.platformSteps = []; this.shields = [];
     this.shieldKnockbackUntil = 0;
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
@@ -143,10 +177,65 @@ export class WorldScene extends Phaser.Scene {
       ctx.scale(-1, 1);
       ctx.drawImage(source, 0, 0, 960, 540);
       ctx.restore();
+      // Brighten ONLY the background texture itself so foreground game objects stay crisp and unwashed.
+      ctx.fillStyle = 'rgba(255, 252, 240, 0.28)';
+      ctx.fillRect(0, 0, 1920, 540);
       seamless.refresh();
     }
-    this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'bg-seamless');
-    this.add.rectangle(worldWidth / 2, 270, worldWidth, 540, 0xffffff, 0.12);
+    this.isMobile = this.sys.game.device.input.touch || window.innerWidth <= 900;
+    this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'bg-seamless').setDepth(-10);
+    if (!this.textures.exists('forest-sunbeams')) {
+      const texture = this.textures.createCanvas('forest-sunbeams', 960, 540);
+      if (!texture) throw new Error('Could not create the sunbeams texture');
+      const ctx = texture.getContext();
+      for (const [x, w, alpha] of [[150, 150, 0.14], [470, 190, 0.16], [790, 140, 0.12]] as const) {
+        const grad = ctx.createLinearGradient(x, 0, x + 150, 500);
+        grad.addColorStop(0, `rgba(255, 245, 200, ${alpha})`);
+        grad.addColorStop(0.65, `rgba(255, 245, 200, ${alpha * 0.45})`);
+        grad.addColorStop(1, 'rgba(255, 245, 200, 0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.moveTo(x, 0); ctx.lineTo(x + w, 0);
+        ctx.lineTo(x + w + 170, 540); ctx.lineTo(x + 120, 540);
+        ctx.closePath(); ctx.fill();
+      }
+      texture.refresh();
+    }
+    this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'forest-sunbeams')
+      .setBlendMode(Phaser.BlendModes.ADD).setDepth(-8);
+    if (!this.textures.exists('contact-shadow')) {
+      const texture = this.textures.createCanvas('contact-shadow', 96, 28);
+      if (!texture) throw new Error('Could not create the contact shadow texture');
+      const ctx = texture.getContext();
+      const grad = ctx.createRadialGradient(48, 14, 4, 48, 14, 46);
+      grad.addColorStop(0, 'rgba(18, 12, 8, 0.42)');
+      grad.addColorStop(0.6, 'rgba(18, 12, 8, 0.20)');
+      grad.addColorStop(1, 'rgba(18, 12, 8, 0)');
+      ctx.save(); ctx.scale(1, 28 / 96);
+      ctx.fillStyle = grad; ctx.beginPath(); ctx.arc(48, 48, 46, 0, Math.PI * 2); ctx.fill();
+      ctx.restore(); texture.refresh();
+    }
+    if (!this.textures.exists('player-aura')) {
+      const texture = this.textures.createCanvas('player-aura', 192, 192);
+      if (!texture) throw new Error('Could not create the player aura texture');
+      const ctx = texture.getContext();
+      const grad = ctx.createRadialGradient(96, 96, 12, 96, 96, 96);
+      grad.addColorStop(0, 'rgba(255, 246, 205, 0.24)');
+      grad.addColorStop(0.55, 'rgba(255, 246, 205, 0.08)');
+      grad.addColorStop(1, 'rgba(255, 246, 205, 0)');
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, 192, 192); texture.refresh();
+    }
+    if (!this.textures.exists('screen-vignette')) {
+      const texture = this.textures.createCanvas('screen-vignette', 960, 540);
+      if (!texture) throw new Error('Could not create the screen vignette texture');
+      const ctx = texture.getContext();
+      const grad = ctx.createRadialGradient(480, 275, 250, 480, 275, 580);
+      grad.addColorStop(0, 'rgba(12, 22, 10, 0)');
+      grad.addColorStop(0.7, 'rgba(12, 22, 10, 0.03)');
+      grad.addColorStop(1, 'rgba(12, 22, 10, 0.14)');
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, 960, 540); texture.refresh();
+    }
+    const vignette = this.add.image(480, 270, 'screen-vignette').setScrollFactor(0).setDepth(2.6);
     if (!this.anims.exists('character-run')) {
       this.anims.create({ key: 'character-run', frames: this.anims.generateFrameNumbers('character', { start: 0, end: 7 }), frameRate: 10, repeat: -1 });
     }
@@ -172,12 +261,22 @@ export class WorldScene extends Phaser.Scene {
     }
     this.rewardGlow = this.add.image(this.p.x, this.p.y, 'reward-glow')
       .setBlendMode(Phaser.BlendModes.ADD).setDepth(1.9).setVisible(false);
+    this.playerAura = this.add.image(this.p.x, this.p.y - 6, 'player-aura')
+      .setBlendMode(Phaser.BlendModes.ADD).setScale(this.isMobile ? 1.25 : 1).setDepth(-7);
+    this.playerShadow = this.add.image(this.p.x, C.floorY + 3, 'contact-shadow')
+      .setDisplaySize(this.isMobile ? 64 : 48, this.isMobile ? 16 : 13).setDepth(1.5);
     this.p.on(Phaser.Animations.Events.ANIMATION_UPDATE, (animation: Phaser.Animations.Animation, frame: Phaser.Animations.AnimationFrame) => {
-      if (animation.key === 'character-attack' && frame.textureFrame === 3) {
-        this.playSwordSwish(); this.hitLogs(); this.hitSlashTargets();
+      if (animation.key !== 'character-attack') return;
+      if (frame.textureFrame === 3) {
+        this.playSwordSwish(); this.hitLogs();
+      }
+      // Check rope/guardian slash hits across the full active blade swing (frames 2-4) so jump-slashing is forgiving on mobile.
+      if (frame.textureFrame === 2 || frame.textureFrame === 3 || frame.textureFrame === 4) {
+        this.hitSlashTargets();
       }
     });
-    const scale = 82 / this.p.height;
+    const playerHeight = this.isMobile ? 110 : 82;
+    const scale = playerHeight / this.p.height;
     this.p.setScale(scale);
     this.carryingSprite = this.add.sprite(this.p.x, this.p.y, 'character-carry', 0)
       .setScale(scale).setDepth(2).setVisible(false);
@@ -186,12 +285,21 @@ export class WorldScene extends Phaser.Scene {
     const syncCharacterPositions = () => {
       this.carryingSprite.setPosition(this.p.x, this.p.y);
       this.defendingSprite.setPosition(this.p.x, this.p.y);
+      this.playerAura.setPosition(this.p.x, this.p.y - 6).setVisible(!this.burrowTrapped);
+      const body = this.p.body as Phaser.Physics.Arcade.Body;
+      const heightAboveFloor = Math.max(0, C.floorY - body.bottom);
+      const shrink = Math.max(0.45, 1 - heightAboveFloor / 260);
+      this.playerShadow.setPosition(this.p.x, C.floorY + 3)
+        .setDisplaySize((this.isMobile ? 64 : 48) * shrink, (this.isMobile ? 16 : 13) * shrink)
+        .setAlpha(shrink).setVisible(!this.burrowTrapped);
     };
     this.events.on(Phaser.Scenes.Events.POST_UPDATE, syncCharacterPositions);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () =>
       this.events.off(Phaser.Scenes.Events.POST_UPDATE, syncCharacterPositions));
+    // Anchor the 30x66 physics body at the knight's boots so mobile scaling keeps identical jump/hit physics.
+    const footPadding = 17;
     (this.p.body as Phaser.Physics.Arcade.Body).setSize(30 / scale, 66 / scale)
-      .setOffset((this.p.width - 30 / scale) / 2, 12 / scale).setGravityY(C.gravity)
+      .setOffset((this.p.width - 30 / scale) / 2, this.p.height - footPadding - 66 / scale).setGravityY(C.gravity)
       .setMaxVelocityX(C.speed).setDragX(C.drag);
     this.cameras.main.setBounds(0, 0, worldWidth, 540).startFollow(this.p);
     this.createObstacles();
@@ -211,29 +319,106 @@ export class WorldScene extends Phaser.Scene {
     this.add.rectangle(endX, 220, 560, 240, 0xfff4d6).setStrokeStyle(5, INK);
     this.add.text(endX, 145, 'Fim da jornada!', style(38)).setOrigin(0.5);
     this.result = this.add.text(endX, 215, '', style(26)).setOrigin(0.5);
-    this.scoreText = this.add.text(940, 20, '', { ...style(16), backgroundColor: '#fff4d6', padding: { x: 6, y: 3 } })
-      .setOrigin(1, 0.5).setScrollFactor(0).setDepth(3);
+    this.scoreGlow = this.add.image(0, 0, 'reward-glow')
+      .setDisplaySize(340, 110).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
+    const scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(316, 62);
+    this.scoreCoin = this.add.image(-122, 0, 'gold-coin').setDisplaySize(28, 28);
+    this.scoreText = this.add.text(-102, 0, '', { ...style(15, '#3b2412') }).setOrigin(0, 0.5);
+    this.scoreHud = this.add.container(790, 32, [this.scoreGlow, scorePlaque, this.scoreCoin, this.scoreText])
+      .setScrollFactor(0).setDepth(3.5);
+    // Fixed top-left Question HUD matching the carved wooden points plaque; updates as the player enters each section.
+    const questionPlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(576, 86);
+    this.questionHudTitle = this.add.text(0, -10, '', {
+      ...style(20, '#3b2412'), wordWrap: { width: 510 }, align: 'center'
+    }).setOrigin(0.5);
+    this.questionHudHint = this.add.text(0, 22, '', {
+      ...style(13, '#6b4726'), wordWrap: { width: 510 }, align: 'center'
+    }).setOrigin(0.5);
+    this.questionHud = this.add.container(300, 46, [questionPlaque, this.questionHudTitle, this.questionHudHint])
+      .setScrollFactor(0).setDepth(3.5).setVisible(false);
+    this.questionHudFeedback = this.add.text(300, 106, '', {
+      ...style(16, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 12, y: 5 },
+      wordWrap: { width: 530 }, align: 'center'
+    }).setOrigin(0.5).setScrollFactor(0).setDepth(3.5).setVisible(false);
     this.updateResult();
+    this.syncQuestionHud(true);
     this.add.text(endX, 285, 'Jogar de novo', { ...style(22, '#ffffff'), backgroundColor: '#1d4f91', padding: { x: 22, y: 10 } })
       .setOrigin(0.5).setInteractive({ useHandCursor: true }).on('pointerup', () => this.scene.restart());
     this.keys = this.input.keyboard!.addKeys('LEFT,RIGHT,UP,SPACE,A,D,J,K,E,F');
     this.keys.M = this.input.keyboard!.addKey(Phaser.Input.Keyboard.KeyCodes.M);
     this.createAudioControls();
     if (this.input.manager.pointers.length < 4) this.input.addPointer(4 - this.input.manager.pointers.length);
-    if (this.sys.game.device.input.touch) this.pads.forEach(b => {
-      if (b.k === 'drop') {
-        const circle = this.add.circle(0, 0, 42, 0xfff4d6, 0.75).setStrokeStyle(4, INK);
-        const text = this.add.text(0, 0, 'DROP', style(18)).setOrigin(0.5);
-        this.dropButton = this.add.container(b.x, 485, [circle, text]).setScrollFactor(0).setDepth(3).setVisible(false);
-        return;
+    const rightPadOffsets: Record<(typeof this.pads)[number]['k'], number> = { drop: 172, s: 258, a: 172, j: 82 };
+    const padViews: { pad: (typeof this.pads)[number]; rightOffset: number; objects: Phaser.GameObjects.Components.Transform[] }[] = [];
+    let controlsHint: Phaser.GameObjects.Text | undefined;
+    if (this.sys.game.device.input.touch) {
+      // Large round analog knob for comfortable thumb control on mobile.
+      const baseX = 112, baseY = 452, radius = 70;
+      this.add.circle(baseX, baseY, radius, 0xfff4d6, 0.35).setStrokeStyle(5, INK, 0.8).setScrollFactor(0).setDepth(3);
+      this.add.text(baseX - 48, baseY, '◀', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55).setScrollFactor(0).setDepth(3);
+      this.add.text(baseX + 48, baseY, '▶', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55).setScrollFactor(0).setDepth(3);
+      const knob = this.add.circle(baseX, baseY, 36, 0xfff4d6, 0.92).setStrokeStyle(5, INK).setScrollFactor(0).setDepth(3.1);
+      this.stick = { baseX, baseY, radius: radius - 16, pointerId: null, valueX: 0, knob };
+
+      this.pads.forEach(b => {
+        const rightOffset = rightPadOffsets[b.k];
+        if (b.k === 'drop') {
+          const circle = this.add.circle(0, 0, 36, 0xfff4d6, 0.78).setStrokeStyle(4, INK);
+          const text = this.add.text(0, 0, 'DROP', style(16)).setOrigin(0.5);
+          this.dropButton = this.add.container(b.x, b.y, [circle, text]).setScrollFactor(0).setDepth(3).setVisible(false);
+          padViews.push({ pad: b, rightOffset, objects: [this.dropButton] });
+          return;
+        }
+        const circle = this.add.circle(b.x, b.y, 40, 0xfff4d6, 0.78).setStrokeStyle(4, INK).setScrollFactor(0).setDepth(3);
+        const label = this.add.text(b.x, b.y, { j: '▲', a: 'ATQ', s: 'DEF' }[b.k], style(b.k === 'j' ? 30 : 19))
+          .setOrigin(0.5).setScrollFactor(0).setDepth(3);
+        padViews.push({ pad: b, rightOffset, objects: [circle, label] });
+      });
+    } else {
+      controlsHint = this.add.text(940, 520, 'J: atacar  |  K: defender  |  F: soltar saco', style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
+    }
+    const layoutHud = (width: number) => {
+      vignette.setPosition(width / 2, 270).setDisplaySize(width, 540);
+      this.scoreHud.setX(width - 170);
+      this.soundButton?.setPosition(width - 16, 76);
+      controlsHint?.setX(width - 20);
+      for (const entry of padViews) {
+        const x = width - entry.rightOffset;
+        entry.pad.x = x;
+        entry.objects.forEach(obj => obj.setX(x));
       }
-      this.add.circle(b.x, 485, 42, 0xfff4d6, 0.75).setStrokeStyle(4, INK).setScrollFactor(0).setDepth(3);
-      this.add.text(b.x, 485, { l: '◀', r: '▶', j: '▲', a: 'ATQ', s: 'DEF' }[b.k], style(b.k === 'a' || b.k === 's' ? 20 : 32))
-        .setOrigin(0.5).setScrollFactor(0).setDepth(3);
-    }); else this.add.text(940, 520, 'J: atacar  |  K: defender  |  F: soltar saco', style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
+    };
+    layoutHud(this.scale.width);
+    const onResize = (size: Phaser.Structs.Size) => layoutHud(size.width);
+    this.scale.on(Phaser.Scale.Events.RESIZE, onResize);
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.scale.off(Phaser.Scale.Events.RESIZE, onResize));
+  }
+  syncQuestionHud(force = false) {
+    if (!this.questionHud) return;
+    const section = Math.floor(this.p.x / 960);
+    const changed = section !== this.activeSection;
+    if (!force && !changed) return;
+    this.activeSection = section;
+    const entry = this.sectionHeaders.get(section);
+    if (!entry) {
+      this.questionHud.setVisible(false);
+      this.questionHudFeedback.setVisible(false);
+      return;
+    }
+    this.questionHud.setVisible(true);
+    this.questionHudTitle.setText(entry.question);
+    this.questionHudHint.setText(entry.hint);
+    if (entry.feedback) this.questionHudFeedback.setText(entry.feedback).setVisible(true);
+    else this.questionHudFeedback.setVisible(false);
+    if (changed) {
+      this.tweens.killTweensOf(this.questionHud);
+      this.questionHud.setScale(0.95);
+      this.tweens.add({ targets: this.questionHud, scaleX: 1, scaleY: 1, duration: 180, ease: 'Back.easeOut' });
+    }
   }
   update(_: number, dt: number) {
     if (Phaser.Input.Keyboard.JustDown(this.keys.M)) this.toggleSound();
+    this.syncQuestionHud();
     if (this.rewardGlow.visible) this.rewardGlow.setPosition(this.p.x, this.p.y);
     for (const bug of this.bugs) {
       if (!bug.state.resolved) {
@@ -250,9 +435,11 @@ export class WorldScene extends Phaser.Scene {
           bug.sprite.setY(y);
         }
         bug.label.setAlpha(Math.max(0, visibility * 1.4 - 0.4));
-        bug.label.setY(C.floorY - 54 + (1 - visibility) * 20);
+        bug.label.setY(C.floorY - (this.isMobile ? 64 : 54) + (1 - visibility) * 20);
+        bug.shadow.setAlpha(visibility * 0.9);
       }
       bug.label.setX(bug.sprite.x);
+      bug.shadow.setX(bug.sprite.x);
     }
     for (const step of this.platformSteps) {
       if (step.sprite.x >= step.startX + step.range) step.sprite.setVelocityX(-step.speed);

@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { style } from '../ui/style';
 import type { SortingQuestion } from '../systems/questionPlan';
+import type { SectionHeader } from './questions';
 import type { WorldScene } from '../scenes/WorldScene';
 
 const CHEST_SIZE = 100;
@@ -10,18 +11,14 @@ const CHEST_DROP_DISTANCE = 32;
 
 export type Food = {
   id: string; questionId: string; name: string; group: string; explanation: string;
-  x: number; view: Phaser.GameObjects.Container; message: Phaser.GameObjects.Text;
+  x: number; view: Phaser.GameObjects.Container; message: SectionHeader;
   collected: boolean; pickupBlocked: boolean;
 };
 export type Chest = { questionId: string; x: number; label: string; sprite: Phaser.GameObjects.Sprite };
 
 export function createSorting(this: WorldScene, question: SortingQuestion, index: number) {
   const offset = index * 960;
-  this.questionHeader(question.question, index);
-  this.add.text(offset + 480, 115, 'Walk over sacks to pick them up. Press F / DROP to put one down.',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5);
-  const message = this.add.text(offset + 480, 165, '', { ...style(19), backgroundColor: '#fff4d6',
-    padding: { x: 8, y: 5 }, wordWrap: { width: 720 } }).setOrigin(0.5);
+  const message = this.questionHeader(question.question, index, 'Walk over sacks to pick them up. Press F / DROP to put one down.');
   question.items.forEach((food, i) => {
     const x = offset + 180 + i * 130;
     const image = this.add.image(0, 25, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48);

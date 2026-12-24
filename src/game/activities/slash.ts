@@ -6,33 +6,34 @@ import type { SlashTarget } from '../systems/slashTargets';
 import type { WorldScene } from '../scenes/WorldScene';
 
 const ROPE_LENGTH = 323;
-const ANSWER_HEIGHT = 56;
+const ANSWER_HEIGHT = 88;
 
 export function createAnswerTarget(this: WorldScene, x: number, labelText: string, onHit: () => void, look: 'rope' | 'vine' = 'rope') {
   let text = labelText;
   let view: Phaser.GameObjects.Container | undefined;
   let label: Phaser.GameObjects.Text | undefined;
 
-  const drawRope = (length: number) => {
-    const rope = this.add.graphics();
-    if (look === 'vine') {
-      rope.lineStyle(8, 0x285e2d).lineBetween(0, 0, 0, length);
-      rope.lineStyle(2, 0x6fae4f).lineBetween(-1, 0, -1, length);
-      rope.fillStyle(0x519b45);
-      for (let y = 30; y < length - 10; y += 55) {
-        rope.fillEllipse(y % 110 < 55 ? -13 : 13, y, 24, 11);
-      }
-      return rope;
+  const drawRope = (length: number, startY = 0) => {
+    if (look === 'rope') {
+      const img = this.add.image(0, -startY, 'answer-rope').setOrigin(0.5, 0).setScale(0.5);
+      img.setCrop(0, startY * 2, img.width, Math.max(2, length * 2));
+      return img;
     }
-    rope.lineStyle(6, 0x4b321b).lineBetween(0, 0, 0, length);
-    rope.lineStyle(2, 0xc49b61).lineBetween(0, 0, 0, length);
+    const rope = this.add.graphics();
+    rope.lineStyle(8, 0x285e2d).lineBetween(0, 0, 0, length);
+    rope.lineStyle(2, 0x6fae4f).lineBetween(-1, 0, -1, length);
+    rope.fillStyle(0x519b45);
+    for (let y = 30; y < length - 10; y += 55) {
+      rope.fillEllipse(y % 110 < 55 ? -13 : 13, y, 24, 11);
+    }
     return rope;
   };
   const makeSign = (length: number) => {
-    const board = this.add.rectangle(0, length + ANSWER_HEIGHT / 2, 164, ANSWER_HEIGHT, look === 'vine' ? 0x3f7a35 : 0x82512b)
-      .setStrokeStyle(4, look === 'vine' ? 0x1f3d1a : 0x392314);
-    const signLabel = this.add.text(0, length + ANSWER_HEIGHT / 2, text, {
-      ...style(22, '#ffffff'), stroke: '#281912', strokeThickness: 3, wordWrap: { width: 146 }, align: 'center'
+    // Anchor near the top-center rope knot so the hanging rope flows directly into the knot.
+    const board = this.add.image(0, length - 4, 'answer-sign').setOrigin(0.5, 0.1).setScale(0.5);
+    if (look === 'vine') board.setTint(0xc8f0c0);
+    const signLabel = this.add.text(0, length + ANSWER_HEIGHT / 2 - 2, text, {
+      ...style(21, '#ffffff'), stroke: '#281912', strokeThickness: 4, wordWrap: { width: 118 }, align: 'center'
     }).setOrigin(0.5);
     return { board, signLabel };
   };
@@ -63,7 +64,7 @@ export function createAnswerTarget(this: WorldScene, x: number, labelText: strin
         duration: 1600, ease: 'Sine.easeInOut', yoyo: true, repeat: -1 });
       const remainingLength = ROPE_LENGTH - cutAt;
       const sign = makeSign(remainingLength);
-      const falling = this.add.container(cutX, cutY, [drawRope(remainingLength), sign.board, sign.signLabel])
+      const falling = this.add.container(cutX, cutY, [drawRope(remainingLength, cutAt), sign.board, sign.signLabel])
         .setDepth(1).setRotation(angle).setName('fallen-answer');
       this.tweens.add({ targets: falling, y: C.floorY - (remainingLength + ANSWER_HEIGHT) * Math.cos(angle),
         duration: 500, ease: 'Quad.easeIn' });

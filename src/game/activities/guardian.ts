@@ -22,10 +22,7 @@ const GATE_OPEN_ANGLE = 0;    // leaf lies along the far side of the path
 
 export function createGuardian(this: WorldScene, questions: ChoiceQuestion[], index: number) {
   const offset = index * 960;
-  const message = this.questionHeader('', index);
-  this.add.text(offset + 480, 115, 'Jump into the correct bricks three times to open the wooden gate.',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5).setDepth(2);
-  const title = this.add.text(offset + 480, 62, '', { ...style(26), wordWrap: { width: 720 } }).setOrigin(0.5).setDepth(2);
+  const message = this.questionHeader('', index, 'Jump into the correct bricks three times to open the wooden gate.');
   const labels: Phaser.GameObjects.Text[] = [];
   const bricks: {
     x: number;
@@ -245,12 +242,12 @@ export function createGuardian(this: WorldScene, questions: ChoiceQuestion[], in
     litGems = round;
     drawGate();
     if (round === questions.length) {
-      title.setText('The wooden gate swung open!');
+      message.setQuestion('The wooden gate swung open!');
       message.setText('All answers correct! Head through the open gate.').setVisible(true);
       labels.forEach(label => label.setText(''));
       openGate();
     } else {
-      title.setText(questions[round].question);
+      message.setQuestion(questions[round].question);
       labels.forEach((label, i) => label.setText(questions[round].answers[i].label));
     }
   };

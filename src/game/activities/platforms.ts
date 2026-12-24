@@ -5,9 +5,7 @@ import type { WorldScene } from '../scenes/WorldScene';
 
 export function createPlatforms(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index);
-  this.add.text(offset + 480, 115, 'Climb the sliding steps and stand on the correct answer.',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5);
+  const msg = this.questionHeader(question.question, index, 'Climb the sliding steps and stand on the correct answer.');
   if (!this.textures.exists('answer-platform')) {
     const g = this.add.graphics();
     g.fillStyle(0x346b79).fillRoundedRect(0, 0, 140, 32, 8).lineStyle(4, INK).strokeRoundedRect(2, 2, 136, 28, 8);

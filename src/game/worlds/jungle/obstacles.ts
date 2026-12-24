@@ -103,6 +103,7 @@ export function hitLogs(this: WorldScene) {
       }
       this.points += 0.5;
       this.updateResult();
+      this.flyCoinToHud(log.x, C.floorY - 40);
     } else {
       this.tweens.add({ targets: log.view, x: log.x + (this.p.flipX ? -4 : 4), duration: 60, yoyo: true });
     }
@@ -118,8 +119,12 @@ function vineQuestions(scene: WorldScene): VineQuestion[] {
     if (activity.kind === 'sorting') return [];
     if (activity.kind === 'shield') {
       const q = activity.question;
-      return [{ id: q.id, question: q.statement, explanation: q.explanation,
-        answers: [{ label: 'True', correct: q.truth }, { label: 'False', correct: !q.truth }] }];
+      if (q.type === 'true-false') {
+        return [{ id: q.id, question: q.statement, explanation: q.explanation,
+          answers: [{ label: 'True', correct: q.truth }, { label: 'False', correct: !q.truth }] }];
+      }
+      return [{ id: q.id, question: q.question, answers: q.answers,
+        explanation: q.answers.find(a => a.correct)!.message }];
     }
     const list = activity.kind === 'guardian' ? activity.questions : [activity.question];
     return list.map(q => ({ id: q.id, question: q.question, answers: q.answers,
@@ -133,11 +138,7 @@ function vineQuestions(scene: WorldScene): VineQuestion[] {
 export function createVines(this: WorldScene) {
   const index = this.activityPlan.length;
   const offset = index * 960;
-  const msg = this.questionHeader('', index);
-  const title = this.add.text(offset + 480, 62, 'Jungle vines', { ...style(26), wordWrap: { width: 720 }, align: 'center' })
-    .setOrigin(0.5).setDepth(3);
-  const instruction = this.add.text(offset + 480, 115, 'Second chance! Cut the vine with the right answer to open the path.',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5);
+  const msg = this.questionHeader('Jungle vines', index, 'Second chance! Cut the vine with the right answer to open the path.');
 
   // The leafy wall itself.
   const wallX = offset + 880;
@@ -162,11 +163,11 @@ export function createVines(this: WorldScene) {
     const pool = vineQuestions(this);
     const missed = pool.filter(q => this.mistakes.has(q.id));
     const choices = missed.length ? missed : pool;
-    if (!choices.length) { title.setText('Jungle vines'); instruction.setText('The vines part for you.'); open(); return; }
+    if (!choices.length) { msg.setQuestion('Jungle vines'); msg.setHint('The vines part for you.'); open(); return; }
     const q = Phaser.Utils.Array.GetRandom(choices);
     const fromMistake = missed.length > 0;
-    title.setText(q.question);
-    if (fromMistake) instruction.setText('You missed this one earlier. Cut the vine with the right answer!');
+    msg.setQuestion(q.question);
+    if (fromMistake) msg.setHint('You missed this one earlier. Cut the vine with the right answer!');
     let firstTry = true, solved = false;
     const xs = q.answers.length === 2 ? [360, 600] : [300, 480, 660];
     q.answers.forEach((answer, i) => {
@@ -174,7 +175,7 @@ export function createVines(this: WorldScene) {
         if (solved) return;
         if (answer.correct) {
           solved = true; open();
-          if (firstTry) { this.coins++; this.updateResult(); }
+          if (firstTry) { this.coins++; this.updateResult(); this.flyCoinToHud(this.p.x, this.p.y - 40); }
           msg.setText(firstTry
             ? `${fromMistake ? 'You remembered it!' : 'Correct!'} +1 coin. ${q.explanation}`
             : `Correct! ${q.explanation}`).setVisible(true);

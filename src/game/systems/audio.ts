@@ -2,9 +2,9 @@ import { style } from '../ui/style';
 import type { WorldScene } from '../scenes/WorldScene';
 
 export function createAudioControls(this: WorldScene) {
-  this.soundButton = this.add.text(18, 126, '', {
-    ...style(16), backgroundColor: '#fff4d6', padding: { x: 8, y: 6 }
-  }).setOrigin(0, 0.5).setScrollFactor(0).setDepth(5);
+  this.soundButton = this.add.text(this.scale.width - 16, 76, '', {
+    ...style(14, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 }
+  }).setOrigin(1, 0.5).setScrollFactor(0).setDepth(5);
   const sound = this.sound;
   if (!('context' in sound)) {
     this.soundButton.setText('Som indisponível');

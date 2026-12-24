@@ -6,12 +6,28 @@ import type { ChoiceQuestion } from '../systems/questionPlan';
 import { BURROW_OPENING, BURROW_DEPTH } from '../systems/bugBurrows';
 import type { WorldScene } from '../scenes/WorldScene';
 
-export function questionHeader(this: WorldScene, question: string, index: number) {
-  const offset = index * 960;
-  this.add.rectangle(offset + 480, 62, 760, 76, 0xfff4d6).setStrokeStyle(4, INK).setDepth(2);
-  this.add.text(offset + 480, 62, question, { ...style(28), wordWrap: { width: 720 } }).setOrigin(0.5).setDepth(2);
-  return this.add.text(offset + 480, 165, '', { ...style(22), backgroundColor: '#fff4d6',
-    padding: { x: 14, y: 8 }, wordWrap: { width: 720 } }).setOrigin(0.5).setDepth(2).setVisible(false);
+export type SectionHeader = {
+  get text(): string;
+  setText(value: string): SectionHeader;
+  setVisible(visible: boolean): SectionHeader;
+  setQuestion(value: string): SectionHeader;
+  setHint(value: string): SectionHeader;
+};
+
+export function questionHeader(this: WorldScene, question: string, index: number, hint = ''): SectionHeader {
+  const entry = { question, hint, feedback: '' };
+  this.sectionHeaders.set(index, entry);
+  const refresh = () => {
+    if (this.activeSection === index) this.syncQuestionHud(true);
+  };
+  const handle: SectionHeader = {
+    get text() { return entry.feedback; },
+    setText(value: string) { entry.feedback = value; refresh(); return handle; },
+    setVisible(visible: boolean) { if (!visible) entry.feedback = ''; refresh(); return handle; },
+    setQuestion(value: string) { entry.question = value; refresh(); return handle; },
+    setHint(value: string) { entry.hint = value; refresh(); return handle; }
+  };
+  return handle;
 }
 
 const BRICK_FRAME = { inactive: 0, normal: 1, correct: 2 } as const;
@@ -21,9 +37,7 @@ const BRICK_WIDTH = BRICK_TILE_SIZE * BRICK_TILES;
 
 export function createBrickQuestion(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index);
-  this.add.text(offset + 480, 115, 'Jump into the correct brick from below.',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5).setDepth(2);
+  const msg = this.questionHeader(question.question, index, 'Jump into the correct brick from below.');
   const explanation = question.answers.find(answer => answer.correct)!.message;
   const bricks: {
     x: number;
@@ -101,9 +115,7 @@ export function createBrickQuestion(this: WorldScene, question: ChoiceQuestion, 
 
 export function createQuestion(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index);
-  this.add.text(offset + 480, 115, 'Jump and slash an answer rope with J / ATQ.',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5).setDepth(2);
+  const msg = this.questionHeader(question.question, index, 'Jump and slash an answer rope with J / ATQ.');
   const explanation = question.answers.find(answer => answer.correct)!.message;
   const targets: ReturnType<WorldScene['createAnswerTarget']>[] = [];
   question.answers.forEach((answer, i) => {
@@ -125,9 +137,7 @@ export function createQuestion(this: WorldScene, question: ChoiceQuestion, index
 
 export function createBugQuestion(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index);
-  this.add.text(offset + 480, 115, 'Jump on the answer! Correct: +1 point | Wrong: -1 point',
-    { ...style(18), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }).setOrigin(0.5);
+  const msg = this.questionHeader(question.question, index, 'Jump on the answer! Correct: +1 point | Wrong: -1 point');
   const left = offset + 75, right = offset + 885;
   const openingW = BURROW_OPENING * 2, openingH = 22;
   // Bugs and a sinking player are visible above the ground line, and down inside the dark tunnel opening.
@@ -144,15 +154,19 @@ export function createBugQuestion(this: WorldScene, question: ChoiceQuestion, in
   const state = { resolved: false };
   const group: { sprite: Phaser.Physics.Arcade.Sprite; label: Phaser.GameObjects.Text }[] = [];
   const explanation = question.answers.find(answer => answer.correct)!.message;
+  const bugScale = this.isMobile ? 0.26 : 0.2;
+  const bugLabelY = C.floorY - (this.isMobile ? 64 : 54);
   question.answers.forEach((answer, i) => {
     const x = offset + (i + 1) * 960 / (question.answers.length + 1);
     const sprite = this.physics.add.sprite(x, C.floorY + 12, 'answer-bug-moving')
-      .setOrigin(0.5, 1).setScale(0.2).setDepth(1).setImmovable(true).setVelocityX(-BUG_SPEED).play('answer-bug-walk');
+      .setOrigin(0.5, 1).setScale(bugScale).setDepth(1).setImmovable(true).setVelocityX(-BUG_SPEED).play('answer-bug-walk');
     sprite.setMask(groundMask);
     (sprite.body as Phaser.Physics.Arcade.Body).setAllowGravity(false).setSize(250, 120).setOffset(45, 160);
-    const label = this.add.text(sprite.x, C.floorY - 54, answer.label,
+    const shadow = this.add.image(x, C.floorY + 3, 'contact-shadow')
+      .setDisplaySize(this.isMobile ? 66 : 52, this.isMobile ? 14 : 11).setDepth(0.6);
+    const label = this.add.text(sprite.x, bugLabelY, answer.label,
       { ...style(20, '#ffffff'), backgroundColor: '#43224e', padding: { x: 8, y: 4 } }).setOrigin(0.5);
-    this.bugs.push({ sprite, label, left, right, state, visibility: 1 });
+    this.bugs.push({ sprite, label, shadow, left, right, state, visibility: 1 });
     group.push({ sprite, label });
     this.physics.add.overlap(this.p, sprite, () => {
       const player = this.p.body as Phaser.Physics.Arcade.Body;

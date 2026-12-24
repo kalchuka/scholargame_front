@@ -5,9 +5,39 @@ import type { WorldScene } from '../scenes/WorldScene';
 
 export function updatePlayer(this: WorldScene, dt: number) {
   if (this.burrowTrapped) return;
-  const held = { l: false, r: false, j: false, a: false, s: false, drop: false };
-  for (const q of this.input.manager.pointers) if (q.isDown)
-    for (const b of this.pads) if (Phaser.Math.Distance.Between(q.x, q.y, b.x, 485) < 45) held[b.k] = true;
+  const held = { j: false, a: false, s: false, drop: false };
+  const activePointers = this.input.manager.pointers.filter(p => p.isDown);
+  // Update left-hand analog knob if present.
+  let stickX = 0;
+  if (this.stick) {
+    const stick = this.stick;
+    let pointer = stick.pointerId !== null ? activePointers.find(p => p.id === stick.pointerId) : undefined;
+    if (!pointer) {
+      pointer = activePointers.find(p => Phaser.Math.Distance.Between(p.x, p.y, stick.baseX, stick.baseY) <= stick.radius + 64);
+      stick.pointerId = pointer ? pointer.id : null;
+    }
+    if (pointer) {
+      const dx = pointer.x - stick.baseX;
+      const dy = pointer.y - stick.baseY;
+      const dist = Math.hypot(dx, dy);
+      const clamped = Math.min(dist, stick.radius);
+      const angle = Math.atan2(dy, dx);
+      stick.knob.setPosition(stick.baseX + Math.cos(angle) * clamped, stick.baseY + Math.sin(angle) * clamped);
+      const rawX = Phaser.Math.Clamp(dx / stick.radius, -1, 1);
+      stick.valueX = Math.abs(rawX) < 0.16 ? 0 : rawX;
+    } else {
+      stick.pointerId = null;
+      stick.valueX = 0;
+      stick.knob.setPosition(stick.baseX, stick.baseY);
+    }
+    stickX = stick.valueX;
+  }
+  for (const q of activePointers) {
+    if (this.stick && q.id === this.stick.pointerId) continue;
+    for (const b of this.pads) {
+      if (Phaser.Math.Distance.Between(q.x, q.y, b.x, b.y) < 50) held[b.k] = true;
+    }
+  }
   const k = this.keys, b = this.p.body as Phaser.Physics.Arcade.Body;
   const drop = held.drop || k.F.isDown;
   const dropped = drop && !this.wasDrop && !!this.carriedFood;
@@ -15,7 +45,9 @@ export function updatePlayer(this: WorldScene, dt: number) {
   this.wasDrop = drop;
   this.updateSorting();
   this.dropButton?.setVisible(!!this.carriedFood);
-  const left = held.l || k.LEFT.isDown || k.A.isDown, right = held.r || k.RIGHT.isDown || k.D.isDown;
+  const keyLeft = k.LEFT.isDown || k.A.isDown, keyRight = k.RIGHT.isDown || k.D.isDown;
+  const moveX = keyLeft !== keyRight ? (keyLeft ? -1 : 1) : stickX;
+  const left = moveX < -0.15, right = moveX > 0.15;
   const jump = held.j || k.UP.isDown || k.SPACE.isDown;
   const attack = held.a || k.J.isDown;
   const defending = held.s || k.K.isDown;
@@ -27,7 +59,8 @@ export function updatePlayer(this: WorldScene, dt: number) {
       this.shieldKnockbackUntil = 0;
       this.p.setVelocityX(0);
     }
-    this.p.setAccelerationX(left === right ? 0 : left ? -C.accel : C.accel);
+    this.p.setAccelerationX(moveX === 0 ? 0 : moveX * C.accel);
+    b.setMaxVelocityX(Math.max(40, Math.abs(moveX) * C.speed));
   }
   if (left !== right) this.p.setFlipX(left);
   const ground = b.blocked.down || b.touching.down;
@@ -54,7 +87,7 @@ export function updatePlayer(this: WorldScene, dt: number) {
         onComplete: () => {
           // Immediately place the character two steps away from the hole, then flash white twice before resuming control.
           this.p.clearMask();
-          this.p.setCollideWorldBounds(true).setPosition(respawnX, C.floorY - 37).setVisible(true);
+          this.p.setCollideWorldBounds(true).setPosition(respawnX, C.floorY - (this.isMobile ? 50 : 37)).setVisible(true);
           b.setAllowGravity(true);
           this.tone(440, 0);
           this.p.setTintFill(0xffffff);
@@ -73,7 +106,10 @@ export function updatePlayer(this: WorldScene, dt: number) {
   this.coyote = ground ? C.coyoteMs : this.coyote - dt;
   this.buffer = jump && !this.wasJump ? C.bufferMs : this.buffer - dt;
   if (this.buffer > 0 && this.coyote > 0) { this.p.setVelocityY(-C.jump); this.buffer = this.coyote = 0; }
-  if (!jump && this.wasJump && b.velocity.y < 0) this.p.setVelocityY(b.velocity.y * C.jumpCut);
+  // On touch devices, keep full jump arc when lifting off Jump so one thumb can smoothly tap Jump then ATQ to cut ropes.
+  if (!jump && this.wasJump && b.velocity.y < 0 && !this.sys.game.device.input.touch) {
+    this.p.setVelocityY(b.velocity.y * C.jumpCut);
+  }
   this.wasJump = jump;
   const airborne = !ground || b.velocity.y < -1;
   const skid = !knockedBack && ground && b.velocity.y >= 0 && left !== right &&
