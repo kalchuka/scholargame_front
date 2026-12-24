@@ -39,14 +39,30 @@ export function createStream(this: WorldScene, question: ChoiceQuestion, index: 
     });
   }
 
-  // Four symmetrically spaced mossy log perches suspended by flowery ropes tied around both ends with matching braided rope ties.
+  // Four symmetrically spaced mossy log perches suspended by flowery ropes, swinging slowly & independently.
   const branchY = 366;
+  const swingingLogs: {
+    anchorX: number;
+    phase: number;
+    speed: number;
+    amp: number;
+    log: Phaser.Physics.Arcade.Sprite;
+    ropeL: Phaser.GameObjects.Image;
+    ropeR: Phaser.GameObjects.Image;
+    tieL: Phaser.GameObjects.Image;
+    tieR: Phaser.GameObjects.Image;
+    ropeW: number;
+  }[] = [];
+
   for (const bx of [offset + 280, offset + 425, offset + 575, offset + 720]) {
-    for (const rx of [bx - 30, bx + 30]) {
-      const rope = this.add.image(rx, 0, 'answer-rope').setOrigin(0.5, 0).setDepth(0.9);
-      rope.setDisplaySize(rope.width * 0.44, branchY + 2);
-      this.add.image(rx, branchY - 1, 'rope-tie').setDisplaySize(18, 24).setDepth(0.98);
-    }
+    const ropeL = this.add.image(bx - 30, 0, 'answer-rope').setOrigin(0.5, 0).setDepth(0.9);
+    const ropeR = this.add.image(bx + 30, 0, 'answer-rope').setOrigin(0.5, 0).setDepth(0.9);
+    const ropeW = ropeL.width * 0.44;
+    ropeL.setDisplaySize(ropeW, branchY + 2);
+    ropeR.setDisplaySize(ropeW, branchY + 2);
+    const tieL = this.add.image(bx - 30, branchY - 1, 'rope-tie').setDisplaySize(18, 24).setDepth(0.98);
+    const tieR = this.add.image(bx + 30, branchY - 1, 'rope-tie').setDisplaySize(18, 24).setDepth(0.98);
+
     const log = this.physics.add.staticSprite(bx, branchY, 'log-step')
       .setDisplaySize(96, 32).setDepth(0.95);
     log.refreshBody();
@@ -54,7 +70,63 @@ export function createStream(this: WorldScene, question: ChoiceQuestion, index: 
     body.setSize(88, 14, true);
     body.checkCollision.left = body.checkCollision.right = body.checkCollision.down = false;
     this.physics.add.collider(this.p, log);
+
+    swingingLogs.push({
+      anchorX: bx,
+      phase: Phaser.Math.FloatBetween(0, Math.PI * 2),
+      speed: Phaser.Math.FloatBetween(0.55, 0.95),
+      amp: Phaser.Math.FloatBetween(0.06, 0.095),
+      log,
+      ropeL,
+      ropeR,
+      tieL,
+      tieR,
+      ropeW
+    });
   }
+
+  const updateSwingingLogs = (time: number) => {
+    const t = time * 0.001;
+    const pBody = this.p.body as Phaser.Physics.Arcade.Body;
+    for (const s of swingingLogs) {
+      // Smooth, slow pendulum swing with independent speed & phase per log.
+      const angle = Math.sin(t * s.speed + s.phase) * s.amp;
+      const targetX = s.anchorX + Math.sin(angle) * branchY;
+      const targetY = Math.cos(angle) * branchY;
+      const dx = targetX - s.log.x;
+      const dy = targetY - s.log.y;
+      const body = s.log.body as Phaser.Physics.Arcade.StaticBody;
+
+      // Carry the knight smoothly if standing on this log.
+      if (
+        (pBody.touching.down || pBody.blocked.down) &&
+        pBody.velocity.y >= 0 &&
+        Math.abs(pBody.bottom - body.top) <= 8 &&
+        pBody.right > body.left + 2 &&
+        pBody.left < body.right - 2
+      ) {
+        this.p.x += dx;
+        this.p.y += dy;
+      }
+
+      s.log.setPosition(targetX, targetY);
+      body.x += dx;
+      body.y += dy;
+      body.updateCenter();
+
+      // Keep both ropes and braided rope-tie knots locked onto the swinging log ends.
+      const lx = targetX - 30;
+      const rx = targetX + 30;
+      s.tieL.setPosition(lx, targetY - 1);
+      s.tieR.setPosition(rx, targetY - 1);
+      const dxL = lx - (s.anchorX - 30);
+      const dxR = rx - (s.anchorX + 30);
+      s.ropeL.setRotation(Math.atan2(targetY, dxL) - Math.PI / 2).setDisplaySize(s.ropeW, Math.hypot(dxL, targetY) + 2);
+      s.ropeR.setRotation(Math.atan2(targetY, dxR) - Math.PI / 2).setDisplaySize(s.ropeW, Math.hypot(dxR, targetY) + 2);
+    }
+  };
+  this.events.on(Phaser.Scenes.Events.UPDATE, updateSwingingLogs);
+  this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.events.off(Phaser.Scenes.Events.UPDATE, updateSwingingLogs));
 
   // Water surface clip mask so a sinking character genuinely submerges below the water line.
   const waterMaskShape = this.add.graphics().setVisible(false);
