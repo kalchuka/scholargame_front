@@ -44,6 +44,7 @@ export function updatePlayer(this: WorldScene, dt: number) {
   if (dropped) this.dropFood();
   this.wasDrop = drop;
   this.updateSorting();
+  this.updateBridge();
   this.dropButton?.setVisible(!!this.carriedFood);
   const keyLeft = k.LEFT.isDown || k.A.isDown, keyRight = k.RIGHT.isDown || k.D.isDown;
   const moveX = keyLeft !== keyRight ? (keyLeft ? -1 : 1) : stickX;

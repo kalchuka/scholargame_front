@@ -9,6 +9,8 @@ import { createSorting, dropFood, updateSorting } from '../activities/sorting';
 import type { Food, Chest } from '../activities/sorting';
 import { createPlatforms } from '../activities/platforms';
 import { createMushrooms } from '../activities/mushrooms';
+import { createBridge, updateBridge } from '../activities/bridge';
+import type { BridgeEncounter } from '../activities/bridge';
 import { createShield, updateShield } from '../activities/shield';
 import type { ShieldEncounter } from '../activities/shield';
 import { createGuardian } from '../activities/guardian';
@@ -53,6 +55,7 @@ export class WorldScene extends Phaser.Scene {
   dropButton?: Phaser.GameObjects.Container;
   platformSteps: { sprite: Phaser.Physics.Arcade.Sprite; startX: number; range: number; speed: number }[] = [];
   shields: ShieldEncounter[] = [];
+  bridges: BridgeEncounter[] = [];
   shieldKnockbackUntil = 0;
   bugs: { sprite: Phaser.Physics.Arcade.Sprite; label: Phaser.GameObjects.Text; shadow: Phaser.GameObjects.Image;
     left: number; right: number; state: { resolved: boolean }; visibility: number }[] = [];
@@ -91,6 +94,8 @@ export class WorldScene extends Phaser.Scene {
   updateSorting = updateSorting;
   createPlatforms = createPlatforms;
   createMushrooms = createMushrooms;
+  createBridge = createBridge;
+  updateBridge = updateBridge;
   createShield = createShield;
   updateShield = updateShield;
   createGuardian = createGuardian;
@@ -145,21 +150,21 @@ export class WorldScene extends Phaser.Scene {
   create() {
     const bank = parseQuestionBank(questions);
     this.activityPlan = createQuestionPlan(bank);
-    // Pin bouncing mushrooms to section 1 (index 0) and fire-spitter to section 2 (index 1) for easy testing.
-    const mushroomIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+    // Pin rope-pulley bridge to section 1 (index 0) and mushrooms to section 2 (index 1) for easy testing.
+    const bridgeIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+    if (bridgeIdx !== -1) {
+      const picked = this.activityPlan[bridgeIdx];
+      if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
+        this.activityPlan.splice(bridgeIdx, 1);
+        this.activityPlan.unshift({ kind: 'bridge', question: picked.question });
+      }
+    }
+    const mushroomIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
     if (mushroomIdx !== -1) {
       const picked = this.activityPlan[mushroomIdx];
       if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
         this.activityPlan.splice(mushroomIdx, 1);
-        this.activityPlan.unshift({ kind: 'mushrooms', question: picked.question });
-      }
-    }
-    const choiceIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice' && a.question.answers.length === 3);
-    if (choiceIdx !== -1) {
-      const picked = this.activityPlan[choiceIdx];
-      if (picked.kind !== 'guardian' && picked.kind !== 'sorting') {
-        this.activityPlan.splice(choiceIdx, 1);
-        this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'shield', question: picked.question });
+        this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'mushrooms', question: picked.question });
       }
     }
     this.totalQuestions = countQuestions(bank);
@@ -167,7 +172,7 @@ export class WorldScene extends Phaser.Scene {
     this.sectionHeaders.clear(); this.activeSection = -1;
     this.streak = this.coins = 0;
     this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined; this.stick = undefined;
-    this.platformSteps = []; this.shields = [];
+    this.platformSteps = []; this.shields = []; this.bridges = [];
     this.shieldKnockbackUntil = 0;
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
     this.coyote = this.buffer = 0; this.wasJump = this.wasAttack = this.wasDrop = false;
@@ -321,6 +326,7 @@ export class WorldScene extends Phaser.Scene {
         case 'bugs': this.createBugQuestion(activity.question, index); break;
         case 'platforms': this.createPlatforms(activity.question, index); break;
         case 'mushrooms': this.createMushrooms(activity.question, index); break;
+        case 'bridge': this.createBridge(activity.question, index); break;
         case 'guardian': this.createGuardian(activity.questions, index); break;
         case 'shield': this.createShield(activity.question, index); break;
         case 'sorting': this.createSorting(activity.question, index); break;
