@@ -1,13 +1,14 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
-import { INK, style } from '../ui/style';
+import { style } from '../ui/style';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import type { SectionHeader } from './questions';
 import type { WorldScene } from '../scenes/WorldScene';
 
-const PLATE_DROP_DISTANCE = 38;
-const RAVINE_LEFT = 560;
-const RAVINE_WIDTH = 276;
+const PLATE_DROP_DISTANCE = 44;
+const RAVINE_LEFT = 532;
+const RAVINE_WIDTH = 342; // Too wide to jump across without hoisting the bamboo platform!
+const HOIST_TRAVEL = 72;  // Exact 1:1 counterweight drop === bamboo platform lift.
 
 export type BridgeEncounter = {
   questionId: string;
@@ -24,115 +25,101 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
   const message = this.questionHeader(
     question.question,
     index,
-    'Carry the right answer sack onto the pulley plate to lower the bridge!'
+    'Carry the right answer sack onto the bamboo tray to hoist the bridge!'
   );
   const explanation = question.answers.find(a => a.correct)!.message;
 
   const ravineLeftX = offset + RAVINE_LEFT;
   const ravineRightX = ravineLeftX + RAVINE_WIDTH;
-  const plateX = offset + 488;
-  const pulleyX = offset + 544;
-  const pulleyY = 236;
+  const bridgeCenterX = ravineLeftX + RAVINE_WIDTH / 2;
+  const towerX = offset + 434;
+  const towerBottomY = C.floorY + 12;
+  // Exact wooden pulley wheel centers measured from bamboo-pulley.png (420x520 @ 0.5) & bamboo-beam-pulley.png (520x209 @ 304x122).
+  const leftWheelX = (towerX - 105) + 0.8107 * 210;
+  const wheelY = (towerBottomY - 260) + 0.2577 * 260;
+  const rightWheelX = bridgeCenterX;
+  // Center the counterweight tray directly under the left pulley wheel's left rim groove for a plumb vertical rope.
+  const plateX = Math.round(leftWheelX - 16);
+  const pitCenterY = C.floorY + 34;
+  const pitDisplayW = 540;
+  const pitDisplayH = 148;
 
-  // Deep painterly jungle pit cutting across the dirt walk path.
-  this.add.image(ravineLeftX + RAVINE_WIDTH / 2, C.floorY + 10, 'jungle-pit')
-    .setDisplaySize(RAVINE_WIDTH + 60, 96).setDepth(0.35);
+  // Painterly Nano Banana square-walled jungle pit cutting cleanly through the walk path.
+  this.add.image(bridgeCenterX, pitCenterY, 'jungle-pit')
+    .setDisplaySize(pitDisplayW, pitDisplayH).setDepth(0.35);
 
-  // Tropical bamboo-log pulley tower standing on the near bank (distinct segmented golden-green bamboo culms!).
-  const drawBambooLog = (g: Phaser.GameObjects.Graphics, x: number, y: number, len: number, thick: number, vertical: boolean) => {
-    const base = 0x7c8f3b, hi = 0xb4c25e, sh = 0x4c5e22, node = 0x384617;
-    if (vertical) {
-      g.fillStyle(base).fillRoundedRect(x - thick / 2, y, thick, len, 4);
-      g.fillStyle(hi).fillRect(x - thick * 0.28, y + 2, thick * 0.34, len - 4);
-      g.fillStyle(sh).fillRect(x + thick * 0.22, y + 2, thick * 0.26, len - 4);
-      g.lineStyle(2, INK).strokeRoundedRect(x - thick / 2, y, thick, len, 4);
-      for (let ny = y + 36; ny < y + len - 18; ny += 38) {
-        g.lineStyle(3, node).lineBetween(x - thick / 2 - 1, ny, x + thick / 2 + 1, ny);
-        g.lineStyle(1.4, 0xd8e38a).lineBetween(x - thick / 2 + 2, ny + 2.5, x + thick / 2 - 2, ny + 2.5);
-      }
-    } else {
-      g.fillStyle(base).fillRoundedRect(x, y - thick / 2, len, thick, 4);
-      g.fillStyle(hi).fillRect(x + 2, y - thick * 0.28, len - 4, thick * 0.34);
-      g.fillStyle(sh).fillRect(x + 2, y + thick * 0.22, len - 4, thick * 0.26);
-      g.lineStyle(2, INK).strokeRoundedRect(x, y - thick / 2, len, thick, 4);
-      for (let nx = x + 32; nx < x + len - 16; nx += 34) {
-        g.lineStyle(3, node).lineBetween(nx, y - thick / 2 - 1, nx, y + thick / 2 + 1);
-        g.lineStyle(1.4, 0xd8e38a).lineBetween(nx + 2.5, y - thick / 2 + 2, nx + 2.5, y + thick / 2 - 2);
-      }
-    }
-  };
+  // Realistic bundled bamboo pulley tower on the left bank.
+  const tower = this.add.image(towerX, towerBottomY, 'bamboo-pulley')
+    .setOrigin(0.5, 1).setScale(0.5).setDepth(0.85);
 
-  const post = this.add.graphics().setDepth(0.8);
-  drawBambooLog(post, pulleyX, pulleyY - 14, C.floorY - pulleyY + 18, 18, true);
-  drawBambooLog(post, plateX - 20, pulleyY - 6, 102, 16, false);
-  // Diagonal bamboo corner brace & vine lashing at the joint.
-  post.lineStyle(6, 0x6c7f31).lineBetween(pulleyX - 2, pulleyY + 34, pulleyX - 32, pulleyY - 4);
-  post.lineStyle(2, INK).lineBetween(pulleyX - 4, pulleyY + 34, pulleyX - 34, pulleyY - 4);
-  post.lineStyle(3, 0x3b5e22).lineBetween(pulleyX - 10, pulleyY - 16, pulleyX + 10, pulleyY + 4)
-    .lineBetween(pulleyX + 10, pulleyY - 16, pulleyX - 10, pulleyY + 4);
-  // Far bank bamboo anchor post.
-  drawBambooLog(post, ravineRightX + 4, C.floorY - 58, 62, 16, true);
+  // Matching Nano Banana bamboo overhead hoist beam & carved wooden guide pulley centered above the pit.
+  // Origin (0.8635, 0.823) pins the hanging wooden pulley wheel directly at (rightWheelX, wheelY).
+  const overheadBeam = this.add.image(rightWheelX, wheelY, 'bamboo-beam-pulley')
+    .setOrigin(0.8635, 0.823).setDisplaySize(304, 122).setDepth(0.93);
 
-  // Spinning spoked bamboo & hardwood pulley wheel.
-  const wheel = this.add.container(pulleyX, pulleyY).setDepth(1.2);
-  const wheelG = this.add.graphics();
-  wheelG.fillStyle(0x9ea84c).fillCircle(0, 0, 18).lineStyle(2.5, INK).strokeCircle(0, 0, 18);
-  wheelG.fillStyle(0x63732c).fillCircle(0, 0, 12).lineStyle(1.8, INK).strokeCircle(0, 0, 12);
-  wheelG.lineStyle(2.4, 0x354015).lineBetween(-13, 0, 13, 0).lineBetween(0, -13, 0, 13);
-  wheelG.fillStyle(0xdbe494).fillCircle(0, 0, 4.5).lineStyle(1.5, INK).strokeCircle(0, 0, 4.5);
-  wheel.add(wheelG);
-
-  // Woven bamboo counterweight tray suspended from the pulley.
-  const plateBaseY = C.floorY - 28;
+  // Lashed bamboo counterweight tray starting HIGH UP so dropping the heavy sack pulls it DOWN 72 px.
+  const plateBaseY = C.floorY - 6 - HOIST_TRAVEL;
   const plate = this.add.container(plateX, plateBaseY).setDepth(1.1);
-  const plateG = this.add.graphics();
-  drawBambooLog(plateG, -36, 1, 72, 14, false);
-  plateG.lineStyle(2.5, 0x4c7c32).lineBetween(-26, -6, 0, -24).lineBetween(26, -6, 0, -24);
-  const plateHint = this.add.text(0, 16, 'DROP', { ...style(12, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 4, y: 1 } }).setOrigin(0.5);
-  const placedSack = this.add.image(0, -6, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48).setVisible(false);
-  plate.add([plateG, placedSack, plateHint]);
+  const trayImg = this.add.image(0, 0, 'bamboo-tray').setScale(0.42);
+  const plateHint = this.add.text(0, 22, 'DROP', { ...style(12, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 4, y: 1 } }).setOrigin(0.5);
+  const placedSack = this.add.image(0, -4, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48).setVisible(false);
+  plate.add([trayImg, placedSack, plateHint]);
 
-  // Lashed bamboo drawbridge pivoted at the left ravine bank (starts raised at -82°, lowers to 0° across the pit).
-  const bridgePivotX = ravineLeftX + 2;
-  const bridgePivotY = C.floorY - 2;
-  const bridgeContainer = this.add.container(bridgePivotX, bridgePivotY).setAngle(-82).setDepth(1.0);
-  const bridgeG = this.add.graphics();
-  drawBambooLog(bridgeG, 0, 0, RAVINE_WIDTH, 14, false);
-  for (let px = 6; px < RAVINE_WIDTH - 10; px += 22) {
-    bridgeG.fillStyle(px % 44 === 6 ? 0x9aa84c : 0x7e8f38)
-      .fillRoundedRect(px, -10, 18, 16, 3)
-      .lineStyle(1.8, INK).strokeRoundedRect(px, -10, 18, 16, 3);
-  }
-  bridgeContainer.add(bridgeG);
+  // Horizontal lashed bamboo platform starting SUNK INSIDE the square pit; hoists UP 72 px in 1:1 lockstep.
+  const bridgeRaisedY = C.floorY + 2;
+  const bridgeSunkY = bridgeRaisedY + HOIST_TRAVEL;
+  const bridgePlatform = this.add.container(bridgeCenterX, bridgeSunkY).setDepth(0.96);
+  const bridgeImg = this.add.image(0, 0, 'bamboo-bridge')
+    .setOrigin(0.5, 0.5).setDisplaySize(RAVINE_WIDTH - 10, 56);
+  bridgePlatform.add(bridgeImg);
 
-  // Green vine ropes ('answer-vine' sprite) connecting counterweight plate -> pulley wheel -> drawbridge tip.
-  const makeVineSegment = () => this.add.image(0, 0, 'answer-vine').setOrigin(0.5, 0).setDepth(0.95);
-  const ropePlate = makeVineSegment();
-  const ropeTop = makeVineSegment();
-  const ropeBridge = makeVineSegment();
-  const placeVine = (img: Phaser.GameObjects.Image, x1: number, y1: number, x2: number, y2: number) => {
+  // Clip the sunken bamboo platform cleanly inside the square pit shaft until it rises flush with the path.
+  const pitMaskShape = this.make.graphics({ x: 0, y: 0 });
+  pitMaskShape.fillStyle(0xffffff).fillRect(bridgeCenterX - 170, pitCenterY - 120, 340, 178);
+  const pitMask = pitMaskShape.createGeometryMask();
+  bridgePlatform.setMask(pitMask);
+
+  // Foreground bottom rim of the Nano Banana pit so the sunken bamboo platform visibly sits INSIDE the hole.
+  this.add.image(bridgeCenterX, pitCenterY, 'jungle-pit-front')
+    .setDisplaySize(pitDisplayW, pitDisplayH).setDepth(1.05);
+
+  // Plain braided hemp ropes ('plain-rope') tucked into the wooden pulley wheel grooves (depth 0.84 sits inside the wheel flanges).
+  const makeRopeSegment = (depth = 0.84) => this.add.image(0, 0, 'plain-rope').setOrigin(0.5, 0).setDepth(depth);
+  const ropePlate = makeRopeSegment(0.84);
+  const ropeTop = makeRopeSegment(0.84);
+  const ropeHoist = makeRopeSegment(0.84);
+  const ropeBridleL = makeRopeSegment(0.94);
+  const ropeBridleR = makeRopeSegment(0.94);
+
+  const placeRope = (img: Phaser.GameObjects.Image, x1: number, y1: number, x2: number, y2: number, thickness = 7) => {
     const len = Math.max(4, Math.hypot(x2 - x1, y2 - y1));
     img.setPosition(x1, y1).setRotation(Math.atan2(y2 - y1, x2 - x1) - Math.PI / 2);
-    img.setDisplaySize(img.width * 0.36, len);
+    img.setDisplaySize(thickness, len);
   };
+
   const redrawRopes = () => {
-    const rad = Phaser.Math.DegToRad(bridgeContainer.angle);
-    const tipX = bridgePivotX + Math.cos(rad) * (RAVINE_WIDTH * 0.72);
-    const tipY = bridgePivotY + Math.sin(rad) * (RAVINE_WIDTH * 0.72);
-    placeVine(ropePlate, plate.x, pulleyY, plate.x, plate.y - 22);
-    placeVine(ropeTop, plate.x, pulleyY, pulleyX, pulleyY);
-    placeVine(ropeBridge, pulleyX + 6, pulleyY, tipX, tipY);
+    const hoistX = rightWheelX + 15;
+    const bridleKnotY = bridgePlatform.y - 46;
+    const deckAttachY = bridgePlatform.y - 12;
+    // Left vertical drop from left wheel's outer groove straight down to the counterweight tray
+    placeRope(ropePlate, plateX, wheelY - 8, plate.x, plate.y - 6, 6.5);
+    // Horizontal span running cleanly along the top grooves of both wooden pulley wheels
+    placeRope(ropeTop, leftWheelX - 6, wheelY - 17, rightWheelX + 6, wheelY - 17, 6);
+    // Right vertical hoist from right wheel's outer groove straight down to the V-bridle knot
+    placeRope(ropeHoist, hoistX, wheelY - 8, hoistX, bridleKnotY, 6.5);
+    placeRope(ropeBridleL, hoistX, bridleKnotY, bridgeCenterX - 96, deckAttachY, 5.5);
+    placeRope(ropeBridleR, hoistX, bridleKnotY, bridgeCenterX + 96, deckAttachY, 5.5);
   };
   redrawRopes();
 
-  // Invisible wall blocking the ravine until the bridge lowers.
-  const wall = this.add.zone(ravineLeftX + 18, 135, 36, 670);
+  // Invisible full-height barrier blocking the wide pit until the bamboo platform rises flush.
+  const wall = this.add.zone(ravineLeftX + 18, 135, 44, 670);
   this.physics.add.existing(wall, true);
   const wallCollider = this.physics.add.collider(this.p, wall);
 
-  // Spawn answer sacks on the left bank (reusing this.foods so all carrying/dropping animations work seamlessly!).
-  const spacing = question.answers.length === 2 ? 140 : 112;
-  const startX = question.answers.length === 2 ? offset + 165 : offset + 118;
+  // Spawn answer sacks on the left bank (reusing this.foods so carrying/dropping animations work seamlessly).
+  const spacing = question.answers.length === 2 ? 128 : 100;
+  const startX = question.answers.length === 2 ? offset + 135 : offset + 96;
   question.answers.forEach((answer, i) => {
     const x = startX + i * spacing;
     const image = this.add.image(0, 25, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48);
@@ -164,48 +151,74 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
         encounter.done = true;
         plateHint.setVisible(false);
         placedSack.setVisible(true);
-        wallCollider.destroy();
-        wall.destroy();
         this.completeActivity(question.id);
+        this.tone(440, 0);
         this.playGateCreak();
         message.setText(`Correct! ${answerMessage} Cross the bridge!`);
-        // Counterweight sinks, pulley wheel spins, and drawbridge lowers smoothly across the ravine!
-        this.tweens.add({
-          targets: plate,
-          y: C.floorY - 6,
-          duration: 750,
-          ease: 'Quad.easeInOut'
-        });
-        this.tweens.add({
-          targets: wheel,
-          angle: 260,
-          duration: 750,
-          ease: 'Quad.easeInOut'
-        });
-        this.tweens.add({
-          targets: bridgeContainer,
-          angle: 0,
-          duration: 800,
-          ease: 'Back.easeOut',
-          onUpdate: redrawRopes,
-          onComplete: () => {
+
+        // Subtle wooden creak sway on the bamboo tower & overhead beam as the counterweight descends.
+        this.tweens.add({ targets: [tower, overheadBeam], angle: 1.2, duration: 240, yoyo: true, ease: 'Sine.easeInOut' });
+
+        // Exact 1:1 counterweight hoist: tray drops DOWN 72 px while the bamboo platform rises UP 72 px.
+        this.tweens.addCounter({
+          from: 0,
+          to: 1,
+          duration: 780,
+          ease: 'Cubic.easeInOut',
+          onUpdate: tween => {
+            const t = tween.getValue() ?? 0;
+            plate.y = plateBaseY + t * HOIST_TRAVEL;
+            bridgePlatform.y = bridgeSunkY - t * HOIST_TRAVEL;
             redrawRopes();
-            this.tone(330, 0);
+          },
+          onComplete: () => {
+            plate.y = plateBaseY + HOIST_TRAVEL;
+            bridgePlatform.y = bridgeRaisedY;
+            redrawRopes();
+            bridgePlatform.clearMask(true);
+            pitMaskShape.destroy();
+            wallCollider.destroy();
+            wall.destroy();
+            this.tone(240, 0);
+
+            // Small dust puffs at both pit ledges as the hoisted bamboo bridge locks flush.
+            for (const edgeX of [ravineLeftX + 12, ravineRightX - 12]) {
+              for (let d = 0; d < 4; d++) {
+                const dust = this.add.circle(edgeX + Phaser.Math.Between(-12, 12), C.floorY + 2, Phaser.Math.Between(3, 5), 0xb89b72, 0.85).setDepth(1.5);
+                this.tweens.add({
+                  targets: dust,
+                  x: dust.x + Phaser.Math.Between(-18, 18),
+                  y: C.floorY - Phaser.Math.Between(12, 28),
+                  alpha: 0,
+                  duration: Phaser.Math.Between(280, 420),
+                  ease: 'Quad.easeOut',
+                  onComplete: () => dust.destroy()
+                });
+              }
+            }
           }
         });
       } else {
         this.recordMistake(question.id, question.question, explanation);
         this.tone(180, 0);
-        message.setText(`"${label}" wasn't right! Try another sack on the pulley plate.`);
-        // Counterweight dips slightly and bounces back up to reject the wrong sack.
-        this.tweens.add({
-          targets: plate,
-          y: plateBaseY + 12,
-          duration: 140,
-          yoyo: true,
-          ease: 'Quad.easeOut',
-          onUpdate: redrawRopes,
-          onComplete: redrawRopes
+        message.setText(`"${label}" wasn't right! The platform barely budged — try another sack.`);
+        // 1:1 linked tug: tray dips down 14 px and sunken platform nudges up 14 px, then both rebound.
+        this.tweens.addCounter({
+          from: 0,
+          to: Math.PI,
+          duration: 300,
+          ease: 'Sine.easeInOut',
+          onUpdate: tween => {
+            const delta = Math.sin(tween.getValue() ?? 0) * 14;
+            plate.y = plateBaseY + delta;
+            bridgePlatform.y = bridgeSunkY - delta;
+            redrawRopes();
+          },
+          onComplete: () => {
+            plate.y = plateBaseY;
+            bridgePlatform.y = bridgeSunkY;
+            redrawRopes();
+          }
         });
       }
     }
@@ -218,7 +231,7 @@ export function updateBridge(this: WorldScene) {
   const food = this.carriedFood;
   const bridge = this.bridges.find(
     item => !item.done && item.questionId === food.questionId &&
-      Math.abs(this.p.x - item.plateX) < PLATE_DROP_DISTANCE && this.p.y > C.floorY - 105
+      Math.abs(this.p.x - item.plateX) < PLATE_DROP_DISTANCE && this.p.y > C.floorY - 140
   );
   if (!bridge) return;
   const correct = food.group === 'bridge-correct';
