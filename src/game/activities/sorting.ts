@@ -8,6 +8,7 @@ import type { WorldScene } from '../scenes/WorldScene';
 const CHEST_SIZE = 100;
 const CHEST_OPEN_DISTANCE = 40;
 const CHEST_DROP_DISTANCE = 32;
+const PICKUP_DISTANCE = 46;
 
 export type Food = {
   id: string; questionId: string; name: string; group: string; explanation: string;
@@ -18,7 +19,7 @@ export type Chest = { questionId: string; x: number; label: string; sprite: Phas
 
 export function createSorting(this: WorldScene, question: SortingQuestion, index: number) {
   const offset = index * 960;
-  const message = this.questionHeader(question.question, index, 'Walk over sacks to pick them up. Press F / DROP to put one down.');
+  const message = this.questionHeader(question.question, index, 'Stand near a sack and press F / PICK to pick it up or drop it.');
   question.items.forEach((food, i) => {
     const x = offset + 180 + i * 130;
     const image = this.add.image(0, 25, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48);
@@ -37,13 +38,39 @@ export function createSorting(this: WorldScene, question: SortingQuestion, index
   });
 }
 
+export function findNearbyFood(this: WorldScene): Food | undefined {
+  if (this.p.y <= C.floorY - 115) return undefined;
+  let closest: Food | undefined;
+  let bestDist = PICKUP_DISTANCE;
+  for (const food of this.foods) {
+    if (food.collected) continue;
+    const dist = Math.abs(this.p.x - food.x);
+    if (dist < bestDist) {
+      bestDist = dist;
+      closest = food;
+    }
+  }
+  return closest;
+}
+
+export function pickFood(this: WorldScene) {
+  if (this.carriedFood) return;
+  const food = this.findNearbyFood();
+  if (!food) return;
+  this.carriedFood = food;
+  food.pickupBlocked = false;
+  food.view.setVisible(false);
+  food.message.setText(`Carrying: ${food.name}`);
+  this.tone(520, 0);
+}
+
 export function dropFood(this: WorldScene) {
   if (!this.carriedFood) return;
   const food = this.carriedFood;
   food.x = this.p.x;
-  food.pickupBlocked = true;
+  food.pickupBlocked = false;
   food.view.setPosition(food.x, C.floorY - 25).setVisible(true);
-  food.message.setText(`Dropped ${food.name}. Move away and return to pick it up.`);
+  food.message.setText(`Dropped ${food.name}. Press F / PICK to pick it up again.`);
   this.carriedFood = undefined;
 }
 
@@ -52,14 +79,6 @@ export function updateSorting(this: WorldScene) {
     const near = Math.abs(this.p.x - chest.x) < CHEST_OPEN_DISTANCE && this.p.y > C.floorY - 105;
     const frame = near ? 1 : 0;
     if (String(chest.sprite.frame.name) !== String(frame)) chest.sprite.setFrame(frame);
-  }
-  for (const food of this.foods) {
-    if (food.pickupBlocked && Math.abs(this.p.x - food.x) >= 28) food.pickupBlocked = false;
-  }
-  if (!this.carriedFood && !this.foods.some(food => food.pickupBlocked)) {
-    this.carriedFood = this.foods.find(food => !food.collected && !food.pickupBlocked &&
-      Math.abs(this.p.x - food.x) < 28 && this.p.y > C.floorY - 105);
-    if (this.carriedFood) this.carriedFood.view.setVisible(false);
   }
   if (!this.carriedFood) return;
   const food = this.carriedFood;
@@ -73,9 +92,9 @@ export function updateSorting(this: WorldScene) {
     food.message.setText(`Correct! ${food.explanation}`);
   } else {
     food.view.setVisible(true);
-    food.pickupBlocked = Math.abs(this.p.x - food.x) < 28;
+    food.pickupBlocked = false;
     this.recordMistake(food.id, `Which chest should ${food.name} go in?`, food.explanation);
-    food.message.setText(`${food.name} does not belong in this chest. Pick it up again!`);
+    food.message.setText(`${food.name} does not belong in this chest. Press F / PICK to try another!`);
     this.tone(180, 0);
   }
   this.carriedFood = undefined;

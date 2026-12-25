@@ -25,7 +25,7 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
   const message = this.questionHeader(
     question.question,
     index,
-    'Carry the right answer sack onto the bamboo tray to hoist the bridge!'
+    'Press F / PICK near the right answer sack, then carry it onto the bamboo tray!'
   );
   const explanation = question.answers.find(a => a.correct)!.message;
 

@@ -7,7 +7,7 @@ import { createFinalBoard } from '../ui/finalBoard';
 import type { FinalBoardController } from '../ui/finalBoard';
 import { questionHeader, createQuestion, createBrickQuestion, createBugQuestion, burrowPuff } from '../activities/questions';
 import { createObstacles, hitLogs, createVines } from '../worlds/jungle/obstacles';
-import { createSorting, dropFood, updateSorting } from '../activities/sorting';
+import { createSorting, findNearbyFood, pickFood, dropFood, updateSorting } from '../activities/sorting';
 import type { Food, Chest } from '../activities/sorting';
 import { createPlatforms } from '../activities/platforms';
 import { createMushrooms } from '../activities/mushrooms';
@@ -58,6 +58,7 @@ export class WorldScene extends Phaser.Scene {
   chests: Chest[] = [];
   carriedFood?: Food;
   dropButton?: Phaser.GameObjects.Container;
+  dropButtonLabel?: Phaser.GameObjects.Text;
   platformSteps: { sprite: Phaser.Physics.Arcade.Sprite; startX: number; range: number; speed: number }[] = [];
   shields: ShieldEncounter[] = [];
   bridges: BridgeEncounter[] = [];
@@ -95,6 +96,8 @@ export class WorldScene extends Phaser.Scene {
   hitLogs = hitLogs;
   createVines = createVines;
   createSorting = createSorting;
+  findNearbyFood = findNearbyFood;
+  pickFood = pickFood;
   dropFood = dropFood;
   updateSorting = updateSorting;
   createPlatforms = createPlatforms;
@@ -189,7 +192,7 @@ export class WorldScene extends Phaser.Scene {
     this.activityAnswers.clear(); this.mistakes.clear();
     this.sectionHeaders.clear(); this.activeSection = -1;
     this.streak = this.bestStreak = this.coins = 0;
-    this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined; this.stick = undefined;
+    this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined; this.dropButtonLabel = undefined; this.stick = undefined;
     this.platformSteps = []; this.shields = []; this.bridges = [];
     this.shieldKnockbackUntil = 0;
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
@@ -396,7 +399,8 @@ export class WorldScene extends Phaser.Scene {
         const rightOffset = rightPadOffsets[b.k];
         if (b.k === 'drop') {
           const circle = this.add.circle(0, 0, 36, 0xfff4d6, 0.78).setStrokeStyle(4, INK);
-          const text = this.add.text(0, 0, 'DROP', style(16)).setOrigin(0.5);
+          const text = this.add.text(0, 0, 'PICK', style(16)).setOrigin(0.5);
+          this.dropButtonLabel = text;
           this.dropButton = this.add.container(b.x, b.y, [circle, text]).setScrollFactor(0).setDepth(3).setVisible(false);
           padViews.push({ pad: b, rightOffset, objects: [this.dropButton] });
           return;
@@ -407,7 +411,7 @@ export class WorldScene extends Phaser.Scene {
         padViews.push({ pad: b, rightOffset, objects: [circle, label] });
       });
     } else {
-      controlsHint = this.add.text(940, 520, 'J: atacar  |  K: defender  |  F: soltar saco', style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
+      controlsHint = this.add.text(940, 520, 'J: atacar  |  K: defender  |  F: pegar/soltar', style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
     }
     const layoutHud = (width: number) => {
       vignette.setPosition(width / 2, 270).setDisplaySize(width, 540);

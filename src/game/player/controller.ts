@@ -39,13 +39,20 @@ export function updatePlayer(this: WorldScene, dt: number) {
     }
   }
   const k = this.keys, b = this.p.body as Phaser.Physics.Arcade.Body;
-  const drop = held.drop || k.F.isDown;
-  const dropped = drop && !this.wasDrop && !!this.carriedFood;
-  if (dropped) this.dropFood();
-  this.wasDrop = drop;
+  const interact = held.drop || k.F.isDown;
+  const pressedInteract = interact && !this.wasDrop;
+  if (pressedInteract) {
+    if (this.carriedFood) this.dropFood();
+    else this.pickFood();
+  }
+  this.wasDrop = interact;
   this.updateSorting();
   this.updateBridge();
-  this.dropButton?.setVisible(!!this.carriedFood);
+  const canPick = !this.carriedFood && !!this.findNearbyFood();
+  if (this.dropButton) {
+    this.dropButton.setVisible(!!this.carriedFood || canPick);
+    this.dropButtonLabel?.setText(this.carriedFood ? 'DROP' : 'PICK');
+  }
   const keyLeft = k.LEFT.isDown || k.A.isDown, keyRight = k.RIGHT.isDown || k.D.isDown;
   const moveX = keyLeft !== keyRight ? (keyLeft ? -1 : 1) : stickX;
   const left = moveX < -0.15, right = moveX > 0.15;
