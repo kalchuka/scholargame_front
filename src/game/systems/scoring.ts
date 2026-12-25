@@ -62,6 +62,7 @@ export function flyCoinToHud(this: WorldScene, x = this.p.x, y = this.p.y - 40) 
 
 export function reward(this: WorldScene, x = this.p.x, y = this.p.y - 40, points = 1) {
   this.points += points; this.streak++;
+  if (this.streak > this.bestStreak) this.bestStreak = this.streak;
   if (this.streak % 3 === 0) this.coins++;
   this.updateResult();
   this.tweens.killTweensOf(this.rewardGlow);
@@ -78,7 +79,5 @@ export function completeActivity(this: WorldScene, id: string, points = 1) {
 }
 
 export function updateResult(this: WorldScene) {
-  const correct = this.activityAnswers.size;
-  this.result.setText(`Você acertou ${correct} de ${this.totalQuestions} perguntas\nPontos: ${this.points}  |  Moedas: ${this.coins}`);
   this.scoreText.setText(`Pontos: ${this.points}  |  Moedas: ${this.coins}  |  Seq: ${this.streak}`);
 }

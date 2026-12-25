@@ -23,7 +23,7 @@ export function updatePlayer(this: WorldScene, dt: number) {
       const clamped = Math.min(dist, stick.radius);
       const angle = Math.atan2(dy, dx);
       stick.knob.setPosition(stick.baseX + Math.cos(angle) * clamped, stick.baseY + Math.sin(angle) * clamped);
-      const rawX = Phaser.Math.Clamp(dx / stick.radius, -1, 1);
+      const rawX = Phaser.Math.Clamp(dx / (stick.radius * 0.65), -1, 1);
       stick.valueX = Math.abs(rawX) < 0.16 ? 0 : rawX;
     } else {
       stick.pointerId = null;
@@ -60,8 +60,10 @@ export function updatePlayer(this: WorldScene, dt: number) {
       this.shieldKnockbackUntil = 0;
       this.p.setVelocityX(0);
     }
-    this.p.setAccelerationX(moveX === 0 ? 0 : moveX * C.accel);
-    b.setMaxVelocityX(Math.max(40, Math.abs(moveX) * C.speed));
+    const maxSpeed = this.isMobile ? Math.round(C.speed * 1.35) : C.speed;
+    const accel = this.isMobile ? Math.round(C.accel * 1.4) : C.accel;
+    this.p.setAccelerationX(moveX === 0 ? 0 : moveX * accel);
+    b.setMaxVelocityX(Math.max(40, Math.abs(moveX) * maxSpeed));
   }
   if (left !== right) this.p.setFlipX(left);
   const ground = b.blocked.down || b.touching.down;

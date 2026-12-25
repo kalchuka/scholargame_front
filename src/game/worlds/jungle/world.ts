@@ -14,6 +14,7 @@ import answerBugCorrect from './assets/answer-bug-correct.png';
 import answerBugOther from './assets/answer-bug-other.png';
 import bugBurrow from './assets/bug-burrow.png';
 import hudScorePanel from './assets/hud-score-panel.png';
+import hudSquareBoard from './assets/hud-square-board.png';
 import goldCoin from './assets/gold-coin.png';
 import answerRope from './assets/answer-rope.png';
 import ropeTie from './assets/rope-tie.png';
@@ -36,7 +37,7 @@ export { questions };
 export const jungleAssets = {
   forest, fallenLog, logStep, dragonForward, dragonBackward, dragonIdle, dragonFire,
   carrySack, sortingChest, answerBricks, answerBugMoving, answerBugCorrect, answerBugOther, bugBurrow,
-  hudScorePanel, goldCoin, answerRope, ropeTie, plainRope, answerVine, answerSign,
+  hudScorePanel, hudSquareBoard, goldCoin, answerRope, ropeTie, plainRope, answerVine, answerSign,
   jungleStream, lilyPad, steppingStone, junglePit, junglePitFront, bambooPulley, bambooBeamPulley, bambooTray, bambooBridge,
   forestMusic, forestAmbience
 };

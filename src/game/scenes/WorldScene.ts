@@ -3,6 +3,8 @@ import { CONFIG as C } from '../../config';
 import { knight } from '../player/characters/knight/character';
 import { jungleAssets, questions, BUG_SPEED } from '../worlds/jungle/world';
 import { INK, style } from '../ui/style';
+import { createFinalBoard } from '../ui/finalBoard';
+import type { FinalBoardController } from '../ui/finalBoard';
 import { questionHeader, createQuestion, createBrickQuestion, createBugQuestion, burrowPuff } from '../activities/questions';
 import { createObstacles, hitLogs, createVines } from '../worlds/jungle/obstacles';
 import { createSorting, dropFood, updateSorting } from '../activities/sorting';
@@ -33,7 +35,7 @@ export class WorldScene extends Phaser.Scene {
   playerShadow!: Phaser.GameObjects.Image;
   isMobile = false;
   soundButton!: Phaser.GameObjects.Text;
-  result!: Phaser.GameObjects.Text; scoreText!: Phaser.GameObjects.Text;
+  scoreText!: Phaser.GameObjects.Text;
   scoreHud!: Phaser.GameObjects.Container;
   scoreCoin!: Phaser.GameObjects.Image;
   scoreGlow!: Phaser.GameObjects.Image;
@@ -41,12 +43,14 @@ export class WorldScene extends Phaser.Scene {
   questionHudTitle!: Phaser.GameObjects.Text;
   questionHudHint!: Phaser.GameObjects.Text;
   questionHudFeedback!: Phaser.GameObjects.Text;
+  finalBoard?: FinalBoardController;
   sectionHeaders = new Map<number, { question: string; hint: string; feedback: string }>();
   activeSection = -1;
+  endSection = 0;
   activityPlan: Activity[] = []; totalQuestions = 0;
   activityAnswers = new Set<string>();
   mistakes = new Map<string, { question: string; explanation: string }>();
-  streak = 0; coins = 0;
+  streak = 0; bestStreak = 0; coins = 0;
   vineCurtain?: { startX: number; armed: boolean; arm: () => void };
   logs: { x: number; hits: number; view: Phaser.GameObjects.Image; hit: Phaser.GameObjects.Zone;
     collider: Phaser.Physics.Arcade.Collider; hint?: Phaser.GameObjects.Text }[] = [];
@@ -144,6 +148,7 @@ export class WorldScene extends Phaser.Scene {
     this.load.spritesheet('answer-bug-other', jungleAssets.answerBugOther, { frameWidth: 352, frameHeight: 352 });
     this.load.spritesheet('bug-burrow', jungleAssets.bugBurrow, { frameWidth: 280, frameHeight: 100 });
     this.load.image('hud-score-panel', jungleAssets.hudScorePanel);
+    this.load.image('hud-square-board', jungleAssets.hudSquareBoard);
     this.load.image('gold-coin', jungleAssets.goldCoin);
     this.load.image('answer-rope', jungleAssets.answerRope);
     this.load.image('rope-tie', jungleAssets.ropeTie);
@@ -183,15 +188,15 @@ export class WorldScene extends Phaser.Scene {
     this.totalQuestions = countQuestions(bank);
     this.activityAnswers.clear(); this.mistakes.clear();
     this.sectionHeaders.clear(); this.activeSection = -1;
-    this.streak = this.coins = 0;
+    this.streak = this.bestStreak = this.coins = 0;
     this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined; this.stick = undefined;
     this.platformSteps = []; this.shields = []; this.bridges = [];
     this.shieldKnockbackUntil = 0;
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
     this.coyote = this.buffer = 0; this.wasJump = this.wasAttack = this.wasDrop = false;
     this.lastRunFrame = null; this.footstepIndex = 0; this.skidding = false;
-    const endSection = this.activityPlan.length + 1;
-    const worldWidth = (endSection + 1) * 960;
+    this.endSection = this.activityPlan.length + 1;
+    const worldWidth = (this.endSection + 1) * 960;
     if (!this.textures.exists('bg-seamless')) {
       const source = this.textures.get('bg').getSourceImage();
       if (!(source instanceof HTMLImageElement || source instanceof HTMLCanvasElement)) {
@@ -347,10 +352,6 @@ export class WorldScene extends Phaser.Scene {
       }
     });
     this.createVines();
-    const endX = endSection * 960 + 480;
-    this.add.rectangle(endX, 220, 560, 240, 0xfff4d6).setStrokeStyle(5, INK);
-    this.add.text(endX, 145, 'Fim da jornada!', style(38)).setOrigin(0.5);
-    this.result = this.add.text(endX, 215, '', style(26)).setOrigin(0.5);
     this.scoreGlow = this.add.image(0, 0, 'reward-glow')
       .setDisplaySize(340, 110).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
     const scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(316, 62);
@@ -372,10 +373,9 @@ export class WorldScene extends Phaser.Scene {
       ...style(16, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 12, y: 5 },
       wordWrap: { width: 530 }, align: 'center'
     }).setOrigin(0.5).setScrollFactor(0).setDepth(3.5).setVisible(false);
+    this.finalBoard = createFinalBoard(this, this.endSection);
     this.updateResult();
     this.syncQuestionHud(true);
-    this.add.text(endX, 285, 'Jogar de novo', { ...style(22, '#ffffff'), backgroundColor: '#1d4f91', padding: { x: 22, y: 10 } })
-      .setOrigin(0.5).setInteractive({ useHandCursor: true }).on('pointerup', () => this.scene.restart());
     this.keys = this.input.keyboard!.addKeys('LEFT,RIGHT,UP,SPACE,A,D,J,K,E,F');
     this.keys.M = this.input.keyboard!.addKey(Phaser.Input.Keyboard.KeyCodes.M);
     this.createAudioControls();
@@ -423,7 +423,10 @@ export class WorldScene extends Phaser.Scene {
     layoutHud(this.scale.width);
     const onResize = (size: Phaser.Structs.Size) => layoutHud(size.width);
     this.scale.on(Phaser.Scale.Events.RESIZE, onResize);
-    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.scale.off(Phaser.Scale.Events.RESIZE, onResize));
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      this.scale.off(Phaser.Scale.Events.RESIZE, onResize);
+      this.finalBoard?.destroy();
+    });
   }
   syncQuestionHud(force = false) {
     if (!this.questionHud) return;
@@ -451,6 +454,7 @@ export class WorldScene extends Phaser.Scene {
   update(_: number, dt: number) {
     if (Phaser.Input.Keyboard.JustDown(this.keys.M)) this.toggleSound();
     this.syncQuestionHud();
+    this.finalBoard?.sync(this.p.x);
     if (this.rewardGlow.visible) this.rewardGlow.setPosition(this.p.x, this.p.y);
     for (const bug of this.bugs) {
       if (!bug.state.resolved) {
