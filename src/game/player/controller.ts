@@ -48,7 +48,34 @@ export function updatePlayer(this: WorldScene, dt: number) {
   this.wasDrop = interact;
   this.updateSorting();
   this.updateBridge();
-  const canPick = !this.carriedFood && !!this.findNearbyFood();
+  const nearbyFood = !this.carriedFood ? this.findNearbyFood() : undefined;
+  if (nearbyFood) {
+    if (this.lastPickHintFoodId !== nearbyFood.id) {
+      this.lastPickHintFoodId = nearbyFood.id;
+      const promptText = this.sys.game.device.input.touch
+        ? 'Press PICK to pick up'
+        : 'Press F to pick up';
+      const floatingHint = this.add.text(nearbyFood.x, C.floorY - 78, promptText, {
+        fontFamily: 'system-ui, -apple-system, sans-serif',
+        fontSize: '15px',
+        fontStyle: 'bold',
+        color: '#fff7e0',
+        stroke: '#2c1b0e',
+        strokeThickness: 4
+      }).setOrigin(0.5).setDepth(3.2);
+      this.tweens.add({
+        targets: floatingHint,
+        y: floatingHint.y - 38,
+        alpha: 0,
+        duration: 1150,
+        ease: 'Quad.easeOut',
+        onComplete: () => floatingHint.destroy()
+      });
+    }
+  } else {
+    this.lastPickHintFoodId = undefined;
+  }
+  const canPick = !!nearbyFood;
   if (this.dropButton) {
     this.dropButton.setVisible(!!this.carriedFood || canPick);
     this.dropButtonLabel?.setText(this.carriedFood ? 'DROP' : 'PICK');

@@ -40,9 +40,11 @@ export class WorldScene extends Phaser.Scene {
   scoreCoin!: Phaser.GameObjects.Image;
   scoreGlow!: Phaser.GameObjects.Image;
   questionHud!: Phaser.GameObjects.Container;
+  questionPlaque!: Phaser.GameObjects.Image;
   questionHudTitle!: Phaser.GameObjects.Text;
   questionHudHint!: Phaser.GameObjects.Text;
   questionHudFeedback!: Phaser.GameObjects.Text;
+  lastPickHintFoodId?: string;
   finalBoard?: FinalBoardController;
   sectionHeaders = new Map<number, { question: string; hint: string; feedback: string }>();
   activeSection = -1;
@@ -192,7 +194,7 @@ export class WorldScene extends Phaser.Scene {
     this.activityAnswers.clear(); this.mistakes.clear();
     this.sectionHeaders.clear(); this.activeSection = -1;
     this.streak = this.bestStreak = this.coins = 0;
-    this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.dropButton = undefined; this.dropButtonLabel = undefined; this.stick = undefined;
+    this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.lastPickHintFoodId = undefined; this.dropButton = undefined; this.dropButtonLabel = undefined; this.stick = undefined;
     this.platformSteps = []; this.shields = []; this.bridges = [];
     this.shieldKnockbackUntil = 0;
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
@@ -362,17 +364,17 @@ export class WorldScene extends Phaser.Scene {
     this.scoreText = this.add.text(-102, 0, '', { ...style(15, '#3b2412') }).setOrigin(0, 0.5);
     this.scoreHud = this.add.container(790, 32, [this.scoreGlow, scorePlaque, this.scoreCoin, this.scoreText])
       .setScrollFactor(0).setDepth(3.5);
-    // Fixed top-left Question HUD matching the carved wooden points plaque; updates as the player enters each section.
-    const questionPlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(576, 86);
-    this.questionHudTitle = this.add.text(0, -10, '', {
-      ...style(20, '#3b2412'), wordWrap: { width: 510 }, align: 'center'
+    // Fixed top-left Question HUD matching the carved wooden points plaque; auto-sizes for generous bottom padding.
+    this.questionPlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(590, 108);
+    this.questionHudTitle = this.add.text(0, -14, '', {
+      ...style(19, '#3b2412'), wordWrap: { width: 510 }, align: 'center'
     }).setOrigin(0.5);
-    this.questionHudHint = this.add.text(0, 22, '', {
-      ...style(13, '#6b4726'), wordWrap: { width: 510 }, align: 'center'
+    this.questionHudHint = this.add.text(0, 18, '', {
+      ...style(13, '#6b4726'), wordWrap: { width: 500 }, align: 'center'
     }).setOrigin(0.5);
-    this.questionHud = this.add.container(300, 46, [questionPlaque, this.questionHudTitle, this.questionHudHint])
+    this.questionHud = this.add.container(306, 62, [this.questionPlaque, this.questionHudTitle, this.questionHudHint])
       .setScrollFactor(0).setDepth(3.5).setVisible(false);
-    this.questionHudFeedback = this.add.text(300, 106, '', {
+    this.questionHudFeedback = this.add.text(306, 132, '', {
       ...style(16, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 12, y: 5 },
       wordWrap: { width: 530 }, align: 'center'
     }).setOrigin(0.5).setScrollFactor(0).setDepth(3.5).setVisible(false);
@@ -446,7 +448,18 @@ export class WorldScene extends Phaser.Scene {
     }
     this.questionHud.setVisible(true);
     this.questionHudTitle.setText(entry.question);
-    this.questionHudHint.setText(entry.hint);
+    this.questionHudHint.setText(entry.hint).setVisible(!!entry.hint);
+    const titleH = this.questionHudTitle.height;
+    const hintH = entry.hint ? this.questionHudHint.height : 0;
+    const gap = hintH > 0 ? 6 : 0;
+    const totalTextH = titleH + gap + hintH;
+    // Extra top & bottom padding (24px each side) so wrapped instructions stay cleanly inside the wooden frame.
+    const plaqueH = Math.max(104, totalTextH + 48);
+    this.questionPlaque.setDisplaySize(590, plaqueH);
+    this.questionHudTitle.setY(-totalTextH / 2 + titleH / 2 - 2);
+    this.questionHudHint.setY(totalTextH / 2 - hintH / 2 - 2);
+    this.questionHud.setY(8 + plaqueH / 2);
+    this.questionHudFeedback.setY(8 + plaqueH + 18);
     if (entry.feedback) this.questionHudFeedback.setText(entry.feedback).setVisible(true);
     else this.questionHudFeedback.setVisible(false);
     if (changed) {
