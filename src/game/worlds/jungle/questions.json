@@ -1,93 +1,79 @@
 [
   {
-    "type": "multiple-choice", "id": "red-planet",
-    "question": "Which planet is known as the Red Planet?",
+    "type": "multiple-choice", "id": "water-formula",
+    "question": "What is the chemical formula for water?",
     "answers": [
-      {"label": "Venus", "correct": false, "message": "Venus has thick clouds and is the hottest planet. Try again!"},
-      {"label": "Mars", "correct": true, "message": "Mars is red because of iron oxide in its soil."},
-      {"label": "Jupiter", "correct": false, "message": "Jupiter is the largest planet, a gas giant. Try again!"}
+      {"label": "CO2", "correct": false, "message": "CO2 is carbon dioxide, not water. Try again!"},
+      {"label": "H2O", "correct": true, "message": "Water is H2O: two hydrogen atoms and one oxygen atom."},
+      {"label": "O2", "correct": false, "message": "O2 is oxygen gas, not water. Try again!"}
     ]
   },
   {
-    "type": "multiple-choice", "id": "largest-planet",
-    "question": "Which planet is the largest in the Solar System?",
+    "type": "multiple-choice", "id": "gold-symbol",
+    "question": "What is the chemical symbol for gold?",
     "answers": [
-      {"label": "Saturn", "correct": false, "message": "Saturn is famous for its rings, but Jupiter is larger."},
-      {"label": "Neptune", "correct": false, "message": "Neptune is an ice giant. Jupiter is the largest planet."},
-      {"label": "Jupiter", "correct": true, "message": "Jupiter is the largest planet in the Solar System."}
+      {"label": "Ag", "correct": false, "message": "Ag is the symbol for silver. Try again!"},
+      {"label": "Au", "correct": true, "message": "Au comes from the Latin word aurum, meaning gold."},
+      {"label": "Fe", "correct": false, "message": "Fe is the symbol for iron. Try again!"}
     ]
   },
   {
-    "type": "multiple-choice", "id": "closest-planet",
-    "question": "Which planet is closest to the Sun?",
+    "type": "multiple-choice", "id": "neutral-ph",
+    "question": "What is the pH of pure neutral water?",
     "answers": [
-      {"label": "Mercury", "correct": true, "message": "Mercury is the closest planet to the Sun."},
-      {"label": "Earth", "correct": false, "message": "Earth is the third planet from the Sun."},
-      {"label": "Venus", "correct": false, "message": "Venus is the second planet from the Sun."}
+      {"label": "1", "correct": false, "message": "pH 1 is a very strong acid. Try again!"},
+      {"label": "7", "correct": true, "message": "Pure water has a neutral pH of 7."},
+      {"label": "14", "correct": false, "message": "pH 14 is a very strong base. Try again!"}
     ]
   },
   {
-    "type": "multiple-choice", "id": "protein-food",
-    "question": "Which food is not a significant source of protein?",
+    "type": "multiple-choice", "id": "oxygen-gas",
+    "question": "Which gas do humans need to breathe?",
     "answers": [
-      {"label": "Chicken", "correct": false, "message": "Chicken is a significant source of protein."},
-      {"label": "Egg", "correct": false, "message": "Eggs are a significant source of protein."},
-      {"label": "Apple", "correct": true, "message": "An apple is not a significant source of protein."}
+      {"label": "Oxygen", "correct": true, "message": "Our cells use oxygen gas (O2) to release energy."},
+      {"label": "Helium", "correct": false, "message": "Helium is an inert noble gas used in balloons."},
+      {"label": "Argon", "correct": false, "message": "Argon is a noble gas that does not support breathing."}
     ]
   },
   {
-    "type": "multiple-choice", "id": "home-planet",
-    "question": "Which planet do we live on?",
+    "type": "multiple-choice", "id": "table-salt",
+    "question": "What is the chemical formula for table salt?",
     "answers": [
-      {"label": "Mars", "correct": false, "message": "We live on Earth, not Mars."},
-      {"label": "Earth", "correct": true, "message": "We live on planet Earth."},
-      {"label": "Venus", "correct": false, "message": "We live on Earth, not Venus."}
+      {"label": "HCl", "correct": false, "message": "HCl is hydrochloric acid, not table salt."},
+      {"label": "NaCl", "correct": true, "message": "Table salt is sodium chloride (NaCl)."},
+      {"label": "CH4", "correct": false, "message": "CH4 is methane gas, not table salt."}
     ]
   },
   {
-    "type": "multiple-choice", "id": "solar-star",
-    "question": "What is the star of our Solar System?",
+    "type": "multiple-choice", "id": "positive-particle",
+    "question": "Which atomic particle has a positive charge?",
     "answers": [
-      {"label": "Moon", "correct": false, "message": "The Moon is a natural satellite."},
-      {"label": "Sun", "correct": true, "message": "The Sun is the star of our Solar System."},
-      {"label": "Mars", "correct": false, "message": "Mars is a planet."}
+      {"label": "Electron", "correct": false, "message": "Electrons carry a negative charge."},
+      {"label": "Neutron", "correct": false, "message": "Neutrons have no electric charge."},
+      {"label": "Proton", "correct": true, "message": "Protons carry a positive charge inside the nucleus."}
     ]
   },
   {
-    "type": "multiple-choice", "id": "rings",
-    "question": "Which planet has prominent rings?",
+    "type": "multiple-choice", "id": "diamond-element",
+    "question": "Which element are diamonds made of?",
     "answers": [
-      {"label": "Saturn", "correct": true, "message": "Saturn is known for its rings."},
-      {"label": "Earth", "correct": false, "message": "Saturn is known for its rings."},
-      {"label": "Mercury", "correct": false, "message": "Saturn is known for its rings."}
+      {"label": "Carbon", "correct": true, "message": "Diamonds are pure carbon arranged in a crystal lattice."},
+      {"label": "Silicon", "correct": false, "message": "Silicon is used in computer chips, not diamonds."},
+      {"label": "Iron", "correct": false, "message": "Iron is a metal, whereas diamonds are made of carbon."}
     ]
   },
   {
-    "type": "multiple-choice", "id": "earth-satellite",
-    "question": "What is Earth's natural satellite?",
-    "answers": [
-      {"label": "Sun", "correct": false, "message": "The Sun is a star."},
-      {"label": "Venus", "correct": false, "message": "Venus is a planet."},
-      {"label": "Moon", "correct": true, "message": "The Moon is Earth's natural satellite."}
-    ]
+    "type": "true-false", "id": "acids-ph",
+    "statement": "Acids have a pH value less than 7.", "truth": true,
+    "explanation": "Solutions with a pH below 7 are acidic, so the statement is true."
   },
   {
-    "type": "true-false", "id": "earth-orbit",
-    "statement": "Earth orbits the Sun.", "truth": true,
-    "explanation": "Earth orbits the Sun; the statement is true."
-  },
-  {
-    "type": "true-false", "id": "sun-planet",
-    "statement": "The Sun is a planet.", "truth": false,
-    "explanation": "The Sun is a star, not a planet."
-  },
-  {
-    "type": "sorting", "id": "food-groups",
-    "question": "Sort the foods into the correct chests!",
-    "categories": ["Fruit", "Protein"],
+    "type": "sorting", "id": "acids-and-bases",
+    "question": "Sort each substance into Acid or Base!",
+    "categories": ["Acid", "Base"],
     "items": [
-      {"id": "apple", "label": "Apple", "category": "Fruit", "explanation": "An apple is a fruit."},
-      {"id": "egg", "label": "Egg", "category": "Protein", "explanation": "An egg is a significant source of protein."}
+      {"id": "lemon-juice", "label": "Lemon Juice", "category": "Acid", "explanation": "Lemon juice contains citric acid, making it an acid."},
+      {"id": "baking-soda", "label": "Baking Soda", "category": "Base", "explanation": "Baking soda (sodium bicarbonate) is a mild base."}
     ]
   }
 ]

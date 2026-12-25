@@ -150,7 +150,10 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
   const showBoard = () => {
     clearAnimations();
     visible = true;
-    const answered = scene.activityAnswers.size;
+    // Count any question with either a correct answer or a wrong attempt as answered.
+    const attemptedIds = new Set<string>([...scene.activityAnswers, ...scene.mistakes.keys()]);
+    const answered = attemptedIds.size;
+    const correctCount = scene.activityAnswers.size;
     const total = scene.totalQuestions;
     const remaining = Math.max(0, total - answered);
     const finished = remaining === 0;
@@ -167,11 +170,16 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
       const mistakes = scene.mistakes.size;
       const accuracy = total > 0 ? Math.round((Math.max(0, total - mistakes) / total) * 100) : 100;
       title.setText('Journey Complete!').setColor('#24592a');
-      subtitle.setText('You answered every question in the jungle!');
+      subtitle.setText('You completed every question in the jungle!');
       statsText.setPosition(0, 38).setText(
-        `Questions: ${answered} / ${total}   •   Accuracy: ${accuracy}%\nMistakes: ${mistakes}   •   Best Streak: ${scene.bestStreak}`
+        `Correct: ${correctCount} / ${total}   •   Accuracy: ${accuracy}%\nMistakes: ${mistakes}   •   Best Streak: ${scene.bestStreak}`
       );
-      launchCoinCountAnimation(scene.coins, scene.points);
+      if (scene.coins > 0 || scene.points > 0) {
+        launchCoinCountAnimation(scene.coins, scene.points);
+      } else {
+        boardCoin.setVisible(true).setDisplaySize(32, 32);
+        coinCounter.setVisible(true).setText(`Coins: ${scene.coins}   |   Points: ${formatPoints(scene.points)}`);
+      }
     }
 
     board.setVisible(true).setScale(0.84).setAlpha(0);
