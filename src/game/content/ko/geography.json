@@ -1,0 +1,1452 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-01",
+      "question": "짠물이 가득한 아주 거대한 물줄기(물 덩어리)는 무엇인가요?",
+      "answers": [
+        { "label": "바다", "correct": true, "message": "맞아요! 바다는 지구의 대부분을 덮고 있는 거대한 짠물이에요." },
+        { "label": "사막", "correct": false, "message": "사막은 물이 아니라 매우 건조한 땅이에요." },
+        { "label": "숲", "correct": false, "message": "숲은 나무가 많이 자라는 땅이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-02",
+      "question": "땅 위로 아주 높게 솟아오른 크고 바위가 많은 지형을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "계곡", "correct": false, "message": "계곡은 언덕이나 산 사이의 낮은 땅이에요." },
+        { "label": "산", "correct": true, "message": "잘했어요! 산은 하늘을 향해 아주 높게 솟아 있어요." },
+        { "label": "호수", "correct": false, "message": "호수는 땅으로 둘러싸인 물이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-03",
+      "question": "비가 거의 내리지 않고 모래나 바위가 많은 곳은 어디인가요?",
+      "answers": [
+        { "label": "열대 우림", "correct": false, "message": "열대 우림에는 비가 아주 많이 내려요!" },
+        { "label": "연못", "correct": false, "message": "연못은 민물이 고여 있는 작은 물웅덩이예요." },
+        { "label": "사막", "correct": true, "message": "정답이에요! 사막은 비가 거의 오지 않아 매우 건조한 곳이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-04",
+      "question": "땅 위를 가로질러 길게 흐르는 민물 줄기는 무엇인가요?",
+      "answers": [
+        { "label": "강", "correct": true, "message": "정확해요! 강은 땅 위를 흘러 호수나 바다로 들어가요." },
+        { "label": "언덕", "correct": false, "message": "언덕은 흐르는 물이 아니라 솟아오른 땅이에요." },
+        { "label": "해변", "correct": false, "message": "해변은 물 바로 옆에 있는 모래땅이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-05",
+      "question": "대부분의 지도에서 위쪽이 가리키는 방향은 어디인가요?",
+      "answers": [
+        { "label": "남쪽", "correct": false, "message": "남쪽은 보통 지도의 아래쪽이에요." },
+        { "label": "북쪽", "correct": true, "message": "맞아요! 대부분의 지도에서 북쪽은 위쪽을 가리켜요." },
+        { "label": "서쪽", "correct": false, "message": "서쪽은 보통 지도의 왼쪽이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-06",
+      "question": "북쪽의 정반대 방향은 어디인가요?",
+      "answers": [
+        { "label": "동쪽", "correct": false, "message": "북쪽을 바라봤을 때 오른쪽이 동쪽이에요." },
+        { "label": "서쪽", "correct": false, "message": "북쪽을 바라봤을 때 왼쪽이 서쪽이에요." },
+        { "label": "남쪽", "correct": true, "message": "맞아요! 남쪽은 북쪽과 정반대 방향이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-07",
+      "question": "북극곰이 가장 살기 좋은 곳은 어디인가요?",
+      "answers": [
+        { "label": "추운 북극", "correct": true, "message": "정답이에요! 북극곰은 얼음과 눈으로 덮인 추운 북극 바다에 살아요." },
+        { "label": "뜨거운 사막", "correct": false, "message": "뜨거운 사막은 북극곰이 살기에 너무 더워요." },
+        { "label": "열대 정글", "correct": false, "message": "열대 정글은 얼음이 아니라 따뜻하고 비가 많이 오는 곳이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-08",
+      "question": "탐험가가 동서남북 방향을 찾을 때 사용하는 도구는 무엇인가요?",
+      "answers": [
+        { "label": "온도계", "correct": false, "message": "온도계는 얼마나 덥거나 추운지 재는 도구예요." },
+        { "label": "나침반", "correct": true, "message": "좋아요! 나침반 바늘은 항상 북쪽을 가리켜요." },
+        { "label": "자", "correct": false, "message": "자는 길이를 재는 도구예요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-09",
+      "question": "사방이 물로 둘러싸여 있는 땅을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "협곡", "correct": false, "message": "협곡은 가파른 바위 절벽을 가진 깊은 골짜기예요." },
+        { "label": "평야", "correct": false, "message": "평야는 넓고 평평한 땅이에요." },
+        { "label": "섬", "correct": true, "message": "정답이에요! 섬은 물로 둘러싸인 땅이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-10",
+      "question": "알록달록한 지구본에서 파란색 부분은 보통 무엇을 나타내나요?",
+      "answers": [
+        { "label": "물", "correct": true, "message": "맞아요! 지구본과 지도의 파란색은 대양, 바다, 호수를 나타내요." },
+        { "label": "나무", "correct": false, "message": "나무와 숲은 보통 초록색으로 표시해요." },
+        { "label": "모래", "correct": false, "message": "모래 사막은 보통 노란색이나 황갈색으로 표시해요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-11",
+      "question": "키 큰 나무들이 빽빽하게 모여 자라는 곳은 어디인가요?",
+      "answers": [
+        { "label": "빙하", "correct": false, "message": "빙하는 천천히 움직이는 거대한 얼음 강이에요." },
+        { "label": "숲", "correct": true, "message": "멋져요! 숲에는 나무와 숲속 동물들이 가득해요." },
+        { "label": "바다", "correct": false, "message": "바다는 땅 위의 나무가 아니라 짠물이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-12",
+      "question": "매일 아침 태양이 떠오르는 쪽은 어느 방향인가요?",
+      "answers": [
+        { "label": "서쪽", "correct": false, "message": "태양은 저녁에 서쪽으로 져요." },
+        { "label": "남쪽", "correct": false, "message": "태양은 남쪽이 아니라 동쪽에서 떠요." },
+        { "label": "동쪽", "correct": true, "message": "정답이에요! 태양은 매일 아침 동쪽에서 떠요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-13",
+      "question": "저녁에 태양이 지는 쪽은 어느 방향인가요?",
+      "answers": [
+        { "label": "서쪽", "correct": true, "message": "맞아요! 하루가 끝날 때 태양은 서쪽으로 져요." },
+        { "label": "동쪽", "correct": false, "message": "태양은 동쪽에서 지는 것이 아니라 동쪽에서 떠요." },
+        { "label": "북쪽", "correct": false, "message": "태양은 서쪽 하늘로 져요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-14",
+      "question": "언덕이 거의 없고 넓고 평평한 땅을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "산봉우리", "correct": false, "message": "산봉우리는 산의 뾰족한 꼭대기예요." },
+        { "label": "평야", "correct": true, "message": "맞아요! 평야는 농사짓기 좋은 넓고 평평한 땅이에요." },
+        { "label": "폭포", "correct": false, "message": "폭포는 강물이 절벽 아래로 떨어지는 곳이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-15",
+      "question": "지구 전체를 공처럼 둥글게 본떠 만든 모형을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "나침반", "correct": false, "message": "나침반은 북쪽과 남쪽 같은 방향을 알려 줘요." },
+        { "label": "포스터", "correct": false, "message": "포스터는 평평하지만 지구는 공처럼 둥글어요." },
+        { "label": "지구본", "correct": true, "message": "잘했어요! 지구본은 둥근 지구 모형이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-16",
+      "question": "일 년 내내 두꺼운 눈과 얼음으로 덮여 있는 곳은 어디인가요?",
+      "answers": [
+        { "label": "남극", "correct": true, "message": "맞아요! 남극 대륙은 일 년 내내 얼어 있어요." },
+        { "label": "햇볕 쨍쨍 해변", "correct": false, "message": "해변은 얼음이 아니라 모래가 있는 따뜻한 곳이에요." },
+        { "label": "건조한 사막", "correct": false, "message": "대부분의 사막은 일 년 내내 얼어 있지 않고 덥고 건조해요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-17",
+      "question": "사방이 땅으로 둘러싸인 물은 무엇이라고 하나요?",
+      "answers": [
+        { "label": "대양", "correct": false, "message": "대양은 대륙들을 둘러싸며 아주 넓게 이어진 바다예요." },
+        { "label": "호수", "correct": true, "message": "잘했어요! 호수는 땅으로 둘러싸인 물이에요." },
+        { "label": "산", "correct": false, "message": "산은 높고 바위가 많은 땅이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-18",
+      "question": "덥고 건조한 사막에 사는 동물은 무엇인가요?",
+      "answers": [
+        { "label": "펭귄", "correct": false, "message": "펭귄은 바다 근처의 춥고 얼음 덮인 곳을 좋아해요." },
+        { "label": "고래", "correct": false, "message": "고래는 깊은 바닷속에 살아요." },
+        { "label": "낙타", "correct": true, "message": "정답이에요! 낙타는 덥고 모래가 많은 사막에 잘 적응한 동물이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-19",
+      "question": "산보다 낮고 비탈이 완만하며 둥그스름한 지형은 무엇인가요?",
+      "answers": [
+        { "label": "언덕", "correct": true, "message": "맞아요! 언덕은 산보다 높이가 낮고 솟아 있는 땅이에요." },
+        { "label": "바다", "correct": false, "message": "바다는 아주 큰 짠물이에요." },
+        { "label": "강", "correct": false, "message": "강은 흐르는 민물이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-20",
+      "question": "모래 위로 파도가 밀려오고 조개껍데기를 찾을 수 있는 곳은 어디인가요?",
+      "answers": [
+        { "label": "깊은 동굴", "correct": false, "message": "동굴은 땅속의 어둡고 빈 공간이에요." },
+        { "label": "해변", "correct": true, "message": "좋아요! 해변은 바닷가에 있는 모래나 자갈 땅이에요." },
+        { "label": "산꼭대기", "correct": false, "message": "산꼭대기는 바다 파도와 멀리 떨어진 높은 하늘 아래에 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-21",
+      "question": "북쪽을 바라보고 섰을 때 오른쪽은 어느 방향인가요?",
+      "answers": [
+        { "label": "남쪽", "correct": false, "message": "북쪽을 바라봤을 때 남쪽은 바로 등 뒤쪽이에요." },
+        { "label": "서쪽", "correct": false, "message": "북쪽을 바라봤을 때 서쪽은 왼쪽이에요." },
+        { "label": "동쪽", "correct": true, "message": "정답이에요! 북쪽을 보면 오른쪽이 동쪽이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-22",
+      "question": "두 산 사이에 있는 낮은 땅을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "계곡", "correct": true, "message": "정답이에요! 계곡은 언덕이나 산 사이에 낮게 패인 곳이에요." },
+        { "label": "섬", "correct": false, "message": "섬은 물로 둘러싸인 땅이에요." },
+        { "label": "구름", "correct": false, "message": "구름은 땅 위 하늘에 떠 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-23",
+      "question": "매우 따뜻하고 비가 많이 오며 알록달록한 새들이 가득한 숲은 무엇인가요?",
+      "answers": [
+        { "label": "눈 덮인 툰드라", "correct": false, "message": "툰드라는 몹시 춥고 나무가 없어요." },
+        { "label": "열대 우림", "correct": true, "message": "맞아요! 열대 우림은 따뜻하고 비가 많이 오며 야생 동물이 풍부해요." },
+        { "label": "빙상", "correct": false, "message": "빙상은 나무가 전혀 없는 단단한 얼음 덮개예요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-24",
+      "question": "날씨가 계속 영하로 추우면 연못의 물은 어떻게 되나요?",
+      "answers": [
+        { "label": "모래가 된다", "correct": false, "message": "물은 추워져도 모래로 변하지 않아요." },
+        { "label": "끓어 사라진다", "correct": false, "message": "끓는 것은 물이 아주 뜨거워질 때 일어나요." },
+        { "label": "얼어서 얼음이 된다", "correct": true, "message": "맞아요! 몹시 추운 온도는 액체인 물을 고체인 얼음으로 만들어요." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-25",
+      "statement": "지구 표면에는 마른 땅보다 물이 더 많다.",
+      "truth": true,
+      "explanation": "맞아요! 지구 표면의 약 71%는 대부분 바다인 물로 덮여 있어요."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-26",
+      "statement": "지구의 모든 사막은 오직 뜨겁고 부드러운 모래로만 덮여 있다.",
+      "truth": false,
+      "explanation": "틀렸어요! 바위로 된 사막도 있고, 남극처럼 얼음으로 덮인 추운 사막도 있어요."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-27",
+      "statement": "강물은 높은 땅에서 낮은 땅으로 아래쪽을 향해 흐른다.",
+      "truth": true,
+      "explanation": "맞아요! 중력이 강물을 아래로 끌어당겨 호수나 바다로 흐르게 해요."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-28",
+      "statement": "나침반에서 동쪽과 서쪽은 바로 옆에 붙어 있다.",
+      "truth": false,
+      "explanation": "틀렸어요! 동쪽과 서쪽은 나침반의 서로 반대편에 있어요."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-29",
+      "question": "각 지형을 땅과 물로 분류하세요.",
+      "categories": ["땅", "물"],
+      "items": [
+        { "id": "geo-l1-29-1", "label": "산", "category": "땅", "explanation": "산은 높고 바위가 많은 땅이에요." },
+        { "id": "geo-l1-29-2", "label": "바다", "category": "물", "explanation": "바다는 아주 거대한 짠물이에요." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-30",
+      "question": "각 장소를 더운 곳과 추운 곳으로 분류하세요.",
+      "categories": ["더운 곳", "추운 곳"],
+      "items": [
+        { "id": "geo-l1-30-1", "label": "사하라 사막", "category": "더운 곳", "explanation": "사하라 사막은 햇볕이 강하고 낮 동안 매우 더워요." },
+        { "id": "geo-l1-30-2", "label": "북극", "category": "추운 곳", "explanation": "북극은 몹시 춥고 바다 얼음으로 덮여 있어요." }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-01",
+      "question": "지구에는 모두 몇 개의 대륙이 있나요?",
+      "answers": [
+        { "label": "7개", "correct": true, "message": "정답이에요! 지구에는 아시아, 아프리카, 북아메리카, 남아메리카, 남극, 유럽, 오세아니아(오스트레일리아) 7개 대륙이 있어요." },
+        { "label": "5개", "correct": false, "message": "대양은 5개이지만 대륙은 7개예요." },
+        { "label": "9개", "correct": false, "message": "다시 세어 보세요. 지구의 대륙은 7개예요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-02",
+      "question": "땅의 넓이와 인구 모두에서 가장 큰 대륙은 어디인가요?",
+      "answers": [
+        { "label": "유럽", "correct": false, "message": "유럽은 비교적 작은 대륙 중 하나예요." },
+        { "label": "아시아", "correct": true, "message": "맞아요! 아시아는 가장 큰 대륙이며 전 세계 인구의 절반 이상이 살고 있어요." },
+        { "label": "오세아니아", "correct": false, "message": "오세아니아(오스트레일리아)는 가장 작은 대륙이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-03",
+      "question": "지구에서 가장 넓고 가장 깊은 바다는 무엇인가요?",
+      "answers": [
+        { "label": "대서양", "correct": false, "message": "대서양은 두 번째로 큰 대양이에요." },
+        { "label": "인도양", "correct": false, "message": "인도양은 대서양과 태평양보다 작아요." },
+        { "label": "태평양", "correct": true, "message": "정확해요! 태평양은 지구 표면의 거의 3분의 1을 덮고 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-04",
+      "question": "양 극점의 한가운데, 지구의 허리를 둥글게 감싸는 가상의 선은 무엇인가요?",
+      "answers": [
+        { "label": "적도", "correct": true, "message": "정답이에요! 적도는 지구를 북반구와 남반구로 나누어요." },
+        { "label": "국경", "correct": false, "message": "국경은 지구의 반구가 아니라 나라와 나라를 나누는 선이에요." },
+        { "label": "해안선", "correct": false, "message": "해안선은 땅과 바다가 만나는 곳이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-05",
+      "question": "에펠탑을 보려면 어느 대륙으로 가야 하나요?",
+      "answers": [
+        { "label": "아프리카", "correct": false, "message": "에펠탑은 유럽에 있는 프랑스에 있어요." },
+        { "label": "유럽", "correct": true, "message": "맞아요! 에펠탑은 유럽의 프랑스 파리에 서 있어요." },
+        { "label": "남아메리카", "correct": false, "message": "남아메리카는 파리에서 대서양 건너편에 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-06",
+      "question": "하나의 나라 자체가 하나의 대륙이기도 한 곳은 어디인가요?",
+      "answers": [
+        { "label": "아시아", "correct": false, "message": "아시아에는 거의 50개의 나라가 있어요." },
+        { "label": "아프리카", "correct": false, "message": "아프리카에는 54개의 나라가 있어요." },
+        { "label": "호주", "correct": true, "message": "좋아요! 호주(오스트레일리아)는 하나의 나라이자 가장 작은 대륙이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-07",
+      "question": "용암과 화산재를 내뿜는 구멍이 있는 산을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "화산", "correct": true, "message": "정답이에요! 화산은 마그마 또는 용암이라고 부르는 녹은 암석을 내보내요." },
+        { "label": "고원", "correct": false, "message": "고원은 분출 없이 꼭대기가 평평한 높은 땅이에요." },
+        { "label": "반도", "correct": false, "message": "반도는 세 면이 물로 둘러싸인 땅이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-08",
+      "question": "지도에서 기호와 색깔이 무엇을 뜻하는지 설명해 주는 부분은 무엇인가요?",
+      "answers": [
+        { "label": "제목", "correct": false, "message": "제목은 그 지도가 전체적으로 무엇을 보여 주는지 알려 줘요." },
+        { "label": "범례", "correct": true, "message": "맞아요! 범례(기호표)를 보면 모든 기호의 뜻을 알 수 있어요." },
+        { "label": "격자", "correct": false, "message": "격자는 지도에서 위치를 칸으로 찾는 데 도움을 줘요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-09",
+      "question": "만리장성이 있는 나라는 어디인가요?",
+      "answers": [
+        { "label": "브라질", "correct": false, "message": "브라질은 남아메리카에 있으며 아마존으로 유명해요." },
+        { "label": "이집트", "correct": false, "message": "이집트는 대피라미드로 유명해요." },
+        { "label": "중국", "correct": true, "message": "정답이에요! 만리장성은 중국을 가로질러 수천 킬로미터 뻗어 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-10",
+      "question": "가장 춥고 북극 주변에 펼쳐져 있는 바다는 무엇인가요?",
+      "answers": [
+        { "label": "북극해", "correct": true, "message": "맞아요! 북극해는 가장 작고 가장 추운 대양이에요." },
+        { "label": "인도양", "correct": false, "message": "인도양은 아시아와 아프리카 근처의 대부분 따뜻한 바다예요." },
+        { "label": "대서양", "correct": false, "message": "대서양은 아메리카와 유럽, 아프리카 사이에 뻗어 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-11",
+      "question": "고대 기자의 대피라미드는 어느 나라에 있나요?",
+      "answers": [
+        { "label": "멕시코", "correct": false, "message": "멕시코에도 고대 마야와 아즈텍 피라미드가 있지만 기자는 아니에요." },
+        { "label": "이집트", "correct": true, "message": "잘했어요! 기자는 이집트의 나일강 유역에 있어요." },
+        { "label": "인도", "correct": false, "message": "인도는 타지마할로 유명해요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-12",
+      "question": "지도의 축척은 무엇을 알아내는 데 도움을 주나요?",
+      "answers": [
+        { "label": "날씨", "correct": false, "message": "날씨 기호가 비나 맑음을 보여 주지 축척이 보여 주지는 않아요." },
+        { "label": "인구", "correct": false, "message": "인구는 그곳에 사는 사람 수를 말해요." },
+        { "label": "실제 거리", "correct": true, "message": "정답이에요! 축척은 지도의 센티미터를 실제 킬로미터 거리로 바꾸어 줘요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-13",
+      "question": "가장 큰 열대 사막(사하라)이 있고 54개의 나라가 있는 대륙은 어디인가요?",
+      "answers": [
+        { "label": "아프리카", "correct": true, "message": "정확해요! 아프리카에는 가장 많은 나라와 거대한 사하라 사막이 있어요." },
+        { "label": "남극", "correct": false, "message": "남극에는 나라가 없고 춥고 얼어붙은 사막이에요." },
+        { "label": "북아메리카", "correct": false, "message": "북아메리카에는 23개 나라가 있으며 사하라는 없어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-14",
+      "question": "북아메리카와 유럽을 사이에 두고 떨어져 있게 하는 바다는 무엇인가요?",
+      "answers": [
+        { "label": "남극해", "correct": false, "message": "남극해는 남극 대륙을 둘러싸고 있어요." },
+        { "label": "대서양", "correct": true, "message": "맞아요! 배와 비행기는 북아메리카와 유럽 사이에서 대서양을 건너요." },
+        { "label": "인도양", "correct": false, "message": "인도양은 아프리카, 아시아, 호주 사이에 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-15",
+      "question": "바다에 많은 섬들이 가까이 모여 있는 무리를 무엇이라고 하나요?",
+      "answers": [
+        { "label": "협곡", "correct": false, "message": "협곡은 강이 깎아 만든 깊은 골짜기예요." },
+        { "label": "오아시스", "correct": false, "message": "오아시스는 사막에서 물이 솟아 식물이 자라는 곳이에요." },
+        { "label": "군도", "correct": true, "message": "멋진 단어예요! 일본이나 하와이가 군도의 대표적인 예예요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-16",
+      "question": "미국 뉴욕항에 서 있는 유명한 랜드마크는 무엇인가요?",
+      "answers": [
+        { "label": "자유의 여신상", "correct": true, "message": "정답이에요! 자유의 여신상은 뉴욕의 리버티섬에 있어요." },
+        { "label": "빅벤", "correct": false, "message": "빅벤 시계탑은 영국 런던에 있어요." },
+        { "label": "콜로세움", "correct": false, "message": "콜로세움은 이탈리아 로마의 고대 경기장이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-17",
+      "question": "영구적인 도시나 나라가 없는 대륙은 어디인가요?",
+      "answers": [
+        { "label": "남아메리카", "correct": false, "message": "남아메리카에는 12개 나라와 상파울루 같은 대도시가 있어요." },
+        { "label": "남극", "correct": true, "message": "맞아요! 남극에는 과학자들만 연구 기지에서 임시로 머물러요." },
+        { "label": "유럽", "correct": false, "message": "유럽에는 40개가 넘는 나라와 오랜 역사를 지닌 도시들이 많아요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-18",
+      "question": "지도에서 동서남북 방향을 표시하는 그림을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "지도 테두리", "correct": false, "message": "테두리는 지도의 가장자리를 둘러싸는 선일 뿐이에요." },
+        { "label": "색인", "correct": false, "message": "색인은 지명을 가나다순 등으로 정리한 목록이에요." },
+        { "label": "방위표", "correct": true, "message": "맞아요! 방위표는 지도의 기본 방향을 보여 줘요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-19",
+      "question": "중국 동쪽에 있으며 후지산으로 알려진 큰 섬나라는 어디인가요?",
+      "answers": [
+        { "label": "일본", "correct": true, "message": "잘했어요! 일본은 눈 덮인 후지산이 있는 섬나라예요." },
+        { "label": "브라질", "correct": false, "message": "브라질은 섬이 아니라 남아메리카에 있는 큰 나라예요." },
+        { "label": "캐나다", "correct": false, "message": "캐나다는 중국 동쪽이 아니라 북아메리카에 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-20",
+      "question": "플로리다나 이탈리아처럼 세 면이 물로 둘러싸인 땅을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "섬", "correct": false, "message": "섬은 사방(네 면)이 모두 물로 둘러싸여 있어요." },
+        { "label": "반도", "correct": true, "message": "맞아요! 반도는 물 쪽으로 뻗어 나와 한쪽만 본토와 이어져 있어요." },
+        { "label": "삼각주", "correct": false, "message": "삼각주는 강 하구에 흙이 쌓여 만들어진 땅이에요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-21",
+      "question": "얼음으로 덮인 남극 대륙을 둘러싸고 있는 바다는 무엇인가요?",
+      "answers": [
+        { "label": "북극해", "correct": false, "message": "북극해는 지구의 정반대편 북극 주변에 있어요." },
+        { "label": "대서양", "correct": false, "message": "대서양은 더 북쪽에서 남극해와 만나요." },
+        { "label": "남극해", "correct": true, "message": "정답이에요! 남극해는 남극 대륙 전체를 둥글게 감싸고 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-22",
+      "question": "정치 지도(행정 지도)에서 나라 사이의 점선이나 실선은 보통 무엇을 나타내나요?",
+      "answers": [
+        { "label": "국경선", "correct": true, "message": "맞아요! 행정 지도에는 나라와 주 사이의 경계선이 표시돼요." },
+        { "label": "강", "correct": false, "message": "강은 보통 구불구불한 파란색 선으로 그려요." },
+        { "label": "구름", "correct": false, "message": "나라 지도에는 구름을 그리지 않아요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-23",
+      "question": "인도 아그라에 있는 유명한 하얀 대리석 건축물은 무엇인가요?",
+      "answers": [
+        { "label": "마추픽추", "correct": false, "message": "마추픽추는 페루에 있는 고대 잉카 도시예요." },
+        { "label": "타지마할", "correct": true, "message": "정답이에요! 타지마할은 인도의 세계적인 명소예요." },
+        { "label": "시드니 오페라", "correct": false, "message": "시드니 오페라 하우스는 호주에 있어요." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-24",
+      "question": "북아메리카에서 단풍잎이 그려진 빨간색과 하얀색 국기를 가진 나라는 어디인가요?",
+      "answers": [
+        { "label": "멕시코", "correct": false, "message": "멕시코 국기는 초록, 하양, 빨강 바탕에 독수리가 그려져 있어요." },
+        { "label": "미국", "correct": false, "message": "미국 국기에는 별과 줄무늬가 있어요." },
+        { "label": "캐나다", "correct": true, "message": "정확해요! 캐나다 국기에는 선명한 빨간 단풍잎이 그려져 있어요." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-25",
+      "statement": "적도 근처의 지역은 대체로 일 년 내내 따뜻하다.",
+      "truth": true,
+      "explanation": "맞아요! 적도는 일 년 내내 햇빛을 곧바로 받아 기온이 따뜻하게 유지돼요."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-26",
+      "statement": "그린란드는 일곱 대륙 중 하나이다.",
+      "truth": false,
+      "explanation": "틀렸어요! 그린란드는 세계에서 가장 큰 섬이며 북아메리카 대륙에 속해요."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-27",
+      "statement": "지구의 모든 화산은 마른 육지 위에서만 발견된다.",
+      "truth": false,
+      "explanation": "틀렸어요! 깊은 바닷속 해저에서도 수천 개의 활화산이 분출하고 있어요."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-28",
+      "statement": "인도양은 인도라는 나라 이름에서 유래했다.",
+      "truth": true,
+      "explanation": "맞아요! 인도의 커다란 삼각형 반도가 인도양으로 깊게 뻗어 있어요."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-29",
+      "question": "각 이름을 대륙과 대양으로 분류하세요.",
+      "categories": ["대륙", "대양"],
+      "items": [
+        { "id": "geo-l2-29-1", "label": "남아메리카", "category": "대륙", "explanation": "남아메리카는 일곱 대륙 중 하나예요." },
+        { "id": "geo-l2-29-2", "label": "대서양", "category": "대양", "explanation": "대서양은 지구에서 두 번째로 큰 대양이에요." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-30",
+      "question": "각 유적지를 유럽과 아시아로 분류하세요.",
+      "categories": ["유럽", "아시아"],
+      "items": [
+        { "id": "geo-l2-30-1", "label": "콜로세움", "category": "유럽", "explanation": "콜로세움은 유럽의 이탈리아 로마에 있어요." },
+        { "id": "geo-l2-30-2", "label": "만리장성", "category": "아시아", "explanation": "만리장성은 아시아의 중국에 있어요." }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-01",
+      "question": "일본의 수도는 어디인가요?",
+      "answers": [
+        { "label": "도쿄", "correct": true, "message": "정답입니다! 도쿄는 일본의 수도이자 세계 최대의 대도시권입니다." },
+        { "label": "교토", "correct": false, "message": "교토는 일본의 옛 황실 수도였지 현재 수도가 아닙니다." },
+        { "label": "오사카", "correct": false, "message": "오사카는 일본의 주요 항구 도시이지만 수도는 아닙니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-02",
+      "question": "지구상의 강 가운데 가장 많은 양의 물(유량)을 실어 나르는 강은 무엇인가요?",
+      "answers": [
+        { "label": "나일강", "correct": false, "message": "나일강은 아프리카에서 가장 긴 강이지만, 유량은 아마존강이 훨씬 많습니다." },
+        { "label": "아마존강", "correct": true, "message": "맞습니다! 아마존강은 바다로 들어가는 전 세계 강물의 약 5분의 1을 배출합니다." },
+        { "label": "다뉴브강", "correct": false, "message": "다뉴브강은 유럽을 흐르며 규모가 훨씬 작습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-03",
+      "question": "남아메리카 서쪽 가장자리를 따라 길게 뻗어 있는 산맥은 무엇인가요?",
+      "answers": [
+        { "label": "알프스산맥", "correct": false, "message": "알프스산맥은 유럽 중남부에 뻗어 있습니다." },
+        { "label": "로키산맥", "correct": false, "message": "로키산맥은 북아메리카 서부에 있습니다." },
+        { "label": "안데스산맥", "correct": true, "message": "정확합니다! 안데스산맥은 세계에서 가장 긴 대륙 산맥입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-04",
+      "question": "호주의 수도는 어디인가요?",
+      "answers": [
+        { "label": "캔버라", "correct": true, "message": "잘했습니다! 캔버라는 시드니와 멜버른 사이에 계획도시로 세워진 호주의 수도입니다." },
+        { "label": "시드니", "correct": false, "message": "시드니는 호주에서 가장 큰 도시이지만 수도는 아닙니다." },
+        { "label": "멜버른", "correct": false, "message": "멜버른은 주요 문화 도시이지만 수도는 아닙니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-05",
+      "question": "경도 0°에 위치하며 영국 그리니치를 지나는 선은 무엇인가요?",
+      "answers": [
+        { "label": "적도", "correct": false, "message": "적도는 경도가 아니라 위도 0°에 있습니다." },
+        { "label": "본초 자오선", "correct": true, "message": "정답입니다! 본초 자오선은 동반구와 서반구를 나눕니다." },
+        { "label": "북회귀선", "correct": false, "message": "북회귀선은 약 북위 23.5°의 위선입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-06",
+      "question": "아시아에서 가장 긴 강은 무엇인가요?",
+      "answers": [
+        { "label": "갠지스강", "correct": false, "message": "갠지스강은 인도의 주요 강이지만 양쯔강보다 짧습니다." },
+        { "label": "메콩강", "correct": false, "message": "메콩강은 동남아시아를 흐르며 양쯔강보다 짧습니다." },
+        { "label": "양쯔강", "correct": true, "message": "맞습니다! 중국을 가로질러 6,300 km를 흐르는 양쯔강(창장강)이 아시아에서 가장 깁니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-07",
+      "question": "지구에서 가장 높은 봉우리인 에베레스트산이 속한 산맥은 무엇인가요?",
+      "answers": [
+        { "label": "히말라야산맥", "correct": true, "message": "정답입니다! 에베레스트산은 히말라야산맥에서 8,849 m 높이로 솟아 있습니다." },
+        { "label": "알프스산맥", "correct": false, "message": "유럽 알프스산맥의 최고봉은 몽블랑입니다." },
+        { "label": "우랄산맥", "correct": false, "message": "우랄산맥은 유럽과 아시아의 경계를 이루는 낮은 산맥입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-08",
+      "question": "위선은 어느 선으로부터 남쪽이나 북쪽으로 떨어진 거리를 재나요?",
+      "answers": [
+        { "label": "날짜변경선", "correct": false, "message": "국제 날짜변경선은 경도 180° 부근에 있습니다." },
+        { "label": "적도", "correct": true, "message": "맞습니다! 위도는 적도의 0°에서 양 극점의 90°까지 측정합니다." },
+        { "label": "본초 자오선", "correct": false, "message": "본초 자오선에서 동서 거리를 재는 것은 경도입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-09",
+      "question": "브라질의 수도는 어디인가요?",
+      "answers": [
+        { "label": "리우데자네이루", "correct": false, "message": "리우는 1960년에 수도가 내륙으로 옮겨지기 전까지 브라질의 수도였습니다." },
+        { "label": "상파울루", "correct": false, "message": "상파울루는 브라질 최대 도시이지만 수도는 아닙니다." },
+        { "label": "브라질리아", "correct": true, "message": "좋습니다! 브라질리아는 1960년에 계획 수도가 되었습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-10",
+      "question": "북회귀선과 남회귀선 사이에 위치한 기후대는 무엇인가요?",
+      "answers": [
+        { "label": "열대 기후대", "correct": true, "message": "정답입니다! 열대 기후대는 직사광선을 받아 겨울 서리가 내리지 않습니다." },
+        { "label": "한대 기후대", "correct": false, "message": "한대 기후대는 북극권과 남극권 안쪽에 위치합니다." },
+        { "label": "온대 기후대", "correct": false, "message": "온대 기후대는 회귀선과 극권 사이에 위치합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-11",
+      "question": "네 개의 반구(북반구, 남반구, 동반구, 서반구) 모두에 걸쳐 있는 대륙은 어디인가요?",
+      "answers": [
+        { "label": "유럽", "correct": false, "message": "유럽은 완전히 북반구에 위치합니다." },
+        { "label": "아프리카", "correct": true, "message": "정확합니다! 적도와 본초 자오선이 모두 아프리카를 통과합니다." },
+        { "label": "북아메리카", "correct": false, "message": "북아메리카는 북반구와 서반구에 있습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-12",
+      "question": "북쪽으로 흘러 지중해로 들어가는 아프리카의 강은 무엇인가요?",
+      "answers": [
+        { "label": "콩고강", "correct": false, "message": "콩고강은 서쪽으로 흘러 대서양으로 들어갑니다." },
+        { "label": "잠베지강", "correct": false, "message": "잠베지강은 동쪽으로 흘러 인도양으로 들어갑니다." },
+        { "label": "나일강", "correct": true, "message": "맞습니다! 나일강은 수단과 이집트를 거쳐 북쪽 지중해로 흐릅니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-13",
+      "question": "캐나다의 수도는 어디인가요?",
+      "answers": [
+        { "label": "오타와", "correct": true, "message": "정답입니다! 오타와는 온타리오주의 오타와강을 따라 자리 잡고 있습니다." },
+        { "label": "토론토", "correct": false, "message": "토론토는 캐나다 최대 도시이지만 수도는 아닙니다." },
+        { "label": "밴쿠버", "correct": false, "message": "밴쿠버는 태평양 연안의 주요 항구 도시이지 수도가 아닙니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-14",
+      "question": "프랑스와 이탈리아에서 스위스와 오스트리아를 거쳐 뻗어 있는 유럽의 산맥은 무엇인가요?",
+      "answers": [
+        { "label": "피레네산맥", "correct": false, "message": "피레네산맥은 프랑스와 스페인의 국경을 이룹니다." },
+        { "label": "알프스산맥", "correct": true, "message": "맞습니다! 알프스산맥은 중앙유럽을 가로질러 거대한 초승달 모양을 이룹니다." },
+        { "label": "카르파티아산맥", "correct": false, "message": "카르파티아산맥은 중부 및 동부 유럽을 굽이쳐 흐릅니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-15",
+      "question": "봄, 여름, 가을, 겨울의 사계절이 뚜렷하게 나타나는 지역이 대부분 속한 기후대는 무엇인가요?",
+      "answers": [
+        { "label": "한대 기후대", "correct": false, "message": "한대 기후대는 거의 일 년 내내 춥습니다." },
+        { "label": "열대 기후대", "correct": false, "message": "열대 기후대는 추운 겨울 대신 보통 우기와 건기가 나타납니다." },
+        { "label": "온대 기후대", "correct": true, "message": "맞습니다! 중위도의 온대 기후대에는 사계절이 뚜렷합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-16",
+      "question": "대한민국의 수도는 어디인가요?",
+      "answers": [
+        { "label": "서울", "correct": true, "message": "정확합니다! 서울은 한강 변에 있는 대한민국의 수도입니다." },
+        { "label": "부산", "correct": false, "message": "부산은 대한민국 최대 항구 도시이지만 수도는 아닙니다." },
+        { "label": "평양", "correct": false, "message": "평양은 북한의 수도입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-17",
+      "question": "어떤 장소가 본초 자오선에서 동쪽이나 서쪽으로 얼마나 떨어져 있는지 알려 주는 좌표는 무엇인가요?",
+      "answers": [
+        { "label": "위도", "correct": false, "message": "위도는 적도를 기준으로 남북 거리를 잽니다." },
+        { "label": "경도", "correct": true, "message": "정답입니다! 경선은 극에서 극으로 이어지며 동서 위치를 측정합니다." },
+        { "label": "고도", "correct": false, "message": "고도는 해발 높이를 측정합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-18",
+      "question": "이집트의 수도는 어디인가요?",
+      "answers": [
+        { "label": "알렉산드리아", "correct": false, "message": "알렉산드리아는 이집트의 유명한 지중해 항구 도시이지 수도가 아닙니다." },
+        { "label": "룩소르", "correct": false, "message": "룩소르는 이집트 남부의 고대 신전으로 유명합니다." },
+        { "label": "카이로", "correct": true, "message": "맞습니다! 카이로는 나일강 삼각주 근처에 있는 이집트의 수도입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-19",
+      "question": "미국과 멕시코 국경의 많은 부분을 이루는 북아메리카의 강은 무엇인가요?",
+      "answers": [
+        { "label": "리오그란데강", "correct": true, "message": "정답입니다! 멕시코에서는 리오 브라보라고 불리며 텍사스와 멕시코의 경계를 이룹니다." },
+        { "label": "미시시피강", "correct": false, "message": "미시시피강은 미국 중앙을 지나 남쪽으로 흐릅니다." },
+        { "label": "세인트로렌스강", "correct": false, "message": "세인트로렌스강은 미국과 캐나다 국경 지역을 따라 흐릅니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-20",
+      "question": "북반구가 여름일 때 남반구는 어떤 계절인가요?",
+      "answers": [
+        { "label": "여름", "correct": false, "message": "지구의 자전축 기울기 때문에 두 반구는 계절이 반대입니다." },
+        { "label": "겨울", "correct": true, "message": "맞습니다! 북반구가 태양 쪽으로 기울어져 있을 때 남반구는 반대쪽으로 기울어집니다." },
+        { "label": "봄", "correct": false, "message": "한 반구의 봄은 다른 반구의 가을에 해당합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-21",
+      "question": "케냐의 수도는 어디인가요?",
+      "answers": [
+        { "label": "몸바사", "correct": false, "message": "몸바사는 인도양 연안에 있는 케냐의 주요 항구 도시입니다." },
+        { "label": "아디스아바바", "correct": false, "message": "아디스아바바는 이웃 나라 에티오피아의 수도입니다." },
+        { "label": "나이로비", "correct": true, "message": "맞습니다! 나이로비는 케냐의 수도이자 최대 도시입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-22",
+      "question": "남위 23.5°를 표시하는 위선은 무엇인가요?",
+      "answers": [
+        { "label": "남회귀선", "correct": true, "message": "정답입니다! 남회귀선은 대략 남위 23.5°에 위치합니다." },
+        { "label": "북회귀선", "correct": false, "message": "북회귀선은 대략 북위 23.5°에 위치합니다." },
+        { "label": "북극권", "correct": false, "message": "북극권은 훨씬 북쪽인 북위 66.5°에 있습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-23",
+      "question": "오스트리아, 헝가리, 루마니아 등 10개국을 지나는 유럽의 주요 강은 무엇인가요?",
+      "answers": [
+        { "label": "템스강", "correct": false, "message": "템스강은 잉글랜드 남부만 흐릅니다." },
+        { "label": "다뉴브강", "correct": true, "message": "잘했습니다! 다뉴브강(도나우강)은 지구상 어떤 강보다도 많은 나라를 지납니다." },
+        { "label": "센강", "correct": false, "message": "센강은 프랑스 파리를 흐릅니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-24",
+      "question": "북극점과 남극점 사이의 위도 차이는 몇 도인가요?",
+      "answers": [
+        { "label": "90도", "correct": false, "message": "90°는 적도에서 한 극점까지의 거리일 뿐입니다." },
+        { "label": "360도", "correct": false, "message": "360°는 지구를 완전히 한 바퀴 도는 각도입니다." },
+        { "label": "180도", "correct": true, "message": "정확합니다! 북위 90°에서 남위 90°까지는 위도 180도 차이입니다." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-25",
+      "statement": "위선은 적도와 평행하게 달리며 서로 만나지 않는다.",
+      "truth": true,
+      "explanation": "맞습니다! 그래서 위선을 평행선이라고도 부릅니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-26",
+      "statement": "이스탄불은 튀르키예의 수도이다.",
+      "truth": false,
+      "explanation": "틀렸습니다! 이스탄불은 튀르키예 최대 도시이지만 수도는 앙카라입니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-27",
+      "statement": "히말라야산맥은 오늘날에도 아주 천천히 계속 높아지고 있다.",
+      "truth": true,
+      "explanation": "맞습니다! 인도 지각판이 계속 북쪽으로 유라시아판을 밀고 있기 때문입니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-28",
+      "statement": "남아메리카의 모든 지점은 남반구에 위치한다.",
+      "truth": false,
+      "explanation": "틀렸습니다! 콜롬비아, 베네수엘라, 브라질 북부 등 남아메리카 북부 지역은 적도 북쪽에 있습니다."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-29",
+      "question": "각 지명을 수도와 산맥으로 분류하세요.",
+      "categories": ["수도", "산맥"],
+      "items": [
+        { "id": "geo-l3-29-1", "label": "오타와", "category": "수도", "explanation": "오타와는 캐나다의 수도입니다." },
+        { "id": "geo-l3-29-2", "label": "안데스산맥", "category": "산맥", "explanation": "안데스산맥은 남아메리카 서쪽을 따라 뻗은 거대한 산맥입니다." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-30",
+      "question": "각 좌표 용어를 위도와 경도로 분류하세요.",
+      "categories": ["위도", "경도"],
+      "items": [
+        { "id": "geo-l3-30-1", "label": "적도", "category": "위도", "explanation": "적도는 위도 0°입니다." },
+        { "id": "geo-l3-30-2", "label": "본초 자오선", "category": "경도", "explanation": "본초 자오선은 경도 0°입니다." }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-01",
+      "question": "수렴형 판 경계에서 밀도가 큰 해양 지각이 더 가벼운 대륙 지각과 만날 때 일어나는 현상은 무엇인가요?",
+      "answers": [
+        { "label": "섭입", "correct": true, "message": "정답입니다! 밀도가 높은 해양판이 대륙판 아래로 가라앉아 해구와 화산을 만듭니다." },
+        { "label": "해저 확장", "correct": false, "message": "해저 확장은 판들이 서로 멀어지는 발산형 경계에서 일어납니다." },
+        { "label": "변환 단층 운동", "correct": false, "message": "변환 단층은 판들이 수평으로 어긋나며 스쳐 지나갈 때 발생합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-02",
+      "question": "영구 동토층이라고 불리는 얼어붙은 하층토가 있고 여름이 매우 짧은 생물군계는 무엇인가요?",
+      "answers": [
+        { "label": "사바나", "correct": false, "message": "사바나는 연중 기온이 따뜻한 열대 초원입니다." },
+        { "label": "툰드라", "correct": true, "message": "맞습니다! 북극 및 고산 툰드라는 나무가 없는 평원과 영구 동토층이 특징입니다." },
+        { "label": "샤파랄", "correct": false, "message": "샤파랄은 온화한 지중해성 관목 지대입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-03",
+      "question": "서유럽의 겨울을 같은 위도의 캐나다 동부보다 훨씬 온화하게 유지해 주는 따뜻한 대서양 해류는 무엇인가요?",
+      "answers": [
+        { "label": "훔볼트 해류", "correct": false, "message": "훔볼트 해류는 남아메리카 서부 해안의 차가운 태평양 해류입니다." },
+        { "label": "래브라도 해류", "correct": false, "message": "래브라도 해류는 차가운 북극 바닷물을 캐나다 동부로 남하시키는 한류입니다." },
+        { "label": "멕시코 만류", "correct": true, "message": "정확합니다! 멕시코 만류와 북대서양 해류가 따뜻한 열대 해수를 북동쪽으로 운반합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-04",
+      "question": "인구 변천 모형에서 출생률은 높고 사망률이 급격히 떨어지며 인구가 폭발적으로 증가하는 단계는 무엇인가요?",
+      "answers": [
+        { "label": "2단계", "correct": true, "message": "정답입니다! 2단계에서는 위생, 식량, 의학의 발전으로 사망률이 급감합니다." },
+        { "label": "1단계", "correct": false, "message": "1단계는 출생률과 사망률이 모두 높아 인구 증가가 느립니다." },
+        { "label": "4단계", "correct": false, "message": "4단계는 출생률과 사망률이 모두 낮습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-05",
+      "question": "유역(배수 분지)이란 무엇인가요?",
+      "answers": [
+        { "label": "급수탑", "correct": false, "message": "급수탑은 인공 저장 시설이지 자연 유역이 아닙니다." },
+        { "label": "물 모이는 땅", "correct": true, "message": "맞습니다! 유역은 빗물과 눈 녹은 물이 하나의 강이나 만으로 모여드는 전체 지역입니다." },
+        { "label": "심해 해구", "correct": false, "message": "해구는 바닷속 섭입으로 생긴 깊은 골짜기입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-06",
+      "question": "대서양 중앙 해령과 같은 중앙 해령을 형성하는 판 경계의 유형은 무엇인가요?",
+      "answers": [
+        { "label": "수렴형", "correct": false, "message": "수렴형 경계는 판을 서로 갈라놓기보다 밀어 붙입니다." },
+        { "label": "보존형(변환)", "correct": false, "message": "보존형 경계에서는 새로운 해양 지각을 만들지 않고 판이 옆으로 어긋납니다." },
+        { "label": "발산형", "correct": true, "message": "맞습니다! 발산형 경계에서 판이 갈라질 때 상승하는 마그마가 새로운 해양 지각을 만듭니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-07",
+      "question": "인구가 1,000만 명 이상인 도시를 부르는 용어는 무엇인가요?",
+      "answers": [
+        { "label": "메가시티", "correct": true, "message": "정답입니다! 도쿄, 델리, 상파울루 같은 도시들이 메가시티입니다." },
+        { "label": "종주 도시", "correct": false, "message": "종주 도시는 1,000만 명 도달 여부와 무관하게 나라에서 두 번째 도시보다 압도적으로 큰 도시입니다." },
+        { "label": "에지 시티", "correct": false, "message": "에지 시티는 기존 도심 외곽의 교외 비즈니스 중심지입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-08",
+      "question": "페루와 칠레 해안을 따라 북쪽으로 흐르며 풍부한 어장을 형성하는 한류는 무엇인가요?",
+      "answers": [
+        { "label": "구로시오 해류", "correct": false, "message": "구로시오 해류는 일본 부근 서태평양의 난류입니다." },
+        { "label": "훔볼트 해류", "correct": true, "message": "맞습니다! 훔볼트(페루) 해류의 차가운 용승류가 거대한 멸치 떼를 먹여 살립니다." },
+        { "label": "아굴라스 해류", "correct": false, "message": "아굴라스 해류는 아프리카 남동쪽 인도양의 난류입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-09",
+      "question": "지중해와 홍해를 직접 연결하는 인공 수로는 무엇인가요?",
+      "answers": [
+        { "label": "파나마 운하", "correct": false, "message": "파나마 운하는 대서양과 태평양을 연결합니다." },
+        { "label": "킬 운하", "correct": false, "message": "킬 운하는 독일에서 북해와 발트해를 연결합니다." },
+        { "label": "수에즈 운하", "correct": true, "message": "정확합니다! 1869년 개통된 수에즈 운하 덕분에 배들이 아프리카를 돌아가지 않고 유럽과 아시아를 오갑니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-10",
+      "question": "가문비나무나 소나무 같은 침엽수가 우점하며 면적 기준으로 가장 넓은 육상 생물군계는 무엇인가요?",
+      "answers": [
+        { "label": "타이가", "correct": true, "message": "정답입니다! 아한대 침엽수림(타이가)은 캐나다 북부, 스칸디나비아, 러시아에 걸쳐 펼쳐져 있습니다." },
+        { "label": "열대 우림", "correct": false, "message": "열대 우림은 생물 다양성은 가장 높지만 면적은 타이가보다 좁습니다." },
+        { "label": "온대 초원", "correct": false, "message": "초원은 상록 침엽수가 아니라 풀이 주를 이룹니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-11",
+      "question": "동아시아와 지중해 세계를 연결했던 고대 육상 교역망은 무엇인가요?",
+      "answers": [
+        { "label": "호박의 길", "correct": false, "message": "호박의 길은 주로 발트해와 이탈리아 사이를 잇던 길입니다." },
+        { "label": "실크로드", "correct": true, "message": "맞습니다! 실크로드(비단길)는 유라시아 전역에 비단, 향신료, 종이, 사상을 전했습니다." },
+        { "label": "오리건 트레일", "correct": false, "message": "오리건 트레일은 19세기 미국의 이주 경로였습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-12",
+      "question": "산맥의 바람그늘(비그늘) 사면에 사막이 형성되는 원인은 무엇인가요?",
+      "answers": [
+        { "label": "조수 간만", "correct": false, "message": "조수는 산맥이 아니라 달과 태양의 인력 때문에 일어납니다." },
+        { "label": "뜨거운 마그마", "correct": false, "message": "지하의 마그마가 산의 공기를 건조하게 만들지는 않습니다." },
+        { "label": "건조한 하강 기류", "correct": true, "message": "정답입니다! 공기가 바람맞이 비탈에서 식으며 비를 내린 뒤, 바람그늘 쪽으로 따뜻하고 건조하게 하강합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-13",
+      "question": "도시 열섬 현상처럼 도시가 인근 시골 지역보다 더 더운 이유는 무엇인가요?",
+      "answers": [
+        { "label": "어두운 포장도로", "correct": true, "message": "맞습니다! 아스팔트, 콘크리트, 인공열이 열기를 흡수하고 가두며 그늘을 만드는 나무가 적기 때문입니다." },
+        { "label": "높은 고도", "correct": false, "message": "고도가 높으면 공기가 더워지는 것이 아니라 오히려 차가워집니다." },
+        { "label": "많은 강", "correct": false, "message": "수체는 도시를 가열하기보다 기온 변화를 완화해 줍니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-14",
+      "question": "한 유역과 이웃한 다른 유역을 가르는 지형적 경계는 무엇인가요?",
+      "answers": [
+        { "label": "범람원", "correct": false, "message": "범람원은 하천 물길 옆에 있는 평탄한 계곡 땅입니다." },
+        { "label": "분수계", "correct": true, "message": "맞습니다! 산등성이나 고지대인 분수계가 빗물을 서로 다른 유역으로 나누어 보냅니다." },
+        { "label": "하구", "correct": false, "message": "하구는 강 입구가 짠 바닷물의 조수와 만나는 곳입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-15",
+      "question": "히말라야산맥 남쪽의 삼각형 인도 아대륙이 이루는 아시아의 지역은 어디인가요?",
+      "answers": [
+        { "label": "동남아시아", "correct": false, "message": "동남아시아는 인도차이나반도와 말레이 제도를 포함합니다." },
+        { "label": "중앙아시아", "correct": false, "message": "중앙아시아는 카자흐스탄, 우즈베키스탄과 인접 스텝 지역을 포함합니다." },
+        { "label": "남아시아", "correct": true, "message": "정답입니다! 남아시아에는 인도, 파키스탄, 방글라데시, 네팔, 부탄, 스리랑카가 속합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-16",
+      "question": "캘리포니아의 샌안드레아스 단층은 어떤 판 경계의 대표적인 예인가요?",
+      "answers": [
+        { "label": "보존형(변환)", "correct": true, "message": "맞습니다! 그곳에서 태평양판과 북아메리카판이 서로 수평으로 어긋나며 스쳐 지나갑니다." },
+        { "label": "발산형", "correct": false, "message": "발산형 판들은 서로 멀어집니다." },
+        { "label": "섭입형", "correct": false, "message": "섭입은 한 판이 다른 판 아래로 파고드는 현상입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-17",
+      "question": "인구 변천 모형의 3단계에서 보통 출생률이 떨어지는 주된 이유는 무엇인가요?",
+      "answers": [
+        { "label": "반복되는 기근", "correct": false, "message": "3단계의 하락은 지속적인 기근이 아니라 경제 발전과 함께 나타납니다." },
+        { "label": "도시화", "correct": true, "message": "정답입니다! 도시 생활, 교육, 영아 사망률 감소, 여성의 사회 진출 기회가 자녀 수를 줄입니다." },
+        { "label": "수명 단축", "correct": false, "message": "3단계에서는 평균 수명이 계속 길어집니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-18",
+      "question": "가뭄에 강한 아카시아 나무가 드문드문 자라는 아프리카의 열대 초원 생물군계는 무엇인가요?",
+      "answers": [
+        { "label": "타이가", "correct": false, "message": "타이가는 추운 북방 침엽수림입니다." },
+        { "label": "툰드라", "correct": false, "message": "툰드라는 춥고 나무가 없는 곳입니다." },
+        { "label": "사바나", "correct": true, "message": "정확합니다! 사바나는 뚜렷한 우기와 건기가 있으며 큰 초식 동물 무리가 삽니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-19",
+      "question": "홍해 입구인 바브엘만데브 해협을 끼고 아프리카의 뿔 지역에 자리한 나라는 어디인가요?",
+      "answers": [
+        { "label": "지부티", "correct": true, "message": "맞습니다! 지부티는 홍해와 아덴만을 잇는 전략적 요충지에 있습니다." },
+        { "label": "모로코", "correct": false, "message": "모로코는 지브롤터 해협 부근의 북서아프리카에 있습니다." },
+        { "label": "보츠와나", "correct": false, "message": "보츠와나는 남아프리카에 있는 내륙국입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-20",
+      "question": "사람들이 시골 농장에서 마을과 도시로 이주하는 현상을 무엇이라고 하나요?",
+      "answers": [
+        { "label": "역도시화", "correct": false, "message": "역도시화는 도시를 떠나 다시 시골 지역으로 이동하는 현상입니다." },
+        { "label": "도시화", "correct": true, "message": "정답입니다! 도시화는 한 나라 전체 인구 중 도시에 사는 사람의 비율을 높입니다." },
+        { "label": "사막화", "correct": false, "message": "사막화는 비옥한 땅이 사막으로 황폐해지는 현상입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-21",
+      "question": "심해 열염 순환(전 지구 해양 컨베이어 벨트)을 움직이는 원동력은 무엇인가요?",
+      "answers": [
+        { "label": "산호초", "correct": false, "message": "산호초는 얕은 바다 생태계이지 전 지구 심층 해류의 원동력이 아닙니다." },
+        { "label": "강 삼각주", "correct": false, "message": "강 삼각주는 국지적인 연안 해역에만 영향을 미칩니다." },
+        { "label": "해수 밀도", "correct": true, "message": "맞습니다! 차갑고 염분이 높은 물은 밀도가 커서 극지방 바다에서 가라앉으며 심층 순환을 일으킵니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-22",
+      "question": "페루와 티티카카 호수를 공유하고 있는 남아메리카의 내륙국은 어디인가요?",
+      "answers": [
+        { "label": "볼리비아", "correct": true, "message": "정답입니다! 볼리비아와 페루는 안데스 고지대의 티티카카 호수를 맞대고 있습니다." },
+        { "label": "에콰도르", "correct": false, "message": "에콰도르는 페루 북쪽에서 태평양과 접해 있습니다." },
+        { "label": "우루과이", "correct": false, "message": "우루과이는 브라질과 아르헨티나 사이의 대서양 연안에 있습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-23",
+      "question": "강물이 평탄하고 넓은 해안 평야로 들어서면 유속과 퇴적물에 어떤 변화가 생기나요?",
+      "answers": [
+        { "label": "급격히 빨라짐", "correct": false, "message": "경사가 완만해지면 중력 효과가 줄어 물의 속도가 느려집니다." },
+        { "label": "퇴적물 내려놓음", "correct": true, "message": "맞습니다! 느려진 물은 에너지를 잃어 실트를 쌓으며 범람원과 삼각주를 만듭니다." },
+        { "label": "단단히 얼어붙음", "correct": false, "message": "강의 속도가 변한다고 해서 물이 저절로 얼지는 않습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-24",
+      "question": "지진과 화산 활동이 잦아 '불의 고리(환태평양 조산대)'로 불리는 지역은 어디인가요?",
+      "answers": [
+        { "label": "북극 분지", "correct": false, "message": "북극 분지에는 섭입형 화산이 훨씬 적습니다." },
+        { "label": "사하라 분지", "correct": false, "message": "사하라는 오래되고 안정된 대륙 순상지 위에 있습니다." },
+        { "label": "태평양 연안", "correct": true, "message": "정확합니다! 태평양 가장자리의 섭입대에 지구 화산의 약 75%가 몰려 있습니다." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-25",
+      "statement": "북반구의 표층 해류는 대체로 커다란 환류를 이루며 시계 방향으로 순환한다.",
+      "truth": true,
+      "explanation": "맞습니다! 코리올리 효과(전향력)가 북반구에서 움직이는 해류를 오른쪽으로 휘게 해 시계 방향 환류를 만듭니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-26",
+      "statement": "모든 사막은 오직 적도 부근에 위치해 있기 때문에 생긴다.",
+      "truth": false,
+      "explanation": "틀렸습니다! 대부분의 열대 사막은 건조한 공기가 하강하는 남북위 30° 부근에 있고, 다른 사막은 비그늘이나 대륙 깊숙한 내륙에 형성됩니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-27",
+      "statement": "인구 변천 모형 4단계의 국가는 보통 고령화된 인구 구조와 느리거나 정체된 자연 증가율을 보인다.",
+      "truth": true,
+      "explanation": "맞습니다! 낮은 출생률과 긴 기대 수명이 합쳐져 인구 피라미드가 노년층 쪽으로 이동합니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-28",
+      "statement": "파나마 운하는 대서양에서 태평양으로 정확히 동쪽에서 서쪽 방향으로만 이어진다.",
+      "truth": false,
+      "explanation": "틀렸습니다! 파나마 지협의 S자 모양 때문에 대서양(카리브해)에서 태평양으로 가는 배는 실제로 남동쪽으로 이동합니다."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-29",
+      "question": "각 해류를 한류와 난류로 분류하세요.",
+      "categories": ["한류", "난류"],
+      "items": [
+        { "id": "geo-l4-29-1", "label": "훔볼트 해류", "category": "한류", "explanation": "훔볼트 해류는 페루 해안을 따라 남극 쪽 차가운 바닷물을 북상시킵니다." },
+        { "id": "geo-l4-29-2", "label": "멕시코 만류", "category": "난류", "explanation": "멕시코 만류는 따뜻한 열대 대서양 바닷물을 북쪽으로 실어 나릅니다." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-30",
+      "question": "각 지각 판 작용을 발산형과 수렴형으로 분류하세요.",
+      "categories": ["발산형", "수렴형"],
+      "items": [
+        { "id": "geo-l4-30-1", "label": "중앙 해령", "category": "발산형", "explanation": "판이 서로 갈라지는 곳에서 마그마가 올라와 해령을 만듭니다." },
+        { "id": "geo-l4-30-2", "label": "섭입 해구", "category": "수렴형", "explanation": "모여드는 두 판 중 하나가 다른 판 아래로 휘어 들어갈 때 깊은 해구가 형성됩니다." }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-01",
+      "question": "쾨펜의 기후 구분에서 기호 'Csa'는 어떤 기후를 나타내나요?",
+      "answers": [
+        { "label": "지중해성 기후", "correct": true, "message": "정답입니다! 'C'는 온대, 's'는 여름 건조, 'a'는 고온 여름을 뜻하는 전형적인 지중해성 기후입니다." },
+        { "label": "열대 몬순", "correct": false, "message": "열대 몬순 기후는 쾨펜 구분에서 'Am'으로 표기합니다." },
+        { "label": "아한대 기후", "correct": false, "message": "아한대 기후는 'Dfc'처럼 'D'(냉대/대륙성) 그룹에 속합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-02",
+      "question": "페르시아만을 오만만 및 아라비아해와 연결하는 해상 전략 요충지는 어디인가요?",
+      "answers": [
+        { "label": "보스포루스 해협", "correct": false, "message": "보스포루스 해협은 흑해와 마르마라해를 연결합니다." },
+        { "label": "호르무즈 해협", "correct": true, "message": "맞습니다! 전 세계 액상 석유 물동량의 약 5분의 1이 호르무즈 해협을 통과합니다." },
+        { "label": "믈라카 해협", "correct": false, "message": "믈라카 해협은 말레이시아와 수마트라섬 사이에 있습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-03",
+      "question": "엘니뇨 현상이 일어날 때 태평양 무역풍과 동태평양 해수면 온도는 어떻게 변하나요?",
+      "answers": [
+        { "label": "무역풍 강화", "correct": false, "message": "무역풍이 강해지고 동태평양이 더 차가워지는 현상은 엘니뇨가 아니라 라니냐입니다." },
+        { "label": "용승 급증", "correct": false, "message": "엘니뇨 기간에는 페루 연안의 차가운 영양 염류 용승이 크게 약화됩니다." },
+        { "label": "무역풍 약화", "correct": true, "message": "정확합니다! 무역풍이 약해지거나 역전되면서 따뜻한 물이 남아메리카 쪽 동쪽으로 이동합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-04",
+      "question": "돌리네, 동굴, 건천 등이 나타나는 카르스트 지형은 주로 어떤 암석의 화학적 용식으로 형성되나요?",
+      "answers": [
+        { "label": "석회암", "correct": true, "message": "정답입니다! 약산성 지하수가 석회암이나 돌로마이트 같은 탄산염 암석을 녹입니다." },
+        { "label": "현무암", "correct": false, "message": "현무암은 빠른 용해에 강한 화성암입니다." },
+        { "label": "화강암", "correct": false, "message": "화강암은 주로 카르스트 동굴보다 돔이나 토르 지형으로 풍화됩니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-05",
+      "question": "발터 크리스탈러의 중심지 이론에서 겹치지 않는 시장 권역을 가장 효율적으로 모형화하는 기하학 도형은 무엇인가요?",
+      "answers": [
+        { "label": "원", "correct": false, "message": "원들은 서로 빈틈을 남기거나 겹치지 않고 채울 수 없습니다." },
+        { "label": "정육각형", "correct": true, "message": "맞습니다! 정육각형은 빈틈없이 맞물리면서도 원형 최소 이동 거리에 가장 가깝습니다." },
+        { "label": "삼각형", "correct": false, "message": "정삼각형은 정육각형보다 꼭짓점이 중심에서 훨씬 멀어 비효율적입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-06",
+      "question": "인도네시아 수마트라섬과 말레이반도를 가르며 인도양과 남중국해를 연결하는 해협은 무엇인가요?",
+      "answers": [
+        { "label": "베링 해협", "correct": false, "message": "베링 해협은 시베리아와 알래스카를 가릅니다." },
+        { "label": "도버 해협", "correct": false, "message": "도버 해협은 영국과 프랑스를 가릅니다." },
+        { "label": "믈라카 해협", "correct": true, "message": "정답입니다! 믈라카 해협은 지구상에서 가장 붐비는 해상 수송로 중 하나입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-07",
+      "question": "지형학에서 우각호(쇠뿔 호수)란 무엇인가요?",
+      "answers": [
+        { "label": "절단된 곡류", "correct": true, "message": "맞습니다! 강이 좁아진 곡류 목을 가로질러 뚫으면 떨어져 나간 물굽이가 우각호가 됩니다." },
+        { "label": "권곡 호수", "correct": false, "message": "빙하 권곡 안의 호수는 빙하호(탄)라고 합니다." },
+        { "label": "화구호", "correct": false, "message": "화구호나 칼데라호는 화산 함몰 지형에 형성됩니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-08",
+      "question": "쾨펜 구분에서 잠재 증발량이 강수량을 초과하는 건조 및 반건조 기후를 나타내는 주 문자는 무엇인가요?",
+      "answers": [
+        { "label": "A군", "correct": false, "message": "A군은 습윤 열대 기후를 다룹니다." },
+        { "label": "B군", "correct": true, "message": "정답입니다! BWh(열대 사막)와 BSk(한랭 스텝)가 B군에 속합니다." },
+        { "label": "E군", "correct": false, "message": "E군은 한대 툰드라(ET)와 빙설(EF) 기후를 다룹니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-09",
+      "question": "요한 폰 튀넨의 농업 입지론에서 낙농업과 원예 농업이 가장 안쪽 고리에 배치되는 이유는 무엇인가요?",
+      "answers": [
+        { "label": "척박한 토양", "correct": false, "message": "폰 튀넨은 평야 전체의 토양 비옥도가 균일하다고 가정했습니다." },
+        { "label": "낮은 지대", "correct": false, "message": "중심 도시에 가장 가까운 땅은 입찰 지대가 가장 높습니다." },
+        { "label": "높은 수송비", "correct": true, "message": "정확합니다! 상하기 쉽고 부피가 큰 작물은 수송비가 높아 시장에 가장 가까이 있어야 합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-10",
+      "question": "이스탄불을 유럽 쪽과 아시아 쪽으로 나누면서 흑해와 마르마라해를 잇는 튀르키예의 해협은 무엇인가요?",
+      "answers": [
+        { "label": "보스포루스 해협", "correct": true, "message": "정답입니다! 다르다넬스 해협과 함께 보스포루스 해협은 튀르키예 해협을 이룹니다." },
+        { "label": "지브롤터 해협", "correct": false, "message": "지브롤터 해협은 지중해와 대서양을 연결합니다." },
+        { "label": "바브엘만데브", "correct": false, "message": "바브엘만데브 해협은 홍해와 아덴만을 연결합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-11",
+      "question": "빙하 퇴적물로 이루어져 가늘고 유선형이며, 가파른 쪽이 얼음이 온 방향을 향하는 빙하 지형은 무엇인가요?",
+      "answers": [
+        { "label": "에스커", "correct": false, "message": "에스커는 빙하 밑 융빙수 하천이 퇴적한 구불구불한 자갈 능선입니다." },
+        { "label": "드럼린", "correct": true, "message": "맞습니다! 드럼린은 빙상 아래에서 '달걀 바구니' 모양의 군집을 이루며 나타납니다." },
+        { "label": "모레인", "correct": false, "message": "모레인(빙퇴석)은 빙하 가장자리나 측면에 밀려 쌓인 분급되지 않은 퇴적물 능선입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-12",
+      "question": "이매뉴얼 월러스틴의 세계 체제론에서 세계 경제 내 국가들은 어떻게 분류되나요?",
+      "answers": [
+        { "label": "제1/제2/제3세계", "correct": false, "message": "제1/제2/제3세계는 냉전 시대의 지정학적 구분이지 월러스틴의 경제 삼분법이 아닙니다." },
+        { "label": "북/남/동", "correct": false, "message": "월러스틴은 자본주의 세계 경제를 방위가 아니라 기능적 역할로 나누었습니다." },
+        { "label": "중심/반주변/주변", "correct": true, "message": "정답입니다! 중심부, 반주변부, 주변부는 세계 생산 체제 내 불평등한 역할을 설명합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-13",
+      "question": "중국 구이린처럼 열대 카르스트 평원 위에 가파른 벽면을 지니고 뾰족하게 솟아 있는 석회암 원뿔 지형은 무엇인가요?",
+      "answers": [
+        { "label": "탑 카르스트", "correct": true, "message": "맞습니다! 탑 카르스트(모고테)는 열대 지역에서 장기간 석회암이 용해된 뒤 남는 지형입니다." },
+        { "label": "야르당", "correct": false, "message": "야르당은 건조 사막에서 바람에 깎여 생긴 능선입니다." },
+        { "label": "인젤베르크", "correct": false, "message": "인젤베르크는 울룰루처럼 보통 고립된 화강암이나 편마암 돔 지형입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-14",
+      "question": "시카고처럼 여름이 따뜻하거나 덥고 건기가 없는 습윤 대륙성 기후를 나타내는 쾨펜 기호는 무엇인가요?",
+      "answers": [
+        { "label": "Af", "correct": false, "message": "'Af'는 열대 우림 기후입니다." },
+        { "label": "Dfa", "correct": true, "message": "맞습니다! 'D'는 대륙성(냉대), 'f'는 연중 강수, 'a'는 고온 여름을 의미합니다." },
+        { "label": "Cfb", "correct": false, "message": "'Cfb'는 런던이나 시애틀 같은 서안 해양성 기후입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-15",
+      "question": "해퍼드 매킨더의 1904년 지정학 이론에 따르면 유라시아 내륙의 어느 지역을 지배해야 세계 패권을 쥘 수 있나요?",
+      "answers": [
+        { "label": "주변 지대(림랜드)", "correct": false, "message": "림랜드 이론은 나중에 니콜라스 스파이크먼이 매킨더에 맞서 제시한 이론입니다." },
+        { "label": "해양 지대", "correct": false, "message": "해군력 이론은 주로 알프레드 세이어 머핸이 주창했습니다." },
+        { "label": "심장 지대(하트랜드)", "correct": true, "message": "정답입니다! 매킨더는 자원이 풍부한 유라시아 하트랜드가 해상 세력의 접근으로부터 보호된다고 보았습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-16",
+      "question": "연안류가 만의 입구를 가로질러 모래를 퇴적시켜 석호를 거의 가두었을 때 형성되는 해안 지형은 무엇인가요?",
+      "answers": [
+        { "label": "사주", "correct": true, "message": "맞습니다! 사취가 만의 입구를 완전히 가로질러 자라면 만구 사주(베이마우스 바)가 됩니다." },
+        { "label": "시스택", "correct": false, "message": "시스택은 해식 아치가 무너진 뒤 남는 침식 기둥입니다." },
+        { "label": "피오르", "correct": false, "message": "피오르는 바닷물이 들어찬 깊은 U자형 빙하 골짜기입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-17",
+      "question": "엘니뇨 기간 동안 적도 태평양 상공에서 약해지거나 갈라지는 대기 순환 세포는 무엇인가요?",
+      "answers": [
+        { "label": "극순환 세포", "correct": false, "message": "극순환 세포는 위도 60° 이상에서 작동합니다." },
+        { "label": "워커 순환", "correct": true, "message": "정확합니다! 동서 방향의 워커 순환이 중부/동부 태평양 쪽 대류로 역전됩니다." },
+        { "label": "페렐 세포", "correct": false, "message": "페렐 세포는 중위도(30°~60°)에서 작동합니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-18",
+      "question": "지형학에서 '지각 평형 반등(후빙기 융기)'이 설명하는 현상은 무엇인가요?",
+      "answers": [
+        { "label": "현무암 분출", "correct": false, "message": "현무암 분출은 지각 부력이 아니라 화산 분출 현상입니다." },
+        { "label": "모래 언덕 이동", "correct": false, "message": "사구 이동은 바람에 의한 운반 작용입니다." },
+        { "label": "지각의 융기", "correct": true, "message": "정답입니다! 무거운 플라이스토세 빙상이 녹은 뒤 눌려 있던 암석권이 서서히 위로 솟아오릅니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-19",
+      "question": "에른스트 라벤스타인의 인구 이동 법칙에 공식화된 중력 모형적 통찰은 무엇인가요?",
+      "answers": [
+        { "label": "단거리 이동", "correct": true, "message": "맞습니다! 라벤스타인은 대부분의 이주민이 짧은 거리를 이동하며 종종 단계적으로 이동한다고 보았습니다." },
+        { "label": "극지방 유인", "correct": false, "message": "인구 이동은 극지방 위도가 아니라 경제적 기회를 향해 일어납니다." },
+        { "label": "역류 없음", "correct": false, "message": "라벤스타인은 모든 이동 흐름이 반대 방향의 역류를 만든다고 명확히 밝혔습니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-20",
+      "question": "가파른 산악 하천이 평탄한 계곡을 만나는 지점에 자갈과 모래를 부채꼴로 넓게 쌓아 만든 지형은 무엇인가요?",
+      "answers": [
+        { "label": "자연 제방", "correct": false, "message": "자연 제방은 성숙한 범람원 하도를 따라 솟아 있는 둑입니다." },
+        { "label": "선상지", "correct": true, "message": "정답입니다! 갑작스러운 경사 감소로 망상 하천이 굵은 퇴적물을 부채꼴로 내려놓습니다." },
+        { "label": "케임", "correct": false, "message": "케임은 녹는 빙하 얼음이 남긴 성층 표석 언덕입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-21",
+      "question": "중심지 이론에서 재화나 서비스의 '도달 범위(재화의 도달 거리)'란 무엇인가요?",
+      "answers": [
+        { "label": "최소 인구", "correct": false, "message": "사업을 유지하는 데 필요한 최소 인구는 '최소 요구치'입니다." },
+        { "label": "이윤율", "correct": false, "message": "이윤율은 회계 지표이지 크리스탈러의 공간 변수가 아닙니다." },
+        { "label": "최대 이동 거리", "correct": true, "message": "정확합니다! 도달 범위는 소비자가 상품을 사기 위해 기꺼이 이동하려는 최대 거리입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-22",
+      "question": "시칠리아섬과 이탈리아 본토를 가르는 주요 해협은 무엇인가요?",
+      "answers": [
+        { "label": "메시나 해협", "correct": true, "message": "맞습니다! 좁은 메시나 해협이 시칠리아와 칼라브리아를 가릅니다." },
+        { "label": "오트란토 해협", "correct": false, "message": "오트란토 해협은 이탈리아 남동부와 알바니아를 가릅니다." },
+        { "label": "보니파초 해협", "correct": false, "message": "보니파초 해협은 코르시카와 사르데냐를 가릅니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-23",
+      "question": "덩어리진 암석 블록이 숟가락 모양의 휘어진 파괴면을 따라 아래로 미끄러져 내리는 사면 이동은 무엇인가요?",
+      "answers": [
+        { "label": "토양 포행", "correct": false, "message": "토양 포행은 표토층이 눈에 띄지 않을 정도로 아주 느리게 기울어 내려가는 현상입니다." },
+        { "label": "슬럼프", "correct": true, "message": "정답입니다! 회전식 슬럼프는 초승달 모양의 단애와 기울어진 블록을 남깁니다." },
+        { "label": "낙석", "correct": false, "message": "낙석은 가파른 절벽에서 떨어진 암석 조각이 자유 낙하하는 현상입니다." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-24",
+      "question": "런던, 밴쿠버, 웰링턴(온화하고 연중 습윤하며 서늘한 여름)의 특징을 나타내는 쾨펜 기후 기호는 무엇인가요?",
+      "answers": [
+        { "label": "BWh", "correct": false, "message": "'BWh'는 카이로나 피닉스 같은 열대·아열대 사막 기후입니다." },
+        { "label": "Aw", "correct": false, "message": "'Aw'는 겨울이 건조한 열대 사바나 기후입니다." },
+        { "label": "Cfb", "correct": true, "message": "맞습니다! 'Cfb'는 서늘한 여름을 지닌 해양성(서안 해양성) 기후를 뜻합니다." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-25",
+      "statement": "순위-규모 법칙에 따르면 도시 체계에서 세 번째로 큰 도시의 인구는 가장 큰 도시 인구의 약 3분의 1이다.",
+      "truth": true,
+      "explanation": "맞습니다! 지프의 순위-규모 법칙에 따르면 n번째로 큰 도시는 최상위 도시 인구의 약 1/n을 가집니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-26",
+      "statement": "엘니뇨는 항상 페루 해안에 극심한 가뭄을, 호주 전역에 폭우성 홍수를 일으킨다.",
+      "truth": false,
+      "explanation": "틀렸습니다! 엘니뇨는 보통 페루와 에콰도르 해안에 폭우와 홍수를, 호주 동부와 인도네시아에 가뭄을 몰고 옵니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-27",
+      "statement": "종유석은 동굴 천장에서 아래로 매달려 자라고, 석순은 동굴 바닥에서 위로 자란다.",
+      "truth": true,
+      "explanation": "맞습니다! 둘 다 동굴에서 떨어지는 물의 탄산칼슘이 침전되어 만들어지는 동굴 생성물입니다."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-28",
+      "statement": "알프레드 베버의 최소 비용 이론에서 청량음료 병입 같은 중량 증가형 산업은 시장보다 원료 산지 근처에 입지하는 경향이 있다.",
+      "truth": false,
+      "explanation": "틀렸습니다! 중량 증가형 산업은 무거워진 물과 부피를 멀리 운반하지 않기 위해 시장 근처에 입지합니다."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-29",
+      "question": "각 지형을 빙하 지형과 카르스트 지형으로 분류하세요.",
+      "categories": ["빙하 지형", "카르스트 지형"],
+      "items": [
+        { "id": "geo-l5-29-1", "label": "드럼린", "category": "빙하 지형", "explanation": "드럼린은 움직이는 빙상 아래에서 유선형으로 깎이고 쌓인 빙퇴석입니다." },
+        { "id": "geo-l5-29-2", "label": "싱크홀", "category": "카르스트 지형", "explanation": "싱크홀(돌리네)은 물에 녹는 기반암이 용해되어 무너지며 형성됩니다." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-30",
+      "question": "각 전략적 해협을 유럽/중동과 아시아·태평양으로 분류하세요.",
+      "categories": ["유럽/중동", "아시아·태평양"],
+      "items": [
+        { "id": "geo-l5-30-1", "label": "호르무즈 해협", "category": "유럽/중동", "explanation": "호르무즈 해협은 중동의 이란과 오만/UAE 사이에 있습니다." },
+        { "id": "geo-l5-30-2", "label": "믈라카 해협", "category": "아시아·태평양", "explanation": "믈라카 해협은 동남아시아에서 인도양과 남중국해를 연결합니다." }
+      ]
+    }
+  ]
+}

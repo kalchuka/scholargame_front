@@ -1,0 +1,1552 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-01",
+      "question": "电脑的哪个部件上面有用来输入字母和数字的按键？",
+      "answers": [
+        { "label": "键盘", "correct": true, "message": "没错！你按键盘上的按键来输入字母和数字。" },
+        { "label": "鼠标", "correct": false, "message": "鼠标用来移动屏幕上的指针，而不是输入字母。" },
+        { "label": "音箱", "correct": false, "message": "音箱用来播放声音，而键盘用来打字。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-02",
+      "question": "你用手移动什么设备，能在电脑屏幕上进行指向和点击？",
+      "answers": [
+        { "label": "打印机", "correct": false, "message": "打印机把图片和文字印到纸上。" },
+        { "label": "鼠标", "correct": true, "message": "答对了！移动鼠标就会移动屏幕上的小箭头。" },
+        { "label": "摄像头", "correct": false, "message": "摄像头用来拍摄视频，而鼠标用来移动指针。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-03",
+      "question": "图片、游戏和文字显示在哪里，你才能看到它们？",
+      "answers": [
+        { "label": "屏幕", "correct": true, "message": "真棒！屏幕把电脑显示的所有内容呈现给你看。" },
+        { "label": "键盘", "correct": false, "message": "你用键盘打字，但你看的是屏幕。" },
+        { "label": "麦克风", "correct": false, "message": "麦克风接收你的声音，不会显示画面。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-04",
+      "question": "哪种扁平的电脑只要用手指轻触屏幕就能控制？",
+      "answers": [
+        { "label": "鼠标垫", "correct": false, "message": "鼠标垫是让鼠标滑动的软垫。" },
+        { "label": "键盘", "correct": false, "message": "键盘使用实体按键，而不是用手指点击玻璃屏幕。" },
+        { "label": "平板电脑", "correct": true, "message": "是的！平板电脑有一块可以用手指点按和滑动的触控屏。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-05",
+      "question": "在平板电脑上轻点一个应用图标会发生什么？",
+      "answers": [
+        { "label": "会打开", "correct": true, "message": "对啦！轻点图标就会打开那个应用或游戏。" },
+        { "label": "会打印", "correct": false, "message": "轻点应用图标会在屏幕上打开它，而不是打印。" },
+        { "label": "会充电", "correct": false, "message": "插上充电线才能给电池充电；轻点图标是打开应用。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-06",
+      "question": "如果陌生人在网上给你发消息，你应该马上告诉谁？",
+      "answers": [
+        { "label": "不告诉谁", "correct": false, "message": "千万不要把吓人或奇怪的网上消息当成秘密藏起来。" },
+        { "label": "信任的大人", "correct": true, "message": "聪明的选择！一定要告诉家长、老师或你信任的大人。" },
+        { "label": "陌生人", "correct": false, "message": "不要在网上回复陌生人，要向信任的大人求助。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-07",
+      "question": "在关闭画图应用前，你应该做什么来保护你的画作？",
+      "answers": [
+        { "label": "保存它", "correct": true, "message": "是的！保存能留住你的作品，方便以后再打开。" },
+        { "label": "拔掉电源", "correct": false, "message": "直接拔掉电脑电源可能会让你丢失画作。" },
+        { "label": "藏起来", "correct": false, "message": "你需要点击保存，电脑才会记住你的作品。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-08",
+      "question": "机器人需要什么才能知道自己该做什么？",
+      "answers": [
+        { "label": "清晰步骤", "correct": true, "message": "完全正确！机器人会按照清晰、一步一步的指令来行动。" },
+        { "label": "好运气", "correct": false, "message": "机器人不会自己猜测，它们需要人给出准确的步骤。" },
+        { "label": "魔法棒", "correct": false, "message": "机器人不用魔法，它们依靠一步步的指令。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-09",
+      "question": "哪个部件能让电脑播放音乐和游戏音效？",
+      "answers": [
+        { "label": "扫描仪", "correct": false, "message": "扫描仪把纸上的图片扫描进电脑里。" },
+        { "label": "音箱", "correct": true, "message": "是的！音箱用来播放音乐、人声和音效。" },
+        { "label": "鼠标", "correct": false, "message": "鼠标用来移动指针；音箱用来发出声音。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-10",
+      "question": "键盘上哪个按键能在两个单词之间留出空隙？",
+      "answers": [
+        { "label": "空格键", "correct": true, "message": "做得好！长长的空格键能在词与词之间加入空格。" },
+        { "label": "Esc键", "correct": false, "message": "Esc 键通常用来关闭菜单或退出游戏画面。" },
+        { "label": "数字1", "correct": false, "message": "按 1 键会输入数字 1，而不是空白空格。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-11",
+      "question": "打字时按下退格键（Backspace）会发生什么？",
+      "answers": [
+        { "label": "添加颜色", "correct": false, "message": "退格键不会改变颜色，它会删除文字。" },
+        { "label": "删除字母", "correct": true, "message": "是的！退格键会删掉光标前面的那个字母或字符。" },
+        { "label": "关机", "correct": false, "message": "只有电源按钮才会让电脑关机。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-12",
+      "question": "哪项信息你绝对不应该在网上告诉陌生人？",
+      "answers": [
+        { "label": "家庭住址", "correct": true, "message": "答对了！像家庭住址这样的个人隐私一定要保密。" },
+        { "label": "喜欢的色", "correct": false, "message": "家庭住址是重要隐私，比喜欢的颜色更需要严密保护。" },
+        { "label": "晴朗天气", "correct": false, "message": "说出天气晴朗并不会暴露你住在哪里。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-13",
+      "question": "从一张桌子把平板或笔记本电脑拿到另一张桌子时应该怎么拿？",
+      "answers": [
+        { "label": "一根手指", "correct": false, "message": "用一根手指拿着设备很容易摔落。" },
+        { "label": "拎电源线", "correct": false, "message": "拎着电线拿电脑可能会拉断电线或摔坏设备。" },
+        { "label": "用双手拿", "correct": true, "message": "真棒！搬动平板或笔记本电脑时一定要用双手拿稳。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-14",
+      "question": "玩具机器人要到达前方两步远的星星，哪组步骤可行？",
+      "answers": [
+        { "label": "前进、前进", "correct": true, "message": "真棒！向前走两次就能带机器人到达前方两步的位置。" },
+        { "label": "跳跃、旋转", "correct": false, "message": "在原地跳跃和旋转无法让它往前走两步。" },
+        { "label": "后退、后退", "correct": false, "message": "向后退两次会让机器人离星星越来越远。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-15",
+      "question": "通常按一下鼠标上的哪个键来选中物品？",
+      "answers": [
+        { "label": "滚轮", "correct": false, "message": "滚轮用来上下滚动网页。" },
+        { "label": "左键", "correct": true, "message": "是的！单击鼠标左键可以选中按钮和项目。" },
+        { "label": "底部垫片", "correct": false, "message": "鼠标底部是贴着桌面滑动的。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-16",
+      "question": "点击“保存”图标（常画成小磁盘）有什么作用？",
+      "answers": [
+        { "label": "删除文件", "correct": false, "message": "垃圾桶图标用来删除东西，保存图标用来留住它们。" },
+        { "label": "保存作品", "correct": true, "message": "对啦！保存会把你的项目安全地存下来。" },
+        { "label": "播放音乐", "correct": false, "message": "保存是储存你的作品，而不是播放音乐。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-17",
+      "question": "为什么让食物和饮料远离键盘是个好习惯？",
+      "answers": [
+        { "label": "洒水损坏", "correct": true, "message": "是的！食物碎屑和洒出的饮料会弄坏键盘。" },
+        { "label": "按键会吃", "correct": false, "message": "键盘不会吃东西，但液体洒进去确实会损坏它。" },
+        { "label": "会变更重", "correct": false, "message": "真正的危险是液体和碎屑会损坏电子元件。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-18",
+      "question": "如果网上突然弹出一个窗口说你中了免费大奖，该怎么办？",
+      "answers": [
+        { "label": "赶紧点击", "correct": false, "message": "突然弹出的中奖弹窗往往是陷阱，千万别乱点。" },
+        { "label": "输入姓名", "correct": false, "message": "不要在奇怪的弹窗里输入你的名字。" },
+        { "label": "询问大人", "correct": true, "message": "想得真周到！点击弹窗前先问问家长或老师。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-19",
+      "question": "屏幕上哪个小图标会显示鼠标现在指在哪里？",
+      "answers": [
+        { "label": "指针", "correct": true, "message": "是的！箭头或小手形状的指针会跟着你的鼠标移动。" },
+        { "label": "电池", "correct": false, "message": "电池图标显示还剩多少电量。" },
+        { "label": "时钟", "correct": false, "message": "时钟用来看时间，而不是显示鼠标指向。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-20",
+      "question": "笔记本电脑靠什么部件，让你不用插在墙上插座也能随身带着用？",
+      "answers": [
+        { "label": "轮子", "correct": false, "message": "笔记本电脑没有轮子，它靠电池供电。" },
+        { "label": "电池", "correct": true, "message": "答对了！可充电电池能随时随地为笔记本电脑供电。" },
+        { "label": "油箱", "correct": false, "message": "电脑用的是电池里的电，不是汽油。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-21",
+      "question": "如果要像机器人一样按步骤刷牙，哪一步必须放在最前面？",
+      "answers": [
+        { "label": "漱口", "correct": false, "message": "漱口是刷完牙最后的步骤。" },
+        { "label": "拿牙刷", "correct": true, "message": "对啦！在挤牙膏之前，你得先把牙刷拿起来。" },
+        { "label": "放回牙刷", "correct": false, "message": "把牙刷放回去是最后一步。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-22",
+      "question": "如果你想安静地听视频声音、不打扰别人，应该用什么？",
+      "answers": [
+        { "label": "耳机", "correct": true, "message": "是的！耳机只把声音传到你的耳朵里。" },
+        { "label": "麦克风", "correct": false, "message": "麦克风用来录你的声音；耳机用来放声音给你听。" },
+        { "label": "键盘", "correct": false, "message": "键盘用来打字，不是用来听声音的。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-23",
+      "question": "在平板电脑上，怎么用手指把网页上下移动？",
+      "answers": [
+        { "label": "用力摇晃", "correct": false, "message": "摇晃平板电脑可能会不小心把它摔了。" },
+        { "label": "滑动屏幕", "correct": true, "message": "是的！用手指上下滑动屏幕就能滚动页面。" },
+        { "label": "吹口气", "correct": false, "message": "触控屏只响应手指的滑动，不会响应吹气。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-24",
+      "question": "用完学校共用的电脑后，什么才是好习惯？",
+      "answers": [
+        { "label": "保存并关闭", "correct": true, "message": "真棒！保存好作品并关掉应用，方便下一位同学使用。" },
+        { "label": "拔掉显示器", "correct": false, "message": "不要拔电源线，只要好好保存并关闭程序就行。" },
+        { "label": "乱按按键", "correct": false, "message": "乱按按键可能会改动别人的设置。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-25",
+      "statement": "即使你把步骤顺序弄错了，机器人也能猜出你的意思。",
+      "truth": false,
+      "explanation": "机器人只能严格按照你给的顺序执行指令，所以步骤顺序非常重要。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-26",
+      "statement": "保存作品能让你明天再次打开同一张画或故事。",
+      "truth": true,
+      "explanation": "当你保存文件时，电脑会把它存好，关闭应用后也不会消失。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-27",
+      "statement": "在网络游戏里把你的真实全名和学校告诉任何人都是安全的。",
+      "truth": false,
+      "explanation": "千万不要把全名、学校或家庭住址等隐私信息告诉网上的陌生人。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-28",
+      "statement": "用手指轻点平板电脑屏幕，就像在台式电脑上点击鼠标一样。",
+      "truth": true,
+      "explanation": "在触屏平板上，用手指轻点就能选择按钮和打开应用，和点击鼠标一样。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-29",
+      "question": "请将每一项分类为电脑部件或安全规则。",
+      "categories": ["电脑部件", "安全规则"],
+      "items": [
+        {
+          "id": "cmp-l1-29-1",
+          "label": "键盘",
+          "category": "电脑部件",
+          "explanation": "键盘是电脑上用来打字的实体部件。"
+        },
+        {
+          "id": "cmp-l1-29-2",
+          "label": "询问大人",
+          "category": "安全规则",
+          "explanation": "点击陌生链接前先询问信任的大人，能保障你的网络安全。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-30",
+      "question": "请将每个动作分类为保存作品或丢失作品。",
+      "categories": ["保存作品", "丢失作品"],
+      "items": [
+        {
+          "id": "cmp-l1-30-1",
+          "label": "点击保存",
+          "category": "保存作品",
+          "explanation": "点击保存能把你的画作或文字安全地存到设备上。"
+        },
+        {
+          "id": "cmp-l1-30-2",
+          "label": "拔掉插头",
+          "category": "丢失作品",
+          "explanation": "保存前就拔掉电源插头会导致未保存的作品消失。"
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-01",
+      "question": "哪个术语指电脑中你可以用手触摸到的实体部件？",
+      "answers": [
+        { "label": "硬件", "correct": true, "message": "答对了！硬件包括显示器和键盘等能摸得到的部件。" },
+        { "label": "软件", "correct": false, "message": "软件是电脑里面的代码和应用程序，不是实体部件。" },
+        { "label": "浏览器", "correct": false, "message": "浏览器是用来访问网站的软件程序。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-02",
+      "question": "下面哪一项是“软件”的例子？",
+      "answers": [
+        { "label": "绘图应用", "correct": true, "message": "是的！应用程序和软件都是在硬件上运行的程序。" },
+        { "label": "USB线", "correct": false, "message": "USB 数据线是你可以拿在手里的实体硬件。" },
+        { "label": "电脑鼠标", "correct": false, "message": "鼠标是一种硬件输入设备。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-03",
+      "question": "哪种设备负责把信息“输入”到电脑里？",
+      "answers": [
+        { "label": "打印机", "correct": false, "message": "打印机是输出设备，因为它把页面输出到纸上。" },
+        { "label": "麦克风", "correct": true, "message": "真棒！麦克风把你的声音作为输入传进电脑。" },
+        { "label": "音箱", "correct": false, "message": "音箱向外播放声音，所以是输出设备。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-04",
+      "question": "哪种设备把信息从电脑“输出”给你？",
+      "answers": [
+        { "label": "显示器", "correct": true, "message": "对啦！显示器把图像画面输出显示给你看。" },
+        { "label": "键盘", "correct": false, "message": "键盘是输入设备，你通过它把数据打进电脑。" },
+        { "label": "摄像头", "correct": false, "message": "摄像头把视频画面作为输入采集进电脑。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-05",
+      "question": "你要打开什么程序才能在互联网上浏览网页？",
+      "answers": [
+        { "label": "计算器", "correct": false, "message": "计算器用来算数学题，而不是浏览网页。" },
+        { "label": "网页浏览器", "correct": true, "message": "是的！Chrome、Safari 或 Firefox 等浏览器用来打开网站。" },
+        { "label": "记事本", "correct": false, "message": "记事本用来编辑纯文本文件，而不是上网浏览。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-06",
+      "question": "哪个密码最安全，别人最难猜出来？",
+      "answers": [
+        { "label": "123456", "correct": false, "message": "简单的连续数字是黑客最先尝试的密码。" },
+        { "label": "password", "correct": false, "message": "像 password 这样的常见单词非常容易被猜中。" },
+        { "label": "Blue!Frog92", "correct": true, "message": "选得太好了！混合大小写字母、数字和符号能组成高强度密码。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-07",
+      "question": "在编程中，能够把相同步骤重复执行很多次的指令叫什么？",
+      "answers": [
+        { "label": "循环", "correct": true, "message": "完全正确！循环可以重复执行指令，不用把代码写一遍又一遍。" },
+        { "label": "文件夹", "correct": false, "message": "文件夹用来整理文件；循环用来重复代码。" },
+        { "label": "像素", "correct": false, "message": "像素是屏幕上的一个小光点。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-08",
+      "question": "怎样才能让许多学校作文和照片保持整齐、方便查找？",
+      "answers": [
+        { "label": "删掉它们", "correct": false, "message": "删除会把你的文件删掉，而不是整理它们。" },
+        { "label": "用文件夹", "correct": true, "message": "是的！文件夹能把相关的文件整齐地归类到一起。" },
+        { "label": "全部改名", "correct": false, "message": "起好名字有帮助，但文件夹才能把成组的文件整理好。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-09",
+      "question": "浏览器里网址旁边的小锁图标表示什么？",
+      "answers": [
+        { "label": "网站坏了", "correct": false, "message": "小锁不代表坏了，它表示这是一个安全连接。" },
+        { "label": "安全连接", "correct": true, "message": "是的！小锁说明发送到该网站的数据受到加密保护。" },
+        { "label": "没有网络", "correct": false, "message": "当你安全连接到网站时才会出现小锁图标。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-10",
+      "question": "如果循环写着“重复 4 次：跳跃”，角色一共会跳几次？",
+      "answers": [
+        { "label": "4次", "correct": true, "message": "真准！循环会把“跳跃”这个步骤执行 4 次。" },
+        { "label": "1次", "correct": false, "message": "重复次数 4 会让它发生四次，而不是一次。" },
+        { "label": "8次", "correct": false, "message": "重复 4 次的循环里只有一次跳跃，所以总共执行 4 次。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-11",
+      "question": "保存在电脑里的单个文档、图片或歌曲叫什么？",
+      "answers": [
+        { "label": "一根电线", "correct": false, "message": "电线用来连接硬件；保存下来的数据叫做文件。" },
+        { "label": "一个文件", "correct": true, "message": "答对了！每个保存的文档、照片或歌曲都是一个文件。" },
+        { "label": "一个光标", "correct": false, "message": "光标显示鼠标或打字的位置。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-12",
+      "question": "编程里的“顺序结构（sequence）”是什么意思？",
+      "answers": [
+        { "label": "有序步骤", "correct": true, "message": "是的！顺序结构就是按先后次序逐一执行的步骤。" },
+        { "label": "破损屏幕", "correct": false, "message": "顺序指的是指令一步接一步的执行顺序。" },
+        { "label": "秘密代码", "correct": false, "message": "顺序仅仅表示指令一个接一个地执行。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-13",
+      "question": "下面哪个网址看起来最像真实、安全的搜索引擎网址？",
+      "answers": [
+        { "label": "kiddle.co", "correct": true, "message": "是的！像 kiddle.co 这样简短、拼写正确的网址看起来才是真的。" },
+        { "label": "free-win-xyz.ru", "correct": false, "message": "奇怪的“免费抽奖”网址通常不安全。" },
+        { "label": "g00gle-prize.biz", "correct": false, "message": "用数字 0 冒充字母 o 是假冒链接的常见伎俩。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-14",
+      "question": "当你复制一个文件并粘贴到另一个文件夹里时，会发生什么？",
+      "answers": [
+        { "label": "原文件没了", "correct": false, "message": "那是“剪切”或“移动”的效果；复制会保留两份。" },
+        { "label": "生成副本", "correct": true, "message": "答对了！复制和粘贴会在新文件夹里放一份一模一样的副本。" },
+        { "label": "打印成纸", "correct": false, "message": "复制和粘贴是在文件夹里完成的，不会用打印机。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-15",
+      "question": "电脑程序里出现的错误通常叫什么？",
+      "answers": [
+        { "label": "Bug", "correct": true, "message": "是的！程序员把代码里的错误叫做 Bug（漏洞/缺陷）。" },
+        { "label": "一片树叶", "correct": false, "message": "代码错误叫做 Bug，不叫树叶。" },
+        { "label": "一次点击", "correct": false, "message": "点击是按鼠标键，程序错误叫做 Bug。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-16",
+      "question": "写代码时，“调试（debugging）”是什么意思？",
+      "answers": [
+        { "label": "删除电脑", "correct": false, "message": "调试是修复代码，而不是删掉一切。" },
+        { "label": "修复错误", "correct": true, "message": "真棒！调试就是找出并修复程序里的 Bug。" },
+        { "label": "购买软件", "correct": false, "message": "调试是查找并修补代码错误的过程。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-17",
+      "question": "在台式电脑上删除文件时，它们通常先去哪里？",
+      "answers": [
+        { "label": "回收站", "correct": true, "message": "对啦！在彻底清空之前，删除的文件会暂时待在废纸篓或回收站里。" },
+        { "label": "互联网", "correct": false, "message": "删除文件不会把它上传到互联网上。" },
+        { "label": "打印机", "correct": false, "message": "删除的文件会进入回收站，而不是打印机。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-18",
+      "question": "你应该为每个游戏和学校账号都设置一模一样的密码吗？",
+      "answers": [
+        { "label": "是的，方便", "correct": false, "message": "如果一个网站泄露了那个密码，你的所有账号都会有危险。" },
+        { "label": "不，有风险", "correct": true, "message": "聪明！不同的密码能在一个账号泄露时保护其他账号的安全。" },
+        { "label": "只用数字", "correct": false, "message": "纯数字密码很弱，而且重复使用密码也不安全。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-19",
+      "question": "哪种硬件设备既能做输入设备又能做输出设备？",
+      "answers": [
+        { "label": "触摸屏", "correct": true, "message": "是的！触摸屏既能把画面输出给你看，又能接收手指点击输入。" },
+        { "label": "鼠标", "correct": false, "message": "普通鼠标只能把点击和移动信息输入电脑。" },
+        { "label": "音箱", "correct": false, "message": "音箱只能向外输出声音。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-20",
+      "question": "你想在网上找资料时，要在搜索引擎里输入什么？",
+      "answers": [
+        { "label": "密码", "correct": false, "message": "千万不要把私人密码输入搜索框里。" },
+        { "label": "关键词", "correct": true, "message": "答对了！输入清晰的关键词能帮搜索引擎找到答案。" },
+        { "label": "空白空格", "correct": false, "message": "搜索引擎需要关键词才知道你想找什么。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-21",
+      "question": "什么把全世界数以百万计的电脑连接起来，让它们能共享数据？",
+      "answers": [
+        { "label": "互联网", "correct": true, "message": "是的！互联网是连接全世界电脑的巨大网络。" },
+        { "label": "键盘", "correct": false, "message": "键盘只连在一台电脑上，而不是连接全世界。" },
+        { "label": "文件夹", "correct": false, "message": "文件夹只是在一台设备上存放文件，不是连接电脑的网络。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-22",
+      "question": "在浏览器中，向左的“后退”箭头按钮有什么用？",
+      "answers": [
+        { "label": "关闭应用", "correct": false, "message": "X 按钮用来关闭窗口；后退箭头用来回到上一个页面。" },
+        { "label": "返回上页", "correct": true, "message": "对啦！点击后退会带你回到刚才看过的那一页。" },
+        { "label": "保存图片", "correct": false, "message": "后退按钮用来切换页面，不是保存图片。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-23",
+      "question": "下面哪个文件名以后最容易看懂里面是什么内容？",
+      "answers": [
+        { "label": "太空报告.pdf", "correct": true, "message": "是的！清晰的文件名让你不用打开就知道里面是什么。" },
+        { "label": "asdf123.pdf", "correct": false, "message": "乱敲的字母会让你很难想起文件里写了什么。" },
+        { "label": "新建文档9", "correct": false, "message": "像“新建文档9”这样笼统的名字很快就会让人混淆。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-24",
+      "question": "角色用“重复4次（前进10，左转90）”画正方形。这里用循环有什么好处？",
+      "answers": [
+        { "label": "代码更简短", "correct": true, "message": "完全正确！循环让代码更简短整洁，不必重复写好多行。" },
+        { "label": "添加声音", "correct": false, "message": "循环只是重复动作，本身不会添加声音。" },
+        { "label": "给电池充电", "correct": false, "message": "循环用来组织代码，而不是给电池充电。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-25",
+      "statement": "软件就像键盘或显示器一样，可以用手摸到。",
+      "truth": false,
+      "explanation": "硬件是摸得着的实体，而软件是由程序和代码组成的。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-26",
+      "statement": "打印机是输出设备，因为它把文字和图片从电脑输出到纸上。",
+      "truth": true,
+      "explanation": "数据从电脑流向纸张，因此打印机属于输出设备。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-27",
+      "statement": "把自己的密码告诉最好的朋友是完全安全的。",
+      "truth": false,
+      "explanation": "即使是好朋友也不应该知道你的密码；除了父母或监护人，密码要严格保密。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-28",
+      "statement": "把文件夹套在另一个文件夹里面有助于整理大型项目。",
+      "truth": true,
+      "explanation": "嵌套文件夹（子文件夹）可以让你按学科、日期或项目把文件分类放好。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-29",
+      "question": "请将每一项分类为硬件或软件。",
+      "categories": ["硬件", "软件"],
+      "items": [
+        {
+          "id": "cmp-l2-29-1",
+          "label": "显示器",
+          "category": "硬件",
+          "explanation": "显示器是摸得着的实体屏幕，因此属于硬件。"
+        },
+        {
+          "id": "cmp-l2-29-2",
+          "label": "网页浏览器",
+          "category": "软件",
+          "explanation": "网页浏览器是一个计算机程序，因此属于软件。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-30",
+      "question": "请将每种设备分类为输入设备或输出设备。",
+      "categories": ["输入设备", "输出设备"],
+      "items": [
+        {
+          "id": "cmp-l2-30-1",
+          "label": "键盘",
+          "category": "输入设备",
+          "explanation": "键盘把按键操作作为输入传进电脑。"
+        },
+        {
+          "id": "cmp-l2-30-2",
+          "label": "音箱",
+          "category": "输出设备",
+          "explanation": "音箱把音频从电脑输出到你的耳朵。"
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-01",
+      "question": "二进制数制使用哪两个数字？",
+      "answers": [
+        { "label": "0和1", "correct": true, "message": "答对了！计算机用由 0 和 1 组成的二进制来表示所有数据。" },
+        { "label": "1和2", "correct": false, "message": "二进制从 0 开始，只使用 0 和 1。" },
+        { "label": "0到9", "correct": false, "message": "0 到 9 是十进制（以 10 为基数），不是二进制。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-02",
+      "question": "1 个字节（Byte）由多少个比特（bit）组成？",
+      "answers": [
+        { "label": "4位", "correct": false, "message": "4 位是一个半字节（nibble）；1 个完整字节有 8 位。" },
+        { "label": "8位", "correct": true, "message": "是的！1 个字节等于 8 个比特。" },
+        { "label": "16位", "correct": false, "message": "16 位等于 2 个字节。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-03",
+      "question": "二进制数 0101 对应的十进制数值是多少？",
+      "answers": [
+        { "label": "3", "correct": false, "message": "十进制 3 的二进制是 0011（2 + 1）。" },
+        { "label": "5", "correct": true, "message": "算得真棒！在 0101 中，4 的位和 1 的位为 1：4 + 1 = 5。" },
+        { "label": "10", "correct": false, "message": "十进制 10 的二进制是 1010（8 + 2）。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-04",
+      "question": "电脑的哪个部件就像“大脑”一样负责获取并执行指令？",
+      "answers": [
+        { "label": "CPU", "correct": true, "message": "对啦！中央处理器（CPU）负责执行程序指令。" },
+        { "label": "SSD", "correct": false, "message": "固态硬盘（SSD）用来长期存储文件，而 CPU 负责处理指令。" },
+        { "label": "路由器", "correct": false, "message": "路由器负责转发网络流量，而不是执行本地 CPU 指令。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-05",
+      "question": "RAM（随机存取存储器）在电脑中起什么作用？",
+      "answers": [
+        { "label": "散热风扇", "correct": false, "message": "风扇负责给硬件散热；RAM 是高速临时内存。" },
+        { "label": "运行内存", "correct": true, "message": "是的！通电时，RAM 存放当前正在运行的应用和数据。" },
+        { "label": "打印墨水", "correct": false, "message": "RAM 指的是电脑内部的随机存取存储器。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-06",
+      "question": "哪种语言用来定义网页的结构和标题？",
+      "answers": [
+        { "label": "HTML", "correct": true, "message": "答对了！HTML 使用 <h1> 和 <p> 等标签来构建网页内容结构。" },
+        { "label": "SQL", "correct": false, "message": "SQL 用于查询数据库，而不是构建网页结构。" },
+        { "label": "PNG", "correct": false, "message": "PNG 是一种图片文件格式，不是网页标记语言。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-07",
+      "question": "哪种语言控制网页上的颜色、字体和排版布局？",
+      "answers": [
+        { "label": "HTML", "correct": false, "message": "HTML 搭建页面结构，而 CSS 负责视觉样式。" },
+        { "label": "CSS", "correct": true, "message": "真准！层叠样式表（CSS）用来美化 HTML 的外观。" },
+        { "label": "BIOS", "correct": false, "message": "BIOS 是在电脑开机时启动硬件的固件。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-08",
+      "question": "在 HTML 中，哪个标签用来创建最大的主标题？",
+      "answers": [
+        { "label": "<h1>", "correct": true, "message": "是的！<h1> 是最高层级、默认字号最大的标准标题标签。" },
+        { "label": "<h6>", "correct": false, "message": "<h6> 是最小层级的标题，不是最大的。" },
+        { "label": "<p>", "correct": false, "message": "<p> 用来创建普通的文本段落。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-09",
+      "question": "在编程中，用来存放可以改变的数值的命名容器叫什么？",
+      "answers": [
+        { "label": "常量", "correct": false, "message": "常量的值保持固定不变，而变量的值可以改变。" },
+        { "label": "变量", "correct": true, "message": "对啦！变量用来存储像得分或生命值这样会随程序运行而更新的数据。" },
+        { "label": "注释", "correct": false, "message": "注释是写给人看的说明文字，电脑执行时会忽略它。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-10",
+      "question": "“if / else”条件语句能让程序做到什么？",
+      "answers": [
+        { "label": "做判断", "correct": true, "message": "是的！条件语句能根据条件是否成立来选择执行不同的操作。" },
+        { "label": "加快充电", "correct": false, "message": "代码条件控制的是逻辑分支，而不是电池充电。" },
+        { "label": "画边框", "correct": false, "message": "边框由 CSS 绘制；if/else 用来在代码路径之间做选择。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-11",
+      "question": "如果 score = 12，运行 `if score >= 10 then print('Win') else print('Try again')` 会输出什么？",
+      "answers": [
+        { "label": "输出Try", "correct": false, "message": "因为 12 大于等于 10，所以会执行 if 分支。" },
+        { "label": "输出Win", "correct": true, "message": "答对了！12 >= 10 为真，因此程序输出“Win”。" },
+        { "label": "两个都输出", "correct": false, "message": "每次运行 if/else 只会执行其中一个分支。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-12",
+      "question": "为解决某个问题而设计的一步步明确规则叫什么？",
+      "answers": [
+        { "label": "算法", "correct": true, "message": "是的！算法是完成某项任务的清晰步骤与方法。" },
+        { "label": "浏览器", "correct": false, "message": "浏览器是用来浏览网页的软件，不是通用的解题方法。" },
+        { "label": "网络钓鱼", "correct": false, "message": "网络钓鱼是一种线上诈骗，不是解决问题的方法。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-13",
+      "question": "网络安全中的“网络钓鱼（phishing）”指什么？",
+      "answers": [
+        { "label": "网速测试", "correct": false, "message": "网络钓鱼是一种诈骗手段，不是测网速工具。" },
+        { "label": "虚假骗局", "correct": true, "message": "答对了！网络钓鱼用假邮件或假消息诱骗你交出密码。" },
+        { "label": "硬盘", "correct": false, "message": "硬盘用来存储数据；网络钓鱼则试图窃取数据。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-14",
+      "question": "以下哪条线索常常说明一封电子邮件可能是钓鱼邮件？",
+      "answers": [
+        { "label": "紧急威胁", "correct": true, "message": "是的！骗子常制造虚假的紧迫感，比如“10分钟内不处理将失去账号！”" },
+        { "label": "熟悉的老师", "correct": false, "message": "来自你老师已验证学校邮箱的真实通知是正常的。" },
+        { "label": "没有链接", "correct": false, "message": "钓鱼邮件通常会诱导你点击可疑链接。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-15",
+      "question": "哪种存储介质能在你关机后依然保留照片和应用？",
+      "answers": [
+        { "label": "RAM", "correct": false, "message": "RAM 断电后数据就会清空。" },
+        { "label": "SSD硬盘", "correct": true, "message": "对啦！像固态硬盘（SSD）这样的辅助存储在断电后也能保存文件。" },
+        { "label": "CPU缓存", "correct": false, "message": "CPU 缓存是处理器内部极小的临时高速存储。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-16",
+      "question": "在 CSS 中，规则 `color: blue;` 会改变什么？",
+      "answers": [
+        { "label": "文字颜色", "correct": true, "message": "是的！CSS 的 color 属性用来设置前景文本的颜色。" },
+        { "label": "字体大小", "correct": false, "message": "字体大小由 font-size 设置，而不是 color。" },
+        { "label": "页面标题", "correct": false, "message": "浏览器标签页标题是由 HTML 的 <title> 标签设置的。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-17",
+      "question": "十进制数字 8 的二进制表示是什么？",
+      "answers": [
+        { "label": "0100", "correct": false, "message": "0100 对应十进制的 4。" },
+        { "label": "1000", "correct": true, "message": "答对了！在 4 位二进制中，最左边的位代表 8：1000。" },
+        { "label": "1010", "correct": false, "message": "1010 等于 8 + 2 = 10。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-18",
+      "question": "为什么开启双因素认证（2FA）能保护你的账号？",
+      "answers": [
+        { "label": "增二次验证", "correct": true, "message": "是的！就算窃贼知道了你的密码，没有第二道验证码也无法登录。" },
+        { "label": "删除历史", "correct": false, "message": "2FA 用来验证身份，不会删除浏览历史。" },
+        { "label": "增强WiFi", "correct": false, "message": "2FA 是登录安全步骤，不是 Wi-Fi 信号放大器。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-19",
+      "question": "哪个 HTML 标签用来创建跳转到其他网页的可点击超链接？",
+      "answers": [
+        { "label": "<img>", "correct": false, "message": "<img> 用于在页面中嵌入图片。" },
+        { "label": "<a>", "correct": true, "message": "是的！带有 href 属性的锚标签 <a> 用来创建超链接。" },
+        { "label": "<br>", "correct": false, "message": "<br> 用来插入一个换行符。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-20",
+      "question": "如果突然断电，只保存在 RAM 中的数据会怎么样？",
+      "answers": [
+        { "label": "数据丢失", "correct": true, "message": "答对了！RAM 是易失性内存，断电后未保存的数据就会消失。" },
+        { "label": "会自动打印", "correct": false, "message": "断电时什么都不会打印出来。" },
+        { "label": "移入ROM", "correct": false, "message": "ROM 是永久只读固件，RAM 里的数据不会存到那里。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-21",
+      "question": "相比于“字节（Byte）”，“1 千字节（KB）”大约是多少？",
+      "answers": [
+        { "label": "约10字节", "correct": false, "message": "词头 kilo- 表示一千，而不是十。" },
+        { "label": "约1千字节", "correct": true, "message": "对啦！1 千字节大约是 1,000 字节（二进制单位下为 1,024 字节）。" },
+        { "label": "1个比特", "correct": false, "message": "1 个比特比 1 个字节还小。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-22",
+      "question": "想在一本按顺序排好的词典里快速找一个词，哪种策略更聪明？",
+      "answers": [
+        { "label": "翻到中间", "correct": true, "message": "是的！每次检查中间（二分查找）都能把查找范围缩小一半。" },
+        { "label": "从第1页找", "correct": false, "message": "从第 1 页往后翻比直接翻到中间慢得多。" },
+        { "label": "从后往前翻", "correct": false, "message": "从最后一页逐页往前找对大多数词来说依然很慢。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-23",
+      "question": "假设 x = 5，然后执行 x = x + 3。现在 x 的新值是多少？",
+      "answers": [
+        { "label": "5", "correct": false, "message": "x 已经加上了 3，更新为新值了。" },
+        { "label": "3", "correct": false, "message": "是把 3 加到 5 上，而不是把 5 替换成 3。" },
+        { "label": "8", "correct": true, "message": "答对了！原来的值 5 加上 3 等于 8，并存回变量 x 中。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-24",
+      "question": "为什么固态硬盘（SSD）比传统机械硬盘（HDD）更快？",
+      "answers": [
+        { "label": "无机械部件", "correct": true, "message": "是的！固态硬盘使用闪存芯片，没有旋转的机械盘片。" },
+        { "label": "盘片更大", "correct": false, "message": "SSD 内部根本没有旋转的盘片。" },
+        { "label": "使用纸张", "correct": false, "message": "SSD 把数据以电子方式存储在闪存芯片里。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-25",
+      "statement": "单个比特（bit）可以同时保存八个不同的数字。",
+      "truth": false,
+      "explanation": "一个比特只能保存一个二进制值：要么是 0，要么是 1。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-26",
+      "statement": "在网页开发中，HTML 提供页面结构，而 CSS 控制视觉外观。",
+      "truth": true,
+      "explanation": "HTML 组织标题和段落等元素，CSS 则负责设置颜色、间距和字体样式。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-27",
+      "statement": "钓鱼链接在外观上可以做得几乎和真实公司的网站一模一样。",
+      "truth": true,
+      "explanation": "攻击者会复制真实商标并使用形似域名，因此务必仔细核对完整网址。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-28",
+      "statement": "即使电脑拔掉电源，RAM 也能永久保存你所有的文件。",
+      "truth": false,
+      "explanation": "RAM 是断电就会清空的临时工作内存；长期文件保存在 SSD 或硬盘中。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-29",
+      "question": "请将每一项分类为网页语言或硬件。",
+      "categories": ["网页语言", "硬件"],
+      "items": [
+        {
+          "id": "cmp-l3-29-1",
+          "label": "CSS",
+          "category": "网页语言",
+          "explanation": "CSS 是用于为网页添加样式的样式表语言。"
+        },
+        {
+          "id": "cmp-l3-29-2",
+          "label": "CPU",
+          "category": "硬件",
+          "explanation": "CPU 是电脑内部实体的中央处理器芯片。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-30",
+      "question": "请将每种存储类型分类为临时存储或长期存储。",
+      "categories": ["临时存储", "长期存储"],
+      "items": [
+        {
+          "id": "cmp-l3-30-1",
+          "label": "RAM",
+          "category": "临时存储",
+          "explanation": "RAM 只在电脑通电时保存正在运行的程序数据。"
+        },
+        {
+          "id": "cmp-l3-30-2",
+          "label": "SSD",
+          "category": "长期存储",
+          "explanation": "即使设备关机，SSD 也能一直保存你的文件。"
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-01",
+      "question": "哪种数据结构遵循“后进先出（LIFO）”原则？",
+      "answers": [
+        { "label": "栈", "correct": true, "message": "答对了！就像一摞盘子，最后放上去的会最先被拿走。" },
+        { "label": "队列", "correct": false, "message": "队列是“先进先出（FIFO）”，就像排队结账。" },
+        { "label": "哈希表", "correct": false, "message": "哈希表存储键值对用于快速查找，而不是 LIFO 顺序。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-02",
+      "question": "哪种数据结构最适合打印任务排队，让最先发送的文档最先打印？",
+      "answers": [
+        { "label": "栈", "correct": false, "message": "栈会最先打印最新发送的文档（后进先出）。" },
+        { "label": "队列", "correct": true, "message": "是的！队列采用“先进先出（FIFO）”的顺序。" },
+        { "label": "二叉树", "correct": false, "message": "二叉树用来组织层级结构的数据，而不是 FIFO 队列。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-03",
+      "question": "在 Python 和 JavaScript 等大多数编程语言中，数组第一个元素的索引是多少？",
+      "answers": [
+        { "label": "0", "correct": true, "message": "对啦！从零开始的索引意味着第一项位于索引 0。" },
+        { "label": "1", "correct": false, "message": "在零索引数组中，索引 1 实际上指向第二个元素。" },
+        { "label": "-1", "correct": false, "message": "索引 -1 要么无效，要么指向最后一个元素（如在 Python 中）。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-04",
+      "question": "对于一个 2 输入的与门（AND），何时输出为 1（True）？",
+      "answers": [
+        { "label": "其一为1", "correct": false, "message": "那是或门（OR）的特性，不是与门。" },
+        { "label": "两者都为1", "correct": true, "message": "答对了！只有当所有输入都为 1 时，与门才输出 1。" },
+        { "label": "两者都为0", "correct": false, "message": "两个输入都为 0 时，与门输出 0。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-05",
+      "question": "非门（NOT）对布尔输入 1 会做什么？",
+      "answers": [
+        { "label": "输出0", "correct": true, "message": "是的！非门（反相器）会把 1 翻转成 0，把 0 翻转成 1。" },
+        { "label": "输出1", "correct": false, "message": "非门会反转输入，而不是保持不变。" },
+        { "label": "输出2", "correct": false, "message": "布尔逻辑只有两个状态：0 和 1。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-06",
+      "question": "计算布尔表达式的值：(1 OR 0) AND (NOT 0)。",
+      "answers": [
+        { "label": "0 (假)", "correct": false, "message": "1 OR 0 结果为 1，NOT 0 结果为 1，所以 1 AND 1 等于 1。" },
+        { "label": "1 (真)", "correct": true, "message": "做得好！(1 OR 0) = 1 且 (NOT 0) = 1，因此 1 AND 1 = 1。" },
+        { "label": "未定义", "correct": false, "message": "这里的每个逻辑门都有合法输入，结果明确为 1。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-07",
+      "question": "哪个互联网系统把人类可读的域名（如 example.com）翻译成 IP 地址？",
+      "answers": [
+        { "label": "DNS", "correct": true, "message": "是的！域名系统（DNS）就像互联网的电话簿。" },
+        { "label": "HTML", "correct": false, "message": "HTML 负责构建网页内容，而不是解析地址。" },
+        { "label": "SQL", "correct": false, "message": "SQL 用于查询关系型数据库。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-08",
+      "question": "HTTP 状态码 404 告诉浏览器什么？",
+      "answers": [
+        { "label": "请求成功", "correct": false, "message": "200 OK 才表示请求成功。" },
+        { "label": "未找到", "correct": true, "message": "答对了！404 表示服务器找不到所请求的资源。" },
+        { "label": "服务器崩溃", "correct": false, "message": "500 系列状态码表示服务器错误；404 表示未找到。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-09",
+      "question": "HTTP 和 HTTPS 的主要区别是什么？",
+      "answers": [
+        { "label": "TLS加密", "correct": true, "message": "是的！HTTPS 使用 TLS 加密来保护浏览器和服务器之间的通信流量。" },
+        { "label": "可传图片", "correct": false, "message": "HTTP 和 HTTPS 都能传输图片、文字和视频。" },
+        { "label": "HTTP更快", "correct": false, "message": "核心区别在于 HTTPS 具备 TLS 安全加密。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-10",
+      "question": "哪个 SQL 关键字用来选择要从数据库表中检索哪些列？",
+      "answers": [
+        { "label": "INSERT", "correct": false, "message": "INSERT 用于向表中插入新行。" },
+        { "label": "SELECT", "correct": true, "message": "答对了！SELECT 指定要从表中读取的列。" },
+        { "label": "DELETE", "correct": false, "message": "DELETE 用于从表中删除现有行。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-11",
+      "question": "在 SQL 中，哪个子句用来过滤行，从而只返回符合条件的记录？",
+      "answers": [
+        { "label": "WHERE", "correct": true, "message": "是的！WHERE 根据条件过滤行，例如 WHERE age >= 14。" },
+        { "label": "ORDER BY", "correct": false, "message": "ORDER BY 用来对结果排序，而不是过滤掉行。" },
+        { "label": "CREATE", "correct": false, "message": "CREATE 用于定义新的表或数据库。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-12",
+      "question": "哪种加密方式在加密和解密数据时使用完全相同的密钥？",
+      "answers": [
+        { "label": "非对称加密", "correct": false, "message": "非对称加密使用成对的公钥和私钥。" },
+        { "label": "对称加密", "correct": true, "message": "对啦！对称加密在加密和解密两步中使用同一个共享密钥。" },
+        { "label": "明文", "correct": false, "message": "明文是指未加密的可读数据。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-13",
+      "question": "在非对称加密中，如果 Alice 想给 Bob 发一封密信，她应该用哪把钥匙来加密？",
+      "answers": [
+        { "label": "Bob的公钥", "correct": true, "message": "是的！任何人都可以用 Bob 的公钥加密，而只有 Bob 的私钥才能解密。" },
+        { "label": "Bob的私钥", "correct": false, "message": "Bob 绝不会把自己的私钥分享给别人。" },
+        { "label": "自己私钥", "correct": false, "message": "用 Bob 的公钥加密才能确保只有 Bob 能读懂消息。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-14",
+      "question": "在 Git 中，哪条命令会把暂存区的修改记录到仓库历史中？",
+      "answers": [
+        { "label": "git clone", "correct": false, "message": "git clone 用来下载现有的远程仓库。" },
+        { "label": "git commit", "correct": true, "message": "答对了！git commit 会把暂存的更改连同提交信息保存成一个快照。" },
+        { "label": "git status", "correct": false, "message": "git status 只查看已修改和已暂存的文件状态。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-15",
+      "question": "为什么开发者在开发新功能前要在 Git 中创建一个新分支？",
+      "answers": [
+        { "label": "隔离修改", "correct": true, "message": "是的！分支让你能开发和测试新功能，同时不会破坏主分支代码。" },
+        { "label": "删除历史", "correct": false, "message": "创建分支会清晰地保留历史，而不是删除历史。" },
+        { "label": "编译更快", "correct": false, "message": "Git 分支用来组织代码历史，不会改变编译器的速度。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-16",
+      "question": "在跟踪分支上运行 `git pull` 会发生什么？",
+      "answers": [
+        { "label": "上传提交", "correct": false, "message": "git push 上传本地提交；git pull 是把远程更新拉取下来。" },
+        { "label": "拉取并合并", "correct": true, "message": "对啦！git pull 会获取远程更新并将其合并到你的当前分支。" },
+        { "label": "删除分支", "correct": false, "message": "git branch -d 用来删除分支；git pull 用来同步更新。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-17",
+      "question": "哪种 HTTP 方法被设计用来向服务器提交新数据（例如表单）？",
+      "answers": [
+        { "label": "GET", "correct": false, "message": "GET 用于获取数据，不会在请求体中发送数据来创建资源。" },
+        { "label": "POST", "correct": true, "message": "是的！POST 在请求体中发送数据，用来创建或处理资源。" },
+        { "label": "HEAD", "correct": false, "message": "HEAD 只请求响应头，不返回响应体。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-18",
+      "question": "IP 地址在网络中用来标识什么？",
+      "answers": [
+        { "label": "设备地址", "correct": true, "message": "答对了！IP 地址唯一标识网络上的设备接口，以便数据包准确送达。" },
+        { "label": "CPU主频", "correct": false, "message": "CPU 主频以 GHz 衡量；IP 地址用于路由网络流量。" },
+        { "label": "屏幕尺寸", "correct": false, "message": "IP 地址是网络标识符，与屏幕尺寸无关。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-19",
+      "question": "像 192.168.1.10 这样的 IPv4 地址总共有多少个比特？",
+      "answers": [
+        { "label": "16位", "correct": false, "message": "4 个数字每个占 8 位，总数大于 16 位。" },
+        { "label": "32位", "correct": true, "message": "真准！四个 8 位的字节合起来一共是 32 位。" },
+        { "label": "128位", "correct": false, "message": "128 位是 IPv6 地址的长度，不是 IPv4。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-20",
+      "question": "浏览器的哪项功能直接依赖于“栈（Stack）”数据结构？",
+      "answers": [
+        { "label": "后退按钮", "correct": true, "message": "是的！点击“后退”会从历史记录栈中弹出最近访问的页面。" },
+        { "label": "字体大小", "correct": false, "message": "字体大小由 CSS 样式控制，不是由栈控制的。" },
+        { "label": "DNS缓存", "correct": false, "message": "DNS 缓存使用的是带过期时间的查找表或哈希映射。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-21",
+      "question": "哪种逻辑门仅当两个输入不同（一个为 0，一个为 1）时才输出 1？",
+      "answers": [
+        { "label": "AND", "correct": false, "message": "AND 只有当两个输入都为 1 时才输出 1。" },
+        { "label": "XOR", "correct": true, "message": "答对了！异或门（XOR）在恰好只有一个输入为 1 时输出真。" },
+        { "label": "OR", "correct": false, "message": "OR 在两个输入都为 1 时同样会输出 1。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-22",
+      "question": "SQL 语句 `SELECT COUNT(*) FROM students;` 会返回什么？",
+      "answers": [
+        { "label": "总行数", "correct": true, "message": "是的！COUNT(*) 会统计 students 表中的总记录行数。" },
+        { "label": "列名", "correct": false, "message": "COUNT(*) 返回的是一个数字，而不是表结构的列名。" },
+        { "label": "首位学生", "correct": false, "message": "它计算的是一个总数，而不是返回某条学生记录。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-23",
+      "question": "在关系型数据库表中，主键（Primary Key）有什么作用？",
+      "answers": [
+        { "label": "加密密码", "correct": false, "message": "哈希用来保护密码；主键用来标识表中的每一行。" },
+        { "label": "唯一行标识", "correct": true, "message": "答对了！每一行都有一个唯一且非空的主键。" },
+        { "label": "按字母排序", "correct": false, "message": "ORDER BY 负责排序；主键用来唯一标识记录。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-24",
+      "question": "为什么数组通过索引访问元素（例如 `arr[5]`）速度极快？",
+      "answers": [
+        { "label": "连续内存", "correct": true, "message": "是的！元素在内存中紧挨着连续存放，因此能直接算出内存地址。" },
+        { "label": "始终有序", "correct": false, "message": "数组不需要排好序就能支持直接按索引查找。" },
+        { "label": "只存文本", "correct": false, "message": "数组可以存放数字、对象或字符串；内存布局才带来了快速索引。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-25",
+      "statement": "在队列中，添加元素（入队）和移除元素（出队）是在相反的两端进行的。",
+      "truth": true,
+      "explanation": "新元素从队尾进入，从队头离开，从而保持先进先出（FIFO）的顺序。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-26",
+      "statement": "只要至少有一个输入为 1，或门（OR）就会输出 0。",
+      "truth": false,
+      "explanation": "只要至少有一个输入为 1，或门就输出 1；只有当所有输入都为 0 时才输出 0。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-27",
+      "statement": "在 Git 中，`git add` 会将更改放入暂存区，以便包含在下一次提交中。",
+      "truth": true,
+      "explanation": "在用 `git commit` 记录快照之前，先用 `git add` 暂存修改过的文件。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-28",
+      "statement": "在非对称加密中，公钥必须对所有人严格保密。",
+      "truth": false,
+      "explanation": "公钥本身就是用来公开分享的；只有私钥必须严格保密。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-29",
+      "question": "请根据用途将每一项分类为网页与命名或数据库。",
+      "categories": ["网页与命名", "数据库"],
+      "items": [
+        {
+          "id": "cmp-l4-29-1",
+          "label": "DNS",
+          "category": "网页与命名",
+          "explanation": "DNS 在互联网上把域名解析为对应的 IP 地址。"
+        },
+        {
+          "id": "cmp-l4-29-2",
+          "label": "SQL SELECT",
+          "category": "数据库",
+          "explanation": "SQL SELECT 用于从关系型数据库表中检索记录。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-30",
+      "question": "请根据存取顺序将每种数据结构分类为后进先出（LIFO）或先进先出（FIFO）。",
+      "categories": ["后进先出", "先进先出"],
+      "items": [
+        {
+          "id": "cmp-l4-30-1",
+          "label": "栈",
+          "category": "后进先出",
+          "explanation": "栈会最先弹出最近压入的元素（Last-In, First-Out）。"
+        },
+        {
+          "id": "cmp-l4-30-2",
+          "label": "队列",
+          "category": "先进先出",
+          "explanation": "队列会最先移除最早入队的元素（First-In, First-Out）。"
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-01",
+      "question": "在长度为 n 的有序数组上进行二分查找，最坏情况下的时间复杂度是多少？",
+      "answers": [
+        { "label": "O(log n)", "correct": true, "message": "答对了！每次比较都会把剩余搜索空间缩小一半，因此是对数时间复杂度。" },
+        { "label": "O(n)", "correct": false, "message": "O(n) 是线性查找；二分查找不需要逐个扫描所有元素。" },
+        { "label": "O(n^2)", "correct": false, "message": "O(n^2) 常见于冒泡排序等嵌套循环，不是二分查找。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-02",
+      "question": "哪个大 O 复杂度表示常数时间访问，例如通过索引读取数组元素？",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "O(n) 会随输入规模线性增长。" },
+        { "label": "O(1)", "correct": true, "message": "是的！O(1) 表示无论 n 多大，操作所需的步骤数都相同。" },
+        { "label": "O(log n)", "correct": false, "message": "O(log n) 仍会随 n 增大而缓慢增长。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-03",
+      "question": "归并排序（Merge Sort）对 n 个元素排序的平均时间复杂度是多少？",
+      "answers": [
+        { "label": "O(n log n)", "correct": true, "message": "真准！分割共需 log n 层，每一层的归并需要 O(n) 的工作量。" },
+        { "label": "O(n)", "correct": false, "message": "在一般情形下，基于比较的排序至少需要 O(n log n) 时间。" },
+        { "label": "O(2^n)", "correct": false, "message": "归并排序是高效的多项式时间算法，不是指数级。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-04",
+      "question": "哪个关键部分可以防止递归函数无限调用自己直到发生栈溢出？",
+      "answers": [
+        { "label": "全局循环", "correct": false, "message": "递归不依赖全局循环来终止。" },
+        { "label": "基线条件", "correct": true, "message": "答对了！基线条件（Base case）会直接返回结果而不再发起递归调用。" },
+        { "label": "指针强转", "correct": false, "message": "类型转换无法阻止无限递归。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-05",
+      "question": "哪两个性质表明一个问题非常适合用动态规划（DP）来解决？",
+      "answers": [
+        { "label": "重叠与最优", "correct": true, "message": "是的！重叠子问题与最优子结构使问题适合采用记忆化或制表法。" },
+        { "label": "贪心与随机", "correct": false, "message": "随机性并不是动态规划的要求。" },
+        { "label": "有序与线性", "correct": false, "message": "动态规划适用于许多图、序列和优化问题，不限于有序数组。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-06",
+      "question": "记忆化搜索是如何把朴素递归斐波那契数列从 O(2^n) 加速到 O(n) 的？",
+      "answers": [
+        { "label": "跳过基线", "correct": false, "message": "依然需要基线条件来开始填充缓存。" },
+        { "label": "缓存子结果", "correct": true, "message": "对啦！存储每个已计算过的 fib(k) 可以避免重复计算相同的子树。" },
+        { "label": "使用UDP", "correct": false, "message": "UDP 是一种网络协议，与递归缓存无关。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-07",
+      "question": "在操作系统中，同一进程内的多个线程与相互独立的进程有何不同？",
+      "answers": [
+        { "label": "共享内存", "correct": true, "message": "答对了！同一进程中的线程共享同一个地址空间和堆内存。" },
+        { "label": "无CPU时间", "correct": false, "message": "线程和进程一样会被调度到 CPU 核心上执行。" },
+        { "label": "独立磁盘", "correct": false, "message": "进程和线程是执行抽象概念，而不是独立的磁盘。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-08",
+      "question": "线程 A 持有锁 1 并等待锁 2，同时线程 B 持有锁 2 并等待锁 1，这会导致什么情况？",
+      "answers": [
+        { "label": "饥饿", "correct": false, "message": "饥饿是指可运行线程长期分不到 CPU 时间；这种相互等待是死锁。" },
+        { "label": "死锁", "correct": true, "message": "是的！对彼此持有的锁形成循环等待会永久阻塞两个线程，即死锁。" },
+        { "label": "抖动", "correct": false, "message": "抖动是指过度的虚拟内存分页换入换出，而不是锁竞争。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-09",
+      "question": "如果要求所有线程必须严格按全局编号顺序获取锁，这破坏了科夫曼（Coffman）的哪个死锁条件？",
+      "answers": [
+        { "label": "循环等待", "correct": true, "message": "完全正确！给锁排序消除了资源分配图中的环路。" },
+        { "label": "互斥条件", "correct": false, "message": "锁仍然同一时间只允许一个持有者。" },
+        { "label": "上下文切换", "correct": false, "message": "上下文切换是正常的系统调度机制，不是科夫曼四个死锁条件之一。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-10",
+      "question": "为什么 TCP 在发送应用数据之前要先进行三次握手（SYN、SYN-ACK、ACK）？",
+      "answers": [
+        { "label": "加密载荷", "correct": false, "message": "加密是由 TLS 在 TCP 建立连接后完成的。" },
+        { "label": "建立可靠链", "correct": true, "message": "是的！三次握手同步双方序列号，以建立可靠的连接。" },
+        { "label": "压缩字节", "correct": false, "message": "TCP 保证有序传输，而不是压缩有效载荷。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-11",
+      "question": "为什么实时多人游戏或语音通话经常更青睐 UDP 而非 TCP？",
+      "answers": [
+        { "label": "延迟更低", "correct": true, "message": "对啦！UDP 省去了连接建立和重传阻塞，从而保持低延迟。" },
+        { "label": "零丢包", "correct": false, "message": "UDP 不保证送达，也无法防止丢包。" },
+        { "label": "内置SQL", "correct": false, "message": "UDP 是传输层协议，与 SQL 无关。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-12",
+      "question": "在关系型数据库规范化中，第一范式（1NF）有什么要求？",
+      "answers": [
+        { "label": "原子值", "correct": true, "message": "是的！1NF 要求每个单元格只能存单个不可再分的原子值，不能有重复组。" },
+        { "label": "无外键", "correct": false, "message": "外键对规范化的关系表至关重要。" },
+        { "label": "单一表", "correct": false, "message": "规范化正是把数据拆分到多个相互关联的表中。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-13",
+      "question": "哪一级范式消除了传递依赖，使非主属性只直接依赖于主键？",
+      "answers": [
+        { "label": "1NF", "correct": false, "message": "1NF 只保证原子值和行的唯一性。" },
+        { "label": "3NF", "correct": true, "message": "答对了！第三范式（3NF）消除了非主键列之间的传递依赖。" },
+        { "label": "未规范化", "correct": false, "message": "未规范化的表允许冗余和嵌套数据。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-14",
+      "question": "为什么像 SHA-256 这样的密码学哈希函数被称为“单向”（抗抗原像攻击）？",
+      "answers": [
+        { "label": "不可逆推", "correct": true, "message": "是的！仅根据哈希摘要在计算上几乎不可能还原出原始输入。" },
+        { "label": "输出会变", "correct": false, "message": "哈希是确定性的：相同输入永远产生完全相同的摘要。" },
+        { "label": "使用私钥", "correct": false, "message": "普通密码学哈希不使用密钥（不同于 HMAC 或数字签名）。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-15",
+      "question": "为什么服务器在哈希用户密码前应该为每个密码加上唯一的随机“盐（salt）”？",
+      "answers": [
+        { "label": "防彩虹表", "correct": true, "message": "答对了！加盐确保相同密码也会生成不同哈希值，从而抵御预计算彩虹表攻击。" },
+        { "label": "允许解密", "correct": false, "message": "哈希值从不被解密；加盐是为了让每个哈希结果唯一。" },
+        { "label": "缩短哈希", "correct": false, "message": "无论输入多长，SHA-256 的输出长度始终为 256 位。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-16",
+      "question": "在公钥密码学中，Alice 如何创建一个任何人都能验证确实来自她的数字签名？",
+      "answers": [
+        { "label": "用公钥签名", "correct": false, "message": "任何人都拥有 Alice 的公钥，因此用它签名无法证明身份。" },
+        { "label": "用私钥签名", "correct": true, "message": "是的！Alice 用她的私钥对摘要签名，其他人用她的公钥来验证。" },
+        { "label": "发送明文", "correct": false, "message": "没有密码学签名的明文很容易被伪造。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-17",
+      "question": "如果某算法的时间复杂度是 O(n^2)，当输入规模 n 翻倍（2n）时，运行时间大约变为原来的几倍？",
+      "answers": [
+        { "label": "慢2倍", "correct": false, "message": "翻倍变为 2 倍对应的是线性 O(n) 算法。" },
+        { "label": "慢4倍", "correct": true, "message": "对啦！(2n)^2 = 4n^2，因此输入翻倍会使工作量变为四倍。" },
+        { "label": "速度不变", "correct": false, "message": "只有 O(1) 的运行时间才保持恒定。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-18",
+      "question": "操作系统的哪种机制会保存当前线程的寄存器状态，并将另一个线程的状态加载到 CPU 核心上？",
+      "answers": [
+        { "label": "上下文切换", "correct": true, "message": "是的！上下文切换会在线程或进程之间切换 CPU 的执行状态。" },
+        { "label": "垃圾回收", "correct": false, "message": "垃圾回收用来释放堆内存中无法访问的对象。" },
+        { "label": "分支预测", "correct": false, "message": "分支预测是硬件流水线中猜测条件跳转方向的技术。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-19",
+      "question": "在 TLS（HTTPS）中，为什么握手阶段用非对称加密，之后却改用对称加密？",
+      "answers": [
+        { "label": "对称更快", "correct": true, "message": "答对了！先用非对称密钥安全协商出共享会话密钥，再用高速的对称 AES 加密大量数据。" },
+        { "label": "AES不安全", "correct": false, "message": "AES 非常安全，而且每字节加密速度比 RSA 或 ECDHE 快得多。" },
+        { "label": "禁用RSA", "correct": false, "message": "TCP 可以传输任意字节，并不禁止 RSA；是性能考量推动了这种混合设计。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-20",
+      "question": "对于哈希函数 h(x)，“哈希碰撞（hash collision）”是什么意思？",
+      "answers": [
+        { "label": "h(a)==h(b)", "correct": true, "message": "是的！当两个不同的输入 a 和 b 产生了相同的哈希输出时，就发生了碰撞。" },
+        { "label": "输出为零", "correct": false, "message": "碰撞指的是两个输入共享同一个摘要，而不是输出为零。" },
+        { "label": "内存泄漏", "correct": false, "message": "碰撞是将大输入空间映射到固定长度摘要时的数学性质。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-21",
+      "question": "在未规范化的表中，如果删除某门课的唯一学生时连课程名称也一并删掉了，这属于哪种异常？",
+      "answers": [
+        { "label": "删除异常", "correct": true, "message": "答对了！把不相关的实体耦合在一张表中会导致插入、更新和删除异常。" },
+        { "label": "竞态条件", "correct": false, "message": "竞态条件是并发编程的时序错误，不是数据库模式规范化缺陷。" },
+        { "label": "栈下溢", "correct": false, "message": "栈下溢是指从空栈中弹出元素。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-22",
+      "question": "在大 O 表示法中，`3n^2 + 50n + 100` 化简后的复杂度是多少？",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "当 n 变得很大时，二次项 n^2 会主导线性项 n。" },
+        { "label": "O(n^2)", "correct": true, "message": "是的！大 O 表示法会舍去常数系数和低阶项，只保留 O(n^2)。" },
+        { "label": "O(3n^2)", "correct": false, "message": "渐近大 O 表示法中会省略像 3 这样的前导常数因子。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-23",
+      "question": "动态规划中“自底向上的制表法”与“自顶向下的记忆化”有何不同？",
+      "answers": [
+        { "label": "迭代填表", "correct": true, "message": "对啦！制表法从最小子问题开始迭代填充表格，避免了递归调用开销。" },
+        { "label": "使用随机性", "correct": false, "message": "记忆化搜索和制表法都是确定性的。" },
+        { "label": "指数时间", "correct": false, "message": "两者都能避免重复求解子问题，通常都在多项式时间内运行。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-24",
+      "question": "哪种 TCP 机制可以防止快速发送方压垮慢速接收方的缓冲区？",
+      "answers": [
+        { "label": "流量控制", "correct": true, "message": "是的！接收方会通告自己的接收窗口（rwnd）来调节发送方的速率。" },
+        { "label": "DNS查询", "correct": false, "message": "DNS 查询用于在传输之前解析域名，不负责缓冲区流量控制。" },
+        { "label": "端口敲门", "correct": false, "message": "端口敲门是一种防火墙技术，不是 TCP 缓冲控制机制。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-25",
+      "statement": "由于线程共享同一进程的地址空间，两个线程未加同步地写入同一变量会导致数据竞争。",
+      "truth": true,
+      "explanation": "共享内存需要互斥锁或原子操作等同步原语来防止并发写入竞争。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-26",
+      "statement": "UDP 保证数据包总是严格按照发送时的顺序到达。",
+      "truth": false,
+      "explanation": "UDP 是无连接且不可靠的；数据包可能乱序到达、重复或丢失。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-27",
+      "statement": "在大 O 分析中，当 n 非常大时，O(n log n) 排序算法的扩展性总是优于 O(n^2) 算法。",
+      "truth": true,
+      "explanation": "随着 n 趋于巨大，n^2 的增长速度在渐近意义上远快于 n log n。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-28",
+      "statement": "SHA-256 加密只要拥有正确的哈希密钥就能解密出原始消息。",
+      "truth": false,
+      "explanation": "SHA-256 是单向密码学哈希函数，而不是可逆加密，且不使用密钥。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-29",
+      "question": "请将每种传输特性分类为 TCP 或 UDP。",
+      "categories": ["TCP", "UDP"],
+      "items": [
+        {
+          "id": "cmp-l5-29-1",
+          "label": "有序传输",
+          "category": "TCP",
+          "explanation": "TCP 使用序列号和确认机制来保证字节流的有序、可靠传输。"
+        },
+        {
+          "id": "cmp-l5-29-2",
+          "label": "无连接",
+          "category": "UDP",
+          "explanation": "UDP 发送数据报无需握手或维护连接状态，开销极低。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-30",
+      "question": "请将每种密码学工具分类为可逆加密或单向哈希。",
+      "categories": ["可逆加密", "单向哈希"],
+      "items": [
+        {
+          "id": "cmp-l5-30-1",
+          "label": "AES-256",
+          "category": "可逆加密",
+          "explanation": "AES-256 是对称分组密码，可用密钥加密并解密还原数据。"
+        },
+        {
+          "id": "cmp-l5-30-2",
+          "label": "SHA-256",
+          "category": "单向哈希",
+          "explanation": "SHA-256 将任意输入映射为定长 256 位摘要，无法逆向还原。"
+        }
+      ]
+    }
+  ]
+}

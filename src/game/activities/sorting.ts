@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { style } from '../ui/style';
+import { t } from '../i18n';
 import type { SortingQuestion } from '../systems/questionPlan';
 import type { SectionHeader } from './questions';
 import type { WorldScene } from '../scenes/WorldScene';
@@ -19,7 +20,7 @@ export type Chest = { questionId: string; x: number; label: string; sprite: Phas
 
 export function createSorting(this: WorldScene, question: SortingQuestion, index: number) {
   const offset = index * 960;
-  const message = this.questionHeader(question.question, index, 'Stand near a sack and press F / PICK to pick it up or drop it.');
+  const message = this.questionHeader(question.question, index, t('hintSorting'));
   question.items.forEach((food, i) => {
     const x = offset + 180 + i * 130;
     const image = this.add.image(0, 25, 'carry-sack').setOrigin(0.5, 1).setDisplaySize(39, 48);
@@ -60,7 +61,7 @@ export function pickFood(this: WorldScene) {
   this.carriedFood = food;
   food.pickupBlocked = false;
   food.view.setVisible(false);
-  food.message.setText(`Carrying: ${food.name}`);
+  food.message.setText(t('carryingItem', { item: food.name }));
   this.tone(520, 0);
 }
 
@@ -70,7 +71,7 @@ export function dropFood(this: WorldScene) {
   food.x = this.p.x;
   food.pickupBlocked = false;
   food.view.setPosition(food.x, C.floorY - 25).setVisible(true);
-  food.message.setText(`Dropped ${food.name}. Press F / PICK to pick it up again.`);
+  food.message.setText(t('droppedItem', { item: food.name }));
   this.carriedFood = undefined;
 }
 
@@ -82,19 +83,19 @@ export function updateSorting(this: WorldScene) {
   }
   if (!this.carriedFood) return;
   const food = this.carriedFood;
-  food.message.setText(`Carrying: ${food.name}`);
+  food.message.setText(t('carryingItem', { item: food.name }));
   const chest = this.chests.find(item => item.questionId === food.questionId &&
     Math.abs(this.p.x - item.x) < CHEST_DROP_DISTANCE && this.p.y > C.floorY - 105);
   if (!chest) return;
   if (food.group === chest.label) {
     food.collected = true;
     this.completeActivity(food.id);
-    food.message.setText(`Correct! ${food.explanation}`);
+    food.message.setText(`${t('correctPrefix')} ${food.explanation}`);
   } else {
     food.view.setVisible(true);
     food.pickupBlocked = false;
     this.recordMistake(food.id, `Which chest should ${food.name} go in?`, food.explanation);
-    food.message.setText(`${food.name} does not belong in this chest. Press F / PICK to try another!`);
+    food.message.setText(t('wrongChest', { item: food.name }));
     this.tone(180, 0);
   }
   this.carriedFood = undefined;

@@ -1,0 +1,3022 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-01",
+      "question": "Welcher helle Stern erhellt unseren Taghimmel und hält die Erde warm?",
+      "answers": [
+        {
+          "label": "Die Sonne",
+          "correct": true,
+          "message": "Ja! Die Sonne ist ein Stern, der der Erde jeden Tag Licht und Wärme schenkt."
+        },
+        {
+          "label": "Der Mond",
+          "correct": false,
+          "message": "Der Mond wirft nachts Sonnenlicht zurück und erzeugt keine eigene Wärme."
+        },
+        {
+          "label": "Eine Wolke",
+          "correct": false,
+          "message": "Wolken bestehen aus winzigen Wassertröpfchen und können Sonnenlicht sogar verdecken."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-02",
+      "question": "Welcher Teil einer Pflanze wächst unter der Erde und nimmt Wasser auf?",
+      "answers": [
+        {
+          "label": "Blätter",
+          "correct": false,
+          "message": "Blätter fangen über der Erde Sonnenlicht ein, um Nahrung herzustellen."
+        },
+        {
+          "label": "Wurzeln",
+          "correct": true,
+          "message": "Richtig! Wurzeln halten die Pflanze im Boden fest und saugen Wasser auf."
+        },
+        {
+          "label": "Blütenblätter",
+          "correct": false,
+          "message": "Blütenblätter sind die bunten Teile einer Blume über der Erde."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-03",
+      "question": "Welches Sinnesorgan benutzt du, um einen singenden Vogel zu hören?",
+      "answers": [
+        {
+          "label": "Augen",
+          "correct": false,
+          "message": "Augen sind zum Sehen von Formen und Farben da, nicht zum Hören."
+        },
+        {
+          "label": "Nase",
+          "correct": false,
+          "message": "Deine Nase ist zum Riechen von Düften in der Luft da."
+        },
+        {
+          "label": "Ohren",
+          "correct": true,
+          "message": "Genau! Ohren fangen Schallwellen auf, damit du hören kannst."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-04",
+      "question": "Was passiert mit einem Eiswürfel, wenn er warm wird?",
+      "answers": [
+        {
+          "label": "Er schmilzt",
+          "correct": true,
+          "message": "Ja! Wärme verwandelt festes Eis in flüssiges Wasser."
+        },
+        {
+          "label": "Er gefriert",
+          "correct": false,
+          "message": "Gefrieren passiert, wenn flüssiges Wasser sehr kalt wird, nicht warm."
+        },
+        {
+          "label": "Er keimt",
+          "correct": false,
+          "message": "Samen keimen zu Pflanzen, während Eis gefrorenes Wasser ist."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-05",
+      "question": "Welches Tier atmet unter Wasser mit Kiemen?",
+      "answers": [
+        {
+          "label": "Kaninchen",
+          "correct": false,
+          "message": "Kaninchen leben an Land und atmen Luft mit der Lunge."
+        },
+        {
+          "label": "Goldfisch",
+          "correct": true,
+          "message": "Volltreffer! Goldfische nutzen Kiemen, um Sauerstoff aus dem Wasser zu holen."
+        },
+        {
+          "label": "Spatz",
+          "correct": false,
+          "message": "Spatzen sind Vögel und atmen Luft über ihre Lunge."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-06",
+      "question": "Bei welchem Wetter fallen gefrorene weiße Flocken aus den Wolken?",
+      "answers": [
+        {
+          "label": "Schnee",
+          "correct": true,
+          "message": "Richtig! Schnee fällt bei Frost als winzige Eiskristalle vom Himmel."
+        },
+        {
+          "label": "Wind",
+          "correct": false,
+          "message": "Wind ist bewegte Luft, keine fallenden Eiskristalle."
+        },
+        {
+          "label": "Regen",
+          "correct": false,
+          "message": "Regen besteht aus flüssigen Wassertropfen bei wärmerer Luft."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-07",
+      "question": "Welcher Sinn lässt dich spüren, ob ein Stein rau oder glatt ist?",
+      "answers": [
+        {
+          "label": "Geschmack",
+          "correct": false,
+          "message": "Mit dem Geschmackssinn erkennst du Aromen wie süß oder sauer auf der Zunge."
+        },
+        {
+          "label": "Tastsinn",
+          "correct": true,
+          "message": "Ja! Über die Haut nutzt du deinen Tastsinn, um Oberflächen zu fühlen."
+        },
+        {
+          "label": "Geruch",
+          "correct": false,
+          "message": "Der Geruchssinn nimmt Düfte über die Nase wahr."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-08",
+      "question": "Was davon ist eine Flüssigkeit, die du in eine Tasse gießen kannst?",
+      "answers": [
+        {
+          "label": "Holzklotz",
+          "correct": false,
+          "message": "Ein Holzklotz ist ein Feststoff, der seine eigene Form behält."
+        },
+        {
+          "label": "Kieselstein",
+          "correct": false,
+          "message": "Ein Kieselstein ist ein harter, fester Stein."
+        },
+        {
+          "label": "Milch",
+          "correct": true,
+          "message": "Richtig! Milch ist eine Flüssigkeit, die fließt und die Form der Tasse annimmt."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-09",
+      "question": "Was brauchen grüne Blätter vom Himmel, damit eine Pflanze wachsen kann?",
+      "answers": [
+        {
+          "label": "Sonnenlicht",
+          "correct": true,
+          "message": "Ja! Pflanzen nutzen Sonnenlicht, um Nahrung zum Wachsen herzustellen."
+        },
+        {
+          "label": "Mondlicht",
+          "correct": false,
+          "message": "Mondlicht ist viel zu schwach, damit Pflanzen Nahrung herstellen können."
+        },
+        {
+          "label": "Schneeflocken",
+          "correct": false,
+          "message": "Schneeflocken sind gefrorenes Wasser und liefern den Blättern keine Energie."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-10",
+      "question": "Welches Tier schlüpft aus einem Ei und hat Federn?",
+      "answers": [
+        {
+          "label": "Hundewelpe",
+          "correct": false,
+          "message": "Welpen sind Säugetiere, die lebend geboren werden und Fell haben."
+        },
+        {
+          "label": "Entenküken",
+          "correct": true,
+          "message": "Genau! Entenküken sind Vögel, die mit weichen Federn aus Eiern schlüpfen."
+        },
+        {
+          "label": "Kätzchen",
+          "correct": false,
+          "message": "Kätzchen sind pelzige Säugetiere und schlüpfen nicht aus Eiern."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-11",
+      "question": "Wodurch entstehen Tag und Nacht auf der Erde?",
+      "answers": [
+        {
+          "label": "Ziehende Wolken",
+          "correct": false,
+          "message": "Wolken werfen zwar Schatten, erzeugen aber keinen Tag-Nacht-Wechsel."
+        },
+        {
+          "label": "Wehender Wind",
+          "correct": false,
+          "message": "Wind bewegt die Luft, aber nicht das Sonnenlicht auf der Erde."
+        },
+        {
+          "label": "Erdrotation",
+          "correct": true,
+          "message": "Richtig! Während sich die Erde dreht, hat die Sonnenseite Tag und die abgewandte Seite Nacht."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-12",
+      "question": "Welches Getränk fühlt sich auf deiner Zunge am kältesten an?",
+      "answers": [
+        {
+          "label": "Heißer Kakao",
+          "correct": false,
+          "message": "Heißer Kakao ist aufgewärmt und nicht kalt."
+        },
+        {
+          "label": "Eiswasser",
+          "correct": true,
+          "message": "Ja! Eis kühlt das Wasser auf eine sehr niedrige Temperatur herunter."
+        },
+        {
+          "label": "Warme Suppe",
+          "correct": false,
+          "message": "Suppe wird meistens warm oder heiß gegessen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-13",
+      "question": "Welcher Teil einer Pflanze hält die Blätter und Blüten oben?",
+      "answers": [
+        {
+          "label": "Stängel",
+          "correct": true,
+          "message": "Super! Der Stängel stützt die Pflanze und leitet Wasser nach oben."
+        },
+        {
+          "label": "Samen",
+          "correct": false,
+          "message": "Aus einem Samen wächst eine neue Pflanze; er hält nicht die Blätter hoch."
+        },
+        {
+          "label": "Erde",
+          "correct": false,
+          "message": "Erde ist der Boden, in dem die Pflanze wächst, kein Pflanzenteil."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-14",
+      "question": "Welcher Sinn hilft dir, den süßen Duft einer Blume wahrzunehmen?",
+      "answers": [
+        {
+          "label": "Hören",
+          "correct": false,
+          "message": "Das Hören ist für Geräusche zuständig, nicht für Düfte."
+        },
+        {
+          "label": "Riechen",
+          "correct": true,
+          "message": "Ja! Deine Nase nimmt Gerüche wahr, die durch die Luft schweben."
+        },
+        {
+          "label": "Sehen",
+          "correct": false,
+          "message": "Mit dem Sehen erkennst du die Farben einer Blume, aber nicht ihren Duft."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-15",
+      "question": "Welcher Gegenstand ist ein Feststoff, der seine eigene Form behält?",
+      "answers": [
+        {
+          "label": "Apfelsaft",
+          "correct": false,
+          "message": "Apfelsaft ist eine Flüssigkeit, die spritzt und fließt."
+        },
+        {
+          "label": "Regenwasser",
+          "correct": false,
+          "message": "Regenwasser ist flüssig."
+        },
+        {
+          "label": "Löffel",
+          "correct": true,
+          "message": "Richtig! Ein Löffel ist ein Feststoff, weil er seine feste Form behält."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-16",
+      "question": "Welches Tier bewegt sich fort, indem es mit kräftigen Hinterbeinen hüpft?",
+      "answers": [
+        {
+          "label": "Frosch",
+          "correct": true,
+          "message": "Ja! Frösche nutzen ihre starken Hinterbeine für weite Sprünge."
+        },
+        {
+          "label": "Schnecke",
+          "correct": false,
+          "message": "Schnecken gleiten langsam auf einem muskulösen Fuß."
+        },
+        {
+          "label": "Regenwurm",
+          "correct": false,
+          "message": "Regenwürmer schlängeln und kriechen durch die Erde."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-17",
+      "question": "Was siehst du nach dem Regen am Himmel, wenn Sonnenlicht durch Wassertropfen scheint?",
+      "answers": [
+        {
+          "label": "Schneesturm",
+          "correct": false,
+          "message": "Ein Schneesturm ist ein heftiger, windiger Sturm mit Schnee."
+        },
+        {
+          "label": "Regenbogen",
+          "correct": true,
+          "message": "Genau! Regentropfen brechen das Sonnenlicht zu einem bunten Regenbogen."
+        },
+        {
+          "label": "Nebel",
+          "correct": false,
+          "message": "Nebel ist eine Wolke nahe am Boden, kein bunter Bogen am Himmel."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-18",
+      "question": "Was steckt in einem Apfel, aus dem ein neuer Apfelbaum wachsen kann?",
+      "answers": [
+        {
+          "label": "Saft",
+          "correct": false,
+          "message": "Saft ist die süße Flüssigkeit in der Frucht, kein Startpunkt für einen Baum."
+        },
+        {
+          "label": "Schale",
+          "correct": false,
+          "message": "Die Schale schützt den Apfel von außen."
+        },
+        {
+          "label": "Kerne",
+          "correct": true,
+          "message": "Ja! Aus den Kernen (Samen) können neue Bäume keimen und wachsen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-19",
+      "question": "Welche Jahreszeit ist normalerweise die heißeste Zeit des Jahres?",
+      "answers": [
+        {
+          "label": "Sommer",
+          "correct": true,
+          "message": "Richtig! Der Sommer bringt die wärmsten Tage und das meiste Sonnenlicht."
+        },
+        {
+          "label": "Winter",
+          "correct": false,
+          "message": "Der Winter ist die kälteste Jahreszeit."
+        },
+        {
+          "label": "Herbst",
+          "correct": false,
+          "message": "Im Herbst kühlt das Wetter nach dem Sommer wieder ab."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-20",
+      "question": "Welches Sinnesorgan hilft dir, die Farbe eines Marienkäfers zu sehen?",
+      "answers": [
+        {
+          "label": "Zunge",
+          "correct": false,
+          "message": "Deine Zunge ist zum Schmecken von Essen da."
+        },
+        {
+          "label": "Augen",
+          "correct": true,
+          "message": "Ja! Augen nehmen Licht auf, damit du Farben und Formen siehst."
+        },
+        {
+          "label": "Hände",
+          "correct": false,
+          "message": "Hände fühlen Oberflächen und Temperatur, aber keine Farben."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-21",
+      "question": "Welches Tier ist hauptsächlich nachts wach?",
+      "answers": [
+        {
+          "label": "Schmetterling",
+          "correct": false,
+          "message": "Die meisten Schmetterlinge fliegen tagsüber in der Wärme zu Blumen."
+        },
+        {
+          "label": "Rotkehlchen",
+          "correct": false,
+          "message": "Rotkehlchen suchen tagsüber nach Würmern und singen."
+        },
+        {
+          "label": "Eule",
+          "correct": true,
+          "message": "Volltreffer! Eulen haben große Augen und ein scharfes Gehör für die Jagd bei Nacht."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-22",
+      "question": "Was passiert, wenn du flüssiges Wasser in ein Gefrierfach stellst?",
+      "answers": [
+        {
+          "label": "Es wird fest",
+          "correct": true,
+          "message": "Ja! Durch Kälte gefriert das Wasser zu festem Eis."
+        },
+        {
+          "label": "Es kocht",
+          "correct": false,
+          "message": "Wasser kocht nur bei großer Hitze, nicht bei Kälte."
+        },
+        {
+          "label": "Es wird grün",
+          "correct": false,
+          "message": "Gefrieren verändert den Zustand des Wassers, aber nicht seine Farbe."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-23",
+      "question": "Welches Lebewesen braucht Nahrung und Wasser, um am Leben zu bleiben?",
+      "answers": [
+        {
+          "label": "Spielzeugauto",
+          "correct": false,
+          "message": "Ein Spielzeugauto ist unbelebt und frisst oder trinkt nicht."
+        },
+        {
+          "label": "Hund",
+          "correct": true,
+          "message": "Richtig! Hunde sind lebende Tiere, die Futter und Wasser brauchen."
+        },
+        {
+          "label": "Stein",
+          "correct": false,
+          "message": "Steine sind nicht lebendig und wachsen oder fressen nie."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-24",
+      "question": "Was davon gibt Wärme ab, um einen Raum zu wärmen?",
+      "answers": [
+        {
+          "label": "Schneeball",
+          "correct": false,
+          "message": "Ein Schneeball ist eiskalt und schmilzt in einem warmen Raum."
+        },
+        {
+          "label": "Wassereis",
+          "correct": false,
+          "message": "Wassereis ist gefroren und fühlt sich kalt an."
+        },
+        {
+          "label": "Lagerfeuer",
+          "correct": true,
+          "message": "Ja! Brennendes Holz im Lagerfeuer spendet Licht und Wärme."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-25",
+      "statement": "Pflanzen sind Lebewesen, die mit der Zeit größer werden können.",
+      "truth": true,
+      "explanation": "Pflanzen leben: Sie nehmen Wasser, Sonnenlicht und Luft auf, um zu wachsen und Samen zu bilden."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-26",
+      "statement": "Ein fester Backstein fließt wie Wasser und ändert seine Form beim Ausgießen.",
+      "truth": false,
+      "explanation": "Feststoffe behalten ihre eigene Form, während Flüssigkeiten fließen und sich dem Gefäß anpassen."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-27",
+      "statement": "Mit deiner Zunge schmeckst du, ob eine Zitrone sauer ist.",
+      "truth": true,
+      "explanation": "Geschmacksknospen auf der Zunge erkennen Geschmäcker wie sauer, süß, salzig und bitter."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-28",
+      "statement": "Die Sonne verschwindet jede Nacht für immer.",
+      "truth": false,
+      "explanation": "Die Sonne scheint weiter, aber deine Seite der Erde dreht sich nachts von ihr weg."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-29",
+      "question": "Ordne jeden Gegenstand als Feststoff oder Flüssigkeit ein.",
+      "categories": [
+        "Feststoff",
+        "Flüssigkeit"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-29-a",
+          "label": "Bleistift",
+          "category": "Feststoff",
+          "explanation": "Ein Bleistift ist ein Feststoff, weil er seine Form behält."
+        },
+        {
+          "id": "sci-l1-29-b",
+          "label": "Orangensaft",
+          "category": "Flüssigkeit",
+          "explanation": "Orangensaft ist eine Flüssigkeit, weil man ihn gießen kann und er fließt."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-30",
+      "question": "Ordne jedes Objekt als lebendig oder unbelebt ein.",
+      "categories": [
+        "Lebendig",
+        "Unbelebt"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-30-a",
+          "label": "Eiche",
+          "category": "Lebendig",
+          "explanation": "Eine Eiche wächst, nutzt Sonnenlicht und Wasser und bildet Eicheln."
+        },
+        {
+          "id": "sci-l1-30-b",
+          "label": "Glasmurmel",
+          "category": "Unbelebt",
+          "explanation": "Eine Glasmurmel atmet nicht, wächst nicht und braucht keine Nahrung."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-01",
+      "question": "Welcher Planet unseres Sonnensystems liegt der Sonne am nächsten?",
+      "answers": [
+        {
+          "label": "Merkur",
+          "correct": true,
+          "message": "Richtig! Merkur ist der innerste Planet auf der engsten Bahn um die Sonne."
+        },
+        {
+          "label": "Mars",
+          "correct": false,
+          "message": "Mars ist der vierte Planet von der Sonne und weiter draußen als die Erde."
+        },
+        {
+          "label": "Saturn",
+          "correct": false,
+          "message": "Saturn ist ein weit entfernter Gasriese mit hellen Ringen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-02",
+      "question": "Wie nennt man in einer Nahrungskette ein Lebewesen, das mithilfe von Sonnenlicht eigene Nahrung herstellt?",
+      "answers": [
+        {
+          "label": "Raubtier",
+          "correct": false,
+          "message": "Ein Raubtier jagt und frisst andere Tiere."
+        },
+        {
+          "label": "Produzent",
+          "correct": true,
+          "message": "Ja! Pflanzen sind Produzenten, weil sie aus Sonnenlicht Nahrung produzieren."
+        },
+        {
+          "label": "Aasfresser",
+          "correct": false,
+          "message": "Aasfresser ernähren sich von bereits toten Tieren."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-03",
+      "question": "Welcher Aggregatzustand breitet sich aus, um den gesamten Behälter auszufüllen?",
+      "answers": [
+        {
+          "label": "Fest",
+          "correct": false,
+          "message": "Ein Feststoff behält eine feste Form und ein festes Volumen."
+        },
+        {
+          "label": "Flüssig",
+          "correct": false,
+          "message": "Eine Flüssigkeit füllt nur den unteren Teil eines Gefäßes bei gleichbleibendem Volumen."
+        },
+        {
+          "label": "Gasförmig",
+          "correct": true,
+          "message": "Genau! Gasteilchen bewegen sich frei und dehnen sich im ganzen Raum aus."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-04",
+      "question": "Was passiert, wenn der Nordpol eines Magneten auf den Südpol eines anderen trifft?",
+      "answers": [
+        {
+          "label": "Ziehen sich an",
+          "correct": true,
+          "message": "Richtig! Ungleichnamige Magnetpole ziehen einander an."
+        },
+        {
+          "label": "Stoßen sich ab",
+          "correct": false,
+          "message": "Nur gleichnamige Pole, etwa Nord und Nord, stoßen einander ab."
+        },
+        {
+          "label": "Sie schmelzen",
+          "correct": false,
+          "message": "Magnete ziehen sich an oder stoßen sich ab, ohne zu schmelzen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-05",
+      "question": "Welches Organ im menschlichen Körper pumpt Blut durch alle Blutgefäße?",
+      "answers": [
+        {
+          "label": "Magen",
+          "correct": false,
+          "message": "Der Magen zerkleinert Nahrung bei der Verdauung."
+        },
+        {
+          "label": "Herz",
+          "correct": true,
+          "message": "Ja! Dein Herz ist ein kräftiger Muskel, der Blut durch den Körper pumpt."
+        },
+        {
+          "label": "Lunge",
+          "correct": false,
+          "message": "Deine Lunge nimmt beim Atmen Sauerstoff in den Körper auf."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-06",
+      "question": "Welches Stadium folgt im Lebenszyklus eines Schmetterlings direkt nach der Raupe?",
+      "answers": [
+        {
+          "label": "Ei",
+          "correct": false,
+          "message": "Das Ei ist das erste Stadium, noch bevor die Raupe schlüpft."
+        },
+        {
+          "label": "Nachtfalter",
+          "correct": false,
+          "message": "Die Raupe eines Tagfalters wird zu einem Schmetterling, nicht zu einem Nachtfalter."
+        },
+        {
+          "label": "Puppe",
+          "correct": true,
+          "message": "Richtig! In der Puppe verwandelt sich die Raupe in einen Schmetterling."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-07",
+      "question": "Welcher Lebensraum ist sehr trocken, bekommt kaum Regen und hat Pflanzen wie Kakteen?",
+      "answers": [
+        {
+          "label": "Wüste",
+          "correct": true,
+          "message": "Ja! Wüsten erhalten kaum Niederschlag, und Kakteen speichern Wasser in ihren Stämmen."
+        },
+        {
+          "label": "Regenwald",
+          "correct": false,
+          "message": "Regenwälder sind warm und sehr feucht mit starkem Regen."
+        },
+        {
+          "label": "Korallenriff",
+          "correct": false,
+          "message": "Korallenriffe sind Lebensräume unter Wasser im Meer."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-08",
+      "question": "Welches Metall wird von einem Magneten stark angezogen?",
+      "answers": [
+        {
+          "label": "Aluminium",
+          "correct": false,
+          "message": "Aluminium ist zwar ein Metall, aber normale Magnete haften nicht daran."
+        },
+        {
+          "label": "Eisen",
+          "correct": true,
+          "message": "Genau! Eisen, Stahl, Nickel und Kobalt sind magnetische Metalle."
+        },
+        {
+          "label": "Kupfer",
+          "correct": false,
+          "message": "Kupferdrähte oder -münzen werden von einem Stabmagneten nicht angezogen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-09",
+      "question": "Wie nennt man ein Tier, das ausschließlich Pflanzen frisst?",
+      "answers": [
+        {
+          "label": "Fleischfresser",
+          "correct": false,
+          "message": "Fleischfresser (Karnivoren) fressen andere Tiere."
+        },
+        {
+          "label": "Allesfresser",
+          "correct": false,
+          "message": "Allesfresser (Omnivoren) fressen sowohl Pflanzen als auch Tiere."
+        },
+        {
+          "label": "Pflanzenfresser",
+          "correct": true,
+          "message": "Richtig! Pflanzenfresser (Herbivoren) wie Rehe und Kaninchen fressen nur Pflanzen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-10",
+      "question": "Wie heißt der Vorgang, bei dem flüssiges Wasser sich erwärmt und zu Wasserdampf wird?",
+      "answers": [
+        {
+          "label": "Verdunstung",
+          "correct": true,
+          "message": "Ja! Bei der Verdunstung wird flüssiges Wasser zu unsichtbarem Wasserdampf."
+        },
+        {
+          "label": "Kondensation",
+          "correct": false,
+          "message": "Kondensation passiert, wenn Wasserdampf abkühlt und wieder zu Tropfen wird."
+        },
+        {
+          "label": "Gefrieren",
+          "correct": false,
+          "message": "Beim Gefrieren wird flüssiges Wasser zu festem Eis."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-11",
+      "question": "Welcher Planet ist berühmt für seine breiten, hellen Ringe aus Eis und Gestein?",
+      "answers": [
+        {
+          "label": "Venus",
+          "correct": false,
+          "message": "Die Venus ist ein Gesteinsplanet in dichten Wolken ohne Ringe."
+        },
+        {
+          "label": "Saturn",
+          "correct": true,
+          "message": "Volltreffer! Saturn besitzt das größte und hellste Ringsystem im Sonnensystem."
+        },
+        {
+          "label": "Mars",
+          "correct": false,
+          "message": "Der Mars ist der rote Planet und hat keine Ringe."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-12",
+      "question": "Welche Organe in deiner Brust nehmen beim Einatmen Sauerstoff auf?",
+      "answers": [
+        {
+          "label": "Nieren",
+          "correct": false,
+          "message": "Die Nieren filtern Abfallstoffe aus deinem Blut."
+        },
+        {
+          "label": "Knochen",
+          "correct": false,
+          "message": "Knochen stützen den Körper und schützen Organe wie die Rippen den Brustkorb."
+        },
+        {
+          "label": "Lungen",
+          "correct": true,
+          "message": "Richtig! Deine Lungen bringen Sauerstoff aus der Luft ins Blut."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-13",
+      "question": "Welche Aufgabe haben Pilze und Regenwürmer in einer Nahrungskette im Wald?",
+      "answers": [
+        {
+          "label": "Abfall zersetzen",
+          "correct": true,
+          "message": "Ja! Destruenten bauen abgestorbene Blätter und Holz zu fruchtbarem Boden ab."
+        },
+        {
+          "label": "Sonnenlicht erzeugen",
+          "correct": false,
+          "message": "Nur Sterne wie die Sonne erzeugen Sonnenlicht."
+        },
+        {
+          "label": "Wasser gefrieren",
+          "correct": false,
+          "message": "Zersetzer führen Nährstoffe zurück, statt Wasser einzufrieren."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-14",
+      "question": "Wie heißt ein junger Frosch, wenn er mit Schwanz und Kiemen im Wasser schlüpft?",
+      "answers": [
+        {
+          "label": "Insektenlarve",
+          "correct": false,
+          "message": "Insektenkinder wie Raupen nennt man Larven, junge Frösche haben einen eigenen Namen."
+        },
+        {
+          "label": "Kaulquappe",
+          "correct": true,
+          "message": "Genau! Eine Kaulquappe schwimmt mit ihrem Schwanz, bevor ihr Beine und Lungen wachsen."
+        },
+        {
+          "label": "Welpe",
+          "correct": false,
+          "message": "Welpen sind junge Hunde, Robben oder Fledermäuse."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-15",
+      "question": "Wie lange braucht die Erde für eine vollständige Umrundung der Sonne?",
+      "answers": [
+        {
+          "label": "Einen Tag",
+          "correct": false,
+          "message": "Ein Tag ist die Zeit, in der sich die Erde einmal um ihre eigene Achse dreht."
+        },
+        {
+          "label": "Einen Monat",
+          "correct": false,
+          "message": "Etwa ein Monat dauert es, bis der Mond die Erde umkreist."
+        },
+        {
+          "label": "Ein Jahr",
+          "correct": true,
+          "message": "Richtig! Die Erde braucht rund 365 Tage – also ein Jahr – für ihren Weg um die Sonne."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-16",
+      "question": "Welches Körpersystem stützt deinen Körper und schützt weiche Organe wie das Gehirn?",
+      "answers": [
+        {
+          "label": "Skelettsystem",
+          "correct": true,
+          "message": "Ja! Deine Knochen bilden das Skelett, das dich trägt und Organe schützt."
+        },
+        {
+          "label": "Verdauungssystem",
+          "correct": false,
+          "message": "Das Verdauungssystem zerlegt Nahrung für Energie."
+        },
+        {
+          "label": "Atmungssystem",
+          "correct": false,
+          "message": "Das Atmungssystem sorgt dafür, dass Luft ein- und ausgeatmet wird."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-17",
+      "question": "Warum hat ein Eisbär ein dickes weißes Fell und eine Fettschicht?",
+      "answers": [
+        {
+          "label": "Wüstenhitze",
+          "correct": false,
+          "message": "Mit dickem Fell und Fett würde ein Tier in einer heißen Wüste überhitzen."
+        },
+        {
+          "label": "Arktische Kälte",
+          "correct": true,
+          "message": "Volltreffer! Dichtes Fell und Speck halten die Körperwärme in der eisigen Arktis."
+        },
+        {
+          "label": "Tiefe Höhlen",
+          "correct": false,
+          "message": "Eisbären leben auf dem arktischen Meereis, nicht in tiefen Höhlen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-18",
+      "question": "Was bildet sich an einem feuchten Tag außen an einem kalten Wasserglas?",
+      "answers": [
+        {
+          "label": "Frostkristalle",
+          "correct": false,
+          "message": "Frost bildet sich nur bei Temperaturen unter dem Gefrierpunkt."
+        },
+        {
+          "label": "Dampfblasen",
+          "correct": false,
+          "message": "Dampfblasen entstehen, wenn Wasser durch Hitze kocht."
+        },
+        {
+          "label": "Kondenswasser",
+          "correct": true,
+          "message": "Richtig! Warmer Wasserdampf in der Luft kühlt am Glas ab und wird zu flüssigen Tropfen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-19",
+      "question": "Welcher Planet ist der größte in unserem Sonnensystem?",
+      "answers": [
+        {
+          "label": "Jupiter",
+          "correct": true,
+          "message": "Ja! Jupiter ist ein Riesenplanet, der größer als alle anderen Planeten zusammen ist."
+        },
+        {
+          "label": "Erde",
+          "correct": false,
+          "message": "Die Erde ist ein mittelgroßer Gesteinsplanet und viel kleiner als die Gasriesen."
+        },
+        {
+          "label": "Neptun",
+          "correct": false,
+          "message": "Neptun ist groß, aber Jupiter ist noch viel größer."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-20",
+      "question": "Warum zeigt die Nadel eines Kompasses nach Norden?",
+      "answers": [
+        {
+          "label": "Sonnenlicht",
+          "correct": false,
+          "message": "Sonnenlicht lenkt keine Kompassnadel."
+        },
+        {
+          "label": "Erdmagnetfeld",
+          "correct": true,
+          "message": "Genau! Die Erde wirkt wie ein riesiger Magnet und richtet die Nadel aus."
+        },
+        {
+          "label": "Meereswellen",
+          "correct": false,
+          "message": "Ein Kompass funktioniert auch weit weg vom Meer an Land."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-21",
+      "question": "Welcher Teil des Körpers sendet Signale über Nerven, um Bewegung und Denken zu steuern?",
+      "answers": [
+        {
+          "label": "Leber",
+          "correct": false,
+          "message": "Die Leber reinigt das Blut und hilft bei der Verdauung."
+        },
+        {
+          "label": "Rippen",
+          "correct": false,
+          "message": "Rippen sind Knochen, die Herz und Lunge schützen."
+        },
+        {
+          "label": "Gehirn",
+          "correct": true,
+          "message": "Richtig! Das Gehirn ist die Steuerzentrale des Nervensystems."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-22",
+      "question": "Welches Tier ist in der Nahrungskette Gras → Kaninchen → Fuchs der Fressfeind des Kaninchens?",
+      "answers": [
+        {
+          "label": "Fuchs",
+          "correct": true,
+          "message": "Ja! Der Fuchs jagt und frisst das Kaninchen."
+        },
+        {
+          "label": "Gras",
+          "correct": false,
+          "message": "Gras ist ein pflanzlicher Produzent, den das Kaninchen frisst."
+        },
+        {
+          "label": "Kaninchen",
+          "correct": false,
+          "message": "Das Kaninchen ist in dieser Kette die Beute des Fuchses."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-23",
+      "question": "Wie vermehren sich Eichen und bilden neue Eichenbäume?",
+      "answers": [
+        {
+          "label": "Eier legen",
+          "correct": false,
+          "message": "Tiere wie Vögel und Reptilien legen Eier, keine Bäume."
+        },
+        {
+          "label": "Eicheln säen",
+          "correct": true,
+          "message": "Genau! Eine Eichel ist ein Samen, der zu einem jungen Baum keimen kann."
+        },
+        {
+          "label": "Kokons spinnen",
+          "correct": false,
+          "message": "Insekten wie Nachtfalterraupen spinnen Kokons."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-24",
+      "question": "Welcher Lebensraum enthält Salzwasser und bedeckt den größten Teil der Erdoberfläche?",
+      "answers": [
+        {
+          "label": "Teich",
+          "correct": false,
+          "message": "Ein Teich ist ein kleines Süßwassergewässer."
+        },
+        {
+          "label": "Tundra",
+          "correct": false,
+          "message": "Die Tundra ist kaltes, baumloses Land nahe den Polen."
+        },
+        {
+          "label": "Ozean",
+          "correct": true,
+          "message": "Richtig! Ozeane enthalten Salzwasser und bedecken über zwei Drittel der Erde."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-25",
+      "statement": "Zwei Nordpole von Magneten stoßen einander ab.",
+      "truth": true,
+      "explanation": "Gleichnamige Magnetpole (Nord-Nord oder Süd-Süd) stoßen sich gegenseitig ab."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-26",
+      "statement": "Der Mond strahlt genauso wie die Sonne eigenes Licht aus.",
+      "truth": false,
+      "explanation": "Der Mond leuchtet nicht selbst; wir sehen ihn, weil Sonnenlicht von seiner Oberfläche reflektiert wird."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-27",
+      "statement": "Wasser kann auf der Erde als Feststoff, als Flüssigkeit und als Gas vorkommen.",
+      "truth": true,
+      "explanation": "Eis ist festes Wasser, Trinkwasser ist flüssig und Wasserdampf ist gasförmig."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-28",
+      "statement": "Muskeln ziehen an Knochen, damit sich dein Körper bewegen kann.",
+      "truth": true,
+      "explanation": "Skelettmuskeln ziehen sich zusammen und bewegen die Knochen über die Gelenke."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-29",
+      "question": "Ordne jedes Material danach ein, ob ein Magnet es anzieht.",
+      "categories": [
+        "Magnetisch",
+        "Unmagnetisch"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-29-a",
+          "label": "Stahlbüroklammer",
+          "category": "Magnetisch",
+          "explanation": "Stahl enthält Eisen, daher zieht ein Magnet eine Stahlbüroklammer an."
+        },
+        {
+          "id": "sci-l2-29-b",
+          "label": "Plastiklineal",
+          "category": "Unmagnetisch",
+          "explanation": "Plastik enthält keine magnetischen Metalle und wird nicht angezogen."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-30",
+      "question": "Ordne jedes Lebewesen seiner Rolle in der Nahrungskette zu.",
+      "categories": [
+        "Produzent",
+        "Konsument"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-30-a",
+          "label": "Sonnenblumen",
+          "category": "Produzent",
+          "explanation": "Sonnenblumen nutzen Sonnenlicht zur Herstellung eigener Nahrung und sind daher Produzenten."
+        },
+        {
+          "id": "sci-l2-30-b",
+          "label": "Grashüpfer",
+          "category": "Konsument",
+          "explanation": "Grashüpfer fressen Pflanzen, statt eigene Nahrung herzustellen, und sind daher Konsumenten."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-01",
+      "question": "Welches subatomare Teilchen trägt eine negative elektrische Ladung?",
+      "answers": [
+        {
+          "label": "Elektron",
+          "correct": true,
+          "message": "Richtig! Elektronen sind negativ geladene Teilchen, die sich um den Atomkern bewegen."
+        },
+        {
+          "label": "Proton",
+          "correct": false,
+          "message": "Protonen tragen eine positive Ladung im Atomkern."
+        },
+        {
+          "label": "Neutron",
+          "correct": false,
+          "message": "Neutronen besitzen keine elektrische Ladung (sie sind neutral)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-02",
+      "question": "Welche Zahl steht auf der pH-Skala bei 25 °C für reines, neutrales Wasser?",
+      "answers": [
+        {
+          "label": "pH 1",
+          "correct": false,
+          "message": "Ein pH-Wert von 1 zeigt eine sehr starke Säure an."
+        },
+        {
+          "label": "pH 7",
+          "correct": true,
+          "message": "Ja! pH 7 ist neutral – weder sauer noch basisch."
+        },
+        {
+          "label": "pH 14",
+          "correct": false,
+          "message": "Ein pH-Wert von 14 zeigt eine sehr starke Base an."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-03",
+      "question": "Welcher grüne Farbstoff in den Chloroplasten fängt Lichtenergie für die Fotosynthese ein?",
+      "answers": [
+        {
+          "label": "Hämoglobin",
+          "correct": false,
+          "message": "Hämoglobin transportiert Sauerstoff in roten Blutkörperchen."
+        },
+        {
+          "label": "Keratin",
+          "correct": false,
+          "message": "Keratin ist ein Strukturprotein in Haaren und Nägeln."
+        },
+        {
+          "label": "Chlorophyll",
+          "correct": true,
+          "message": "Volltreffer! Chlorophyll absorbiert Sonnenlicht, um die Fotosynthese anzutreiben."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-04",
+      "question": "Welcher Zellbestandteil steuert, was in die Zelle hinein- und aus ihr herausgelangt?",
+      "answers": [
+        {
+          "label": "Zellmembran",
+          "correct": true,
+          "message": "Richtig! Die Zellmembran wirkt als selektive Schranke um die Zelle."
+        },
+        {
+          "label": "Mitochondrium",
+          "correct": false,
+          "message": "Mitochondrien setzen Energie aus Nahrungsmolekülen frei."
+        },
+        {
+          "label": "Ribosom",
+          "correct": false,
+          "message": "Ribosomen stellen in der Zelle Proteine her."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-05",
+      "question": "Welche Kraft zieht Körper mit Masse zum Mittelpunkt der Erde?",
+      "answers": [
+        {
+          "label": "Reibung",
+          "correct": false,
+          "message": "Reibung wirkt der Gleitbewegung zwischen sich berührenden Flächen entgegen."
+        },
+        {
+          "label": "Gravitation",
+          "correct": true,
+          "message": "Ja! Die Gravitation (Schwerkraft) ist die Anziehungskraft zwischen Massen."
+        },
+        {
+          "label": "Auftrieb",
+          "correct": false,
+          "message": "Auftrieb ist die nach oben gerichtete Kraft in einer Flüssigkeit oder einem Gas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-06",
+      "question": "Welches Material lässt in einem Stromkreis elektrischen Strom leicht fließen?",
+      "answers": [
+        {
+          "label": "Isolator",
+          "correct": false,
+          "message": "Isolatoren wie Gummi und Kunststoff hemmen den elektrischen Stromfluss."
+        },
+        {
+          "label": "Widerstand",
+          "correct": false,
+          "message": "Ein Widerstand bremst den Strom, statt ihn ungehindert fließen zu lassen."
+        },
+        {
+          "label": "Leiter",
+          "correct": true,
+          "message": "Genau! Elektrische Leiter wie Kupfer lassen Elektronen leicht wandern."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-07",
+      "question": "Was bestimmt, zu welchem chemischen Element ein Atom gehört?",
+      "answers": [
+        {
+          "label": "Protonenzahl",
+          "correct": true,
+          "message": "Richtig! Die Ordnungszahl entspricht der Anzahl der Protonen und legt das Element fest."
+        },
+        {
+          "label": "Atomgröße",
+          "correct": false,
+          "message": "Die Atomgröße ändert sich mit Elektronenschalen und Ladung, nicht die Elementart."
+        },
+        {
+          "label": "Temperatur",
+          "correct": false,
+          "message": "Temperatur misst die Teilchenbewegung, nicht das Element."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-08",
+      "question": "Welches Gas nehmen Pflanzen aus der Luft auf, um bei der Fotosynthese Zucker zu bilden?",
+      "answers": [
+        {
+          "label": "Stickstoff",
+          "correct": false,
+          "message": "Stickstoff macht zwar den Großteil der Luft aus, wird aber nicht direkt in der Fotosynthese genutzt."
+        },
+        {
+          "label": "Kohlenstoffdioxid",
+          "correct": true,
+          "message": "Ja! Pflanzen verbinden Kohlenstoffdioxid und Wasser mithilfe von Licht zu Glukose."
+        },
+        {
+          "label": "Argon",
+          "correct": false,
+          "message": "Argon ist ein reaktionsträges Edelgas, das Pflanzen nicht verwerten."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-09",
+      "question": "Welche Organelle enthält die DNA einer Pflanzen- oder Tierzelle und steuert die Zellvorgänge?",
+      "answers": [
+        {
+          "label": "Vakuole",
+          "correct": false,
+          "message": "Vakuolen speichern Wasser, Nährstoffe oder Abfallprodukte."
+        },
+        {
+          "label": "Zytoplasma",
+          "correct": false,
+          "message": "Zytoplasma ist die gelartige Flüssigkeit, die die Zelle ausfüllt."
+        },
+        {
+          "label": "Zellkern",
+          "correct": true,
+          "message": "Richtig! In eukaryotischen Zellen enthält der Zellkern das Erbgut und koordiniert Zellfunktionen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-10",
+      "question": "Zitronensaft hat einen pH-Wert von etwa 2. Was für ein Stoff ist Zitronensaft?",
+      "answers": [
+        {
+          "label": "Eine Säure",
+          "correct": true,
+          "message": "Ja! Stoffe mit einem pH-Wert unter 7 sind sauer."
+        },
+        {
+          "label": "Eine Base",
+          "correct": false,
+          "message": "Basen haben einen pH-Wert über 7."
+        },
+        {
+          "label": "Ein Metall",
+          "correct": false,
+          "message": "Metalle sind feste Elemente wie Eisen oder Kupfer, keine Lösung mit pH 2."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-11",
+      "question": "Was passiert in einer Reihenschaltung mit zwei Lampen, wenn eine Lampe herausgedreht wird?",
+      "answers": [
+        {
+          "label": "Beide leuchten",
+          "correct": false,
+          "message": "In einer Reihenschaltung gibt es nur einen einzigen Weg für den Strom."
+        },
+        {
+          "label": "Beide erlöschen",
+          "correct": true,
+          "message": "Genau! Durch das Herausdrehen wird der einzige Stromweg unterbrochen und beide Lampen gehen aus."
+        },
+        {
+          "label": "Eine leuchtet heller",
+          "correct": false,
+          "message": "Ein unterbrochener Stromkreis stoppt den Strom vollständig."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-12",
+      "question": "Welcher dieser Begriffe ist in einem Ökosystem ein abiotischer (unbelebter) Faktor?",
+      "answers": [
+        {
+          "label": "Eiche",
+          "correct": false,
+          "message": "Eine Eiche ist ein lebender, biotischer Faktor."
+        },
+        {
+          "label": "Bakterien",
+          "correct": false,
+          "message": "Bakterien sind lebende Mikroorganismen und somit biotisch."
+        },
+        {
+          "label": "Sonnenlicht",
+          "correct": true,
+          "message": "Richtig! Sonnenlicht, Wasser, Gestein und Temperatur sind abiotische Faktoren."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-13",
+      "question": "Welche Struktur besitzen Pflanzenzellen für festen Halt, Tierzellen aber NICHT?",
+      "answers": [
+        {
+          "label": "Zellwand",
+          "correct": true,
+          "message": "Ja! Pflanzenzellen haben außerhalb der Zellmembran eine feste Zellwand aus Zellulose."
+        },
+        {
+          "label": "Zellmembran",
+          "correct": false,
+          "message": "Sowohl Pflanzen- als auch Tierzellen haben eine Zellmembran."
+        },
+        {
+          "label": "Zellkern",
+          "correct": false,
+          "message": "Sowohl Pflanzen- als auch Tierzellen besitzen einen Zellkern."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-14",
+      "question": "Was ist die offizielle SI-Einheit zur Messung von Kraft?",
+      "answers": [
+        {
+          "label": "Watt",
+          "correct": false,
+          "message": "Watt misst die Leistung, also Energie pro Sekunde."
+        },
+        {
+          "label": "Newton",
+          "correct": true,
+          "message": "Volltreffer! Kraft wird in Newton (N) gemessen."
+        },
+        {
+          "label": "Volt",
+          "correct": false,
+          "message": "Volt misst die elektrische Spannung."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-15",
+      "question": "Welches Element hat das chemische Symbol O und wird vom Menschen zum Atmen benötigt?",
+      "answers": [
+        {
+          "label": "Gold",
+          "correct": false,
+          "message": "Gold hat das chemische Symbol Au."
+        },
+        {
+          "label": "Osmium",
+          "correct": false,
+          "message": "Osmium ist ein dichtes Metall mit dem Symbol Os."
+        },
+        {
+          "label": "Sauerstoff",
+          "correct": true,
+          "message": "Richtig! Sauerstoff (Oxygenium) hat das Symbol O und macht rund 21 % der Luft aus."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-16",
+      "question": "Was gilt, wenn ein Buch regungslos auf einem Tisch liegt?",
+      "answers": [
+        {
+          "label": "Kräftegleichgewicht",
+          "correct": true,
+          "message": "Ja! Die Schwerkraft zieht nach unten, während der Tisch mit gleicher Kraft nach oben drückt."
+        },
+        {
+          "label": "Schwerkraft aus",
+          "correct": false,
+          "message": "Die Schwerkraft zieht das Buch weiter nach unten; der Tisch hält es nur auf."
+        },
+        {
+          "label": "Masse verschwindet",
+          "correct": false,
+          "message": "Die Masse des Buches bleibt unverändert."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-17",
+      "question": "Welches Gas wird als Nebenprodukt der Fotosynthese an die Luft abgegeben?",
+      "answers": [
+        {
+          "label": "Helium",
+          "correct": false,
+          "message": "Pflanzen produzieren kein Helium."
+        },
+        {
+          "label": "Sauerstoff",
+          "correct": true,
+          "message": "Genau! Pflanzen setzen Sauerstoffgas frei, wenn sie bei der Fotosynthese Wasser spalten."
+        },
+        {
+          "label": "Methan",
+          "correct": false,
+          "message": "Bei der Fotosynthese wird kein Methan freigesetzt."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-18",
+      "question": "Wie nennt man den dichten zentralen Kern eines Atoms aus Protonen und Neutronen?",
+      "answers": [
+        {
+          "label": "Orbital",
+          "correct": false,
+          "message": "Orbitale sind Aufenthaltsräume der Elektronen um den Kern."
+        },
+        {
+          "label": "Molekül",
+          "correct": false,
+          "message": "Ein Molekül besteht aus zwei oder mehr chemisch gebundenen Atomen."
+        },
+        {
+          "label": "Atomkern",
+          "correct": true,
+          "message": "Richtig! Fast die gesamte Masse eines Atoms steckt im Atomkern."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-19",
+      "question": "Wenn sich blaues Lackmuspapier in einer Flüssigkeit rot färbt, was zeigt das an?",
+      "answers": [
+        {
+          "label": "Eine Säure",
+          "correct": true,
+          "message": "Ja! Säuren färben blaues Lackmuspapier rot."
+        },
+        {
+          "label": "Eine Base",
+          "correct": false,
+          "message": "Basen färben rotes Lackmuspapier blau."
+        },
+        {
+          "label": "Reines Salz",
+          "correct": false,
+          "message": "Neutrale Kochsalzlösung färbt blaues Lackmuspapier nicht rot."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-20",
+      "question": "Welcher Begriff beschreibt alle miteinander wechselwirkenden Lebewesen und unbelebten Bestandteile eines Gebiets?",
+      "answers": [
+        {
+          "label": "Population",
+          "correct": false,
+          "message": "Eine Population umfasst nur Individuen einer einzigen Art in einem Gebiet."
+        },
+        {
+          "label": "Ökosystem",
+          "correct": true,
+          "message": "Genau! Ein Ökosystem umfasst die Lebensgemeinschaft plus abiotische Faktoren wie Boden und Wasser."
+        },
+        {
+          "label": "Organismus",
+          "correct": false,
+          "message": "Ein Organismus ist ein einzelnes Lebewesen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-21",
+      "question": "Welches reibungsmindernde Material sorgt dafür, dass eine Fahrradkette geschmeidig läuft?",
+      "answers": [
+        {
+          "label": "Schleifpapier",
+          "correct": false,
+          "message": "Schleifpapier ist rau und erhöht die Reibung stark."
+        },
+        {
+          "label": "Kies",
+          "correct": false,
+          "message": "Kies würde bewegliche Metallteile blockieren und abnutzen."
+        },
+        {
+          "label": "Öl",
+          "correct": true,
+          "message": "Richtig! Öl dient als Schmiermittel und verringert die Reibung zwischen Metallflächen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-22",
+      "question": "Welche Beziehung nützt BEIDEN Arten, etwa wenn Bienen Blüten bestäuben und Nektar sammeln?",
+      "answers": [
+        {
+          "label": "Mutualismus",
+          "correct": true,
+          "message": "Ja! Beim Mutualismus (Symbiose) ziehen beide Partner einen Vorteil."
+        },
+        {
+          "label": "Parasitismus",
+          "correct": false,
+          "message": "Beim Parasitismus profitiert ein Organismus auf Kosten des Wirts."
+        },
+        {
+          "label": "Konkurrenz",
+          "correct": false,
+          "message": "Konkurrenz entsteht, wenn Lebewesen um dieselbe begrenzte Ressource kämpfen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-23",
+      "question": "Welches Messgerät misst die elektrische Stromstärke in einem Draht?",
+      "answers": [
+        {
+          "label": "Barometer",
+          "correct": false,
+          "message": "Ein Barometer misst den Luftdruck."
+        },
+        {
+          "label": "Amperemeter",
+          "correct": true,
+          "message": "Volltreffer! Ein Amperemeter misst die Stromstärke in Ampere."
+        },
+        {
+          "label": "Thermometer",
+          "correct": false,
+          "message": "Ein Thermometer misst die Temperatur."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-24",
+      "question": "Was entsteht neben Salz und Wasser, wenn du Natron (eine Base) mit Essig (einer Säure) mischst?",
+      "answers": [
+        {
+          "label": "Flüssiges Eisen",
+          "correct": false,
+          "message": "Weder Essig noch Natron enthält Eisen."
+        },
+        {
+          "label": "Sauerstoffeis",
+          "correct": false,
+          "message": "Bei der Reaktion entstehen Gasbläschen bei Raumtemperatur, kein gefrorener Sauerstoff."
+        },
+        {
+          "label": "Kohlenstoffdioxid",
+          "correct": true,
+          "message": "Richtig! Die sprudelnden Bläschen bestehen aus Kohlenstoffdioxidgas."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-25",
+      "statement": "Jede chemische Verbindung besteht aus zwei oder mehr verschiedenen Elementen, die chemisch miteinander verbunden sind.",
+      "truth": true,
+      "explanation": "Verbindungen wie Wasser (H2O) entstehen, wenn Atome verschiedener Elemente chemische Bindungen eingehen."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-26",
+      "statement": "Tierzellen besitzen Chloroplasten, damit Tiere Fotosynthese betreiben können.",
+      "truth": false,
+      "explanation": "Tierzellen haben keine Chloroplasten; nur Pflanzen, Algen und einige Bakterien betreiben Fotosynthese."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-27",
+      "statement": "Auf dem Mond ist deine Gewichtskraft kleiner als auf der Erde, obwohl deine Masse gleich bleibt.",
+      "truth": true,
+      "explanation": "Masse ist die Stoffmenge deines Körpers, während das Gewicht von der Schwerkraft abhängt, die auf dem Mond schwächer ist."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-28",
+      "statement": "Eine basische Lösung wie Seifenwasser hat einen pH-Wert unter 7.",
+      "truth": false,
+      "explanation": "Basen haben einen pH-Wert über 7; Lösungen unter 7 sind sauer."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-29",
+      "question": "Ordne jeden Stoff als Säure oder Base ein.",
+      "categories": [
+        "Säure",
+        "Base"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-29-a",
+          "label": "Essig",
+          "category": "Säure",
+          "explanation": "Essig enthält Essigsäure und hat einen pH-Wert von etwa 2–3."
+        },
+        {
+          "id": "sci-l3-29-b",
+          "label": "Natron",
+          "category": "Base",
+          "explanation": "Gelöstes Natron reagiert leicht basisch mit einem pH-Wert um 8–9."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-30",
+      "question": "Ordne jedes Material als elektrischen Leiter oder Isolator ein.",
+      "categories": [
+        "Leiter",
+        "Isolator"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-30-a",
+          "label": "Kupferdraht",
+          "category": "Leiter",
+          "explanation": "Kupfer besitzt frei bewegliche Elektronen und leitet Strom sehr gut."
+        },
+        {
+          "id": "sci-l3-30-b",
+          "label": "Gummihandschuh",
+          "category": "Isolator",
+          "explanation": "Gummi hält seine Elektronen fest gebunden und blockiert elektrischen Strom."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-01",
+      "question": "Welche Art von chemischer Bindung entsteht, wenn sich zwei Nichtmetallatome Elektronenpaare teilen?",
+      "answers": [
+        {
+          "label": "Kovalente Bindung",
+          "correct": true,
+          "message": "Richtig! Kovalente Bindungen (Atombindungen) entstehen durch gemeinsame Valenzelektronen."
+        },
+        {
+          "label": "Ionenbindung",
+          "correct": false,
+          "message": "Ionenbindungen entstehen durch Elektronenübertragung zu entgegengesetzt geladenen Ionen."
+        },
+        {
+          "label": "Metallbindung",
+          "correct": false,
+          "message": "Metallbindungen beruhen auf einem delokalisierten Elektronengas zwischen Metallkationen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-02",
+      "question": "Welche Stickstoffbase paart sich in der DNA immer mit Adenin (A)?",
+      "answers": [
+        {
+          "label": "Cytosin",
+          "correct": false,
+          "message": "Cytosin paart sich mit Guanin (G), nicht mit Adenin."
+        },
+        {
+          "label": "Thymin",
+          "correct": true,
+          "message": "Ja! In der DNA-Doppelhelix paart sich A mit T und C mit G."
+        },
+        {
+          "label": "Guanin",
+          "correct": false,
+          "message": "Guanin paart sich mit Cytosin (C)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-03",
+      "question": "Welche Beschleunigung verleiht nach dem zweiten Newtonschen Gesetz (F = m·a) eine Nettokraft von 10 N einer Masse von 2 kg?",
+      "answers": [
+        {
+          "label": "20 m/s²",
+          "correct": false,
+          "message": "Teile die Kraft durch die Masse (10 / 2), statt sie zu multiplizieren."
+        },
+        {
+          "label": "0,2 m/s²",
+          "correct": false,
+          "message": "Das wäre Masse geteilt durch Kraft (2 / 10) statt F / m."
+        },
+        {
+          "label": "5 m/s²",
+          "correct": true,
+          "message": "Genau! a = F / m = 10 N / 2 kg = 5 m/s²."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-04",
+      "question": "Wie viele Mol H₂O entstehen in der ausgeglichenen Gleichung 2H₂ + O₂ → 2H₂O aus 1 Mol O₂?",
+      "answers": [
+        {
+          "label": "2 Mol",
+          "correct": true,
+          "message": "Richtig! Das Stoffmengenverhältnis von O₂ zu H₂O beträgt 1:2."
+        },
+        {
+          "label": "1 Mol",
+          "correct": false,
+          "message": "Jedes Mol O₂ liefert zwei Mol Sauerstoffatome – genug für zwei Mol Wasser."
+        },
+        {
+          "label": "4 Mol",
+          "correct": false,
+          "message": "Für vier Mol Wasser wären 2 Mol O₂ nötig."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-05",
+      "question": "Wie verändert sich der Atomradius im Periodensystem im Allgemeinen von links nach rechts innerhalb einer Periode?",
+      "answers": [
+        {
+          "label": "Er verdoppelt sich",
+          "correct": false,
+          "message": "Mehr Protonen ziehen die Elektronenhülle enger zusammen, nicht weiter auseinander."
+        },
+        {
+          "label": "Er nimmt ab",
+          "correct": true,
+          "message": "Ja! Die höhere Kernladung zieht die Elektronen derselben Schale näher an den Kern."
+        },
+        {
+          "label": "Er bleibt gleich",
+          "correct": false,
+          "message": "Die effektive Kernladung steigt in der Periode an und verkleinert den Radius."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-06",
+      "question": "Welche Phase der aeroben Zellatmung liefert am meisten ATP pro Glukosemolekül?",
+      "answers": [
+        {
+          "label": "Glykolyse",
+          "correct": false,
+          "message": "Die Glykolyse liefert netto nur 2 ATP."
+        },
+        {
+          "label": "Gärung",
+          "correct": false,
+          "message": "Die Gärung läuft anaerob ab und liefert nur 2 ATP aus der Glykolyse."
+        },
+        {
+          "label": "Oxidative Phosphorylierung",
+          "correct": true,
+          "message": "Volltreffer! Atmungskette und Chemiosmose erzeugen den Großteil des zellulären ATP."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-07",
+      "question": "Eine Welle hat eine Frequenz von 5 Hz und eine Wellenlänge von 4 m. Wie groß ist ihre Ausbreitungsgeschwindigkeit?",
+      "answers": [
+        {
+          "label": "20 m/s",
+          "correct": true,
+          "message": "Richtig! Wellengeschwindigkeit v = f · λ = 5 Hz × 4 m = 20 m/s."
+        },
+        {
+          "label": "9 m/s",
+          "correct": false,
+          "message": "Die Wellengeschwindigkeit ist das Produkt aus Frequenz und Wellenlänge, nicht deren Summe."
+        },
+        {
+          "label": "1,25 m/s",
+          "correct": false,
+          "message": "Multipliziere Frequenz und Wellenlänge, statt zu dividieren."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-08",
+      "question": "Welcher Anteil der Nachkommen ist in der Mendelschen Genetik bei der Kreuzung zweier heterozygoter Eltern (Aa × Aa) homozygot rezessiv (aa)?",
+      "answers": [
+        {
+          "label": "50%",
+          "correct": false,
+          "message": "50 % der Nachkommen sind heterozygot (Aa), nicht homozygot rezessiv."
+        },
+        {
+          "label": "25%",
+          "correct": true,
+          "message": "Ja! Das Kombinationsquadrat ergibt 1 AA : 2 Aa : 1 aa, also 1/4 (25 %) aa."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75 % zeigen den dominanten Phänotyp (AA oder Aa)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-09",
+      "question": "Wie nennt man das Abknicken von Lichtstrahlen, wenn sie schräg aus Luft in Glas eintreten?",
+      "answers": [
+        {
+          "label": "Beugung",
+          "correct": false,
+          "message": "Beugung ist die Ausbreitung von Wellen um Kanten oder durch schmale Spalte."
+        },
+        {
+          "label": "Polarisation",
+          "correct": false,
+          "message": "Polarisation legt die Schwingungsrichtung von Transversalwellen fest."
+        },
+        {
+          "label": "Brechung",
+          "correct": true,
+          "message": "Richtig! Brechung entsteht, weil sich die Lichtgeschwindigkeit beim Übergang ins neue Medium ändert."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-10",
+      "question": "Wie werden die Na⁺- und Cl⁻-Ionen in Natriumchlorid (NaCl) zusammengehalten?",
+      "answers": [
+        {
+          "label": "Elektrostatische Anziehung",
+          "correct": true,
+          "message": "Ja! Entgegengesetzte Ladungen ziehen sich im Ionengitter stark an."
+        },
+        {
+          "label": "Elektronenpaarbindung",
+          "correct": false,
+          "message": "Natrium überträgt ein Valenzelektron auf Chlor, statt es gleichmäßig zu teilen."
+        },
+        {
+          "label": "Kernfusion",
+          "correct": false,
+          "message": "Chemische Bindungen betreffen Außenelektronen, keine Verschmelzung von Atomkernen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-11",
+      "question": "Wie groß ist die molare Masse von Kohlenstoffdioxid (CO₂) bei C = 12 g/mol und O = 16 g/mol?",
+      "answers": [
+        {
+          "label": "28 g/mol",
+          "correct": false,
+          "message": "28 g/mol ist die molare Masse von CO (ein Sauerstoffatom), nicht von CO₂."
+        },
+        {
+          "label": "44 g/mol",
+          "correct": true,
+          "message": "Genau! 12 + 2·(16) = 44 g/mol."
+        },
+        {
+          "label": "40 g/mol",
+          "correct": false,
+          "message": "Prüfe die Summe: 12 + 32 ergibt 44."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-12",
+      "question": "Welches Newtonsche Gesetz erklärt, warum ein Fahrgast beim plötzlichen Bremsen eines Autos nach vorn ruckt?",
+      "answers": [
+        {
+          "label": "Zweites Gesetz",
+          "correct": false,
+          "message": "Das zweite Gesetz verknüpft Nettokraft, Masse und Beschleunigung (F = m·a)."
+        },
+        {
+          "label": "Drittes Gesetz",
+          "correct": false,
+          "message": "Das dritte Gesetz beschreibt gleich große, entgegengesetzte Aktions-Reaktions-Kräfte."
+        },
+        {
+          "label": "Erstes Gesetz",
+          "correct": true,
+          "message": "Richtig! Wegen der Trägheit (erstes Newtonsches Gesetz) behält dein Körper seine Vorwärtsbewegung bei."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-13",
+      "question": "Welcher zelluläre Prozess spaltet Glukose im Zytoplasma ohne Sauerstoff zu Pyruvat?",
+      "answers": [
+        {
+          "label": "Glykolyse",
+          "correct": true,
+          "message": "Ja! Die Glykolyse zerlegt ein C6-Glukosemolekül in zwei C3-Pyruvatmoleküle."
+        },
+        {
+          "label": "Citratzyklus",
+          "correct": false,
+          "message": "Der Citratzyklus (Krebs-Zyklus) findet in der Mitochondrienmatrix statt."
+        },
+        {
+          "label": "Calvin-Zyklus",
+          "correct": false,
+          "message": "Der Calvin-Zyklus baut bei der Fotosynthese in Chloroplasten Zucker auf."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-14",
+      "question": "Welche Eigenschaft eines Elements misst, wie stark sein Atom gemeinsame Bindungselektronen anzieht?",
+      "answers": [
+        {
+          "label": "Molarität",
+          "correct": false,
+          "message": "Die Molarität misst die Stoffmengenkonzentration einer Lösung in Mol pro Liter."
+        },
+        {
+          "label": "Elektronegativität",
+          "correct": true,
+          "message": "Volltreffer! Fluor ist das elektronegativste Element im Periodensystem."
+        },
+        {
+          "label": "Duktilität",
+          "correct": false,
+          "message": "Duktilität beschreibt, wie gut sich ein Metall zu Drähten ziehen lässt."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-15",
+      "question": "Welche Linse ist in der Mitte dicker und bündelt parallele Lichtstrahlen in einem Brennpunkt?",
+      "answers": [
+        {
+          "label": "Konkavlinse",
+          "correct": false,
+          "message": "Eine Konkavlinse (Zerstreuungslinse) ist in der Mitte dünner und streut Licht auseinander."
+        },
+        {
+          "label": "Planspiegel",
+          "correct": false,
+          "message": "Ein Planspiegel reflektiert Licht, ohne es in einem reellen Brennpunkt zu sammeln."
+        },
+        {
+          "label": "Konvexlinse",
+          "correct": true,
+          "message": "Richtig! Eine Konvexlinse (Sammellinse) bricht parallele Strahlen nach innen zum Brennpunkt."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-16",
+      "question": "Bei welchem Prozess wird eine RNA-Kopie (mRNA) anhand einer DNA-Vorlage hergestellt?",
+      "answers": [
+        {
+          "label": "Transkription",
+          "correct": true,
+          "message": "Ja! Die RNA-Polymerase schreibt DNA in Boten-RNA (mRNA) um."
+        },
+        {
+          "label": "Translation",
+          "correct": false,
+          "message": "Die Translation übersetzt mRNA am Ribosom in eine Polypeptidkette."
+        },
+        {
+          "label": "Replikation",
+          "correct": false,
+          "message": "Die Replikation verdoppelt DNA in zwei identische DNA-Moleküle."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-17",
+      "question": "Wenn eine Schwimmerin Wasser mit den Händen nach hinten drückt, drückt das Wasser sie nach vorn. Welches Gesetz ist das?",
+      "answers": [
+        {
+          "label": "Ohmsches Gesetz",
+          "correct": false,
+          "message": "Das Ohmsche Gesetz verknüpft Spannung, Stromstärke und Widerstand in Stromkreisen."
+        },
+        {
+          "label": "Drittes Newton-Gesetz",
+          "correct": true,
+          "message": "Genau! Jede Kraft ruft eine gleich große, entgegengesetzte Gegenkraft am anderen Körper hervor."
+        },
+        {
+          "label": "Snelliussches Gesetz",
+          "correct": false,
+          "message": "Das Snelliussche Brechungsgesetz beschreibt die Winkel bei der Lichtbrechung."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-18",
+      "question": "Warum sind Edelgase der Gruppe 18 wie Neon und Argon chemisch so reaktionsträge?",
+      "answers": [
+        {
+          "label": "Keine Protonen",
+          "correct": false,
+          "message": "Alle chemischen Elemente besitzen Protonen in ihren Atomkernen."
+        },
+        {
+          "label": "Flüssiger Zustand",
+          "correct": false,
+          "message": "Edelgase sind bei Raumtemperatur gasförmig, und der Zustand erklärt nicht ihre Stabilität."
+        },
+        {
+          "label": "Volle Valenzschale",
+          "correct": true,
+          "message": "Richtig! Eine voll besetzte äußere Elektronenschale macht sie energetisch sehr stabil."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-19",
+      "question": "Was ist in der Reaktion N₂ + 3H₂ → 2NH₃ der limitierende Reaktant, wenn 1 mol N₂ mit 2 mol H₂ reagiert?",
+      "answers": [
+        {
+          "label": "H₂",
+          "correct": true,
+          "message": "Ja! 1 mol N₂ bräuchte 3 mol H₂; daher wird H₂ mit nur 2 mol zuerst verbraucht."
+        },
+        {
+          "label": "N₂",
+          "correct": false,
+          "message": "Für 2 mol H₂ werden nur 2/3 mol N₂ benötigt, N₂ liegt also im Überschuss vor."
+        },
+        {
+          "label": "NH₃",
+          "correct": false,
+          "message": "NH₃ ist das Reaktionsprodukt, kein Ausgangsstoff."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-20",
+      "question": "Welche elektromagnetischen Wellen haben eine kürzere Wellenlänge und höhere Frequenz als sichtbares violettes Licht?",
+      "answers": [
+        {
+          "label": "Radiowellen",
+          "correct": false,
+          "message": "Radiowellen haben die längsten Wellenlängen und niedrigsten Frequenzen."
+        },
+        {
+          "label": "Ultraviolettstrahlung",
+          "correct": true,
+          "message": "Volltreffer! UV-Strahlung schließt sich jenseits von Violett mit höherer Energie an."
+        },
+        {
+          "label": "Infrarotstrahlung",
+          "correct": false,
+          "message": "Infrarotstrahlung hat längere Wellenlängen und niedrigere Frequenzen als rotes Licht."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-21",
+      "question": "Wie ist die Polarität einer Bindung zwischen zwei identischen Atomen, wie etwa bei Cl₂?",
+      "answers": [
+        {
+          "label": "Stark ionisch",
+          "correct": false,
+          "message": "Ionenbindungen erfordern einen großen Elektronegativitätsunterschied."
+        },
+        {
+          "label": "Polar kovalent",
+          "correct": false,
+          "message": "Polar kovalente Bindungen entstehen durch ungleiche Elektronenanziehung verschiedener Elemente."
+        },
+        {
+          "label": "Unpolar kovalent",
+          "correct": true,
+          "message": "Richtig! Gleiche Atome besitzen dieselbe Elektronegativität und teilen Elektronen symmetrisch."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-22",
+      "question": "Welches Molekül dient am Ende der mitochondrialen Atmungskette als finaler Elektronenakzeptor?",
+      "answers": [
+        {
+          "label": "Sauerstoff",
+          "correct": true,
+          "message": "Ja! Sauerstoff nimmt Elektronen auf und verbindet sich mit H⁺ zu Wasser."
+        },
+        {
+          "label": "Glukose",
+          "correct": false,
+          "message": "Glukose ist der Ausgangsstoff, der in der Glykolyse abgebaut wird."
+        },
+        {
+          "label": "Milchsäure",
+          "correct": false,
+          "message": "Milchsäure entsteht bei der anaeroben Gärung in Muskelzellen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-23",
+      "question": "Welche Art der Zellteilung erzeugt vier genetisch unterschiedliche haploide Keimzellen?",
+      "answers": [
+        {
+          "label": "Mitose",
+          "correct": false,
+          "message": "Die Mitose erzeugt zwei genetisch identische diploide Tochterzellen."
+        },
+        {
+          "label": "Meiose",
+          "correct": true,
+          "message": "Genau! Die Meiose halbiert den Chromosomensatz und mischt Allele durch Crossing-over."
+        },
+        {
+          "label": "Zweiteilung",
+          "correct": false,
+          "message": "Zweiteilung ist die ungeschlechtliche Vermehrung bei Prokaryoten wie Bakterien."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-24",
+      "question": "Warum steigt die erste Ionisierungsenergie im Periodensystem innerhalb einer Gruppe nach oben hin meist an?",
+      "answers": [
+        {
+          "label": "Mehr Elektronenschalen",
+          "correct": false,
+          "message": "Elemente weiter oben in einer Gruppe haben weniger Elektronenschalen, nicht mehr."
+        },
+        {
+          "label": "Größerer Atomradius",
+          "correct": false,
+          "message": "Der Atomradius wird innerhalb einer Gruppe nach oben hin kleiner."
+        },
+        {
+          "label": "Kernnähere Valenzelektronen",
+          "correct": true,
+          "message": "Richtig! Bei weniger inneren Schalen liegen Valenzelektronen näher am Kern und sind schwerer abzutrennen."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-25",
+      "statement": "In einer geschlossenen chemischen Reaktion entspricht die Gesamtmasse der Produkte der Gesamtmasse der Edukte.",
+      "truth": true,
+      "explanation": "Nach dem Massenerhaltungssatz werden Atome bei chemischen Reaktionen nur umgeordnet, aber weder erzeugt noch vernichtet."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-26",
+      "statement": "Schallwellen sind elektromagnetische Wellen, die sich durch das leere Weltall ausbreiten können.",
+      "truth": false,
+      "explanation": "Schall ist eine mechanische Welle und benötigt ein Medium wie Luft, Wasser oder Festkörper zur Ausbreitung."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-27",
+      "statement": "In einer DNA-Doppelhelix verlaufen die beiden Stränge antiparallel zueinander.",
+      "truth": true,
+      "explanation": "Ein Strang verläuft von 5' nach 3', während der komplementäre Gegenstrang von 3' nach 5' verläuft."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-28",
+      "statement": "Auf ein Objekt, das sich mit konstanter Geschwindigkeit geradlinig bewegt, muss eine Nettokraft ungleich null wirken.",
+      "truth": false,
+      "explanation": "Konstante Geschwindigkeit bedeutet null Beschleunigung; nach F = m·a ist die Nettokraft also null."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-29",
+      "question": "Ordne jede Verbindung ihrem vorherrschenden Bindungstyp zu.",
+      "categories": [
+        "Ionisch",
+        "Kovalent"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-29-a",
+          "label": "Magnesiumoxid",
+          "category": "Ionisch",
+          "explanation": "MgO bildet sich zwischen einem Metall (Mg) und einem Nichtmetall (O) durch Elektronenübertragung."
+        },
+        {
+          "id": "sci-l4-29-b",
+          "label": "Methan",
+          "category": "Kovalent",
+          "explanation": "CH₄ besteht aus Nichtmetallen (C und H), die Elektronen kovalent teilen."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-30",
+      "question": "Ordne jede Welle als Transversal- oder Longitudinalwelle ein.",
+      "categories": [
+        "Transversal",
+        "Longitudinal"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-30-a",
+          "label": "Sichtbares Licht",
+          "category": "Transversal",
+          "explanation": "Lichtwellen schwingen mit elektrischen und magnetischen Feldern senkrecht zur Ausbreitungsrichtung."
+        },
+        {
+          "id": "sci-l4-30-b",
+          "label": "Schall in Luft",
+          "category": "Longitudinal",
+          "explanation": "Schall breitet sich durch Verdichtungen und Verdünnungen parallel zur Wellenrichtung aus."
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-01",
+      "question": "Wann verläuft ein chemischer Prozess bei konstanter Temperatur und konstantem Druck thermodynamisch freiwillig?",
+      "answers": [
+        {
+          "label": "ΔG < 0",
+          "correct": true,
+          "message": "Richtig! Eine negative Änderung der freien Enthalpie (ΔG = ΔH − TΔS < 0) zeigt Spontaneität an."
+        },
+        {
+          "label": "ΔG > 0",
+          "correct": false,
+          "message": "Ein positives ΔG bedeutet, dass die Hinreaktion unter diesen Bedingungen endergonisch und nicht spontan ist."
+        },
+        {
+          "label": "ΔS = 0",
+          "correct": false,
+          "message": "Eine Entropieänderung von null allein entscheidet nicht über die Spontaneität."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-02",
+      "question": "Welche funktionelle Gruppe enthält ein doppelt an Sauerstoff gebundenes C-Atom mit einer Hydroxylgruppe (–COOH)?",
+      "answers": [
+        {
+          "label": "Aldehyd",
+          "correct": false,
+          "message": "Ein Aldehyd besitzt eine endständige Carbonylgruppe (–CHO) ohne die –OH-Gruppe."
+        },
+        {
+          "label": "Carbonsäure",
+          "correct": true,
+          "message": "Ja! Die Carboxygruppe (–COOH) kennzeichnet Carbonsäuren wie Essigsäure."
+        },
+        {
+          "label": "Keton",
+          "correct": false,
+          "message": "Ein Keton hat eine innenständige Carbonylgruppe, die an zwei weitere Kohlenstoffreste gebunden ist."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-03",
+      "question": "Wie viele entartete Orbitale existieren in der Quantenmechanik in einer 3d-Unterschale?",
+      "answers": [
+        {
+          "label": "3 Orbitale",
+          "correct": false,
+          "message": "Drei Orbitale gehören zu einer p-Unterschale (ml = −1, 0, +1)."
+        },
+        {
+          "label": "7 Orbitale",
+          "correct": false,
+          "message": "Sieben Orbitale gehören zu einer f-Unterschale (l = 3)."
+        },
+        {
+          "label": "5 Orbitale",
+          "correct": true,
+          "message": "Volltreffer! Für l = 2 nimmt ml 5 Werte an (−2, −1, 0, +1, +2), was fünf 3d-Orbitale ergibt."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-04",
+      "question": "Welche Abschnitte werden bei der eukaryotischen mRNA-Prozessierung vor der Translation herausgespleißt?",
+      "answers": [
+        {
+          "label": "Introns",
+          "correct": true,
+          "message": "Richtig! Spleißosomen entfernen nichtcodierende Introns und verknüpfen die Exons."
+        },
+        {
+          "label": "Exons",
+          "correct": false,
+          "message": "Exons sind die erhaltenen codierenden Abschnitte in der reifen mRNA."
+        },
+        {
+          "label": "Codons",
+          "correct": false,
+          "message": "Codons sind Basentripletts, die bei der Translation durch tRNA abgelesen werden."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-05",
+      "question": "Welche Regel besagt, dass eine induzierte Spannung stets der Änderung des magnetischen Flusses entgegenwirkt, die sie erzeugt hat?",
+      "answers": [
+        {
+          "label": "Gaußsches Gesetz",
+          "correct": false,
+          "message": "Das Gaußsche Gesetz verknüpft den elektrischen Fluss durch eine geschlossene Fläche mit der eingeschlossenen Ladung."
+        },
+        {
+          "label": "Lenzsche Regel",
+          "correct": true,
+          "message": "Ja! Die Lenzsche Regel liefert das Minuszeichen im Faradayschen Induktionsgesetz und erhält die Energie."
+        },
+        {
+          "label": "Coulomb-Gesetz",
+          "correct": false,
+          "message": "Das Coulombsche Gesetz beschreibt die elektrostatische Kraft zwischen ruhenden Punktladungen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-06",
+      "question": "Was erhöht die Gleichgewichtsausbeute von NH₃ im exothermen Gleichgewicht N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+      "answers": [
+        {
+          "label": "Höhere Temperatur",
+          "correct": false,
+          "message": "Wärmezufuhr verschiebt ein exothermes Gleichgewicht zurück zu den Edukten."
+        },
+        {
+          "label": "Katalysatorzugabe",
+          "correct": false,
+          "message": "Ein Katalysator beschleunigt nur die Gleichgewichtseinstellung, verschiebt aber nicht die Lage."
+        },
+        {
+          "label": "Höherer Druck",
+          "correct": true,
+          "message": "Genau! Druckerhöhung verschiebt das Gleichgewicht von 4 Gasmolen auf die Seite mit 2 Gasmolen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-07",
+      "question": "Wofür steht Q im ersten Hauptsatz der Thermodynamik (ΔU = Q − W)?",
+      "answers": [
+        {
+          "label": "Zugeführte Wärme",
+          "correct": true,
+          "message": "Richtig! Die innere Energie steigt durch zugeführte Wärme und sinkt durch vom System geleistete Arbeit."
+        },
+        {
+          "label": "Entropieänderung",
+          "correct": false,
+          "message": "Die Entropieänderung wird mit ΔS bezeichnet."
+        },
+        {
+          "label": "Enthalpie",
+          "correct": false,
+          "message": "Die Enthalpie wird mit H = U + pV bezeichnet."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-08",
+      "question": "Welche Hybridisierung besitzt jedes Kohlenstoffatom in Ethen (H₂C=CH₂)?",
+      "answers": [
+        {
+          "label": "sp³",
+          "correct": false,
+          "message": "sp³-Hybridisierung entspricht tetraedrischen Einfachbindungen wie im Ethan."
+        },
+        {
+          "label": "sp²",
+          "correct": true,
+          "message": "Ja! Jeder Alken-Kohlenstoff bildet drei trigonal-planare σ-Bindungen und eine π-Bindung."
+        },
+        {
+          "label": "sp",
+          "correct": false,
+          "message": "sp-Hybridisierung tritt bei linearen Dreifachbindungen wie im Ethin auf."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-09",
+      "question": "Welches Prinzip verbietet, dass zwei Elektronen im selben Atom in allen vier Quantenzahlen übereinstimmen?",
+      "answers": [
+        {
+          "label": "Hundsche Regel",
+          "correct": false,
+          "message": "Die Hundsche Regel besagt, dass entartete Orbitale zunächst einfach mit parallelem Spin besetzt werden."
+        },
+        {
+          "label": "Aufbauprinzip",
+          "correct": false,
+          "message": "Das Aufbauprinzip beschreibt das Auffüllen energieärmerer Orbitale vor energiereicheren."
+        },
+        {
+          "label": "Pauli-Prinzip",
+          "correct": true,
+          "message": "Richtig! Durch das Pauli-Ausschlussprinzip fasst ein Orbital höchstens zwei Elektronen mit entgegengesetztem Spin."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-10",
+      "question": "Welches Enzym synthetisiert bei der Replikation den neuen DNA-Strang in 5'→3'-Richtung?",
+      "answers": [
+        {
+          "label": "DNA-Polymerase",
+          "correct": true,
+          "message": "Ja! Die DNA-Polymerase knüpft dNTPs an das freie 3'-OH-Ende des wachsenden Strangs."
+        },
+        {
+          "label": "Helikase",
+          "correct": false,
+          "message": "Die Helikase entwindet die Doppelhelix an der Replikationsgabel."
+        },
+        {
+          "label": "Topoisomerase",
+          "correct": false,
+          "message": "Topoisomerase baut Torsionsspannungen vor der Replikationsgabel ab."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-11",
+      "question": "Wie groß ist der maximal mögliche Wirkungsgrad einer Carnot-Maschine zwischen 600 K und 300 K?",
+      "answers": [
+        {
+          "label": "25%",
+          "correct": false,
+          "message": "Prüfe das Verhältnis: 1 − (300 / 600) = 0,50."
+        },
+        {
+          "label": "50%",
+          "correct": true,
+          "message": "Volltreffer! η = 1 − Tc/Th = 1 − 300/600 = 0,50 (50 %)."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75 % erforderten Tc/Th = 0,25, etwa 150 K und 600 K."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-12",
+      "question": "Was erzeugt nach dem Biot-Savart- und dem Ampèreschen Gesetz ein wirbelndes Magnetfeld um einen geraden Leiter?",
+      "answers": [
+        {
+          "label": "Ruhende Ladung",
+          "correct": false,
+          "message": "Ruhende elektrische Ladungen erzeugen nur ein elektrisches Feld, kein Magnetfeld."
+        },
+        {
+          "label": "Schwerkraft",
+          "correct": false,
+          "message": "Gravitationsfelder erzeugen keine Magnetfelder um Drähte."
+        },
+        {
+          "label": "Stationärer Strom",
+          "correct": true,
+          "message": "Richtig! Bewegte elektrische Ladungen (Strom) erzeugen konzentrische Magnetfeldlinien."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-13",
+      "question": "In welche Richtung läuft eine Reaktion ab, wenn der Reaktionsquotient Q größer als die Gleichgewichtskonstante K ist (Q > K)?",
+      "answers": [
+        {
+          "label": "Zu den Edukten",
+          "correct": true,
+          "message": "Ja! Im Vergleich zu K sind zu viele Produkte vorhanden, sodass die Rückreaktion überwiegt."
+        },
+        {
+          "label": "Zu den Produkten",
+          "correct": false,
+          "message": "Die Hinreaktion überwiegt, wenn Q < K gilt."
+        },
+        {
+          "label": "Keine Verschiebung",
+          "correct": false,
+          "message": "Keine Nettoänderung tritt nur im Gleichgewicht bei Q = K auf."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-14",
+      "question": "Welche funktionelle Gruppe besteht aus einem Sauerstoffatom, das zwei Alkyl- oder Arylgruppen verbrückt (R–O–R')?",
+      "answers": [
+        {
+          "label": "Ester",
+          "correct": false,
+          "message": "Ein Ester besitzt neben dem Brückensauerstoff eine Carbonylgruppe (R–COO–R')."
+        },
+        {
+          "label": "Ether",
+          "correct": true,
+          "message": "Genau! Ether weisen eine R–O–R'-Verknüpfung ohne benachbarte Carbonylgruppe auf."
+        },
+        {
+          "label": "Amid",
+          "correct": false,
+          "message": "Ein Amid verknüpft ein Carbonyl-Kohlenstoffatom mit einem Stickstoffatom."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-15",
+      "question": "Welche Bahndrehimpuls-Quantenzahlen (l) sind für die Hauptquantenzahl n = 3 erlaubt?",
+      "answers": [
+        {
+          "label": "1, 2, 3",
+          "correct": false,
+          "message": "l beginnt bei 0 und reicht nur bis n − 1."
+        },
+        {
+          "label": "Nur 0, 1",
+          "correct": false,
+          "message": "n = 3 erlaubt zusätzlich l = 2 (die 3d-Unterschale)."
+        },
+        {
+          "label": "0, 1, 2",
+          "correct": true,
+          "message": "Richtig! Da 0 ≤ l ≤ n − 1 gilt, erlaubt n = 3 die Unterschalen s (0), p (1) und d (2)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-16",
+      "question": "Was bindet beim lac-Operon von E. coli an den Operator, um die Transkription bei Abwesenheit von Laktose zu blockieren?",
+      "answers": [
+        {
+          "label": "lac-Repressor",
+          "correct": true,
+          "message": "Ja! Ohne den Induktor Allolactose bleibt der lac-Repressor am Operator gebunden."
+        },
+        {
+          "label": "RNA-Helikase",
+          "correct": false,
+          "message": "RNA-Helikase entwindet RNA-Doppelstränge und steuert nicht den lac-Operator."
+        },
+        {
+          "label": "Sigma-Faktor",
+          "correct": false,
+          "message": "Der Sigma-Faktor hilft der RNA-Polymerase, Promotoren zum Transkriptionsstart zu erkennen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-17",
+      "question": "Welche Maxwell-Gleichung schließt die Existenz isolierter magnetischer Monopole aus?",
+      "answers": [
+        {
+          "label": "Faradaysches Gesetz",
+          "correct": false,
+          "message": "Das Faradaysche Gesetz verknüpft zeitlich veränderliche Magnetfelder mit Wirbeln des E-Felds."
+        },
+        {
+          "label": "Gaußsches Magnetgesetz",
+          "correct": true,
+          "message": "Volltreffer! ∇·B = 0 bedeutet, dass der magnetische Gesamtfluss durch jede geschlossene Fläche null ist."
+        },
+        {
+          "label": "Ampère-Maxwell-Gesetz",
+          "correct": false,
+          "message": "Das Ampère-Maxwell-Gesetz verknüpft die Rotation von B mit Leitungs- und Verschiebungsstrom."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-18",
+      "question": "Wann gilt pH = pKs in einer Pufferlösung aus der schwachen Säure HA und ihrer konjugierten Base A⁻?",
+      "answers": [
+        {
+          "label": "[HA] = 0",
+          "correct": false,
+          "message": "Ohne die schwache Säure HA liegt kein konjugierter Puffer mehr vor."
+        },
+        {
+          "label": "[A⁻] = 2[HA]",
+          "correct": false,
+          "message": "Nach Henderson-Hasselbalch gilt dann pH = pKs + log(2)."
+        },
+        {
+          "label": "[A⁻] = [HA]",
+          "correct": true,
+          "message": "Richtig! Da log([A⁻]/[HA]) = log(1) = 0 ist, gilt pH = pKs."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-19",
+      "question": "Wie ändert sich die Entropie eines idealen Gases bei einer reversiblen isothermen Expansion?",
+      "answers": [
+        {
+          "label": "Sie nimmt zu",
+          "correct": true,
+          "message": "Ja! ΔS = nR ln(V₂/V₁) > 0, da mehr Volumen-Mikrozustände zugänglich werden."
+        },
+        {
+          "label": "Sie nimmt ab",
+          "correct": false,
+          "message": "Die Gasentropie sinkt bei isothermer Kompression, nicht bei Expansion."
+        },
+        {
+          "label": "Sie bleibt null",
+          "correct": false,
+          "message": "Die absolute Entropie ist positiv und ändert sich mit dem Volumen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-20",
+      "question": "Welche organische Reaktion verknüpft eine Carbonsäure und einen Alkohol unter Abspaltung von Wasser?",
+      "answers": [
+        {
+          "label": "Hydrierung",
+          "correct": false,
+          "message": "Bei der Hydrierung wird H₂ an Mehrfachbindungen angelagert."
+        },
+        {
+          "label": "Veresterung",
+          "correct": true,
+          "message": "Genau! Die Fischer-Veresterung bildet aus Säure und Alkohol einen Ester plus Wasser."
+        },
+        {
+          "label": "Ozonolyse",
+          "correct": false,
+          "message": "Die Ozonolyse spaltet Alkene oder Alkine mithilfe von Ozon."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-21",
+      "question": "Wie lautet die de-Broglie-Wellenlänge λ eines Teilchens mit dem Impuls p?",
+      "answers": [
+        {
+          "label": "λ = h·p",
+          "correct": false,
+          "message": "Ein größerer Impuls führt zu einer kürzeren Wellenlänge, nicht zu einer längeren."
+        },
+        {
+          "label": "λ = p/h",
+          "correct": false,
+          "message": "Dieser Ausdruck hat umgekehrte Einheiten und skaliert falsch mit h."
+        },
+        {
+          "label": "λ = h/p",
+          "correct": true,
+          "message": "Richtig! Das Plancksche Wirkungsquantum geteilt durch den Impuls ergibt die Materiewellenlänge."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-22",
+      "question": "Was lenkt bei der Genomeditierung mit CRISPR-Cas9 die Cas9-Endonuklease an eine bestimmte DNA-Zielsequenz?",
+      "answers": [
+        {
+          "label": "Guide-RNA",
+          "correct": true,
+          "message": "Ja! Eine komplementäre Guide-RNA paart sich mit der Ziel-DNA neben einer PAM-Sequenz."
+        },
+        {
+          "label": "DNA-Ligase",
+          "correct": false,
+          "message": "DNA-Ligase schließt Brüche im Zucker-Phosphat-Rückgrat."
+        },
+        {
+          "label": "Chaperonin",
+          "correct": false,
+          "message": "Chaperonine unterstützen die Proteinfaltung, nicht die sequenzspezifische DNA-Erkennung."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-23",
+      "question": "Eine positive Punktladung +q bewegt sich mit Geschwindigkeit v senkrecht zu einem homogenen Magnetfeld B. Wie viel Arbeit verrichtet B an der Ladung?",
+      "answers": [
+        {
+          "label": "qvB",
+          "correct": false,
+          "message": "qvB ist der Betrag der magnetischen Kraft, nicht die verrichtete Arbeit."
+        },
+        {
+          "label": "Keine Arbeit",
+          "correct": true,
+          "message": "Volltreffer! Die Lorentzkraft q(v × B) steht stets senkrecht zur Geschwindigkeit und verrichtet daher keine Arbeit."
+        },
+        {
+          "label": "½mv²",
+          "correct": false,
+          "message": "½mv² ist die kinetische Energie, die im reinen Magnetfeld konstant bleibt."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-24",
+      "question": "Welche Aussage gilt im Gleichgewicht, wenn die Gleichgewichtskonstante K bei 298 K den Wert 10⁻⁸ hat?",
+      "answers": [
+        {
+          "label": "Produkte dominieren",
+          "correct": false,
+          "message": "Produkte überwiegen nur bei K >> 1."
+        },
+        {
+          "label": "ΔG° ist negativ",
+          "correct": false,
+          "message": "Da ΔG° = −RT ln K und K < 1 gilt, ist ΔG° positiv."
+        },
+        {
+          "label": "Edukte dominieren",
+          "correct": true,
+          "message": "Richtig! Ein sehr kleines K (<< 1) bedeutet, dass im Gleichgewicht stark die Edukte überwiegen."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-25",
+      "statement": "Nach dem zweiten Hauptsatz der Thermodynamik nimmt die Gesamtentropie eines abgeschlossenen Systems bei einem spontanen Prozess niemals ab.",
+      "truth": true,
+      "explanation": "Spontane Prozesse in einem abgeschlossenen System erhöhen die Gesamtentropie (ΔS_ges > 0); nur im reversiblen Grenzfall ist die Änderung null."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-26",
+      "statement": "Ein s-Atomorbital besitzt eine Knotenebene, die durch den Atomkern verläuft.",
+      "truth": false,
+      "explanation": "Ein s-Orbital (l = 0) ist kugelsymmetrisch und hat keine Winkelknoten; p-Orbitale haben eine Knotenebene durch den Kern."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-27",
+      "statement": "Eine Erhöhung der Temperatur bei einer endothermen Reaktion vergrößert ihre Gleichgewichtskonstante K.",
+      "truth": true,
+      "explanation": "Nach der van-'t-Hoff-Gleichung begünstigt höhere Temperatur die endotherme Richtung und erhöht K."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-28",
+      "statement": "Bei einer idealen Spule an einer Wechselspannungsquelle eilt der Strom der Spannung um 90 Grad voraus.",
+      "truth": false,
+      "explanation": "An einer idealen Spule eilt die Spannung dem Strom um 90 Grad voraus (der Strom eilt nach); beim Kondensator eilt der Strom voraus."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-29",
+      "question": "Ordne jedes organische Molekül seiner prägenden funktionellen Gruppe zu.",
+      "categories": [
+        "Keton",
+        "Amin"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-29-a",
+          "label": "Propanon",
+          "category": "Keton",
+          "explanation": "Propanon (Aceton) besitzt ein innenständiges Carbonyl-Kohlenstoffatom zwischen zwei Methylgruppen."
+        },
+        {
+          "id": "sci-l5-29-b",
+          "label": "Methylamin",
+          "category": "Amin",
+          "explanation": "Methylamin (CH₃NH₂) enthält ein basisches Stickstoffatom gebunden an eine Methylgruppe."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-30",
+      "question": "Ordne jede thermodynamische Größe als Zustandsgröße oder Prozessgröße ein.",
+      "categories": [
+        "Zustandsgröße",
+        "Prozessgröße"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-30-a",
+          "label": "Enthalpie",
+          "category": "Zustandsgröße",
+          "explanation": "Die Enthalpie (H) hängt nur vom aktuellen Zustand des Systems ab, nicht vom zurückgelegten Weg."
+        },
+        {
+          "id": "sci-l5-30-b",
+          "label": "Arbeit",
+          "category": "Prozessgröße",
+          "explanation": "Mechanische Arbeit hängt vom konkreten thermodynamischen Prozessweg zwischen zwei Zuständen ab."
+        }
+      ]
+    }
+  ]
+}

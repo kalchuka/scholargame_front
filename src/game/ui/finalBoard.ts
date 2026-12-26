@@ -1,5 +1,8 @@
 import Phaser from 'phaser';
 import { style } from './style';
+import { t } from '../i18n';
+import { recordRunProgress } from '../systems/progress';
+import { formatDuration } from '../systems/scoring';
 import type { WorldScene } from '../scenes/WorldScene';
 
 export type FinalBoardController = {
@@ -14,43 +17,47 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
   const board = scene.add.container(endX, 240)
     .setDepth(1.2).setVisible(false);
 
-  const plaque = scene.add.image(0, 0, 'hud-square-board').setDisplaySize(396, 384);
+  const plaque = scene.add.image(0, 0, 'hud-square-board').setDisplaySize(412, 392);
   const coinGlow = scene.add.image(0, -48, 'reward-glow')
     .setDisplaySize(220, 96).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
 
-  const title = scene.add.text(0, -118, '', {
-    ...style(26, '#3b2412'), wordWrap: { width: 300 }, align: 'center'
+  const title = scene.add.text(0, -122, '', {
+    ...style(25, '#3b2412'), wordWrap: { width: 316 }, align: 'center'
   }).setOrigin(0.5);
 
-  const subtitle = scene.add.text(0, -76, '', {
-    ...style(14, '#6b4726'), wordWrap: { width: 292 }, align: 'center'
+  const subtitle = scene.add.text(0, -78, '', {
+    ...style(14, '#6b4726'), wordWrap: { width: 306 }, align: 'center'
   }).setOrigin(0.5);
 
-  const boardCoin = scene.add.image(-92, -32, 'gold-coin').setDisplaySize(32, 32).setVisible(false);
-  const coinCounter = scene.add.text(-68, -32, '', {
-    ...style(19, '#7a4b11')
+  const boardCoin = scene.add.image(-104, -30, 'gold-coin').setDisplaySize(30, 30).setVisible(false);
+  const coinCounter = scene.add.text(-82, -30, '', {
+    ...style(18, '#7a4b11')
   }).setOrigin(0, 0.5).setVisible(false);
 
-  const statsText = scene.add.text(0, 26, '', {
-    ...style(17, '#3b2412'), lineSpacing: 8, align: 'center', wordWrap: { width: 296 }
+  const statsText = scene.add.text(0, 30, '', {
+    ...style(16, '#3b2412'), lineSpacing: 8, align: 'center', wordWrap: { width: 310 }
   }).setOrigin(0.5);
 
-  // Carved-style Start New Game button inside the bottom of the square board.
-  const btnBg = scene.add.graphics();
-  const drawButton = (fill: number) => {
-    btnBg.clear();
-    btnBg.fillStyle(fill).fillRoundedRect(-108, -21, 216, 42, 10);
-    btnBg.lineStyle(3, 0x2c1b0e).strokeRoundedRect(-108, -21, 216, 42, 10);
+  const makeButton = (x: number, w: number, labelText: string, baseFill: number, hoverFill: number, onClick: () => void) => {
+    const bg = scene.add.graphics();
+    const draw = (fill: number) => {
+      bg.clear();
+      bg.fillStyle(fill).fillRoundedRect(-w / 2, -20, w, 40, 10);
+      bg.lineStyle(3, 0x2c1b0e).strokeRoundedRect(-w / 2, -20, w, 40, 10);
+    };
+    draw(baseFill);
+    const label = scene.add.text(0, 0, labelText, style(15, '#fff7e6')).setOrigin(0.5);
+    const hit = scene.add.zone(0, 0, w, 40).setInteractive({ useHandCursor: true });
+    hit.on('pointerover', () => draw(hoverFill));
+    hit.on('pointerout', () => draw(baseFill));
+    hit.on('pointerup', onClick);
+    return scene.add.container(x, 122, [bg, label, hit]);
   };
-  drawButton(0x2e6f3e);
-  const btnLabel = scene.add.text(0, 0, 'Start New Game', style(18, '#fff7e6')).setOrigin(0.5);
-  const btnHit = scene.add.zone(0, 0, 216, 42).setInteractive({ useHandCursor: true });
-  btnHit.on('pointerover', () => drawButton(0x3a874d));
-  btnHit.on('pointerout', () => drawButton(0x2e6f3e));
-  btnHit.on('pointerup', () => scene.scene.restart());
-  const newGameBtn = scene.add.container(0, 118, [btnBg, btnLabel, btnHit]);
 
-  board.add([plaque, coinGlow, title, subtitle, boardCoin, coinCounter, statsText, newGameBtn]);
+  const newGameBtn = makeButton(-78, 146, t('startNewGame'), 0x2e6f3e, 0x3a874d, () => scene.restartRun());
+  const menuBtn = makeButton(78, 146, t('mainMenu'), 0x6b4523, 0x82562d, () => scene.exitToMenu());
+
+  board.add([plaque, coinGlow, title, subtitle, boardCoin, coinCounter, statsText, newGameBtn, menuBtn]);
 
   let visible = false;
   let activeTimers: Phaser.Time.TimerEvent[] = [];
@@ -74,9 +81,9 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
 
   const launchCoinCountAnimation = (targetCoins: number, targetPoints: number) => {
     const steps = Math.max(1, Math.min(18, Math.max(targetCoins, Math.round(targetPoints))));
-    const baseCoinScale = 32 / boardCoin.width;
+    const baseCoinScale = 30 / boardCoin.width;
     boardCoin.setVisible(true).setScale(baseCoinScale);
-    coinCounter.setVisible(true).setText('Coins: 0   |   Points: 0');
+    coinCounter.setVisible(true).setText(`${t('hudCoins')}: 0  |  ${t('hudPoints')}: 0`);
 
     for (let i = 0; i < steps; i++) {
       const step = i + 1;
@@ -99,14 +106,14 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
           ease: 'Cubic.easeInOut',
           onUpdate: tween => {
             if (!flyCoin.active) return;
-            const t = tween.getValue() ?? 0;
-            const arcX = Math.sin(t * Math.PI) * 34;
-            const arcY = -Math.sin(t * Math.PI) * 28;
+            const p = tween.getValue() ?? 0;
+            const arcX = Math.sin(p * Math.PI) * 34;
+            const arcY = -Math.sin(p * Math.PI) * 28;
             flyCoin.setPosition(
-              Phaser.Math.Linear(startX, destX, t) + arcX,
-              Phaser.Math.Linear(startY, destY, t) + arcY
+              Phaser.Math.Linear(startX, destX, p) + arcX,
+              Phaser.Math.Linear(startY, destY, p) + arcY
             );
-            const spin = Math.cos(t * Math.PI * 4);
+            const spin = Math.cos(p * Math.PI * 4);
             flyCoin.setScale(flyBaseScale * (0.35 + 0.65 * Math.abs(spin)), flyBaseScale);
           },
           onComplete: () => {
@@ -117,9 +124,8 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
             const shownPoints = step === steps
               ? targetPoints
               : Math.round(targetPoints * progress * 2) / 2;
-            coinCounter.setText(`Coins: ${shownCoins}   |   Points: ${formatPoints(shownPoints)}`);
+            coinCounter.setText(`${t('hudCoins')}: ${shownCoins}  |  ${t('hudPoints')}: ${formatPoints(shownPoints)}`);
 
-            // Pop the board coin & glow on each landed coin.
             scene.tweens.killTweensOf(boardCoin);
             boardCoin.setScale(baseCoinScale);
             scene.tweens.add({
@@ -150,7 +156,6 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
   const showBoard = () => {
     clearAnimations();
     visible = true;
-    // Count any question with either a correct answer or a wrong attempt as answered.
     const attemptedIds = new Set<string>([...scene.activityAnswers, ...scene.mistakes.keys()]);
     const answered = attemptedIds.size;
     const correctCount = scene.activityAnswers.size;
@@ -159,26 +164,34 @@ export function createFinalBoard(scene: WorldScene, endSection: number): FinalBo
     const finished = remaining === 0;
 
     if (!finished) {
-      title.setText('Not Finished Yet!').setColor('#8b2c1d');
-      subtitle.setText('You still have unanswered questions.\nHead back left to complete them!');
+      title.setText(t('notFinishedTitle')).setColor('#8b2c1d');
+      subtitle.setText(t('notFinishedSub'));
       boardCoin.setVisible(false);
       coinCounter.setVisible(false);
       statsText.setPosition(0, 22).setText(
-        `Questions Answered: ${answered} / ${total}\nQuestions Left: ${remaining}`
+        `${t('questionsAnswered', { answered, total })}\n${t('questionsLeft', { remaining })}`
       );
     } else {
       const mistakes = scene.mistakes.size;
       const accuracy = total > 0 ? Math.round((Math.max(0, total - mistakes) / total) * 100) : 100;
-      title.setText('Journey Complete!').setColor('#24592a');
-      subtitle.setText('You completed every question in the jungle!');
-      statsText.setPosition(0, 38).setText(
-        `Correct: ${correctCount} / ${total}   •   Accuracy: ${accuracy}%\nMistakes: ${mistakes}   •   Best Streak: ${scene.bestStreak}`
+      recordRunProgress(
+        scene.selectedSubject,
+        scene.selectedLevel,
+        scene.activityAnswers,
+        scene.mistakes.keys(),
+        accuracy,
+        scene.selectedPoolSize
+      );
+      title.setText(t('journeyCompleteTitle')).setColor('#24592a');
+      subtitle.setText(t('journeyCompleteSub'));
+      statsText.setPosition(0, 40).setText(
+        `${t('statCorrect')}: ${correctCount} / ${total}   •   ${t('statAccuracy')}: ${accuracy}%\n${t('statMistakes')}: ${mistakes}   •   ${t('statBestStreak')}: ${scene.bestStreak}\n⏱ ${t('statTime')}: ${formatDuration(scene.runElapsedMs)}`
       );
       if (scene.coins > 0 || scene.points > 0) {
         launchCoinCountAnimation(scene.coins, scene.points);
       } else {
-        boardCoin.setVisible(true).setDisplaySize(32, 32);
-        coinCounter.setVisible(true).setText(`Coins: ${scene.coins}   |   Points: ${formatPoints(scene.points)}`);
+        boardCoin.setVisible(true).setDisplaySize(30, 30);
+        coinCounter.setVisible(true).setText(`${t('hudCoins')}: ${scene.coins}  |  ${t('hudPoints')}: ${formatPoints(scene.points)}`);
       }
     }
 

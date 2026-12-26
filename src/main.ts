@@ -1,5 +1,10 @@
 import Phaser from 'phaser';
 import { WorldScene } from './game/scenes/WorldScene';
+import { mountAppPages } from './ui/pages';
+import type { LaunchPayload } from './ui/pages';
+import { loadLevelQuestions } from './game/content/registry';
+import { pickQuestionsForRun } from './game/systems/progress';
+import { getLanguage } from './game/i18n';
 
 const BASE_HEIGHT = 540;
 const isMobileDevice = () =>
@@ -9,23 +14,58 @@ const isMobileDevice = () =>
 
 const viewportWidth = () => {
   const w = window.innerWidth, h = window.innerHeight || 1;
-  // In landscape (especially wide mobile screens), match the viewport aspect ratio so there are no side bars.
   return w > h ? Math.max(960, Math.min(1600, Math.round(BASE_HEIGHT * w / h))) : 960;
 };
 
-const game = new Phaser.Game({
-  type: Phaser.AUTO,
-  parent: 'g',
-  width: viewportWidth(),
-  height: BASE_HEIGHT,
-  scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
-  physics: { default: 'arcade' },
-  scene: WorldScene
-});
-(window as any).game = game;
-
+let game: Phaser.Game | null = null;
 const rotateOverlay = document.getElementById('rotate-overlay');
 let pausedForPortrait = false;
+
+const pages = mountAppPages(async (payload: LaunchPayload) => {
+  await launchWorld(payload);
+});
+
+function exitToMenu() {
+  if (game) {
+    game.destroy(true);
+    game = null;
+    (window as any).game = null;
+  }
+  pausedForPortrait = false;
+  pages.showStart();
+}
+
+async function launchWorld(payload: LaunchPayload) {
+  const pool = await loadLevelQuestions(payload.subjectId, payload.level, getLanguage());
+  const sampledQuestions = pickQuestionsForRun(payload.subjectId, payload.level, pool, payload.questionCount);
+
+  if (game) {
+    game.destroy(true);
+    game = null;
+  }
+  pages.showGame();
+  game = new Phaser.Game({
+    type: Phaser.AUTO,
+    parent: 'g',
+    width: viewportWidth(),
+    height: BASE_HEIGHT,
+    scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
+    physics: { default: 'arcade' },
+    scene: []
+  });
+  (window as any).game = game;
+  game.scene.add('WorldScene', WorldScene, true, {
+    worldId: payload.worldId,
+    characterId: payload.characterId,
+    subjectId: payload.subjectId,
+    level: payload.level,
+    questions: sampledQuestions,
+    poolSize: pool.length,
+    onExitToMenu: exitToMenu,
+    onRestartRun: () => { void launchWorld(payload); }
+  });
+  syncOrientationAndSize();
+}
 
 const tryLockLandscape = () => {
   if (!isMobileDevice()) return;
@@ -36,6 +76,7 @@ const tryLockLandscape = () => {
 const syncOrientationAndSize = () => {
   const portraitOnMobile = isMobileDevice() && window.innerHeight > window.innerWidth;
   rotateOverlay?.classList.toggle('visible', portraitOnMobile);
+  if (!game) return;
   if (portraitOnMobile) {
     if (!pausedForPortrait) {
       for (const scene of game.scene.getScenes(true)) game.scene.pause(scene.scene.key);

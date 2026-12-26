@@ -1,0 +1,3022 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-01",
+      "question": "昼の空を明るく照らし、地球を温めてくれる星はどれですか？",
+      "answers": [
+        {
+          "label": "太陽",
+          "correct": true,
+          "message": "正解！太陽は毎日地球に光と熱を届けてくれる恒星です。"
+        },
+        {
+          "label": "月",
+          "correct": false,
+          "message": "月は夜に太陽の光を反射して光っており、自分から熱を出しているわけではありません。"
+        },
+        {
+          "label": "雲",
+          "correct": false,
+          "message": "雲は小さな水滴などでできており、むしろ太陽の光をさえぎることがあります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-02",
+      "question": "植物のうち、土の中で伸びて水を吸い上げる部分はどれですか？",
+      "answers": [
+        {
+          "label": "葉",
+          "correct": false,
+          "message": "葉は地上に出て太陽の光を受け、養分を作る働きをします。"
+        },
+        {
+          "label": "根",
+          "correct": true,
+          "message": "正解！根は植物を土にしっかり支え、水を吸収します。"
+        },
+        {
+          "label": "花びら",
+          "correct": false,
+          "message": "花びらは地上に咲く花のカラフルな部分です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-03",
+      "question": "鳥のさえずりを聞くときに使う感覚器官はどれですか？",
+      "answers": [
+        {
+          "label": "目",
+          "correct": false,
+          "message": "目は形や色を見るための器官で、音を聞くものではありません。"
+        },
+        {
+          "label": "鼻",
+          "correct": false,
+          "message": "鼻は空気中のにおいをかぐための器官です。"
+        },
+        {
+          "label": "耳",
+          "correct": true,
+          "message": "その通り！耳は音の波をとらえて、音を聞くことができます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-04",
+      "question": "氷が温められると、どうなりますか？",
+      "answers": [
+        {
+          "label": "とける",
+          "correct": true,
+          "message": "正解！熱が加わると、固体の氷は液体の水へと変化します。"
+        },
+        {
+          "label": "こおる",
+          "correct": false,
+          "message": "こおるのは液体の水がとても冷たくなったときで、温まったときではありません。"
+        },
+        {
+          "label": "芽が出る",
+          "correct": false,
+          "message": "芽が出るのは植物の種であり、氷は水がこおったものです。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-05",
+      "question": "「えら」を使って水の中で呼吸する動物はどれですか？",
+      "answers": [
+        {
+          "label": "ウサギ",
+          "correct": false,
+          "message": "ウサギは陸で暮らし、肺を使って空気を吸っています。"
+        },
+        {
+          "label": "キンギョ",
+          "correct": true,
+          "message": "大正解！キンギョはえらを使って水の中から酸素を取り込みます。"
+        },
+        {
+          "label": "スズメ",
+          "correct": false,
+          "message": "スズメは鳥類で、肺を使って空気を吸っています。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-06",
+      "question": "雲から白くこおった結晶が降ってくる天気はどれですか？",
+      "answers": [
+        {
+          "label": "雪",
+          "correct": true,
+          "message": "正解！空気がとても冷たいと、小さな氷の結晶が雪となって降ってきます。"
+        },
+        {
+          "label": "風",
+          "correct": false,
+          "message": "風は空気が動く現象であり、空から降る氷の結晶ではありません。"
+        },
+        {
+          "label": "雨",
+          "correct": false,
+          "message": "雨は、空気がもう少し暖かいときに液体の水滴が降ってくる現象です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-07",
+      "question": "石がざらざらしているか、つるつるしているかを感じ取る感覚はどれですか？",
+      "answers": [
+        {
+          "label": "味覚",
+          "correct": false,
+          "message": "味覚は舌で甘い・すっぱいなどの味を感じ取る感覚です。"
+        },
+        {
+          "label": "触覚",
+          "correct": true,
+          "message": "正解！皮膚の触覚を使うことで、物の手ざわりを感じ取ることができます。"
+        },
+        {
+          "label": "嗅覚",
+          "correct": false,
+          "message": "嗅覚は鼻を通してにおいを感じ取る感覚です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-08",
+      "question": "コップに注ぐことができる「液体」はどれですか？",
+      "answers": [
+        {
+          "label": "木のつみき",
+          "correct": false,
+          "message": "木のつみきは決まった形を保つ「固体」です。"
+        },
+        {
+          "label": "小石",
+          "correct": false,
+          "message": "小石はかたい固体の岩石です。"
+        },
+        {
+          "label": "牛乳",
+          "correct": true,
+          "message": "正解！牛乳は流れてコップの形に合わせる「液体」です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-09",
+      "question": "緑色の葉が植物の成長のために空から必要としているものは何ですか？",
+      "answers": [
+        {
+          "label": "日光",
+          "correct": true,
+          "message": "正解！植物は太陽の光を使って、成長に必要な養分を作ります。"
+        },
+        {
+          "label": "月の光",
+          "correct": false,
+          "message": "月の光は弱すぎるため、植物が養分を作る力にはなりません。"
+        },
+        {
+          "label": "雪の結晶",
+          "correct": false,
+          "message": "雪の結晶はこおった水であり、葉で養分を作るエネルギーにはなりません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-10",
+      "question": "卵からかえり、羽毛が生えている動物はどれですか？",
+      "answers": [
+        {
+          "label": "子犬",
+          "correct": false,
+          "message": "子犬は哺乳類なので、卵ではなく母親のおなかから生まれ、毛でおおわれています。"
+        },
+        {
+          "label": "アヒルの子",
+          "correct": true,
+          "message": "その通り！アヒルの子は鳥類なので、やわらかな羽毛を持って卵からかえります。"
+        },
+        {
+          "label": "子猫",
+          "correct": false,
+          "message": "子猫は毛でおおわれた哺乳類で、卵からはかえりません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-11",
+      "question": "地球に昼と夜ができる原因は何ですか？",
+      "answers": [
+        {
+          "label": "雲の動き",
+          "correct": false,
+          "message": "雲は空に影を作ることがありますが、昼と夜を生み出すわけではありません。"
+        },
+        {
+          "label": "風が吹くこと",
+          "correct": false,
+          "message": "風は空気を動かしますが、太陽の光が地球に当たる向きは変えません。"
+        },
+        {
+          "label": "地球の自転",
+          "correct": true,
+          "message": "正解！地球が回転することで、太陽に向いた側が昼、反対側が夜になります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-12",
+      "question": "舌でさわったとき、いちばん冷たく感じる飲み物はどれですか？",
+      "answers": [
+        {
+          "label": "熱いココア",
+          "correct": false,
+          "message": "熱いココアは温められているので冷たくありません。"
+        },
+        {
+          "label": "氷水",
+          "correct": true,
+          "message": "正解！氷が水をとても低い温度まで冷やしてくれます。"
+        },
+        {
+          "label": "温かいスープ",
+          "correct": false,
+          "message": "スープはふつう温かいか熱い状態で飲みます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-13",
+      "question": "植物のうち、葉や花を上向きに支えている部分はどれですか？",
+      "answers": [
+        {
+          "label": "茎",
+          "correct": true,
+          "message": "よくできました！茎は植物を支え、水を上へと運びます。"
+        },
+        {
+          "label": "種",
+          "correct": false,
+          "message": "種は新しい植物へと育つもので、葉を支える部分ではありません。"
+        },
+        {
+          "label": "土",
+          "correct": false,
+          "message": "土は植物が育つ地面であり、植物の体の一部ではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-14",
+      "question": "花のあまい香りを感じ取るときに働く感覚はどれですか？",
+      "answers": [
+        {
+          "label": "聴覚",
+          "correct": false,
+          "message": "聴覚は音を聞くための感覚で、においではありません。"
+        },
+        {
+          "label": "嗅覚",
+          "correct": true,
+          "message": "正解！鼻が空気中にただようにおいを感じ取ります。"
+        },
+        {
+          "label": "視覚",
+          "correct": false,
+          "message": "視覚は花の色を見るためのもので、香りをかぐものではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-15",
+      "question": "自分自身の決まった形を保つ「固体」はどれですか？",
+      "answers": [
+        {
+          "label": "りんごジュース",
+          "correct": false,
+          "message": "りんごジュースは流れたりこぼれたりする液体です。"
+        },
+        {
+          "label": "雨水",
+          "correct": false,
+          "message": "雨水は液体です。"
+        },
+        {
+          "label": "スプーン",
+          "correct": true,
+          "message": "正解！スプーンは形が変わらず保たれるので固体です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-16",
+      "question": "丈夫な後ろ足でぴょんと跳ねて移動する動物はどれですか？",
+      "answers": [
+        {
+          "label": "カエル",
+          "correct": true,
+          "message": "正解！カエルは力強い後ろ足を使って大きくジャンプします。"
+        },
+        {
+          "label": "カタツムリ",
+          "correct": false,
+          "message": "カタツムリは筋肉質の腹足を使ってゆっくりすべるように進みます。"
+        },
+        {
+          "label": "ミミズ",
+          "correct": false,
+          "message": "ミミズは体をくねらせて土の中をはって進みます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-17",
+      "question": "雨上がりに、空気中の水滴に太陽の光が当たって空に現れるものは何ですか？",
+      "answers": [
+        {
+          "label": "吹雪",
+          "correct": false,
+          "message": "吹雪は強い風をともなう激しい雪のことです。"
+        },
+        {
+          "label": "虹",
+          "correct": true,
+          "message": "その通り！雨粒が太陽の光を曲げて、色あざやかな虹を作り出します。"
+        },
+        {
+          "label": "霧",
+          "correct": false,
+          "message": "霧は地面の近くにできる低い雲のことで、色のアーチではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-18",
+      "question": "りんごの中に入っていて、新しいりんごの木に育つものは何ですか？",
+      "answers": [
+        {
+          "label": "果汁",
+          "correct": false,
+          "message": "果汁は実の中にある甘い液体で、木を育てるもとではありません。"
+        },
+        {
+          "label": "皮",
+          "correct": false,
+          "message": "皮はりんごの外側を守る部分です。"
+        },
+        {
+          "label": "種",
+          "correct": true,
+          "message": "正解！種から芽が出て、新しい木へと成長します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-19",
+      "question": "1年のうちで、ふつういちばん暑い季節はどれですか？",
+      "answers": [
+        {
+          "label": "夏",
+          "correct": true,
+          "message": "正解！夏は気温が高く、昼の日照時間もいちばん長くなります。"
+        },
+        {
+          "label": "冬",
+          "correct": false,
+          "message": "冬はいちばん寒い季節です。"
+        },
+        {
+          "label": "秋",
+          "correct": false,
+          "message": "秋は夏のあとに気温が涼しくなっていく季節です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-20",
+      "question": "テントウムシの色を見分けるときに使う感覚器官はどれですか？",
+      "answers": [
+        {
+          "label": "舌",
+          "correct": false,
+          "message": "舌は食べ物の味を感じるための器官です。"
+        },
+        {
+          "label": "目",
+          "correct": true,
+          "message": "正解！目は光を取り込んで、色や形を見分けます。"
+        },
+        {
+          "label": "手",
+          "correct": false,
+          "message": "手は手ざわりや温度を感じますが、色は見分けられません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-21",
+      "question": "主に夜に起きて活動する動物はどれですか？",
+      "answers": [
+        {
+          "label": "チョウ",
+          "correct": false,
+          "message": "ほとんどのチョウは暖かい昼間に飛んで花を訪れます。"
+        },
+        {
+          "label": "コマドリ",
+          "correct": false,
+          "message": "コマドリなどの鳥は昼間に虫を探したりさえずったりします。"
+        },
+        {
+          "label": "フクロウ",
+          "correct": true,
+          "message": "大正解！フクロウは大きな目とすぐれた聴覚で夜に狩りをします。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-22",
+      "question": "液体の水を冷凍庫に入れるとどうなりますか？",
+      "answers": [
+        {
+          "label": "固体になる",
+          "correct": true,
+          "message": "正解！冷やすことで水が固体の氷へと変わります。"
+        },
+        {
+          "label": "沸騰する",
+          "correct": false,
+          "message": "沸騰は水がとても熱くなったときに起き、冷やしたときには起きません。"
+        },
+        {
+          "label": "緑色になる",
+          "correct": false,
+          "message": "こおると水の状態は変わりますが、色は変わりません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-23",
+      "question": "生きていくために食べ物と水を必要とする「生き物」はどれですか？",
+      "answers": [
+        {
+          "label": "おもちゃのトラック",
+          "correct": false,
+          "message": "おもちゃのトラックは生き物ではないので、食べたり飲んだりしません。"
+        },
+        {
+          "label": "犬",
+          "correct": true,
+          "message": "正解！犬は生きている動物なので、食べ物と水が必要です。"
+        },
+        {
+          "label": "岩",
+          "correct": false,
+          "message": "岩は生き物ではなく、成長したり食べたりしません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-24",
+      "question": "熱を出してまわりを温めるものはどれですか？",
+      "answers": [
+        {
+          "label": "雪玉",
+          "correct": false,
+          "message": "雪玉はとても冷たく、暖かい部屋ではとけてしまいます。"
+        },
+        {
+          "label": "アイスキャンディー",
+          "correct": false,
+          "message": "アイスキャンディーはこおっていて冷たいです。"
+        },
+        {
+          "label": "たき火",
+          "correct": true,
+          "message": "正解！たき火で木を燃やすと、光と熱が出ます。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-25",
+      "statement": "植物は生き物であり、時間とともに背が高く成長することができる。",
+      "truth": true,
+      "explanation": "植物は生きており、水・日光・空気を取り入れて成長し、種を作ります。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-26",
+      "statement": "固体のレンガは、傾けると水のように流れて形を変える。",
+      "truth": false,
+      "explanation": "固体は自分自身の形を保ちます。容器に合わせて流れて形を変えるのは液体です。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-27",
+      "statement": "レモンがすっぱいかどうかを味わうときには、舌を使う。",
+      "truth": true,
+      "explanation": "舌にある味蕾（みらい）が、すっぱい・甘い・塩辛い・苦いなどの味を感じ取ります。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-28",
+      "statement": "太陽は毎晩、永遠に消えてなくなってしまう。",
+      "truth": false,
+      "explanation": "太陽は輝き続けていますが、夜には私たちのいる地球の側が太陽と反対向きに回転します。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-29",
+      "question": "それぞれを「固体」か「液体」に分類してください。",
+      "categories": [
+        "固体",
+        "液体"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-29-a",
+          "label": "えんぴつ",
+          "category": "固体",
+          "explanation": "えんぴつは決まった形を保つので固体です。"
+        },
+        {
+          "id": "sci-l1-29-b",
+          "label": "オレンジジュース",
+          "category": "液体",
+          "explanation": "オレンジジュースは注いで流すことができるので液体です。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-30",
+      "question": "それぞれを「生き物」か「生き物ではないもの」に分類してください。",
+      "categories": [
+        "生き物",
+        "生き物ではないもの"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-30-a",
+          "label": "オークの木",
+          "category": "生き物",
+          "explanation": "オークの木は成長し、日光と水を使い、ドングリを作ります。"
+        },
+        {
+          "id": "sci-l1-30-b",
+          "label": "ビー玉",
+          "category": "生き物ではないもの",
+          "explanation": "ガラスのビー玉は呼吸も成長もせず、食べ物も必要ありません。"
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-01",
+      "question": "太陽系の中で、太陽にいちばん近い惑星はどれですか？",
+      "answers": [
+        {
+          "label": "水星",
+          "correct": true,
+          "message": "正解！水星は太陽のいちばん近くを公転している最も内側の惑星です。"
+        },
+        {
+          "label": "火星",
+          "correct": false,
+          "message": "火星は太陽から4番目の惑星で、地球よりも外側にあります。"
+        },
+        {
+          "label": "土星",
+          "correct": false,
+          "message": "土星は明るい環を持つ遠くの巨大ガス惑星です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-02",
+      "question": "食物連鎖において、太陽の光を使って自分で養分を作る生物を何と呼びますか？",
+      "answers": [
+        {
+          "label": "捕食者",
+          "correct": false,
+          "message": "捕食者はほかの動物を狩って食べる生物です。"
+        },
+        {
+          "label": "生産者",
+          "correct": true,
+          "message": "正解！植物は太陽光から養分を生産するため「生産者」と呼ばれます。"
+        },
+        {
+          "label": "腐食動物",
+          "correct": false,
+          "message": "腐食動物（スカベンジャー）はすでに死んだ動物などを食べます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-03",
+      "question": "物質の三態のうち、入っている容器全体を満たすように広がる状態はどれですか？",
+      "answers": [
+        {
+          "label": "固体",
+          "correct": false,
+          "message": "固体は決まった形と体積を保ちます。"
+        },
+        {
+          "label": "液体",
+          "correct": false,
+          "message": "液体は体積を保ちながら、容器の底の形に合わせて広がります。"
+        },
+        {
+          "label": "気体",
+          "correct": true,
+          "message": "その通り！気体の粒子は自由に動き回り、空間全体に広がります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-04",
+      "question": "ある磁石のN極を別の磁石のS極に近づけると、どうなりますか？",
+      "answers": [
+        {
+          "label": "引き合う",
+          "correct": true,
+          "message": "正解！異なる磁極どうしは互いに引き合います。"
+        },
+        {
+          "label": "しりぞけ合う",
+          "correct": false,
+          "message": "しりぞけ合う（反発する）のは、N極とN極など同じ極どうしです。"
+        },
+        {
+          "label": "とける",
+          "correct": false,
+          "message": "磁石はとけずに引き合ったり押し合ったりします。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-05",
+      "question": "人間の体で、全身の血管に血液を送り出すポンプの働きをする臓器はどれですか？",
+      "answers": [
+        {
+          "label": "胃",
+          "correct": false,
+          "message": "胃は消化のときに食べ物を細かく分解する臓器です。"
+        },
+        {
+          "label": "心臓",
+          "correct": true,
+          "message": "正解！心臓は丈夫な筋肉でできており、全身に血液を送り出します。"
+        },
+        {
+          "label": "肺",
+          "correct": false,
+          "message": "肺は呼吸をしたときに空気中の酸素を体内に取り込む臓器です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-06",
+      "question": "チョウの成長において、幼虫（アオムシなど）のすぐ次の段階は何ですか？",
+      "answers": [
+        {
+          "label": "卵",
+          "correct": false,
+          "message": "卵は幼虫がかえる前の最初の段階です。"
+        },
+        {
+          "label": "成虫のガ",
+          "correct": false,
+          "message": "チョウの幼虫はガではなくチョウの成虫になります。"
+        },
+        {
+          "label": "さなぎ",
+          "correct": true,
+          "message": "正解！さなぎの中で幼虫の体が変化し、チョウの成虫になります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-07",
+      "question": "とても乾燥して雨が少なく、サボテンのような植物が育つ環境はどれですか？",
+      "answers": [
+        {
+          "label": "砂漠",
+          "correct": true,
+          "message": "正解！砂漠は雨がほとんど降らず、サボテンは茎の中に水をためて生きられます。"
+        },
+        {
+          "label": "熱帯雨林",
+          "correct": false,
+          "message": "熱帯雨林は暖かく、非常にたくさんの雨が降ります。"
+        },
+        {
+          "label": "サンゴ礁",
+          "correct": false,
+          "message": "サンゴ礁は海の中にある生態系です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-08",
+      "question": "磁石に強く引きつけられる金属はどれですか？",
+      "answers": [
+        {
+          "label": "アルミニウム",
+          "correct": false,
+          "message": "アルミニウムは金属ですが、ふつうの磁石にはくっつきません。"
+        },
+        {
+          "label": "鉄",
+          "correct": true,
+          "message": "その通り！鉄・鋼・ニッケル・コバルトは磁石につく金属です。"
+        },
+        {
+          "label": "銅",
+          "correct": false,
+          "message": "銅線や銅貨は棒磁石に引きつけられません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-09",
+      "question": "植物だけを食べて生きる動物を何と呼びますか？",
+      "answers": [
+        {
+          "label": "肉食動物",
+          "correct": false,
+          "message": "肉食動物はほかの動物を食べます。"
+        },
+        {
+          "label": "雑食動物",
+          "correct": false,
+          "message": "雑食動物は植物と動物の両方を食べます。"
+        },
+        {
+          "label": "草食動物",
+          "correct": true,
+          "message": "正解！シカやウサギなどの草食動物は植物だけを食べます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-10",
+      "question": "液体の水が温まって水蒸気に変わる現象を何と呼びますか？",
+      "answers": [
+        {
+          "label": "蒸発",
+          "correct": true,
+          "message": "正解！蒸発によって液体の水は目に見えない気体の水蒸気になります。"
+        },
+        {
+          "label": "凝結",
+          "correct": false,
+          "message": "凝結（凝縮）は水蒸気が冷えて再び水滴に戻る現象です。"
+        },
+        {
+          "label": "凝固",
+          "correct": false,
+          "message": "凝固は液体の水が固体の氷に変わる現象です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-11",
+      "question": "氷や岩石でできた大きく明るい「環」を持つことで有名な惑星はどれですか？",
+      "answers": [
+        {
+          "label": "金星",
+          "correct": false,
+          "message": "金星は厚い雲におおわれた岩石惑星で、環はありません。"
+        },
+        {
+          "label": "土星",
+          "correct": true,
+          "message": "大正解！土星は太陽系で最も大きく明るい環を持っています。"
+        },
+        {
+          "label": "火星",
+          "correct": false,
+          "message": "火星は赤い惑星として知られており、環はありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-12",
+      "question": "息を吸い込んだとき、胸の中で酸素を取り込む臓器はどれですか？",
+      "answers": [
+        {
+          "label": "腎臓",
+          "correct": false,
+          "message": "腎臓は血液から老廃物をろ過する臓器です。"
+        },
+        {
+          "label": "骨",
+          "correct": false,
+          "message": "骨は体を支え、胸の肋骨のように臓器を守る働きをします。"
+        },
+        {
+          "label": "肺",
+          "correct": true,
+          "message": "正解！肺は空気中の酸素を血液に取り込みます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-13",
+      "question": "森の食物連鎖の中で、キノコやミミズはどのような働きをしますか？",
+      "answers": [
+        {
+          "label": "落ち葉などを分解",
+          "correct": true,
+          "message": "正解！分解者は枯れ葉や木を分解し、栄養豊富な土に戻します。"
+        },
+        {
+          "label": "日光を作る",
+          "correct": false,
+          "message": "太陽の光を生み出せるのは太陽のような恒星だけです。"
+        },
+        {
+          "label": "水をこおらせる",
+          "correct": false,
+          "message": "分解者は栄養を循環させる働きをしており、水をこおらせるわけではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-14",
+      "question": "水の中で卵からかえり、しっぽとえらを持つカエルの子どもを何と呼びますか？",
+      "answers": [
+        {
+          "label": "幼虫",
+          "correct": false,
+          "message": "昆虫の子どもは幼虫と呼ばれますが、カエルの子どもには特別な名前があります。"
+        },
+        {
+          "label": "オタマジャクシ",
+          "correct": true,
+          "message": "その通り！オタマジャクシはしっぽで泳ぎ、やがて足と肺が育ちます。"
+        },
+        {
+          "label": "幼獣",
+          "correct": false,
+          "message": "幼獣は犬やアザラシなどの哺乳類の子どもを指します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-15",
+      "question": "地球が太陽のまわりを1周するのにかかる時間はどれくらいですか？",
+      "answers": [
+        {
+          "label": "1日",
+          "correct": false,
+          "message": "1日は地球が自分の軸を中心に1回自転する時間です。"
+        },
+        {
+          "label": "約1か月",
+          "correct": false,
+          "message": "約1か月は月が地球のまわりを1周する時間です。"
+        },
+        {
+          "label": "1年",
+          "correct": true,
+          "message": "正解！地球は約365日（1年）かけて太陽のまわりを公転します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-16",
+      "question": "体を支え、脳などのやわらかい臓器を守る体のしくみは何ですか？",
+      "answers": [
+        {
+          "label": "骨格系",
+          "correct": true,
+          "message": "正解！骨が骨格を作り、体を支えて臓器を守っています。"
+        },
+        {
+          "label": "消化器系",
+          "correct": false,
+          "message": "消化器系はエネルギーを得るために食べ物を分解するしくみです。"
+        },
+        {
+          "label": "呼吸器系",
+          "correct": false,
+          "message": "呼吸器系は空気を吸ったり吐いたりするしくみです。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-17",
+      "question": "ホッキョクグマが厚い白い毛皮と脂肪の層を持っているのは、どんな環境に適応するためですか？",
+      "answers": [
+        {
+          "label": "砂漠の暑さ",
+          "correct": false,
+          "message": "厚い毛皮と脂肪があると、暑い砂漠では体が熱くなりすぎてしまいます。"
+        },
+        {
+          "label": "北極の寒さ",
+          "correct": true,
+          "message": "大正解！厚い毛皮と皮下脂肪が、凍える北極で体温を逃がさないように守ります。"
+        },
+        {
+          "label": "深い洞窟",
+          "correct": false,
+          "message": "ホッキョクグマは深い洞窟ではなく、北極の海氷の上などで暮らします。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-18",
+      "question": "湿度の高い日に、冷たい水を入れたコップの外側に付く水滴は何によってできますか？",
+      "answers": [
+        {
+          "label": "霜の結晶",
+          "correct": false,
+          "message": "霜は気温が氷点下まで下がったときにしかできません。"
+        },
+        {
+          "label": "蒸気の泡",
+          "correct": false,
+          "message": "蒸気の泡は水が熱で沸騰するときにできます。"
+        },
+        {
+          "label": "結露",
+          "correct": true,
+          "message": "正解！空気中の水蒸気が冷たいコップで冷やされ、液体の水滴に戻る結露が起きます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-19",
+      "question": "太陽系でいちばん大きな惑星はどれですか？",
+      "answers": [
+        {
+          "label": "木星",
+          "correct": true,
+          "message": "正解！木星はほかのすべての惑星を合わせたよりも大きな巨大惑星です。"
+        },
+        {
+          "label": "地球",
+          "correct": false,
+          "message": "地球は中くらいの大きさの岩石惑星で、木星よりずっと小さいです。"
+        },
+        {
+          "label": "海王星",
+          "correct": false,
+          "message": "海王星も大きいですが、木星のほうがはるかに巨大です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-20",
+      "question": "方位磁針の針が北を指すのはなぜですか？",
+      "answers": [
+        {
+          "label": "日光",
+          "correct": false,
+          "message": "太陽の光が方位磁針の針を動かすわけではありません。"
+        },
+        {
+          "label": "地球の磁気",
+          "correct": true,
+          "message": "その通り！地球全体が大きな磁石のような性質を持つため、磁化された針が北を向きます。"
+        },
+        {
+          "label": "海の波",
+          "correct": false,
+          "message": "方位磁針は海から遠く離れた陸上でも働きます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-21",
+      "question": "神経を通じて信号を送り、体の動きや思考をコントロールする部分はどこですか？",
+      "answers": [
+        {
+          "label": "肝臓",
+          "correct": false,
+          "message": "肝臓は血液をきれいにしたり消化を助けたりする臓器です。"
+        },
+        {
+          "label": "肋骨",
+          "correct": false,
+          "message": "肋骨は心臓や肺を守る骨です。"
+        },
+        {
+          "label": "脳",
+          "correct": true,
+          "message": "正解！脳は神経系の司令塔として全身をコントロールしています。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-22",
+      "question": "「草 → ウサギ → キツネ」という食物連鎖で、ウサギを食べる捕食者はどれですか？",
+      "answers": [
+        {
+          "label": "キツネ",
+          "correct": true,
+          "message": "正解！キツネはウサギを狩って食べます。"
+        },
+        {
+          "label": "草",
+          "correct": false,
+          "message": "草はウサギに食べられる植物（生産者）です。"
+        },
+        {
+          "label": "ウサギ",
+          "correct": false,
+          "message": "この食物連鎖では、ウサギはキツネに食べられる側（被食者）です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-23",
+      "question": "オーク（ナラやカシの仲間）の木は、どのようにして新しい木を増やしますか？",
+      "answers": [
+        {
+          "label": "卵を産む",
+          "correct": false,
+          "message": "卵を産むのは鳥や爬虫類などの動物であり、木ではありません。"
+        },
+        {
+          "label": "ドングリの種",
+          "correct": true,
+          "message": "その通り！ドングリは発芽して新しい苗木へと育つ種です。"
+        },
+        {
+          "label": "まゆを作る",
+          "correct": false,
+          "message": "まゆを作るのはガの幼虫などの昆虫です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-24",
+      "question": "塩水で満たされ、地球表面の大部分をおおっている環境はどれですか？",
+      "answers": [
+        {
+          "label": "池",
+          "correct": false,
+          "message": "池は小さな淡水の集まりです。"
+        },
+        {
+          "label": "ツンドラ",
+          "correct": false,
+          "message": "ツンドラは極地近くの寒く木のない陸地です。"
+        },
+        {
+          "label": "海",
+          "correct": true,
+          "message": "正解！海は塩水を含み、地球の表面の3分の2以上をおおっています。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-25",
+      "statement": "磁石のN極どうしを近づけると、互いに押し合ってしりぞけ合う。",
+      "truth": true,
+      "explanation": "同じ磁極どうし（N極とN極、S極とS極）は反発し合います。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-26",
+      "statement": "月は太陽と同じように、自分自身で光を出して輝いている。",
+      "truth": false,
+      "explanation": "月は自ら光りません。太陽の光が月の表面に当たって反射するため、地球から光って見えます。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-27",
+      "statement": "水は地球上で、固体・液体・気体の3つの状態で存在できる。",
+      "truth": true,
+      "explanation": "氷が固体、飲み水などが液体、水蒸気が気体の水です。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-28",
+      "statement": "筋肉が骨を引っぱることで、体を動かすことができる。",
+      "truth": true,
+      "explanation": "骨格筋が縮んで関節をまたぐ骨を引っぱることで、体の動きが生まれます。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-29",
+      "question": "それぞれを、磁石につくか・つかないかで分類してください。",
+      "categories": [
+        "磁石につく",
+        "磁石につかない"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-29-a",
+          "label": "スチール製クリップ",
+          "category": "磁石につく",
+          "explanation": "スチール（鋼）には鉄が含まれているため、磁石に引きつけられます。"
+        },
+        {
+          "id": "sci-l2-29-b",
+          "label": "プラスチック定規",
+          "category": "磁石につかない",
+          "explanation": "プラスチックには磁石につく金属が含まれていないため、引きつけられません。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-30",
+      "question": "それぞれの生物を、食物連鎖の役割ごとに分類してください。",
+      "categories": [
+        "生産者",
+        "消費者"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-30-a",
+          "label": "ヒマワリ",
+          "category": "生産者",
+          "explanation": "ヒマワリは日光を使って自分で養分を作るため、生産者です。"
+        },
+        {
+          "id": "sci-l2-30-b",
+          "label": "バッタ",
+          "category": "消費者",
+          "explanation": "バッタは自分で養分を作らず植物を食べるため、消費者です。"
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-01",
+      "question": "原子を構成する粒子のうち、負（マイナス）の電荷を持つものはどれですか？",
+      "answers": [
+        {
+          "label": "電子",
+          "correct": true,
+          "message": "正解！電子は原子核のまわりを動く負の電荷を持った粒子です。"
+        },
+        {
+          "label": "陽子",
+          "correct": false,
+          "message": "陽子は原子核の中で正（プラス）の電荷を持っています。"
+        },
+        {
+          "label": "中性子",
+          "correct": false,
+          "message": "中性子は電荷を持たない（電気的に中性の）粒子です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-02",
+      "question": "25℃の純粋な中性の水は、pHスケールでいくつになりますか？",
+      "answers": [
+        {
+          "label": "pH 1",
+          "correct": false,
+          "message": "pH 1はとても強い酸性を示します。"
+        },
+        {
+          "label": "pH 7",
+          "correct": true,
+          "message": "正解！pH 7は酸性でもアルカリ性でもない中性です。"
+        },
+        {
+          "label": "pH 14",
+          "correct": false,
+          "message": "pH 14はとても強いアルカリ性（塩基性）を示します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-03",
+      "question": "葉緑体の中にあり、光合成のために光のエネルギーを吸収する緑色の色素は何ですか？",
+      "answers": [
+        {
+          "label": "ヘモグロビン",
+          "correct": false,
+          "message": "ヘモグロビンは赤血球の中で酸素を運ぶたんぱく質です。"
+        },
+        {
+          "label": "ケラチン",
+          "correct": false,
+          "message": "ケラチンは髪や爪を構成する構造たんぱく質です。"
+        },
+        {
+          "label": "クロロフィル",
+          "correct": true,
+          "message": "大正解！クロロフィル（葉緑素）が太陽光を吸収して光合成を進めます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-04",
+      "question": "細胞の中で、物質の出入りを調節する働きを持つ部分はどれですか？",
+      "answers": [
+        {
+          "label": "細胞膜",
+          "correct": true,
+          "message": "正解！細胞膜は細胞を包み、必要な物質だけを通す関門の働きをします。"
+        },
+        {
+          "label": "ミトコンドリア",
+          "correct": false,
+          "message": "ミトコンドリアは栄養からエネルギーを取り出す細胞小器官です。"
+        },
+        {
+          "label": "リボソーム",
+          "correct": false,
+          "message": "リボソームは細胞内でたんぱく質を合成する場所です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-05",
+      "question": "質量のある物体を地球の中心に向かって引き寄せる力はどれですか？",
+      "answers": [
+        {
+          "label": "摩擦力",
+          "correct": false,
+          "message": "摩擦力は、ふれ合う面のあいだですべる動きをさまたげる力です。"
+        },
+        {
+          "label": "重力",
+          "correct": true,
+          "message": "正解！重力は質量を持つ物体どうしが引き合う力です。"
+        },
+        {
+          "label": "浮力",
+          "correct": false,
+          "message": "浮力は流体が物体を上向きに押し上げる力です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-06",
+      "question": "電気回路において、電流が流れやすい性質を持つ物質を何と呼びますか？",
+      "answers": [
+        {
+          "label": "絶縁体",
+          "correct": false,
+          "message": "ゴムやプラスチックなどの絶縁体は電流をほとんど通しません。"
+        },
+        {
+          "label": "抵抗器",
+          "correct": false,
+          "message": "抵抗器は電流を通りやすくするのではなく、流れを抑える部品です。"
+        },
+        {
+          "label": "導体",
+          "correct": true,
+          "message": "その通り！銅などの導体は電子が動きやすく、電気をよく通します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-07",
+      "question": "ある原子がどの元素に属するかを決めるものは何ですか？",
+      "answers": [
+        {
+          "label": "陽子の数",
+          "correct": true,
+          "message": "正解！原子番号は陽子の数と等しく、それが元素の種類を決めます。"
+        },
+        {
+          "label": "原子の大きさ",
+          "correct": false,
+          "message": "原子の大きさは電子殻や電荷で変わりますが、元素の種類を決めるものではありません。"
+        },
+        {
+          "label": "温度",
+          "correct": false,
+          "message": "温度は粒子の熱運動の激しさを表すもので、元素の種類ではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-08",
+      "question": "植物が光合成で糖を作るために空気中から取り込む気体はどれですか？",
+      "answers": [
+        {
+          "label": "窒素",
+          "correct": false,
+          "message": "窒素は空気の大部分を占めますが、植物は光合成でそのまま使うことはできません。"
+        },
+        {
+          "label": "二酸化炭素",
+          "correct": true,
+          "message": "正解！植物は光エネルギーを使って二酸化炭素と水からグルコースを作ります。"
+        },
+        {
+          "label": "アルゴン",
+          "correct": false,
+          "message": "アルゴンは反応性の低い希ガスで、植物は光合成に使いません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-09",
+      "question": "植物や動物の細胞の中でDNAを含み、細胞の活動をコントロールする小器官はどれですか？",
+      "answers": [
+        {
+          "label": "液胞",
+          "correct": false,
+          "message": "液胞は水分や養分、老廃物をためる袋状の構造です。"
+        },
+        {
+          "label": "細胞質基質",
+          "correct": false,
+          "message": "細胞質基質は細胞内を満たしているゼリー状の液体部分です。"
+        },
+        {
+          "label": "核",
+          "correct": true,
+          "message": "正解！真核細胞では、核（細胞核）が遺伝情報を保持し、細胞の働きを統括します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-10",
+      "question": "レモン汁のpHはおよそ2です。レモン汁はどのような性質の物質ですか？",
+      "answers": [
+        {
+          "label": "酸性",
+          "correct": true,
+          "message": "正解！pHが7より小さい物質は酸性です。"
+        },
+        {
+          "label": "アルカリ性",
+          "correct": false,
+          "message": "アルカリ性（塩基性）はpHが7より大きい物質です。"
+        },
+        {
+          "label": "金属",
+          "correct": false,
+          "message": "金属は鉄や銅などの元素であり、pH 2の溶液ではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-11",
+      "question": "2つの豆電球をつないだ直列回路で、片方の電球をゆるめて外すとどうなりますか？",
+      "answers": [
+        {
+          "label": "両方ついたまま",
+          "correct": false,
+          "message": "直列回路には電流の通り道が1本しかありません。"
+        },
+        {
+          "label": "両方消える",
+          "correct": true,
+          "message": "その通り！1つ外すと1本の通り道が切れるため、両方に電流が流れなくなります。"
+        },
+        {
+          "label": "片方が明るくなる",
+          "correct": false,
+          "message": "回路が開くと電流が完全に止まるため、明るくなることはありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-12",
+      "question": "生態系における「非生物的要因（無生物的環境）」はどれですか？",
+      "answers": [
+        {
+          "label": "オークの木",
+          "correct": false,
+          "message": "オークの木は生きている生物的要因です。"
+        },
+        {
+          "label": "細菌",
+          "correct": false,
+          "message": "細菌は生きている微生物なので生物的要因です。"
+        },
+        {
+          "label": "日光",
+          "correct": true,
+          "message": "正解！日光、水、岩石、気温などは非生物的要因です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-13",
+      "question": "植物細胞には体を支えるために存在し、動物細胞には「ない」構造はどれですか？",
+      "answers": [
+        {
+          "label": "細胞壁",
+          "correct": true,
+          "message": "正解！植物細胞は細胞膜の外側に、セルロースなどでできた丈夫な細胞壁を持ちます。"
+        },
+        {
+          "label": "細胞膜",
+          "correct": false,
+          "message": "細胞膜は植物細胞と動物細胞の両方にあります。"
+        },
+        {
+          "label": "核",
+          "correct": false,
+          "message": "核は植物細胞と動物細胞の両方にあります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-14",
+      "question": "「力」を表す標準的な国際単位（SI単位）は何ですか？",
+      "answers": [
+        {
+          "label": "ワット",
+          "correct": false,
+          "message": "ワットは仕事率（1秒あたりに使われるエネルギー）の単位です。"
+        },
+        {
+          "label": "ニュートン",
+          "correct": true,
+          "message": "大正解！力はニュートン（N）で表します。"
+        },
+        {
+          "label": "ボルト",
+          "correct": false,
+          "message": "ボルトは電位差（電圧）の単位です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-15",
+      "question": "元素記号が「O」で表され、人間の呼吸に必要な元素は何ですか？",
+      "answers": [
+        {
+          "label": "金",
+          "correct": false,
+          "message": "金の元素記号はAuです。"
+        },
+        {
+          "label": "オスミウム",
+          "correct": false,
+          "message": "オスミウムは密度の高い金属で、元素記号はOsです。"
+        },
+        {
+          "label": "酸素",
+          "correct": true,
+          "message": "正解！酸素の元素記号はOで、地球の大気の約21%を占めています。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-16",
+      "question": "本が机の上にじっと静止して乗っているとき、どのような状態ですか？",
+      "answers": [
+        {
+          "label": "力がつり合っている",
+          "correct": true,
+          "message": "正解！下向きに引く重力と、机が上向きに押し返す力がつり合っています。"
+        },
+        {
+          "label": "重力が消えている",
+          "correct": false,
+          "message": "重力は下向きに働き続けていますが、机が支えているのです。"
+        },
+        {
+          "label": "質量がなくなる",
+          "correct": false,
+          "message": "本の質量は変わりません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-17",
+      "question": "光合成の副産物として空気中に放出される気体は何ですか？",
+      "answers": [
+        {
+          "label": "ヘリウム",
+          "correct": false,
+          "message": "植物はヘリウムを作り出しません。"
+        },
+        {
+          "label": "酸素",
+          "correct": true,
+          "message": "その通り！植物は光合成で水を分解するときに酸素ガスを放出します。"
+        },
+        {
+          "label": "メタン",
+          "correct": false,
+          "message": "メタンは光合成によって放出される気体ではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-18",
+      "question": "陽子と中性子が集まっている原子の中心部分を何と呼びますか？",
+      "answers": [
+        {
+          "label": "電子軌道",
+          "correct": false,
+          "message": "軌道は原子核の周囲で電子が見つかりやすい領域です。"
+        },
+        {
+          "label": "分子",
+          "correct": false,
+          "message": "分子は2つ以上の原子が結びついたものです。"
+        },
+        {
+          "label": "原子核",
+          "correct": true,
+          "message": "正解！原子の質量のほとんどすべてが中心の原子核に集まっています。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-19",
+      "question": "青色リトマス紙を液体にひたしたとき、赤色に変わった場合、その液体は何性ですか？",
+      "answers": [
+        {
+          "label": "酸性",
+          "correct": true,
+          "message": "正解！酸性の液体は青色リトマス紙を赤く変えます。"
+        },
+        {
+          "label": "アルカリ性",
+          "correct": false,
+          "message": "アルカリ性（塩基性）は赤色リトマス紙を青く変えます。"
+        },
+        {
+          "label": "純粋な食塩水",
+          "correct": false,
+          "message": "中性の食塩水では青色リトマス紙は赤くなりません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-20",
+      "question": "ある地域において、相互作用するすべての生物と非生物的環境を合わせたまとまりを何と呼びますか？",
+      "answers": [
+        {
+          "label": "個体群",
+          "correct": false,
+          "message": "個体群は、ある地域にいる同じ種の集まりのみを指します。"
+        },
+        {
+          "label": "生態系",
+          "correct": true,
+          "message": "その通り！生態系には生物の群集と、土や水などの非生物的要因の両方が含まれます。"
+        },
+        {
+          "label": "個体",
+          "correct": false,
+          "message": "個体は1つの生き物を指します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-21",
+      "question": "自転車のチェーンがなめらかに回るように摩擦を減らすものはどれですか？",
+      "answers": [
+        {
+          "label": "紙やすり",
+          "correct": false,
+          "message": "紙やすりは表面がざらざらしており、摩擦を大きく増やします。"
+        },
+        {
+          "label": "砂利",
+          "correct": false,
+          "message": "砂利は金属部品のあいだに詰まって摩耗させてしまいます。"
+        },
+        {
+          "label": "潤滑油",
+          "correct": true,
+          "message": "正解！オイルは金属どうしの摩擦を下げる潤滑剤として働きます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-22",
+      "question": "ミツバチが花の蜜を吸いながら受粉を助けるように、双方の種が利益を得る関係は何ですか？",
+      "answers": [
+        {
+          "label": "相利共生",
+          "correct": true,
+          "message": "正解！相利共生では、両方の生物が互いに利益を得ます。"
+        },
+        {
+          "label": "寄生",
+          "correct": false,
+          "message": "寄生は、一方が利益を得る一方で宿主に害を与える関係です。"
+        },
+        {
+          "label": "競争",
+          "correct": false,
+          "message": "競争は、限られた同じ資源をめぐって生物どうしが争う関係です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-23",
+      "question": "導線を流れる電流の大きさを測る計器はどれですか？",
+      "answers": [
+        {
+          "label": "気圧計",
+          "correct": false,
+          "message": "気圧計は空気の圧力を測る計器です。"
+        },
+        {
+          "label": "電流計",
+          "correct": true,
+          "message": "大正解！電流計は電流の大きさをアンペア（A）で測ります。"
+        },
+        {
+          "label": "温度計",
+          "correct": false,
+          "message": "温度計は温度を測る計器です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-24",
+      "question": "重曹（塩基）と酢（酸）を混ぜると、塩と水のほかに何が発生しますか？",
+      "answers": [
+        {
+          "label": "液体の鉄",
+          "correct": false,
+          "message": "酢にも重曹にも鉄は含まれていません。"
+        },
+        {
+          "label": "酸素の氷",
+          "correct": false,
+          "message": "反応では室温で気体の泡が発生し、こおった酸素にはなりません。"
+        },
+        {
+          "label": "二酸化炭素",
+          "correct": true,
+          "message": "正解！しゅわしゅわと出る泡は二酸化炭素の気体です。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-25",
+      "statement": "化合物はすべて、2種類以上の異なる元素が化学的に結びついてできている。",
+      "truth": true,
+      "explanation": "水（H₂O）などの化合物は、異なる元素の原子が化学結合して作られます。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-26",
+      "statement": "動物の細胞には葉緑体があるため、動物も光合成を行うことができる。",
+      "truth": false,
+      "explanation": "動物の細胞には葉緑体がありません。光合成を行えるのは植物や藻類、一部の細菌だけです。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-27",
+      "statement": "月面ではあなたの質量は変わらなくても、重さは地球にいるときより軽くなる。",
+      "truth": true,
+      "explanation": "質量は物質そのものの量なので変わりませんが、重さ（重力による力）は重力の弱い月では小さくなります。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-28",
+      "statement": "せっけん水のようなアルカリ性（塩基性）の溶液は、pHが7より小さい。",
+      "truth": false,
+      "explanation": "アルカリ性（塩基性）はpHが7より大きく、7より小さいのは酸性です。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-29",
+      "question": "それぞれの物質を「酸性」か「アルカリ性」に分類してください。",
+      "categories": [
+        "酸性",
+        "アルカリ性"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-29-a",
+          "label": "酢",
+          "category": "酸性",
+          "explanation": "酢には酢酸が含まれており、pHは2〜3程度の酸性です。"
+        },
+        {
+          "id": "sci-l3-29-b",
+          "label": "重曹",
+          "category": "アルカリ性",
+          "explanation": "水に溶かした重曹はpH 8〜9程度の弱いアルカリ性（塩基性）です。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-30",
+      "question": "それぞれの材料を電気の「導体」か「絶縁体」に分類してください。",
+      "categories": [
+        "導体",
+        "絶縁体"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-30-a",
+          "label": "銅線",
+          "category": "導体",
+          "explanation": "銅には自由に動ける電子があり、電気をよく通します。"
+        },
+        {
+          "id": "sci-l3-30-b",
+          "label": "ゴム手袋",
+          "category": "絶縁体",
+          "explanation": "ゴムは電子を強く引き留めるため、電流を通しません。"
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-01",
+      "question": "2つの非金属原子が電子対を共有するときに形成される化学結合は何ですか？",
+      "answers": [
+        {
+          "label": "共有結合",
+          "correct": true,
+          "message": "正解！共有結合は原子どうしが価電子を共有することで形成されます。"
+        },
+        {
+          "label": "イオン結合",
+          "correct": false,
+          "message": "イオン結合は電子の移動によって生じた反対符号のイオンどうしの結合です。"
+        },
+        {
+          "label": "金属結合",
+          "correct": false,
+          "message": "金属結合は金属陽イオンのあいだを自由電子の海がつなぐ結合です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-02",
+      "question": "DNAにおいて、アデニン（A）と必ず対になる塩基はどれですか？",
+      "answers": [
+        {
+          "label": "シトシン",
+          "correct": false,
+          "message": "シトシンはアデニンではなくグアニン（G）と対になります。"
+        },
+        {
+          "label": "チミン",
+          "correct": true,
+          "message": "正解！DNAの二重らせんではAとT、CとGが相補的に対を作ります。"
+        },
+        {
+          "label": "グアニン",
+          "correct": false,
+          "message": "グアニンはシトシン（C）と対になります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-03",
+      "question": "ニュートンの運動の第二法則（F = ma）より、質量 2 kg の物体に 10 N の合力が働くと加速度はいくらになりますか？",
+      "answers": [
+        {
+          "label": "20 m/s²",
+          "correct": false,
+          "message": "掛け算ではなく、力を質量で割ります（10 / 2）。"
+        },
+        {
+          "label": "0.2 m/s²",
+          "correct": false,
+          "message": "それは F / m ではなく質量を力で割った値（2 / 10）です。"
+        },
+        {
+          "label": "5 m/s²",
+          "correct": true,
+          "message": "その通り！a = F / m = 10 N / 2 kg = 5 m/s² です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-04",
+      "question": "反応式 2H₂ + O₂ → 2H₂O において、1 mol の O₂ から生成する H₂O は何 mol ですか？",
+      "answers": [
+        {
+          "label": "2 mol",
+          "correct": true,
+          "message": "正解！O₂ と H₂O のモル比は 1 : 2 です。"
+        },
+        {
+          "label": "1 mol",
+          "correct": false,
+          "message": "O₂ 1 mol には酸素原子が 2 mol 分含まれるため、水 2 mol を作れます。"
+        },
+        {
+          "label": "4 mol",
+          "correct": false,
+          "message": "水 4 mol を作るには O₂ が 2 mol 必要です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-05",
+      "question": "周期表の同じ周期を左から右へ進むと、原子半径は一般にどのように変化しますか？",
+      "answers": [
+        {
+          "label": "2倍になる",
+          "correct": false,
+          "message": "陽子が増えると電子雲はより強く引かれるため、広がるのではなく縮みます。"
+        },
+        {
+          "label": "小さくなる",
+          "correct": true,
+          "message": "正解！核電荷が大きくなり、同じ電子殻の電子が原子核に強く引き寄せられます。"
+        },
+        {
+          "label": "変わらない",
+          "correct": false,
+          "message": "周期を右に進むと有効核電荷が増すため、半径は小さくなります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-06",
+      "question": "好気呼吸の段階のうち、グルコース1分子あたり最も多くのATPを生み出すのはどれですか？",
+      "answers": [
+        {
+          "label": "解糖系",
+          "correct": false,
+          "message": "解糖系で純増するATPはわずか2分子です。"
+        },
+        {
+          "label": "発酵",
+          "correct": false,
+          "message": "発酵は無酸素条件下の過程で、解糖系由来の2 ATPしか得られません。"
+        },
+        {
+          "label": "酸化的リン酸化",
+          "correct": true,
+          "message": "大正解！電子伝達系と化学浸透によって細胞の大部分のATPが生成されます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-07",
+      "question": "振動数 5 Hz、波長 4 m の波の速さはいくらですか？",
+      "answers": [
+        {
+          "label": "20 m/s",
+          "correct": true,
+          "message": "正解！波の速さ v = fλ = 5 Hz × 4 m = 20 m/s です。"
+        },
+        {
+          "label": "9 m/s",
+          "correct": false,
+          "message": "波の速さは振動数と波長の和ではなく積です。"
+        },
+        {
+          "label": "1.25 m/s",
+          "correct": false,
+          "message": "割り算ではなく振動数と波長を掛けます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-08",
+      "question": "メンデル遺伝で、ヘテロ接合の両親（Aa × Aa）を交配したとき、劣性ホモ接合（aa）となる子の割合は？",
+      "answers": [
+        {
+          "label": "50%",
+          "correct": false,
+          "message": "50%になるのは劣性ホモ接合ではなくヘテロ接合（Aa）です。"
+        },
+        {
+          "label": "25%",
+          "correct": true,
+          "message": "正解！パネット方陣より AA : Aa : aa = 1 : 2 : 1 なので、aa は 1/4（25%）です。"
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75%は優性形質（AA または Aa）を表す割合です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-09",
+      "question": "光が空気中から斜めにガラスへ入るとき、進行方向が折れ曲がる現象を何と呼びますか？",
+      "answers": [
+        {
+          "label": "回折",
+          "correct": false,
+          "message": "回折は波が障害物の端やせまいすき間を通って回り込む現象です。"
+        },
+        {
+          "label": "偏光",
+          "correct": false,
+          "message": "偏光は横波の振動方向が特定の向きに制限される現象です。"
+        },
+        {
+          "label": "屈折",
+          "correct": true,
+          "message": "正解！異なる媒質に入ると光の速さが変化するため屈折が起こります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-10",
+      "question": "塩化ナトリウム（NaCl）において、Na⁺ イオンと Cl⁻ イオンはどのように結びついていますか？",
+      "answers": [
+        {
+          "label": "静電気的引力",
+          "correct": true,
+          "message": "正解！イオン結晶格子の中で正と負の電荷が強く引き合っています。"
+        },
+        {
+          "label": "電子の共有",
+          "correct": false,
+          "message": "対等に共有するのではなく、ナトリウムが塩素に価電子を渡します。"
+        },
+        {
+          "label": "核融合",
+          "correct": false,
+          "message": "化学結合に関わるのは外側の電子であり、原子核の融合ではありません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-11",
+      "question": "C = 12 g/mol、O = 16 g/mol として、二酸化炭素（CO₂）のモル質量はいくらですか？",
+      "answers": [
+        {
+          "label": "28 g/mol",
+          "correct": false,
+          "message": "28 g/mol は CO₂ ではなく一酸化炭素（CO）のモル質量です。"
+        },
+        {
+          "label": "44 g/mol",
+          "correct": true,
+          "message": "その通り！12 + 2×16 = 44 g/mol です。"
+        },
+        {
+          "label": "40 g/mol",
+          "correct": false,
+          "message": "合計を確認してください：12 + 32 は 44 です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-12",
+      "question": "車が急ブレーキをかけたとき、乗客の体が前に投げ出されそうになる現象を説明するニュートンの法則はどれですか？",
+      "answers": [
+        {
+          "label": "第二法則",
+          "correct": false,
+          "message": "第二法則は合力・質量・加速度の関係（F = ma）を表します。"
+        },
+        {
+          "label": "第三法則",
+          "correct": false,
+          "message": "第三法則は大きさが等しく向きが反対の作用・反作用を表します。"
+        },
+        {
+          "label": "第一法則",
+          "correct": true,
+          "message": "正解！慣性の法則（第一法則）により、体は元の速度で前へ進み続けようとします。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-13",
+      "question": "細胞質基質で酸素を必要とせずにグルコースをピルビン酸へ分解する過程はどれですか？",
+      "answers": [
+        {
+          "label": "解糖系",
+          "correct": true,
+          "message": "正解！解糖系は炭素数6のグルコース1分子を炭素数3のピルビン酸2分子に分解します。"
+        },
+        {
+          "label": "クエン酸回路",
+          "correct": false,
+          "message": "クエン酸回路（クレブス回路）はミトコンドリアのマトリックスで行われます。"
+        },
+        {
+          "label": "カルビン回路",
+          "correct": false,
+          "message": "カルビン回路は葉緑体で光合成の際に糖を合成する回路です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-14",
+      "question": "結合している原子が共有電子対をどれだけ強く引き寄せるかを表す性質は何ですか？",
+      "answers": [
+        {
+          "label": "モル濃度",
+          "correct": false,
+          "message": "モル濃度は1リットルあたりの溶質の物質量を表す濃度です。"
+        },
+        {
+          "label": "電気陰性度",
+          "correct": true,
+          "message": "大正解！周期表で最も電気陰性度が大きい元素はフッ素です。"
+        },
+        {
+          "label": "延性",
+          "correct": false,
+          "message": "延性は金属を細長い針金状に引き伸ばせる性質です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-15",
+      "question": "中央部が厚く、平行な光線を1つの焦点に集めるレンズはどれですか？",
+      "answers": [
+        {
+          "label": "凹レンズ",
+          "correct": false,
+          "message": "凹レンズは中央が薄く、光を広げる（発散させる）レンズです。"
+        },
+        {
+          "label": "平面鏡",
+          "correct": false,
+          "message": "平面鏡は光を反射しますが、実像の焦点に集めることはありません。"
+        },
+        {
+          "label": "凸レンズ",
+          "correct": true,
+          "message": "正解！凸レンズは平行光線を内側へ曲げて焦点に集めます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-16",
+      "question": "DNAの鋳型からRNA（mRNA）のコピーが合成される過程を何と呼びますか？",
+      "answers": [
+        {
+          "label": "転写",
+          "correct": true,
+          "message": "正解！RNAポリメラーゼがDNAの情報を伝令RNA（mRNA）へと転写します。"
+        },
+        {
+          "label": "翻訳",
+          "correct": false,
+          "message": "翻訳はリボソームでmRNAの配列を読み取ってポリペプチド鎖を合成する過程です。"
+        },
+        {
+          "label": "複製",
+          "correct": false,
+          "message": "複製はDNAから同じ2つのDNA分子を作る過程です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-17",
+      "question": "泳ぐ人が手で水を後ろに押すと、水が体を前へ押し返します。これはどの法則ですか？",
+      "answers": [
+        {
+          "label": "オームの法則",
+          "correct": false,
+          "message": "オームの法則は電気回路における電圧・電流・抵抗の関係を表します。"
+        },
+        {
+          "label": "作用・反作用の法則",
+          "correct": true,
+          "message": "その通り！ニュートンの第三法則により、すべての作用には大きさが等しく逆向きの反作用が働きます。"
+        },
+        {
+          "label": "スネルの法則",
+          "correct": false,
+          "message": "スネルの法則は光波の屈折角を記述する法則です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-18",
+      "question": "ネオンやアルゴンなどの18族（希ガス）元素が化学的に非常に安定して反応しにくいのはなぜですか？",
+      "answers": [
+        {
+          "label": "陽子がゼロだから",
+          "correct": false,
+          "message": "すべての元素の原子核には陽子があります。"
+        },
+        {
+          "label": "液体だから",
+          "correct": false,
+          "message": "希ガスは室温で気体であり、状態が安定性を決めるわけではありません。"
+        },
+        {
+          "label": "最外殻が満ちている",
+          "correct": true,
+          "message": "正解！最も外側の電子殻が満たされているため、エネルギー的に安定しています。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-19",
+      "question": "反応 N₂ + 3H₂ → 2NH₃ で、1 mol の N₂ と 2 mol の H₂ を反応させるときの限定反応物はどれですか？",
+      "answers": [
+        {
+          "label": "H₂",
+          "correct": true,
+          "message": "正解！1 mol の N₂ には 3 mol の H₂ が必要なので、2 mol しかない H₂ が先に尽きます。"
+        },
+        {
+          "label": "N₂",
+          "correct": false,
+          "message": "2 mol の H₂ に対して N₂ は 2/3 mol しか使われないため、N₂ は余ります。"
+        },
+        {
+          "label": "NH₃",
+          "correct": false,
+          "message": "NH₃ は反応物ではなく生成物です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-20",
+      "question": "可視光線の紫よりも波長が短く、振動数が高い電磁波はどれですか？",
+      "answers": [
+        {
+          "label": "電波",
+          "correct": false,
+          "message": "電波は最も波長が長く、振動数が低い電磁波です。"
+        },
+        {
+          "label": "紫外線",
+          "correct": true,
+          "message": "大正解！紫外線は紫色のすぐ外側にあり、エネルギーが高く波長が短い電磁波です。"
+        },
+        {
+          "label": "赤外線",
+          "correct": false,
+          "message": "赤外線は赤色よりも波長が長く、振動数が低い電磁波です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-21",
+      "question": "Cl₂ のように同じ原子どうしでできる結合の極性はどうなりますか？",
+      "answers": [
+        {
+          "label": "強いイオン結合",
+          "correct": false,
+          "message": "イオン結合には電気陰性度の大きな差が必要です。"
+        },
+        {
+          "label": "極性共有結合",
+          "correct": false,
+          "message": "極性共有結合は異なる元素間で電子を不均等に共有する場合に生じます。"
+        },
+        {
+          "label": "無極性共有結合",
+          "correct": true,
+          "message": "正解！同じ原子どうしは電気陰性度が等しく、電子を均等に共有します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-22",
+      "question": "ミトコンドリアの電子伝達系の最後に、最終電子受容体として働く物質はどれですか？",
+      "answers": [
+        {
+          "label": "酸素",
+          "correct": true,
+          "message": "正解！酸素が電子を受け取り、H⁺ と結びついて水を形成します。"
+        },
+        {
+          "label": "グルコース",
+          "correct": false,
+          "message": "グルコースは解糖系で最初に分解される燃料です。"
+        },
+        {
+          "label": "乳酸",
+          "correct": false,
+          "message": "乳酸は筋肉細胞などで嫌気的発酵が起こるときに作られます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-23",
+      "question": "遺伝的に異なる4つの半数体（n）の配偶子を生み出す細胞分裂はどれですか？",
+      "answers": [
+        {
+          "label": "体細胞分裂",
+          "correct": false,
+          "message": "体細胞分裂（有糸分裂）は遺伝的に同一な2つの二倍体娘細胞を作ります。"
+        },
+        {
+          "label": "減数分裂",
+          "correct": true,
+          "message": "その通り！減数分裂は染色体数を半分にし、乗換えなどにより対立遺伝子を組み合わせます。"
+        },
+        {
+          "label": "二分裂",
+          "correct": false,
+          "message": "二分裂は細菌などの原核生物が行う無性生殖です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-24",
+      "question": "周期表の同じ族を下から上へ上がると、一般に第一イオン化エネルギーが高くなるのはなぜですか？",
+      "answers": [
+        {
+          "label": "電子殻が増える",
+          "correct": false,
+          "message": "上の周期の元素ほど電子殻の数は増えるのではなく少なくなります。"
+        },
+        {
+          "label": "原子半径が大きい",
+          "correct": false,
+          "message": "族を上へ進むと原子半径は小さくなります。"
+        },
+        {
+          "label": "価電子が核に近い",
+          "correct": true,
+          "message": "正解！内側の電子殻が少ないため価電子が原子核に近く、引き離しにくくなります。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-25",
+      "statement": "閉じた系における化学反応では、生成物の総質量は反応物の総質量と等しい。",
+      "truth": true,
+      "explanation": "質量保存の法則により、化学反応で原子の組み替えは起きても、新たに作られたり消滅したりすることはありません。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-26",
+      "statement": "音波は電磁波であり、何もない宇宙空間を伝わることができる。",
+      "truth": false,
+      "explanation": "音は空気・水・固体などの媒質を必要とする弾性波（力学的な波）です。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-27",
+      "statement": "二重らせん構造の中で、DNAの2本の鎖は互いに逆平行（antiparallel）に走っている。",
+      "truth": true,
+      "explanation": "片方の鎖が5'から3'方向へ走るのに対し、相補鎖は3'から5'方向へ走っています。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-28",
+      "statement": "一直線上を一定速度で動いている物体には、必ずゼロでない合力が働いている。",
+      "truth": false,
+      "explanation": "等速度運動では加速度がゼロなので、F = ma より合力もゼロになります。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-29",
+      "question": "それぞれの化合物を主な結合の種類ごとに分類してください。",
+      "categories": [
+        "イオン結合",
+        "共有結合"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-29-a",
+          "label": "酸化マグネシウム",
+          "category": "イオン結合",
+          "explanation": "MgOは金属（Mg）と非金属（O）のあいだで電子が移動してできるイオン結合の化合物です。"
+        },
+        {
+          "id": "sci-l4-29-b",
+          "label": "メタン",
+          "category": "共有結合",
+          "explanation": "CH₄は非金属どうし（CとH）が電子を共有する共有結合の分子です。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-30",
+      "question": "それぞれの波を「横波」か「縦波」に分類してください。",
+      "categories": [
+        "横波",
+        "縦波"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-30-a",
+          "label": "可視光",
+          "category": "横波",
+          "explanation": "光波は進行方向に対して垂直に電場と磁場が振動する横波です。"
+        },
+        {
+          "id": "sci-l4-30-b",
+          "label": "空気中の音",
+          "category": "縦波",
+          "explanation": "音は波の進行方向と平行な疎密の振動として伝わる縦波です。"
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-01",
+      "question": "定温・定圧のもとで、化学プロセスが熱力学的に自発的に進むのはどのようなときですか？",
+      "answers": [
+        {
+          "label": "ΔG < 0",
+          "correct": true,
+          "message": "正解！ギブズ自由エネルギー変化が負（ΔG = ΔH − TΔS < 0）のとき、反応は自発的に進みます。"
+        },
+        {
+          "label": "ΔG > 0",
+          "correct": false,
+          "message": "ΔG が正の場合、その条件下では正方向の反応は非自発的です。"
+        },
+        {
+          "label": "ΔS = 0",
+          "correct": false,
+          "message": "エントロピー変化がゼロであることだけでは自発性は決まりません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-02",
+      "question": "酸素と二重結合した炭素にヒドロキシ基が結合した官能基（–COOH）を持つものはどれですか？",
+      "answers": [
+        {
+          "label": "アルデヒド",
+          "correct": false,
+          "message": "アルデヒドは –OH 基を持たない末端のカルボニル基（–CHO）を持ちます。"
+        },
+        {
+          "label": "カルボン酸",
+          "correct": true,
+          "message": "正解！–COOH 基（カルボキシ基）は酢酸などのカルボン酸を特徴づけます。"
+        },
+        {
+          "label": "ケトン",
+          "correct": false,
+          "message": "ケトンは2つの炭素基に挟まれた内部のカルボニル炭素を持ちます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-03",
+      "question": "量子力学において、3d 副殻には縮退した軌道がいくつ存在しますか？",
+      "answers": [
+        {
+          "label": "3個",
+          "correct": false,
+          "message": "3個の軌道を持つのは p 副殻（ml = −1, 0, +1）です。"
+        },
+        {
+          "label": "7個",
+          "correct": false,
+          "message": "7個の軌道を持つのは f 副殻（l = 3）です。"
+        },
+        {
+          "label": "5個",
+          "correct": true,
+          "message": "大正解！l = 2 のとき ml は 5つの値（−2, −1, 0, +1, +2）をとるため、5つの 3d 軌道が存在します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-04",
+      "question": "真核生物の mRNA プロセシングにおいて、翻訳の前にスプライシングで切り除かれる領域はどれですか？",
+      "answers": [
+        {
+          "label": "イントロン",
+          "correct": true,
+          "message": "正解！スプライソソームが非コード領域のイントロンを取り除き、エキソンどうしを連結します。"
+        },
+        {
+          "label": "エキソン",
+          "correct": false,
+          "message": "エキソンは成熟 mRNA に残されて連結されるコード配列です。"
+        },
+        {
+          "label": "コドン",
+          "correct": false,
+          "message": "コドンは翻訳の際に tRNA によって読み取られる3塩基の組です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-05",
+      "question": "誘導起電力はそれを生み出した磁束の変化を妨げる向きに生じる、と述べる法則はどれですか？",
+      "answers": [
+        {
+          "label": "ガウスの法則",
+          "correct": false,
+          "message": "ガウスの法則は閉曲面を通る電束と内部の電荷を関係づける法則です。"
+        },
+        {
+          "label": "レンツの法則",
+          "correct": true,
+          "message": "正解！レンツの法則はファラデーの法則の負号に対応し、エネルギー保存則を反映しています。"
+        },
+        {
+          "label": "クーロンの法則",
+          "correct": false,
+          "message": "クーロンの法則は静止した点電荷どうしの静電気力を与えます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-06",
+      "question": "発熱平衡反応 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) において、NH₃ の平衡収率を高める操作はどれですか？",
+      "answers": [
+        {
+          "label": "高温にする",
+          "correct": false,
+          "message": "発熱反応に熱を加えると、平衡は反応物側へ移動します。"
+        },
+        {
+          "label": "触媒を加える",
+          "correct": false,
+          "message": "触媒は平衡に達する速さを高めますが、平衡の位置自体は変えません。"
+        },
+        {
+          "label": "高圧にする",
+          "correct": true,
+          "message": "その通り！圧力を上げると、気体4 mol から気体2 mol の方向へ平衡が移動します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-07",
+      "question": "熱力学第一法則（ΔU = Q − W）において、Q は何を表していますか？",
+      "answers": [
+        {
+          "label": "加えられた熱",
+          "correct": true,
+          "message": "正解！系に流入した熱によって内部エネルギーは増加し、系がした仕事によって減少します。"
+        },
+        {
+          "label": "エントロピー変化",
+          "correct": false,
+          "message": "エントロピー変化は ΔS で表されます。"
+        },
+        {
+          "label": "エンタルピー",
+          "correct": false,
+          "message": "エンタルピーは H = U + PV で表されます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-08",
+      "question": "エテン（H₂C=CH₂）の各炭素原子の混成軌道はどれですか？",
+      "answers": [
+        {
+          "label": "sp³",
+          "correct": false,
+          "message": "sp³ 混成はエタンのような正四面体型の単結合炭素に対応します。"
+        },
+        {
+          "label": "sp²",
+          "correct": true,
+          "message": "正解！アルケンの炭素は平面三角形の3本の σ 結合と1本の π 結合を形成します。"
+        },
+        {
+          "label": "sp",
+          "correct": false,
+          "message": "sp 混成はエチンのような直線型の三重結合炭素に見られます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-09",
+      "question": "同じ原子内の2つの電子が4つの量子数をすべて同じにすることはできない、とする原理はどれですか？",
+      "answers": [
+        {
+          "label": "フントの規則",
+          "correct": false,
+          "message": "フントの規則は、縮退軌道にはスピンを平行にして1つずつ入ると述べています。"
+        },
+        {
+          "label": "構造原理",
+          "correct": false,
+          "message": "構造原理（アウフバウ原理）はエネルギーの低い軌道から順に電子が入ることを表します。"
+        },
+        {
+          "label": "パウリの排他原理",
+          "correct": true,
+          "message": "正解！パウリの排他原理により、1つの軌道には逆向きスピンの電子が最大2個しか入れません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-10",
+      "question": "DNA複製時に新しいDNA鎖を 5'→3' 方向に合成する酵素はどれですか？",
+      "answers": [
+        {
+          "label": "DNAポリメラーゼ",
+          "correct": true,
+          "message": "正解！DNAポリメラーゼは伸長する鎖の遊離 3'-OH 末端に dNTP を付加します。"
+        },
+        {
+          "label": "ヘリカーゼ",
+          "correct": false,
+          "message": "ヘリカーゼは複製フォークで二重らせんをほどく酵素です。"
+        },
+        {
+          "label": "トポイソメラーゼ",
+          "correct": false,
+          "message": "トポイソメラーゼは複製フォーク前方のねじれのひずみを解消します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-11",
+      "question": "600 K と 300 K の熱源のあいだで動作するカルノー機関の最大理論効率はいくらですか？",
+      "answers": [
+        {
+          "label": "25%",
+          "correct": false,
+          "message": "比を確認してください：1 − (300 / 600) = 0.50 です。"
+        },
+        {
+          "label": "50%",
+          "correct": true,
+          "message": "大正解！η = 1 − Tc/Th = 1 − 300/600 = 0.50（50%）です。"
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75%になるのは、例えば 150 K と 600 K のように Tc/Th = 0.25 のときです。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-12",
+      "question": "ビオ・サバールの法則およびアンペールの法則によれば、直線導線のまわりに同心円状の磁場を生じさせるものは何ですか？",
+      "answers": [
+        {
+          "label": "静止電荷",
+          "correct": false,
+          "message": "静止した電荷は電場のみを生み出し、磁場は作りません。"
+        },
+        {
+          "label": "重力",
+          "correct": false,
+          "message": "重力場は導線のまわりに磁場を生じさせません。"
+        },
+        {
+          "label": "定常電流",
+          "correct": true,
+          "message": "正解！動く電荷（電流）が周囲に閉じた磁力線を生み出します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-13",
+      "question": "反応商 Q が平衡定数 K より大きい（Q > K）とき、反応はどちらの向きに進みますか？",
+      "answers": [
+        {
+          "label": "反応物側",
+          "correct": true,
+          "message": "正解！K に対して生成物が多すぎるため、逆反応が優勢になります。"
+        },
+        {
+          "label": "生成物側",
+          "correct": false,
+          "message": "正反応が優勢になるのは Q < K のときです。"
+        },
+        {
+          "label": "変化しない",
+          "correct": false,
+          "message": "正味の移動がゼロになるのは平衡状態（Q = K）のときだけです。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-14",
+      "question": "酸素原子が2つのアルキル基またはアリール基を橋渡しする構造（R–O–R'）を持つ官能基はどれですか？",
+      "answers": [
+        {
+          "label": "エステル",
+          "correct": false,
+          "message": "エステルは酸素の隣にカルボニル基（R–COO–R'）を持ちます。"
+        },
+        {
+          "label": "エーテル",
+          "correct": true,
+          "message": "その通り！エーテルは隣接するカルボニル基を持たない R–O–R' 結合です。"
+        },
+        {
+          "label": "アミド",
+          "correct": false,
+          "message": "アミドはカルボニル炭素が窒素原子に結合した構造です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-15",
+      "question": "主量子数 n = 3 のとき、許容される方位量子数（軌道角運動量量子数 l）の値はどれですか？",
+      "answers": [
+        {
+          "label": "1, 2, 3",
+          "correct": false,
+          "message": "l は 0 から始まり、最大でも n − 1 までです。"
+        },
+        {
+          "label": "0, 1 のみ",
+          "correct": false,
+          "message": "n = 3 では l = 2（3d 副殻）も許されます。"
+        },
+        {
+          "label": "0, 1, 2",
+          "correct": true,
+          "message": "正解！0 ≤ l ≤ n − 1 より、n = 3 では s(0)、p(1)、d(2) の副殻が可能です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-16",
+      "question": "大腸菌のラクトースオペロンで、ラクトースがないときにオペレーター配列に結合して転写を妨げるものはどれですか？",
+      "answers": [
+        {
+          "label": "ラクトースリプレッサー",
+          "correct": true,
+          "message": "正解！誘導物質アロラクトースがないと、リプレッサーがオペレーターに結合したままになります。"
+        },
+        {
+          "label": "RNAヘリカーゼ",
+          "correct": false,
+          "message": "RNAヘリカーゼはRNA二本鎖をほどく酵素で、オペレーターのスイッチではありません。"
+        },
+        {
+          "label": "シグマ因子",
+          "correct": false,
+          "message": "シグマ因子はRNAポリメラーゼがプロモーターを認識して転写を開始するのを助けます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-17",
+      "question": "孤立した磁気単極子（モノポール）が存在しないことを意味するマクスウェル方程式はどれですか？",
+      "answers": [
+        {
+          "label": "ファラデーの法則",
+          "correct": false,
+          "message": "ファラデーの法則は磁束の時間変化と電場の回転を結びつけます。"
+        },
+        {
+          "label": "磁場に関するガウスの法則",
+          "correct": true,
+          "message": "大正解！∇·B = 0 は、任意の閉曲面を通過する正味の磁束がゼロであることを意味します。"
+        },
+        {
+          "label": "アンペール・マクスウェルの法則",
+          "correct": false,
+          "message": "アンペール・マクスウェルの法則は磁場の回転と電流・変位電流を関係づけます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-18",
+      "question": "弱酸 HA とその共役塩基 A⁻ からなる緩衝液で、pH = pKa となる条件はどれですか？",
+      "answers": [
+        {
+          "label": "[HA] = 0",
+          "correct": false,
+          "message": "弱酸 HA がなければ共役緩衝液として機能しません。"
+        },
+        {
+          "label": "[A⁻] = 2[HA]",
+          "correct": false,
+          "message": "ヘンダーソン・ハッセルバルヒの式より、その場合は pH = pKa + log(2) となります。"
+        },
+        {
+          "label": "[A⁻] = [HA]",
+          "correct": true,
+          "message": "正解！log([A⁻]/[HA]) = log(1) = 0 となるため、pH は pKa に等しくなります。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-19",
+      "question": "理想気体が可逆な等温膨張を行うとき、エントロピーはどう変化しますか？",
+      "answers": [
+        {
+          "label": "増加する",
+          "correct": true,
+          "message": "正解！体積が増えて微視的状態数が増すため、ΔS = nR ln(V₂/V₁) > 0 となります。"
+        },
+        {
+          "label": "減少する",
+          "correct": false,
+          "message": "気体のエントロピーが減少するのは等温膨張ではなく等温圧縮のときです。"
+        },
+        {
+          "label": "ゼロのまま",
+          "correct": false,
+          "message": "絶対エントロピーは正であり、体積とともに変化します。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-20",
+      "question": "カルボン酸とアルコールが水を脱離しながら結合する有機反応の分類はどれですか？",
+      "answers": [
+        {
+          "label": "水素化",
+          "correct": false,
+          "message": "水素化は多重結合に H₂ を付加する反応です。"
+        },
+        {
+          "label": "エステル化",
+          "correct": true,
+          "message": "その通り！フィッシャーエステル化では酸とアルコールからエステルと水が生成します。"
+        },
+        {
+          "label": "オゾン分解",
+          "correct": false,
+          "message": "オゾン分解はオゾンを用いてアルケンやアルキンを切断する反応です。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-21",
+      "question": "運動量 p を持つ粒子のド・ブロイ波長 λ を表す式はどれですか？",
+      "answers": [
+        {
+          "label": "λ = h·p",
+          "correct": false,
+          "message": "運動量が大きいほど波長は長くではなく短くなります。"
+        },
+        {
+          "label": "λ = p/h",
+          "correct": false,
+          "message": "その式は単位が逆転しており、h に反比例してしまいます。"
+        },
+        {
+          "label": "λ = h/p",
+          "correct": true,
+          "message": "正解！プランク定数を運動量で割ると物質波の波長が得られます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-22",
+      "question": "CRISPR-Cas9 ゲノム編集で、Cas9 エンドヌクレアーゼを特定の DNA 標的へ導くものは何ですか？",
+      "answers": [
+        {
+          "label": "ガイドRNA",
+          "correct": true,
+          "message": "正解！相補的なガイドRNAが PAM 配列の隣にある標的 DNA 配列と対合します。"
+        },
+        {
+          "label": "DNAリガーゼ",
+          "correct": false,
+          "message": "DNAリガーゼは糖-リン酸骨格の切れ目をつなぎ合わせる酵素です。"
+        },
+        {
+          "label": "シャペロニン",
+          "correct": false,
+          "message": "シャペロニンはたんぱく質の折りたたみを助けるもので、配列特異的な DNA 誘導は行いません。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-23",
+      "question": "正の点電荷 +q が一様な磁場 B に垂直な向きに速度 v で運動するとき、B が電荷にする仕事はいくらですか？",
+      "answers": [
+        {
+          "label": "qvB",
+          "correct": false,
+          "message": "qvB は磁力の大きさであり、された仕事ではありません。"
+        },
+        {
+          "label": "仕事はゼロ",
+          "correct": true,
+          "message": "大正解！磁気ローレンツ力 q(v × B) は常に速度に垂直なため、仕事はゼロになります。"
+        },
+        {
+          "label": "½mv²",
+          "correct": false,
+          "message": "½mv² は運動エネルギーであり、純粋な磁場中では一定に保たれます。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-24",
+      "question": "298 K で平衡定数 K = 10⁻⁸ の反応について、平衡時に成り立つ記述はどれですか？",
+      "answers": [
+        {
+          "label": "生成物が優勢",
+          "correct": false,
+          "message": "生成物が優勢になるのは K >> 1 のときです。"
+        },
+        {
+          "label": "ΔG° が負",
+          "correct": false,
+          "message": "ΔG° = −RT ln K であり K < 1 なので、ΔG° は正になります。"
+        },
+        {
+          "label": "反応物が優勢",
+          "correct": true,
+          "message": "正解！K が非常に小さい（<< 1）ということは、平衡時に反応物が圧倒的に多いことを意味します。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-25",
+      "statement": "熱力学第二法則によれば、孤立系の全エントロピーは自発的過程において決して減少しない。",
+      "truth": true,
+      "explanation": "孤立系の自発的過程では全エントロピーが増加し（ΔS_total > 0）、可逆限界でのみ変化がゼロになります。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-26",
+      "statement": "原子の s 軌道には、原子核を通る平面状の節（節面）が存在する。",
+      "truth": false,
+      "explanation": "s 軌道（l = 0）は球対称で角度方向の節を持たず、原子核を通る節面を1つ持つのは p 軌道です。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-27",
+      "statement": "吸熱反応の温度を上げると、平衡定数 K は大きくなる。",
+      "truth": true,
+      "explanation": "ファントホッフの式より、温度を上げると吸熱方向が有利になり、K が増加します。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-28",
+      "statement": "交流電源に接続された純粋なインダクタ（コイル）では、電流は電圧より位相が90度進む。",
+      "truth": false,
+      "explanation": "純粋なインダクタでは電圧が電流より90度進みます（電流は電圧より90度遅れます）。電流が進むのはコンデンサです。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-29",
+      "question": "それぞれの有機分子を、特徴づける官能基ごとに分類してください。",
+      "categories": [
+        "ケトン",
+        "アミン"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-29-a",
+          "label": "プロパノン",
+          "category": "ケトン",
+          "explanation": "プロパノン（アセトン）は2つのメチル基に結合した内部カルボニル炭素を持ちます。"
+        },
+        {
+          "id": "sci-l5-29-b",
+          "label": "メチルアミン",
+          "category": "アミン",
+          "explanation": "メチルアミン（CH₃NH₂）は炭素基に結合した塩基性の窒素原子を含みます。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-30",
+      "question": "それぞれの熱力学的量を「状態量」か「経路関数」に分類してください。",
+      "categories": [
+        "状態量",
+        "経路関数"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-30-a",
+          "label": "エンタルピー",
+          "category": "状態量",
+          "explanation": "エンタルピー（H）はたどった経路ではなく系の現在の状態のみに依存します。"
+        },
+        {
+          "id": "sci-l5-30-b",
+          "label": "仕事",
+          "category": "経路関数",
+          "explanation": "力学的仕事は状態間を移動する具体的な熱力学的経路に依存します。"
+        }
+      ]
+    }
+  ]
+}

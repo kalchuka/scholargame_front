@@ -1,0 +1,3022 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-01",
+      "question": "낮 동안 하늘을 밝게 비추고 지구를 따뜻하게 해 주는 밝은 별은 무엇인가요?",
+      "answers": [
+        {
+          "label": "태양",
+          "correct": true,
+          "message": "맞아요! 태양은 매일 지구에 빛과 열을 보내 주는 별이에요."
+        },
+        {
+          "label": "달",
+          "correct": false,
+          "message": "달은 밤에 태양 빛을 반사할 뿐 스스로 열을 내지 않아요."
+        },
+        {
+          "label": "구름",
+          "correct": false,
+          "message": "구름은 아주 작은 물방울로 이루어져 있어 오히려 햇빛을 가릴 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-02",
+      "question": "식물에서 땅속에 자라며 물을 빨아들이는 부분은 어디인가요?",
+      "answers": [
+        {
+          "label": "잎",
+          "correct": false,
+          "message": "잎은 땅 위에서 햇빛을 받아 양분을 만드는 일을 해요."
+        },
+        {
+          "label": "뿌리",
+          "correct": true,
+          "message": "정답이에요! 뿌리는 식물을 흙에 고정하고 물을 흡수해요."
+        },
+        {
+          "label": "꽃잎",
+          "correct": false,
+          "message": "꽃잎은 땅 위에서 꽃을 이루는 알록달록한 부분이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-03",
+      "question": "새가 지저귀는 소리를 들을 때 사용하는 감각 기관은 무엇인가요?",
+      "answers": [
+        {
+          "label": "눈",
+          "correct": false,
+          "message": "눈은 소리를 듣는 곳이 아니라 모양과 색을 보는 기관이에요."
+        },
+        {
+          "label": "코",
+          "correct": false,
+          "message": "코는 공기 중의 냄새를 맡는 기관이에요."
+        },
+        {
+          "label": "귀",
+          "correct": true,
+          "message": "맞아요! 귀가 소리의 진동을 받아들여 소리를 들을 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-04",
+      "question": "얼음 조각이 따뜻해지면 어떻게 되나요?",
+      "answers": [
+        {
+          "label": "녹는다",
+          "correct": true,
+          "message": "맞아요! 열을 받으면 고체인 얼음이 액체인 물로 녹아요."
+        },
+        {
+          "label": "언다",
+          "correct": false,
+          "message": "어는 것은 액체인 물이 아주 차가워질 때 일어나는 현상이에요."
+        },
+        {
+          "label": "싹이 튼다",
+          "correct": false,
+          "message": "싹이 트는 것은 씨앗이고, 얼음은 물이 언 것이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-05",
+      "question": "다음 중 물속에서 아가미로 숨을 쉬는 동물은 무엇인가요?",
+      "answers": [
+        {
+          "label": "토끼",
+          "correct": false,
+          "message": "토끼는 땅에 살며 폐로 공기를 들이마셔 숨을 쉬어요."
+        },
+        {
+          "label": "금붕어",
+          "correct": true,
+          "message": "정확해요! 금붕어는 아가미를 이용해 물속의 산소를 얻어요."
+        },
+        {
+          "label": "참새",
+          "correct": false,
+          "message": "참새는 새이기 때문에 폐로 숨을 쉬어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-06",
+      "question": "구름에서 얼어붙은 하얀 결정이 내리는 날씨는 무엇인가요?",
+      "answers": [
+        {
+          "label": "눈",
+          "correct": true,
+          "message": "맞아요! 공기가 몹시 차가울 때 작은 얼음 결정이 눈으로 내려요."
+        },
+        {
+          "label": "바람",
+          "correct": false,
+          "message": "바람은 하늘에서 떨어지는 얼음 결정이 아니라 움직이는 공기예요."
+        },
+        {
+          "label": "비",
+          "correct": false,
+          "message": "비는 공기가 더 따뜻할 때 액체 물방울로 내리는 거예요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-07",
+      "question": "돌이 거친지 매끄러운지 알아낼 수 있게 해 주는 감각은 무엇인가요?",
+      "answers": [
+        {
+          "label": "미각",
+          "correct": false,
+          "message": "미각은 혀로 단맛이나 신맛 같은 맛을 느끼는 감각이에요."
+        },
+        {
+          "label": "촉각",
+          "correct": true,
+          "message": "맞아요! 피부는 촉각을 통해 물체의 감촉을 느껴요."
+        },
+        {
+          "label": "후각",
+          "correct": false,
+          "message": "후각은 코로 냄새를 맡는 감각이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-08",
+      "question": "다음 중 컵에 부을 수 있는 액체는 무엇인가요?",
+      "answers": [
+        {
+          "label": "나무 블록",
+          "correct": false,
+          "message": "나무 블록은 자기 모양을 그대로 유지하는 고체예요."
+        },
+        {
+          "label": "조약돌",
+          "correct": false,
+          "message": "조약돌은 단단한 고체 돌이에요."
+        },
+        {
+          "label": "우유",
+          "correct": true,
+          "message": "정답이에요! 우유는 흐르며 컵의 모양에 따라 변하는 액체예요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-09",
+      "question": "식물이 자라도록 초록 잎이 하늘에서 받아야 하는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "햇빛",
+          "correct": true,
+          "message": "맞아요! 식물은 자라는 데 필요한 양분을 만들기 위해 햇빛을 사용해요."
+        },
+        {
+          "label": "달빛",
+          "correct": false,
+          "message": "달빛은 식물이 양분을 만들기에는 너무 약해요."
+        },
+        {
+          "label": "눈송이",
+          "correct": false,
+          "message": "눈송이는 얼어붙은 물이어서 잎이 양분을 만드는 데 쓰이지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-10",
+      "question": "알에서 깨어나고 깃털이 있는 동물은 무엇인가요?",
+      "answers": [
+        {
+          "label": "강아지",
+          "correct": false,
+          "message": "강아지는 어미 배에서 태어나고 털로 덮여 있는 포유류예요."
+        },
+        {
+          "label": "새끼 오리",
+          "correct": true,
+          "message": "맞아요! 새끼 오리는 알에서 태어나며 부드러운 깃털을 가진 새예요."
+        },
+        {
+          "label": "새끼 고양이",
+          "correct": false,
+          "message": "새끼 고양이는 알에서 깨어나지 않는 포유류예요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-11",
+      "question": "지구에 낮과 밤이 생기는 이유는 무엇인가요?",
+      "answers": [
+        {
+          "label": "구름의 이동",
+          "correct": false,
+          "message": "구름은 하늘에 그늘을 만들 수는 있지만 낮과 밤을 만들지는 않아요."
+        },
+        {
+          "label": "바람의 방향",
+          "correct": false,
+          "message": "바람은 공기를 움직일 뿐 지구에 닿는 햇빛을 바꾸지 않아요."
+        },
+        {
+          "label": "지구의 자전",
+          "correct": true,
+          "message": "정답이에요! 지구가 돌면서 태양을 향한 쪽은 낮이 되고 반대쪽은 밤이 돼요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-12",
+      "question": "다음 음료 중 혀에 닿았을 때 가장 차갑게 느껴지는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "따뜻한 코코아",
+          "correct": false,
+          "message": "따뜻한 코코아는 데워져 있어 차갑지 않아요."
+        },
+        {
+          "label": "얼음물",
+          "correct": true,
+          "message": "맞아요! 얼음이 물의 온도를 아주 낮게 식혀 줘요."
+        },
+        {
+          "label": "따뜻한 수프",
+          "correct": false,
+          "message": "수프는 보통 따뜻하거나 뜨겁게 먹어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-13",
+      "question": "식물에서 잎과 꽃을 받쳐 주는 부분은 어디인가요?",
+      "answers": [
+        {
+          "label": "줄기",
+          "correct": true,
+          "message": "잘했어요! 줄기는 식물을 지탱하고 물을 위로 올려보내요."
+        },
+        {
+          "label": "씨앗",
+          "correct": false,
+          "message": "씨앗은 잎을 받치는 것이 아니라 새로운 식물로 자라는 부분이에요."
+        },
+        {
+          "label": "흙",
+          "correct": false,
+          "message": "흙은 식물이 자라는 곳이지 식물의 몸 부분이 아니에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-14",
+      "question": "꽃의 달콤한 향기를 맡을 수 있게 도와주는 감각은 무엇인가요?",
+      "answers": [
+        {
+          "label": "청각",
+          "correct": false,
+          "message": "청각은 향기가 아니라 소리를 듣는 감각이에요."
+        },
+        {
+          "label": "후각",
+          "correct": true,
+          "message": "맞아요! 코가 공기 중에 떠다니는 냄새를 느껴요."
+        },
+        {
+          "label": "시각",
+          "correct": false,
+          "message": "시각은 꽃의 색깔을 볼 뿐 향기를 맡지는 못해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-15",
+      "question": "다음 중 자기 모양을 그대로 유지하는 고체 물체는 무엇인가요?",
+      "answers": [
+        {
+          "label": "사과 주스",
+          "correct": false,
+          "message": "사과 주스는 튀고 흐르는 액체예요."
+        },
+        {
+          "label": "빗물",
+          "correct": false,
+          "message": "빗물은 액체예요."
+        },
+        {
+          "label": "숟가락",
+          "correct": true,
+          "message": "정답이에요! 숟가락은 모양이 변하지 않는 고체예요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-16",
+      "question": "튼튼한 뒷다리로 껑충껑충 뛰며 움직이는 동물은 무엇인가요?",
+      "answers": [
+        {
+          "label": "개구리",
+          "correct": true,
+          "message": "맞아요! 개구리는 힘센 뒷다리로 멀리 뛰어요."
+        },
+        {
+          "label": "달팽이",
+          "correct": false,
+          "message": "달팽이는 근육으로 된 발 하나로 천천히 미끄러지듯 움직여요."
+        },
+        {
+          "label": "지렁이",
+          "correct": false,
+          "message": "지렁이는 흙 속을 꿈틀거리며 기어다녀요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-17",
+      "question": "비가 그친 뒤 물방울 사이로 햇빛이 비칠 때 하늘에서 볼 수 있는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "눈보라",
+          "correct": false,
+          "message": "눈보라는 바람이 강하고 눈이 많이 내리는 폭풍이에요."
+        },
+        {
+          "label": "무지개",
+          "correct": true,
+          "message": "맞아요! 빗방울이 햇빛을 꺾어 알록달록한 무지개를 만들어요."
+        },
+        {
+          "label": "안개",
+          "correct": false,
+          "message": "안개는 땅 가까이에 끼는 낮은 구름이지 무지개처럼 색깔 띠가 아니에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-18",
+      "question": "사과 속에 들어 있으며 자라서 새 사과나무가 될 수 있는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "과즙",
+          "correct": false,
+          "message": "과즙은 과일 속의 달콤한 물이지 나무의 시작이 아니에요."
+        },
+        {
+          "label": "껍질",
+          "correct": false,
+          "message": "껍질은 사과의 바깥쪽을 감싸 보호해요."
+        },
+        {
+          "label": "씨앗",
+          "correct": true,
+          "message": "맞아요! 씨앗은 싹이 터서 새로운 나무로 자랄 수 있어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-19",
+      "question": "일 년 중 보통 가장 더운 계절은 언제인가요?",
+      "answers": [
+        {
+          "label": "여름",
+          "correct": true,
+          "message": "정답이에요! 여름은 날이 가장 따뜻하고 낮이 가장 길어요."
+        },
+        {
+          "label": "겨울",
+          "correct": false,
+          "message": "겨울은 가장 추운 계절이에요."
+        },
+        {
+          "label": "가을",
+          "correct": false,
+          "message": "가을은 여름이 지난 뒤 날씨가 선선해지는 계절이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-20",
+      "question": "무당벌레의 색깔을 볼 수 있게 해 주는 감각 기관은 무엇인가요?",
+      "answers": [
+        {
+          "label": "혀",
+          "correct": false,
+          "message": "혀는 음식의 맛을 보는 기관이에요."
+        },
+        {
+          "label": "눈",
+          "correct": true,
+          "message": "맞아요! 눈이 빛을 받아들여 색깔과 모양을 볼 수 있어요."
+        },
+        {
+          "label": "손",
+          "correct": false,
+          "message": "손은 색깔이 아니라 감촉과 온도를 느껴요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-21",
+      "question": "주로 밤에 깨어서 활동하는 동물은 무엇인가요?",
+      "answers": [
+        {
+          "label": "나비",
+          "correct": false,
+          "message": "대부분의 나비는 따뜻한 낮에 날아다니며 꽃을 찾아요."
+        },
+        {
+          "label": "울새",
+          "correct": false,
+          "message": "울새는 낮 동안 지렁이를 찾고 지저귀어요."
+        },
+        {
+          "label": "부엉이",
+          "correct": true,
+          "message": "정확해요! 부엉이는 큰 눈과 예민한 귀로 밤에 사냥을 해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-22",
+      "question": "액체인 물을 냉동실에 넣으면 어떻게 되나요?",
+      "answers": [
+        {
+          "label": "고체가 된다",
+          "correct": true,
+          "message": "맞아요! 물이 얼면 차가워지면서 고체인 얼음이 돼요."
+        },
+        {
+          "label": "끓는다",
+          "correct": false,
+          "message": "물이 끓는 것은 얼 때가 아니라 아주 뜨거워질 때예요."
+        },
+        {
+          "label": "초록색이 된다",
+          "correct": false,
+          "message": "어는 것은 물의 색깔이 아니라 상태를 바꿔요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-23",
+      "question": "살아가기 위해 먹이와 물이 필요한 생물은 무엇인가요?",
+      "answers": [
+        {
+          "label": "장난감 트럭",
+          "correct": false,
+          "message": "장난감 트럭은 무생물이라 먹지도 마시지도 않아요."
+        },
+        {
+          "label": "강아지",
+          "correct": true,
+          "message": "정답이에요! 강아지는 먹이와 물이 필요한 살아 있는 동물이에요."
+        },
+        {
+          "label": "돌멩이",
+          "correct": false,
+          "message": "돌멩이는 무생물이라 자라거나 먹지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-24",
+      "question": "다음 중 열을 내어 주변을 따뜻하게 해 주는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "눈덩이",
+          "correct": false,
+          "message": "눈덩이는 아주 차갑고 따뜻한 방에서 녹아 버려요."
+        },
+        {
+          "label": "아이스바",
+          "correct": false,
+          "message": "아이스바는 얼어 있어서 차갑게 느껴져요."
+        },
+        {
+          "label": "모닥불",
+          "correct": true,
+          "message": "맞아요! 모닥불에서 나무가 타면 빛과 열이 나와요."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-25",
+      "statement": "식물은 시간이 지나면서 키가 더 크게 자랄 수 있는 생물이다.",
+      "truth": true,
+      "explanation": "식물은 살아 있는 생물로, 물과 햇빛, 공기를 받아 자라고 씨앗을 만들어요."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-26",
+      "statement": "고체인 벽돌도 부으면 물처럼 흐르면서 모양이 바뀐다.",
+      "truth": false,
+      "explanation": "고체는 자기 모양을 그대로 유지하고, 액체는 그릇에 따라 흐르며 모양이 바뀌어요."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-27",
+      "statement": "레몬이 신지 알아볼 때는 혀로 맛을 본다.",
+      "truth": true,
+      "explanation": "혀의 맛봉오리는 신맛, 단맛, 짠맛, 쓴맛 같은 맛을 느껴요."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-28",
+      "statement": "태양은 매일 밤 영원히 사라진다.",
+      "truth": false,
+      "explanation": "태양은 계속 빛나고 있지만, 지구가 돌면서 밤에는 우리가 있는 쪽이 태양의 반대편을 향하게 돼요."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-29",
+      "question": "각 물체를 고체와 액체로 분류하세요.",
+      "categories": [
+        "고체",
+        "액체"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-29-a",
+          "label": "연필",
+          "category": "고체",
+          "explanation": "연필은 스스로 모양을 유지하므로 고체예요."
+        },
+        {
+          "id": "sci-l1-29-b",
+          "label": "오렌지 주스",
+          "category": "액체",
+          "explanation": "오렌지 주스는 따를 수 있고 흐르므로 액체예요."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-30",
+      "question": "각 대상을 생물과 무생물로 분류하세요.",
+      "categories": [
+        "생물",
+        "무생물"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-30-a",
+          "label": "참나무",
+          "category": "생물",
+          "explanation": "참나무는 햇빛과 물로 자라며 도토리를 맺는 생물이에요."
+        },
+        {
+          "id": "sci-l1-30-b",
+          "label": "유리구슬",
+          "category": "무생물",
+          "explanation": "유리구슬은 숨 쉬거나 자라지 않고 먹이도 필요 없는 무생물이에요."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-01",
+      "question": "태양계에서 태양에 가장 가까운 행성은 무엇인가요?",
+      "answers": [
+        {
+          "label": "수성",
+          "correct": true,
+          "message": "정답이에요! 수성은 태양과 가장 가까운 궤도를 도는 안쪽 행성이에요."
+        },
+        {
+          "label": "화성",
+          "correct": false,
+          "message": "화성은 태양에서 네 번째로, 지구보다 더 바깥쪽에 있어요."
+        },
+        {
+          "label": "토성",
+          "correct": false,
+          "message": "토성은 밝은 고리를 가진 먼 가스 행성이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-02",
+      "question": "먹이 사슬에서 햇빛을 이용해 스스로 양분을 만드는 생물을 무엇이라고 하나요?",
+      "answers": [
+        {
+          "label": "포식자",
+          "correct": false,
+          "message": "포식자는 다른 동물을 사냥해 잡아먹는 동물이에요."
+        },
+        {
+          "label": "생산자",
+          "correct": true,
+          "message": "맞아요! 식물은 햇빛으로 양분을 만들어 내기 때문에 생산자라고 불러요."
+        },
+        {
+          "label": "청소 동물",
+          "correct": false,
+          "message": "청소 동물은 이미 죽은 동물의 사체를 먹어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-03",
+      "question": "담긴 그릇 전체를 채우도록 퍼져 나가는 물질의 상태는 무엇인가요?",
+      "answers": [
+        {
+          "label": "고체",
+          "correct": false,
+          "message": "고체는 정해진 모양과 부피를 유지해요."
+        },
+        {
+          "label": "액체",
+          "correct": false,
+          "message": "액체는 부피를 유지하면서 그릇 아래쪽 모양에 맞춰져요."
+        },
+        {
+          "label": "기체",
+          "correct": true,
+          "message": "맞아요! 기체 입자는 자유롭게 움직이며 전체 공간을 채우도록 퍼져요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-04",
+      "question": "한 자석의 N극과 다른 자석의 S극이 만나면 어떤 일이 일어나나요?",
+      "answers": [
+        {
+          "label": "서로 당긴다",
+          "correct": true,
+          "message": "정답이에요! 서로 다른 극끼리는 끌어당기는 힘이 작용해요."
+        },
+        {
+          "label": "서로 민다",
+          "correct": false,
+          "message": "N극과 N극처럼 같은 극끼리만 서로 밀어내요."
+        },
+        {
+          "label": "서로 녹는다",
+          "correct": false,
+          "message": "자석은 녹지 않고 서로 당기거나 밀어내요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-05",
+      "question": "우리 몸에서 혈관을 통해 온몸으로 피를 보내는 기관은 무엇인가요?",
+      "answers": [
+        {
+          "label": "위",
+          "correct": false,
+          "message": "위는 소화를 위해 음식물을 잘게 부수는 기관이에요."
+        },
+        {
+          "label": "심장",
+          "correct": true,
+          "message": "맞아요! 심장은 온몸으로 피를 펌프질하는 튼튼한 근육 기관이에요."
+        },
+        {
+          "label": "폐",
+          "correct": false,
+          "message": "폐는 숨을 쉴 때 몸 안으로 산소를 들여오는 기관이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-06",
+      "question": "나비의 한살이에서 애벌레 단계 바로 다음에 오는 단계는 무엇인가요?",
+      "answers": [
+        {
+          "label": "알",
+          "correct": false,
+          "message": "알은 애벌레가 깨어나기 전의 첫 번째 단계예요."
+        },
+        {
+          "label": "어른 나방",
+          "correct": false,
+          "message": "나비 애벌레는 나방이 아니라 어른 나비가 돼요."
+        },
+        {
+          "label": "번데기",
+          "correct": true,
+          "message": "정답이에요! 번데기 속에서 애벌레가 나비로 탈바꿈해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-07",
+      "question": "매우 건조하고 비가 거의 내리지 않으며 선인장 같은 식물이 사는 서식지는 어디인가요?",
+      "answers": [
+        {
+          "label": "사막",
+          "correct": true,
+          "message": "맞아요! 사막은 강수량이 매우 적고 선인장은 줄기 속에 물을 저장해요."
+        },
+        {
+          "label": "열대 우림",
+          "correct": false,
+          "message": "열대 우림은 따뜻하고 비가 아주 많이 내리는 곳이에요."
+        },
+        {
+          "label": "산호초",
+          "correct": false,
+          "message": "산호초는 바닷속 해양 서식지예요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-08",
+      "question": "다음 중 자석에 강하게 끌리는 금속은 무엇인가요?",
+      "answers": [
+        {
+          "label": "알루미늄",
+          "correct": false,
+          "message": "알루미늄은 금속이지만 보통 자석에는 붙지 않아요."
+        },
+        {
+          "label": "철",
+          "correct": true,
+          "message": "맞아요! 철, 강철, 니켈, 코발트는 자석에 붙는 금속이에요."
+        },
+        {
+          "label": "구리",
+          "correct": false,
+          "message": "구리 전선이나 구리 동전은 막대자석에 끌리지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-09",
+      "question": "식물만 먹고 사는 동물을 무엇이라고 하나요?",
+      "answers": [
+        {
+          "label": "육식 동물",
+          "correct": false,
+          "message": "육식 동물은 다른 동물을 잡아먹어요."
+        },
+        {
+          "label": "잡식 동물",
+          "correct": false,
+          "message": "잡식 동물은 식물과 동물을 모두 먹어요."
+        },
+        {
+          "label": "초식 동물",
+          "correct": true,
+          "message": "정답이에요! 사슴이나 토끼 같은 초식 동물은 식물만 먹어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-10",
+      "question": "액체인 물이 따뜻해져 수증기로 변하는 현상을 무엇이라고 하나요?",
+      "answers": [
+        {
+          "label": "증발",
+          "correct": true,
+          "message": "맞아요! 증발은 액체인 물이 눈에 보이지 않는 기체인 수증기로 변하는 현상이에요."
+        },
+        {
+          "label": "응결",
+          "correct": false,
+          "message": "응결은 수증기가 식어서 다시 작은 물방울로 변하는 현상이에요."
+        },
+        {
+          "label": "응고",
+          "correct": false,
+          "message": "응고(얼음)는 액체인 물이 고체인 얼음으로 변하는 현상이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-11",
+      "question": "얼음과 암석으로 이루어진 넓고 밝은 고리로 유명한 행성은 무엇인가요?",
+      "answers": [
+        {
+          "label": "금성",
+          "correct": false,
+          "message": "금성은 두꺼운 구름에 싸인 암석 행성으로 고리가 없어요."
+        },
+        {
+          "label": "토성",
+          "correct": true,
+          "message": "정확해요! 토성은 태양계에서 가장 크고 밝은 고리 계를 가지고 있어요."
+        },
+        {
+          "label": "화성",
+          "correct": false,
+          "message": "화성은 붉은 행성이며 고리가 없어요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-12",
+      "question": "숨을 들이마실 때 가슴 속에서 산소를 받아들이는 기관은 무엇인가요?",
+      "answers": [
+        {
+          "label": "콩팥",
+          "correct": false,
+          "message": "콩팥은 혈액에서 노폐물을 걸러 내는 기관이에요."
+        },
+        {
+          "label": "뼈",
+          "correct": false,
+          "message": "뼈는 몸을 지탱하고 가슴의 갈비뼈처럼 내부 기관을 보호해요."
+        },
+        {
+          "label": "폐",
+          "correct": true,
+          "message": "정답이에요! 폐는 공기 중의 산소를 혈액 속으로 들여보내요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-13",
+      "question": "버섯과 지렁이는 숲속 먹이 사슬에서 어떤 역할을 하나요?",
+      "answers": [
+        {
+          "label": "유기물 분해",
+          "correct": true,
+          "message": "맞아요! 분해자는 죽은 낙엽과 나무를 분해해 비옥한 흙으로 만들어요."
+        },
+        {
+          "label": "햇빛 생성",
+          "correct": false,
+          "message": "햇빛은 태양 같은 별만 만들어 낼 수 있어요."
+        },
+        {
+          "label": "물 얼리기",
+          "correct": false,
+          "message": "분해자는 물을 얼리는 것이 아니라 영양분을 되돌려 보내요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-14",
+      "question": "물속에서 알이 깨어난 뒤 꼬리와 아가미를 가지고 헤엄치는 어린 개구리를 무엇이라고 하나요?",
+      "answers": [
+        {
+          "label": "유충",
+          "correct": false,
+          "message": "애벌레 같은 곤충 새끼는 유충이라고 부르지만, 어린 개구리에게는 특별한 이름이 있어요."
+        },
+        {
+          "label": "올챙이",
+          "correct": true,
+          "message": "맞아요! 올챙이는 다리와 폐가 자라기 전까지 꼬리로 헤엄쳐요."
+        },
+        {
+          "label": "새끼 짐승",
+          "correct": false,
+          "message": "어린 개나 물개, 박쥐 같은 포유류 새끼와는 달라요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-15",
+      "question": "지구가 태양 주위를 한 바퀴 도는 데 얼마나 걸리나요?",
+      "answers": [
+        {
+          "label": "하루",
+          "correct": false,
+          "message": "하루는 지구가 스스로 한 바퀴 도는(자전하는) 시간이에요."
+        },
+        {
+          "label": "한 달",
+          "correct": false,
+          "message": "약 한 달은 달이 지구 주위를 한 바퀴 도는 시간이에요."
+        },
+        {
+          "label": "일 년",
+          "correct": true,
+          "message": "정답이에요! 지구는 약 365일, 즉 일 년 동안 태양 주위를 공전해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-16",
+      "question": "몸을 지탱하고 뇌처럼 부드러운 기관을 보호하는 기관계는 무엇인가요?",
+      "answers": [
+        {
+          "label": "골격계",
+          "correct": true,
+          "message": "맞아요! 뼈들이 모여 몸을 세우고 중요한 기관을 보호하는 뼈대를 이루어요."
+        },
+        {
+          "label": "소화계",
+          "correct": false,
+          "message": "소화계는 에너지를 얻기 위해 음식물을 분해하는 기관들이에요."
+        },
+        {
+          "label": "호흡계",
+          "correct": false,
+          "message": "호흡계는 공기를 들이마시고 내쉬는 일을 담당해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-17",
+      "question": "북극곰이 두꺼운 흰 털과 두꺼운 지방층을 가진 이유는 무엇인가요?",
+      "answers": [
+        {
+          "label": "사막 더위",
+          "correct": false,
+          "message": "두꺼운 털과 지방이 있으면 더운 사막에서는 체온이 너무 올라가요."
+        },
+        {
+          "label": "북극 추위",
+          "correct": true,
+          "message": "정확해요! 두꺼운 털과 지방층이 얼어붙은 북극에서 체온을 지켜 줘요."
+        },
+        {
+          "label": "깊은 동굴",
+          "correct": false,
+          "message": "북극곰은 깊은 동굴 속이 아니라 북극의 바다 얼음 위에서 살아요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-18",
+      "question": "습한 날 차가운 물이 담긴 유리컵 바깥쪽에 맺히는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "서리 결정",
+          "correct": false,
+          "message": "서리는 온도가 어는점 아래로 내려갈 때만 생겨요."
+        },
+        {
+          "label": "끓는 기포",
+          "correct": false,
+          "message": "기포는 물이 열을 받아 끓을 때 생겨요."
+        },
+        {
+          "label": "응결 물방울",
+          "correct": true,
+          "message": "정답이에요! 공기 중 따뜻한 수증기가 차가운 컵에 닿아 식으면서 액체 방울로 맺혀요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-19",
+      "question": "태양계에서 가장 큰 행성은 무엇인가요?",
+      "answers": [
+        {
+          "label": "목성",
+          "correct": true,
+          "message": "맞아요! 목성은 다른 모든 행성을 합친 것보다도 큰 거대 행성이에요."
+        },
+        {
+          "label": "지구",
+          "correct": false,
+          "message": "지구는 가스 행성들보다 훨씬 작은 중간 크기의 암석 행성이에요."
+        },
+        {
+          "label": "해왕성",
+          "correct": false,
+          "message": "해왕성도 크지만 목성이 훨씬 더 커요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-20",
+      "question": "나침반의 바늘이 북쪽을 가리키는 이유는 무엇인가요?",
+      "answers": [
+        {
+          "label": "햇빛",
+          "correct": false,
+          "message": "햇빛은 나침반 바늘의 방향을 움직이지 않아요."
+        },
+        {
+          "label": "지구 자기장",
+          "correct": true,
+          "message": "맞아요! 지구가 커다란 자석처럼 작용해 자석 바늘의 방향을 맞춰 줘요."
+        },
+        {
+          "label": "바다 파도",
+          "correct": false,
+          "message": "나침반은 바다에서 멀리 떨어진 육지에서도 작동해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-21",
+      "question": "우리 몸에서 신경을 통해 신호를 보내 움직임과 생각을 조절하는 기관은 무엇인가요?",
+      "answers": [
+        {
+          "label": "간",
+          "correct": false,
+          "message": "간은 혈액을 정화하고 소화를 돕는 기관이에요."
+        },
+        {
+          "label": "갈비뼈",
+          "correct": false,
+          "message": "갈비뼈는 심장과 폐를 보호하는 뼈예요."
+        },
+        {
+          "label": "뇌",
+          "correct": true,
+          "message": "정답이에요! 뇌는 신경계의 중심에서 온몸의 신호를 조절해요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-22",
+      "question": "먹이 사슬 '풀 → 토끼 → 여우'에서 토끼를 사냥해 먹는 포식자는 무엇인가요?",
+      "answers": [
+        {
+          "label": "여우",
+          "correct": true,
+          "message": "맞아요! 여우가 토끼를 사냥해 먹어요."
+        },
+        {
+          "label": "풀",
+          "correct": false,
+          "message": "풀은 토끼에게 먹히는 식물 생산자예요."
+        },
+        {
+          "label": "토끼",
+          "correct": false,
+          "message": "이 먹이 사슬에서 토끼는 여우에게 잡혀먹히는 먹이예요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-23",
+      "question": "참나무는 어떻게 새로운 참나무를 만들어 내나요?",
+      "answers": [
+        {
+          "label": "알 낳기",
+          "correct": false,
+          "message": "알을 낳는 것은 나무가 아니라 새나 파충류 같은 동물이에요."
+        },
+        {
+          "label": "도토리 맺기",
+          "correct": true,
+          "message": "맞아요! 도토리는 싹이 터서 어린 참나무로 자랄 수 있는 씨앗이에요."
+        },
+        {
+          "label": "고치 짓기",
+          "correct": false,
+          "message": "고치를 짓는 것은 나방 애벌레 같은 곤충이에요."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-24",
+      "question": "짠물이 가득하며 지구 표면의 대부분을 덮고 있는 서식지는 어디인가요?",
+      "answers": [
+        {
+          "label": "연못",
+          "correct": false,
+          "message": "연못은 민물이 고여 있는 작은 물웅덩이예요."
+        },
+        {
+          "label": "툰드라",
+          "correct": false,
+          "message": "툰드라는 극지방 근처의 춥고 나무가 없는 땅이에요."
+        },
+        {
+          "label": "바다",
+          "correct": true,
+          "message": "정답이에요! 바다는 짠물로 이루어져 있으며 지구 표면의 3분의 2 이상을 덮고 있어요."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-25",
+      "statement": "두 자석의 N극끼리 가까이 대면 서로 밀어낸다.",
+      "truth": true,
+      "explanation": "N극과 N극, 또는 S극과 S극처럼 같은 극끼리는 서로 밀어내는 힘이 작용해요."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-26",
+      "statement": "달도 태양처럼 스스로 빛을 낸다.",
+      "truth": false,
+      "explanation": "달은 스스로 빛나지 않고, 태양 빛이 달 표면에 반사되어 우리 눈에 보이는 거예요."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-27",
+      "statement": "물은 지구에서 고체, 액체, 기체의 세 가지 상태로 모두 존재할 수 있다.",
+      "truth": true,
+      "explanation": "얼음은 고체 물, 마시는 물은 액체 물, 수증기는 기체 상태의 물이에요."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-28",
+      "statement": "근육이 뼈를 당겨 주어야 우리 몸이 움직일 수 있다.",
+      "truth": true,
+      "explanation": "골격근이 줄어들면서 관절에 연결된 뼈를 당겨 움직임을 만들어요."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-29",
+      "question": "자석에 붙는지 여부에 따라 각 물체를 분류하세요.",
+      "categories": [
+        "자석에 붙음",
+        "자석에 안 붙음"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-29-a",
+          "label": "강철 클립",
+          "category": "자석에 붙음",
+          "explanation": "강철에는 철이 들어 있어서 자석에 끌려요."
+        },
+        {
+          "id": "sci-l2-29-b",
+          "label": "플라스틱 자",
+          "category": "자석에 안 붙음",
+          "explanation": "플라스틱에는 자석에 붙는 금속이 들어 있지 않아요."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-30",
+      "question": "먹이 사슬에서의 역할에 따라 각 생물을 분류하세요.",
+      "categories": [
+        "생산자",
+        "소비자"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-30-a",
+          "label": "해바라기",
+          "category": "생산자",
+          "explanation": "해바라기는 햇빛을 이용해 스스로 양분을 만드는 생산자예요."
+        },
+        {
+          "id": "sci-l2-30-b",
+          "label": "메뚜기",
+          "category": "소비자",
+          "explanation": "메뚜기는 스스로 양분을 만들지 못하고 식물을 먹으므로 소비자예요."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-01",
+      "question": "음(-)전하를 띠는 원자 구성 입자는 무엇인가요?",
+      "answers": [
+        {
+          "label": "전자",
+          "correct": true,
+          "message": "정답입니다! 전자는 원자핵 주위를 도는 음전하 입자입니다."
+        },
+        {
+          "label": "양성자",
+          "correct": false,
+          "message": "양성자는 원자핵 안에서 양(+)전하를 띱니다."
+        },
+        {
+          "label": "중성자",
+          "correct": false,
+          "message": "중성자는 전하를 띠지 않는 중성 입자입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-02",
+      "question": "25 °C에서 순수한 중성 물의 pH 값은 얼마인가요?",
+      "answers": [
+        {
+          "label": "pH 1",
+          "correct": false,
+          "message": "pH 1은 매우 강한 산성을 나타냅니다."
+        },
+        {
+          "label": "pH 7",
+          "correct": true,
+          "message": "맞습니다! pH 7은 산성도 염기성도 아닌 중성입니다."
+        },
+        {
+          "label": "pH 14",
+          "correct": false,
+          "message": "pH 14는 매우 강한 염기성을 나타냅니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-03",
+      "question": "엽록체 안에서 광합성에 필요한 빛 에너지를 흡수하는 초록색 색소는 무엇인가요?",
+      "answers": [
+        {
+          "label": "헤모글로빈",
+          "correct": false,
+          "message": "헤모글로빈은 적혈구에서 산소를 운반하는 단백질입니다."
+        },
+        {
+          "label": "케라틴",
+          "correct": false,
+          "message": "케라틴은 머리카락과 손톱을 이루는 구조 단백질입니다."
+        },
+        {
+          "label": "엽록소",
+          "correct": true,
+          "message": "정확합니다! 엽록소는 햇빛을 흡수해 광합성이 일어나게 합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-04",
+      "question": "세포 안팎으로 물질이 드나드는 것을 조절하는 세포 구조는 무엇인가요?",
+      "answers": [
+        {
+          "label": "세포막",
+          "correct": true,
+          "message": "정답입니다! 세포막은 세포를 감싸며 물질 출입을 선택적으로 조절합니다."
+        },
+        {
+          "label": "미토콘드리아",
+          "correct": false,
+          "message": "미토콘드리아는 영양분에서 에너지를 생성하는 기관입니다."
+        },
+        {
+          "label": "리보솜",
+          "correct": false,
+          "message": "리보솜은 세포 안에서 단백질을 합성합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-05",
+      "question": "질량을 가진 물체를 지구 중심 방향으로 끌어당기는 힘은 무엇인가요?",
+      "answers": [
+        {
+          "label": "마찰력",
+          "correct": false,
+          "message": "마찰력은 맞닿은 두 면 사이에서 미끄러짐을 방해하는 힘입니다."
+        },
+        {
+          "label": "중력",
+          "correct": true,
+          "message": "맞습니다! 중력은 질량을 가진 물체 사이에 서로 끌어당기는 힘입니다."
+        },
+        {
+          "label": "부력",
+          "correct": false,
+          "message": "부력은 유체가 물체를 위쪽으로 밀어 올리는 힘입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-06",
+      "question": "전기 회로에서 전류가 쉽게 흐르도록 하는 물질을 무엇이라고 하나요?",
+      "answers": [
+        {
+          "label": "부도체",
+          "correct": false,
+          "message": "고무나 플라스틱 같은 부도체(절연체)는 전류 흐름을 막습니다."
+        },
+        {
+          "label": "저항기",
+          "correct": false,
+          "message": "저항기는 전류가 자유롭게 흐르기보다 흐름을 줄이는 부품입니다."
+        },
+        {
+          "label": "도체",
+          "correct": true,
+          "message": "맞습니다! 구리 같은 도체는 전자가 쉽게 이동할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-07",
+      "question": "원자가 어떤 화학 원소에 속하는지 결정하는 기준은 무엇인가요?",
+      "answers": [
+        {
+          "label": "양성자 수",
+          "correct": true,
+          "message": "정답입니다! 원자 번호는 양성자 수와 같으며 원소의 종류를 결정합니다."
+        },
+        {
+          "label": "원자 크기",
+          "correct": false,
+          "message": "원자 크기는 전자 껍질과 전하에 따라 달라질 뿐 원소 종류를 정하지 않습니다."
+        },
+        {
+          "label": "온도",
+          "correct": false,
+          "message": "온도는 입자의 운동 정도를 나타내며 원소 종류와는 무관합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-08",
+      "question": "식물이 광합성을 할 때 포도당을 만들기 위해 공기 중에서 흡수하는 기체는 무엇인가요?",
+      "answers": [
+        {
+          "label": "질소",
+          "correct": false,
+          "message": "질소는 공기의 대부분을 차지하지만 식물이 광합성에 직접 쓰지 못합니다."
+        },
+        {
+          "label": "이산화 탄소",
+          "correct": true,
+          "message": "맞습니다! 식물은 빛 에너지를 이용해 이산화 탄소와 물로 포도당을 만듭니다."
+        },
+        {
+          "label": "아르곤",
+          "correct": false,
+          "message": "아르곤은 반응성이 없는 기체로 식물이 이용하지 않습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-09",
+      "question": "동물이나 식물 세포의 DNA를 보관하고 세포 활동을 조절하는 세포 소기관은 무엇인가요?",
+      "answers": [
+        {
+          "label": "액포",
+          "correct": false,
+          "message": "액포는 물이나 영양분, 노폐물을 저장합니다."
+        },
+        {
+          "label": "세포질",
+          "correct": false,
+          "message": "세포질은 세포 내부를 채우고 있는 젤리 같은 물질입니다."
+        },
+        {
+          "label": "핵",
+          "correct": true,
+          "message": "정답입니다! 진핵세포의 핵은 유전 물질을 지니고 세포 기능을 총괄합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-10",
+      "question": "레몬즙의 pH는 약 2입니다. 레몬즙은 어떤 성질의 물질인가요?",
+      "answers": [
+        {
+          "label": "산성",
+          "correct": true,
+          "message": "맞습니다! pH가 7보다 작은 물질은 산성입니다."
+        },
+        {
+          "label": "염기성",
+          "correct": false,
+          "message": "염기성은 pH가 7보다 큰 물질입니다."
+        },
+        {
+          "label": "금속",
+          "correct": false,
+          "message": "금속은 철이나 구리 같은 고체 원소이지 pH 2 수용액이 아닙니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-11",
+      "question": "전구 두 개가 연결된 직렬 회로에서 전구 하나를 빼면 어떻게 되나요?",
+      "answers": [
+        {
+          "label": "둘 다 켜짐",
+          "correct": false,
+          "message": "직렬 회로에는 전류가 흐르는 길이 하나뿐입니다."
+        },
+        {
+          "label": "둘 다 꺼짐",
+          "correct": true,
+          "message": "맞습니다! 전구 하나를 빼면 하나의 연결 통로가 끊어져 두 전구 모두 꺼집니다."
+        },
+        {
+          "label": "하나만 더 밝음",
+          "correct": false,
+          "message": "회로가 끊어지면 밝아지는 것이 아니라 전류가 완전히 멈춥니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-12",
+      "question": "생태계에서 비생물적 요인에 해당하는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "참나무",
+          "correct": false,
+          "message": "참나무는 살아 있는 생물적 요인입니다."
+        },
+        {
+          "label": "세균",
+          "correct": false,
+          "message": "세균은 살아 있는 미생물이므로 생물적 요인입니다."
+        },
+        {
+          "label": "햇빛",
+          "correct": true,
+          "message": "정답입니다! 햇빛, 물, 암석, 온도 등은 비생물적 요인입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-13",
+      "question": "단단한 지지를 위해 식물 세포에는 있지만 동물 세포에는 없는 구조는 무엇인가요?",
+      "answers": [
+        {
+          "label": "세포벽",
+          "correct": true,
+          "message": "맞습니다! 식물 세포는 세포막 바깥쪽에 셀룰로스로 된 단단한 세포벽을 가집니다."
+        },
+        {
+          "label": "세포막",
+          "correct": false,
+          "message": "식물 세포와 동물 세포 모두 세포막을 가지고 있습니다."
+        },
+        {
+          "label": "핵",
+          "correct": false,
+          "message": "식물 세포와 동물 세포 모두 핵을 가지고 있습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-14",
+      "question": "힘을 측정하는 표준 국제단위(SI)는 무엇인가요?",
+      "answers": [
+        {
+          "label": "와트",
+          "correct": false,
+          "message": "와트(W)는 일률(초당 에너지 소비)의 단위입니다."
+        },
+        {
+          "label": "뉴턴",
+          "correct": true,
+          "message": "정확합니다! 힘의 단위는 뉴턴(N)입니다."
+        },
+        {
+          "label": "볼트",
+          "correct": false,
+          "message": "볼트(V)는 전위차(전압)의 단위입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-15",
+      "question": "원소 기호가 O이며 사람의 호흡에 꼭 필요한 원소는 무엇인가요?",
+      "answers": [
+        {
+          "label": "금",
+          "correct": false,
+          "message": "금의 원소 기호는 Au입니다."
+        },
+        {
+          "label": "오스뮴",
+          "correct": false,
+          "message": "오스뮴은 원소 기호가 Os인 무거운 금속입니다."
+        },
+        {
+          "label": "산소",
+          "correct": true,
+          "message": "정답입니다! 산소의 원소 기호는 O이며 지구 대기의 약 21%를 차지합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-16",
+      "question": "책상 위에 책이 움직이지 않고 가만히 놓여 있을 때의 힘의 상태는 어떠한가요?",
+      "answers": [
+        {
+          "label": "힘의 평형",
+          "correct": true,
+          "message": "맞습니다! 아래로 당기는 중력과 책상이 위로 받치는 힘이 같아 평형을 이룹니다."
+        },
+        {
+          "label": "중력 소멸",
+          "correct": false,
+          "message": "중력은 여전히 책을 아래로 당기고 있으며 책상이 이를 받치고 있습니다."
+        },
+        {
+          "label": "질량 소멸",
+          "correct": false,
+          "message": "책의 질량은 그대로 유지됩니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-17",
+      "question": "광합성의 부산물로 공기 중으로 방출되는 기체는 무엇인가요?",
+      "answers": [
+        {
+          "label": "헬륨",
+          "correct": false,
+          "message": "식물은 헬륨을 만들어 내지 않습니다."
+        },
+        {
+          "label": "산소",
+          "correct": true,
+          "message": "맞습니다! 식물은 광합성 과정에서 물을 분해하며 산소 기체를 내보냅니다."
+        },
+        {
+          "label": "메테인",
+          "correct": false,
+          "message": "메테인은 광합성으로 방출되는 기체가 아닙니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-18",
+      "question": "원자 중심에서 양성자와 중성자가 단단히 모여 있는 부분을 무엇이라고 하나요?",
+      "answers": [
+        {
+          "label": "오비탈",
+          "correct": false,
+          "message": "오비탈은 중심 주위에서 전자가 발견될 확률이 높은 영역입니다."
+        },
+        {
+          "label": "분자",
+          "correct": false,
+          "message": "분자는 두 개 이상의 원자가 결합해 이루어진 입자입니다."
+        },
+        {
+          "label": "원자핵",
+          "correct": true,
+          "message": "정답입니다! 원자 질량의 거의 대부분이 원자핵에 모여 있습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-19",
+      "question": "푸른색 리트머스 종이를 어떤 액체에 담갔더니 붉은색으로 변했다면 이 액체는 무엇인가요?",
+      "answers": [
+        {
+          "label": "산성 용액",
+          "correct": true,
+          "message": "맞습니다! 산성은 푸른색 리트머스 종이를 붉게 변화시킵니다."
+        },
+        {
+          "label": "염기성 용액",
+          "correct": false,
+          "message": "염기성은 붉은색 리트머스 종이를 푸르게 변화시킵니다."
+        },
+        {
+          "label": "순수한 소금물",
+          "correct": false,
+          "message": "중성인 소금물은 푸른색 리트머스 종이를 붉게 바꾸지 않습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-20",
+      "question": "한 지역에서 서로 상호작용하는 모든 생물과 비생물적 환경 요소를 함께 부르는 말은 무엇인가요?",
+      "answers": [
+        {
+          "label": "개체군",
+          "correct": false,
+          "message": "개체군은 한 지역에 사는 같은 종의 무리만을 가리킵니다."
+        },
+        {
+          "label": "생태계",
+          "correct": true,
+          "message": "맞습니다! 생태계는 생물 군집과 흙, 물 같은 비생물적 요인을 모두 포함합니다."
+        },
+        {
+          "label": "개체",
+          "correct": false,
+          "message": "개체는 살아 있는 하나의 생물을 뜻합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-21",
+      "question": "자전거 체인이 부드럽게 돌아가도록 마찰을 줄여 주는 물질은 무엇인가요?",
+      "answers": [
+        {
+          "label": "사포",
+          "correct": false,
+          "message": "사포는 표면이 거칠어 마찰을 크게 증가시킵니다."
+        },
+        {
+          "label": "자갈",
+          "correct": false,
+          "message": "자갈은 움직이는 금속 부품 사이에 끼어 마모를 일으킵니다."
+        },
+        {
+          "label": "기름(윤활유)",
+          "correct": true,
+          "message": "정답입니다! 기름은 금속 표면 사이의 마찰을 줄이는 윤활제 역할을 합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-22",
+      "question": "꿀벌이 꽃가루를 옮겨 주고 꿀을 얻는 것처럼 두 종이 모두 이익을 얻는 관계는 무엇인가요?",
+      "answers": [
+        {
+          "label": "상리 공생",
+          "correct": true,
+          "message": "맞습니다! 상리 공생에서는 두 생물 모두 이익을 얻습니다."
+        },
+        {
+          "label": "기생",
+          "correct": false,
+          "message": "기생에서는 한쪽만 이익을 얻고 숙주는 피해를 입습니다."
+        },
+        {
+          "label": "경쟁",
+          "correct": false,
+          "message": "경쟁은 제한된 자원을 두고 생물들이 다투는 관계입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-23",
+      "question": "도선에 흐르는 전류의 세기를 측정하는 기구는 무엇인가요?",
+      "answers": [
+        {
+          "label": "기압계",
+          "correct": false,
+          "message": "기압계는 대기압을 측정합니다."
+        },
+        {
+          "label": "전류계",
+          "correct": true,
+          "message": "정확합니다! 전류계는 전류의 세기를 암페어(A) 단위로 측정합니다."
+        },
+        {
+          "label": "온도계",
+          "correct": false,
+          "message": "온도계는 온도를 측정합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-24",
+      "question": "베이킹소다(염기)와 식초(산)를 섞으면 염과 물 외에 무엇이 생기나요?",
+      "answers": [
+        {
+          "label": "액체 철",
+          "correct": false,
+          "message": "식초와 베이킹소다에는 철이 들어 있지 않습니다."
+        },
+        {
+          "label": "얼음 산소",
+          "correct": false,
+          "message": "이 반응은 상온에서 기체 거품을 발생시키지 산소를 얼리지 않습니다."
+        },
+        {
+          "label": "이산화 탄소",
+          "correct": true,
+          "message": "정답입니다! 보글보글 올라오는 거품은 이산화 탄소 기체입니다."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-25",
+      "statement": "모든 화합물은 서로 다른 두 종류 이상의 원소가 화학적으로 결합해 이루어진다.",
+      "truth": true,
+      "explanation": "물(H₂O)과 같은 화합물은 서로 다른 원소의 원자들이 화학 결합을 이루어 생성됩니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-26",
+      "statement": "동물 세포에도 엽록체가 있어서 동물이 광합성을 할 수 있다.",
+      "truth": false,
+      "explanation": "동물 세포에는 엽록체가 없으며, 식물과 조류, 일부 세균만 광합성을 할 수 있습니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-27",
+      "statement": "달에서는 질량은 지구와 같지만 무게는 지구보다 작다.",
+      "truth": true,
+      "explanation": "질량은 물질의 고유한 양이라 변하지 않지만, 무게는 중력에 따라 달라지므로 중력이 약한 달에서 작아집니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-28",
+      "statement": "비눗물 같은 염기성 용액은 pH가 7보다 낮다.",
+      "truth": false,
+      "explanation": "염기성 용액은 pH가 7보다 크고, 7보다 작은 용액이 산성입니다."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-29",
+      "question": "각 물질을 산성과 염기성으로 분류하세요.",
+      "categories": [
+        "산성",
+        "염기성"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-29-a",
+          "label": "식초",
+          "category": "산성",
+          "explanation": "식초에는 아세트산이 들어 있어 pH가 2~3 정도인 산성입니다."
+        },
+        {
+          "id": "sci-l3-29-b",
+          "label": "베이킹소다",
+          "category": "염기성",
+          "explanation": "물에 녹인 베이킹소다는 pH 8~9 정도의 약한 염기성입니다."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-30",
+      "question": "각 재료를 전기 도체와 부도체로 분류하세요.",
+      "categories": [
+        "도체",
+        "부도체"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-30-a",
+          "label": "구리 전선",
+          "category": "도체",
+          "explanation": "구리에는 자유롭게 움직이는 전자가 많아 전기가 잘 통합니다."
+        },
+        {
+          "id": "sci-l3-30-b",
+          "label": "고무장갑",
+          "category": "부도체",
+          "explanation": "고무는 전자를 강하게 붙잡아 전류 흐름을 막습니다."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-01",
+      "question": "두 비금속 원자가 전자쌍을 공유하며 형성하는 화학 결합은 무엇인가요?",
+      "answers": [
+        {
+          "label": "공유 결합",
+          "correct": true,
+          "message": "정답입니다! 공유 결합은 원자들이 원자가 전자를 서로 공유할 때 형성됩니다."
+        },
+        {
+          "label": "이온 결합",
+          "correct": false,
+          "message": "이온 결합은 전자를 주고받아 반대 전하의 이온이 형성될 때 이루어집니다."
+        },
+        {
+          "label": "금속 결합",
+          "correct": false,
+          "message": "금속 결합은 금속 양이온들 사이의 비편재화된 자유 전자 바다에 의해 형성됩니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-02",
+      "question": "DNA에서 아데닌(A)과 항상 상보적으로 결합하는 질소 염기는 무엇인가요?",
+      "answers": [
+        {
+          "label": "사이토신",
+          "correct": false,
+          "message": "사이토신(C)은 아데닌이 아니라 구아닌(G)과 짝을 이룹니다."
+        },
+        {
+          "label": "타이민",
+          "correct": true,
+          "message": "맞습니다! DNA 이중 나선에서는 A와 T, C와 G가 서로 결합합니다."
+        },
+        {
+          "label": "구아닌",
+          "correct": false,
+          "message": "구아닌(G)은 사이토신(C)과 짝을 이룹니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-03",
+      "question": "뉴턴의 운동 제2법칙(F = ma)에 따라, 질량 2 kg인 물체에 10 N의 알짜힘이 작용하면 가속도는 얼마인가요?",
+      "answers": [
+        {
+          "label": "20 m/s²",
+          "correct": false,
+          "message": "곱하는 것이 아니라 힘을 질량으로 나누어야(10 / 2) 합니다."
+        },
+        {
+          "label": "0.2 m/s²",
+          "correct": false,
+          "message": "F / m 대신 질량을 힘으로 나눈(2 / 10) 값입니다."
+        },
+        {
+          "label": "5 m/s²",
+          "correct": true,
+          "message": "맞습니다! a = F / m = 10 N / 2 kg = 5 m/s²입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-04",
+      "question": "균형 화학 반응식 2H₂ + O₂ → 2H₂O에서 O₂ 1몰이 반응하면 H₂O는 몇 몰 생성되나요?",
+      "answers": [
+        {
+          "label": "2몰",
+          "correct": true,
+          "message": "정답입니다! O₂와 H₂O의 몰비는 1:2입니다."
+        },
+        {
+          "label": "1몰",
+          "correct": false,
+          "message": "O₂ 1몰에는 산소 원자가 2몰 들어 있어 물 2몰을 만들 수 있습니다."
+        },
+        {
+          "label": "4몰",
+          "correct": false,
+          "message": "물 4몰을 만들려면 O₂가 2몰 필요합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-05",
+      "question": "주기율표의 같은 주기에서 왼쪽에서 오른쪽으로 이동할 때 원자 반지름은 대체로 어떻게 변하나요?",
+      "answers": [
+        {
+          "label": "두 배가 된다",
+          "correct": false,
+          "message": "양성자가 늘어날수록 전자 구름을 더 강하게 끌어당겨 넓어지지 않습니다."
+        },
+        {
+          "label": "감소한다",
+          "correct": true,
+          "message": "맞습니다! 유효 핵전하가 커져 같은 전자 껍질의 전자들을 핵 쪽으로 더 강하게 끌어당깁니다."
+        },
+        {
+          "label": "변하지 않는다",
+          "correct": false,
+          "message": "주기를 따라 유효 핵전하가 증가하므로 반지름이 줄어듭니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-06",
+      "question": "산소 세포 호흡에서 포도당 1분자당 가장 많은 ATP를 생성하는 단계는 무엇인가요?",
+      "answers": [
+        {
+          "label": "해당 과정",
+          "correct": false,
+          "message": "해당 과정에서는 순수하게 2 ATP만 생성됩니다."
+        },
+        {
+          "label": "발효",
+          "correct": false,
+          "message": "발효는 무산소 과정으로 해당 과정에서 얻는 2 ATP만 생성됩니다."
+        },
+        {
+          "label": "산화적 인산화",
+          "correct": true,
+          "message": "정확합니다! 전자 전달계와 화학삼투를 통해 세포 내 대부분의 ATP가 만들어집니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-07",
+      "question": "진동수가 5 Hz이고 파장이 4 m인 파동의 속력은 얼마인가요?",
+      "answers": [
+        {
+          "label": "20 m/s",
+          "correct": true,
+          "message": "정답입니다! 파동의 속력 v = fλ = 5 Hz × 4 m = 20 m/s입니다."
+        },
+        {
+          "label": "9 m/s",
+          "correct": false,
+          "message": "파동의 속력은 진동수와 파장을 더하는 것이 아니라 곱해서 구합니다."
+        },
+        {
+          "label": "1.25 m/s",
+          "correct": false,
+          "message": "나누는 것이 아니라 진동수와 파장을 곱해야 합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-08",
+      "question": "멘델 유전학에서 이형 접합 부모(Aa × Aa)를 교배할 때 동형 접합 열성(aa) 자손의 비율은 얼마인가요?",
+      "answers": [
+        {
+          "label": "50%",
+          "correct": false,
+          "message": "자손의 50%는 동형 접합 열성이 아니라 이형 접합(Aa)입니다."
+        },
+        {
+          "label": "25%",
+          "correct": true,
+          "message": "맞습니다! 퍼넷 사각형에서 1 AA : 2 Aa : 1 aa가 나오므로 1/4(25%)이 aa입니다."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75%는 우성 표현형(AA 또는 Aa)을 나타냅니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-09",
+      "question": "빛이 공기에서 유리로 비스듬히 들어갈 때 경로가 꺾이는 현상은 무엇인가요?",
+      "answers": [
+        {
+          "label": "회절",
+          "correct": false,
+          "message": "회절은 파동이 모서리나 좁은 틈을 지나며 퍼져 나가는 현상입니다."
+        },
+        {
+          "label": "편광",
+          "correct": false,
+          "message": "편광은 횡파의 진동 방향이 특정 방향으로 제한되는 현상입니다."
+        },
+        {
+          "label": "굴절",
+          "correct": true,
+          "message": "정답입니다! 굴절은 빛이 새로운 매질로 들어가며 속력이 달라질 때 일어납니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-10",
+      "question": "염화 나트륨(NaCl)에서 Na⁺ 이온과 Cl⁻ 이온은 무엇에 의해 결합해 있나요?",
+      "answers": [
+        {
+          "label": "정전기적 인력",
+          "correct": true,
+          "message": "맞습니다! 이온 결정 격자에서는 반대 전하가 강하게 서로 끌어당깁니다."
+        },
+        {
+          "label": "전자 공유",
+          "correct": false,
+          "message": "나트륨은 전자를 대등하게 공유하기보다 염소에게 원자가 전자를 넘겨줍니다."
+        },
+        {
+          "label": "핵융합",
+          "correct": false,
+          "message": "화학 결합은 원자핵 융합이 아니라 바깥쪽 전자와 관련이 있습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-11",
+      "question": "C = 12 g/mol, O = 16 g/mol일 때 이산화 탄소(CO₂)의 몰 질량은 얼마인가요?",
+      "answers": [
+        {
+          "label": "28 g/mol",
+          "correct": false,
+          "message": "28 g/mol은 CO₂가 아니라 산소가 하나인 CO의 몰 질량입니다."
+        },
+        {
+          "label": "44 g/mol",
+          "correct": true,
+          "message": "맞습니다! 12 + 2(16) = 44 g/mol입니다."
+        },
+        {
+          "label": "40 g/mol",
+          "correct": false,
+          "message": "합을 다시 계산해 보세요. 12 + 32는 44입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-12",
+      "question": "자동차가 급정거할 때 승객의 몸이 앞으로 쏠리는 현상을 설명하는 뉴턴의 법칙은 무엇인가요?",
+      "answers": [
+        {
+          "label": "제2법칙",
+          "correct": false,
+          "message": "제2법칙은 알짜힘, 질량, 가속도의 관계(F = ma)를 설명합니다."
+        },
+        {
+          "label": "제3법칙",
+          "correct": false,
+          "message": "제3법칙은 크기가 같고 방향이 반대인 작용-반작용 힘의 쌍을 설명합니다."
+        },
+        {
+          "label": "제1법칙",
+          "correct": true,
+          "message": "정답입니다! 관성(뉴턴 제1법칙) 때문에 우리 몸은 계속 앞으로 움직이려 합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-13",
+      "question": "산소 없이 세포질에서 포도당을 피루브산으로 분해하는 세포 과정은 무엇인가요?",
+      "answers": [
+        {
+          "label": "해당 과정",
+          "correct": true,
+          "message": "맞습니다! 해당 과정은 탄소 6개인 포도당 1분자를 탄소 3개인 피루브산 2분자로 쪼갭니다."
+        },
+        {
+          "label": "크렙스 회로",
+          "correct": false,
+          "message": "크렙스 회로(시트르산 회로)는 미토콘드리아 기질 내부에서 일어납니다."
+        },
+        {
+          "label": "캘빈 회로",
+          "correct": false,
+          "message": "캘빈 회로는 엽록체에서 광합성으로 당을 합성하는 과정입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-14",
+      "question": "원소가 공유 결합에서 전자를 끌어당기는 정도를 나타내는 성질은 무엇인가요?",
+      "answers": [
+        {
+          "label": "몰 농도",
+          "correct": false,
+          "message": "몰 농도는 용액 1리터당 용질의 몰 수를 나타냅니다."
+        },
+        {
+          "label": "전기 음성도",
+          "correct": true,
+          "message": "정확합니다! 주기율표에서 플루오린은 전기 음성도가 가장 큰 원소입니다."
+        },
+        {
+          "label": "연성",
+          "correct": false,
+          "message": "연성은 금속이 가는 선으로 뽑히는 성질입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-15",
+      "question": "가운데가 두껍고 나란히 들어온 빛을 한 초점으로 모으는 렌즈는 무엇인가요?",
+      "answers": [
+        {
+          "label": "오목 렌즈",
+          "correct": false,
+          "message": "오목(발산) 렌즈는 가운데가 얇아 빛을 바깥으로 퍼뜨립니다."
+        },
+        {
+          "label": "평면 거울",
+          "correct": false,
+          "message": "평면 거울은 빛을 실초점으로 모으지 않고 반사합니다."
+        },
+        {
+          "label": "볼록 렌즈",
+          "correct": true,
+          "message": "정답입니다! 볼록(수렴) 렌즈는 평행 광선을 안쪽으로 꺾어 초점에 모읍니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-16",
+      "question": "DNA 주형 가닥으로부터 RNA 사본(mRNA)을 합성하는 과정은 무엇인가요?",
+      "answers": [
+        {
+          "label": "전사",
+          "correct": true,
+          "message": "맞습니다! RNA 중합 효소가 DNA를 전령 RNA(mRNA)로 전사합니다."
+        },
+        {
+          "label": "번역",
+          "correct": false,
+          "message": "번역은 리보솜에서 mRNA를 해독해 폴리펩타이드 사슬을 만드는 과정입니다."
+        },
+        {
+          "label": "복제",
+          "correct": false,
+          "message": "복제는 DNA를 동일한 두 개의 DNA 분자로 복사하는 과정입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-17",
+      "question": "수영 선수가 손으로 물을 뒤로 밀면 물이 선수를 앞으로 밀어 줍니다. 이는 어떤 법칙인가요?",
+      "answers": [
+        {
+          "label": "옴의 법칙",
+          "correct": false,
+          "message": "옴의 법칙은 회로에서 전압, 전류, 저항의 관계를 나타냅니다."
+        },
+        {
+          "label": "뉴턴 제3법칙",
+          "correct": true,
+          "message": "맞습니다! 모든 작용 힘에는 다른 물체에 작용하는 크기가 같고 방향이 반대인 반작용 힘이 있습니다."
+        },
+        {
+          "label": "스넬의 법칙",
+          "correct": false,
+          "message": "스넬의 법칙은 빛 파동의 굴절각을 설명합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-18",
+      "question": "네온이나 아르곤 같은 18족 비활성 기체가 화학적으로 거의 반응하지 않는 이유는 무엇인가요?",
+      "answers": [
+        {
+          "label": "양성자 없음",
+          "correct": false,
+          "message": "모든 원소는 원자핵에 양성자를 가지고 있습니다."
+        },
+        {
+          "label": "액체 상태",
+          "correct": false,
+          "message": "비활성 기체는 상온에서 기체이며, 상태 자체가 안정성을 설명하지는 않습니다."
+        },
+        {
+          "label": "가득 찬 최외각 껍질",
+          "correct": true,
+          "message": "정답입니다! 바깥쪽 전자 껍질이 가득 차 있어 에너지적으로 매우 안정합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-19",
+      "question": "반응 N₂ + 3H₂ → 2NH₃에서 N₂ 1몰과 H₂ 2몰이 반응할 때 한계 반응물은 무엇인가요?",
+      "answers": [
+        {
+          "label": "H₂",
+          "correct": true,
+          "message": "맞습니다! N₂ 1몰에는 H₂ 3몰이 필요하므로 2몰뿐인 H₂가 먼저 소모됩니다."
+        },
+        {
+          "label": "N₂",
+          "correct": false,
+          "message": "H₂ 2몰과 반응하는 데는 N₂ 2/3몰만 필요하므로 N₂가 남습니다."
+        },
+        {
+          "label": "NH₃",
+          "correct": false,
+          "message": "NH₃는 반응물이 아니라 생성물입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-20",
+      "question": "가시광선의 보라색 빛보다 파장이 더 짧고 진동수가 더 높은 전자기파는 무엇인가요?",
+      "answers": [
+        {
+          "label": "전파",
+          "correct": false,
+          "message": "전파는 파장이 가장 길고 진동수가 가장 낮습니다."
+        },
+        {
+          "label": "자외선",
+          "correct": true,
+          "message": "정확합니다! 자외선은 보라색 빛 바로 너머에 있으며 에너지가 더 높고 파장이 짧습니다."
+        },
+        {
+          "label": "적외선",
+          "correct": false,
+          "message": "적외선은 붉은빛보다 파장이 길고 진동수가 낮습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-21",
+      "question": "Cl₂처럼 같은 원자 두 개가 결합할 때 결합의 극성은 어떠한가요?",
+      "answers": [
+        {
+          "label": "강한 이온 결합",
+          "correct": false,
+          "message": "이온 결합을 하려면 전기 음성도 차이가 커야 합니다."
+        },
+        {
+          "label": "극성 공유 결합",
+          "correct": false,
+          "message": "극성 공유 결합은 서로 다른 원소 사이에서 전자가 치우쳐 공유될 때 생깁니다."
+        },
+        {
+          "label": "무극성 공유 결합",
+          "correct": true,
+          "message": "정답입니다! 같은 원자는 전기 음성도가 같아 전자를 고르게 공유합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-22",
+      "question": "미토콘드리아 전자 전달계의 마지막에서 최종 전자 수용체 역할을 하는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "산소",
+          "correct": true,
+          "message": "맞습니다! 산소는 전자를 받아 H⁺와 결합해 물을 생성합니다."
+        },
+        {
+          "label": "포도당",
+          "correct": false,
+          "message": "포도당은 해당 과정에서 분해되는 출발 연료입니다."
+        },
+        {
+          "label": "젖산",
+          "correct": false,
+          "message": "젖산은 근육 세포의 무산소 발효 과정에서 생성됩니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-23",
+      "question": "유전적으로 서로 다른 4개의 반수체 생식세포를 만드는 세포 분열은 무엇인가요?",
+      "answers": [
+        {
+          "label": "체세포 분열",
+          "correct": false,
+          "message": "체세포 분열은 유전적으로 동일한 2개의 이배체 딸세포를 만듭니다."
+        },
+        {
+          "label": "감수 분열",
+          "correct": true,
+          "message": "맞습니다! 감수 분열은 염색체 수를 절반으로 줄이고 교차를 통해 대립 유전자를 섞습니다."
+        },
+        {
+          "label": "이분법",
+          "correct": false,
+          "message": "이분법은 세균 같은 원핵생물의 무성 생식 방식입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-24",
+      "question": "주기율표의 같은 족에서 위로 올라갈수록 제1 이온화 에너지가 대체로 증가하는 이유는 무엇인가요?",
+      "answers": [
+        {
+          "label": "전자 껍질 증가",
+          "correct": false,
+          "message": "같은 족에서 위로 갈수록 전자 껍질 수는 더 많아지는 것이 아니라 줄어듭니다."
+        },
+        {
+          "label": "원자 반지름 증가",
+          "correct": false,
+          "message": "같은 족에서 위로 갈수록 원자 반지름은 작아집니다."
+        },
+        {
+          "label": "더 가까운 원자가 전자",
+          "correct": true,
+          "message": "정답입니다! 안쪽 껍질이 적을수록 원자가 전자가 원자핵에 가까워 떼어 내기 어렵습니다."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-25",
+      "statement": "닫힌 계의 화학 반응에서는 생성물의 총질량이 반응물의 총질량과 같다.",
+      "truth": true,
+      "explanation": "질량 보존 법칙에 따라 화학 반응에서 원자는 재배열될 뿐 새로 생기거나 사라지지 않습니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-26",
+      "statement": "음파는 진공 상태의 우주 공간을 통과할 수 있는 전자기파이다.",
+      "truth": false,
+      "explanation": "소리는 공기나 물, 고체 암석 같은 매질이 있어야 전달되는 역학적 파동입니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-27",
+      "statement": "이중 나선 구조에서 DNA의 두 가닥은 서로 역평행하게 달린다.",
+      "truth": true,
+      "explanation": "한 가닥이 5'에서 3' 방향으로 달리면 상보적인 다른 가닥은 3'에서 5' 방향으로 달립니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-28",
+      "statement": "직선 위를 일정한 속도로 움직이는 물체에는 0이 아닌 알짜힘이 작용하고 있어야 한다.",
+      "truth": false,
+      "explanation": "속도가 일정하면 가속도가 0이므로 F = ma에 의해 알짜힘도 0입니다."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-29",
+      "question": "주된 결합 유형에 따라 각 화합물을 분류하세요.",
+      "categories": [
+        "이온 결합",
+        "공유 결합"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-29-a",
+          "label": "산화 마그네슘",
+          "category": "이온 결합",
+          "explanation": "MgO는 금속(Mg)과 비금속(O)이 전자를 이동시켜 형성됩니다."
+        },
+        {
+          "id": "sci-l4-29-b",
+          "label": "메테인",
+          "category": "공유 결합",
+          "explanation": "CH₄는 비금속(C와 H)이 전자를 공유 결합해 이루어집니다."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-30",
+      "question": "각 파동을 횡파와 종파로 분류하세요.",
+      "categories": [
+        "횡파",
+        "종파"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-30-a",
+          "label": "가시광선",
+          "category": "횡파",
+          "explanation": "빛은 파동 진행 방향에 수직으로 전기장과 자기장이 진동하는 횡파입니다."
+        },
+        {
+          "id": "sci-l4-30-b",
+          "label": "공기 중 소리",
+          "category": "종파",
+          "explanation": "소리는 파동 진행 방향과 나란하게 압축과 팽창이 전달되는 종파입니다."
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-01",
+      "question": "일정한 온도와 압력 조건에서 화학 과정이 열역학적으로 자발적일 조건은 무엇인가요?",
+      "answers": [
+        {
+          "label": "ΔG < 0",
+          "correct": true,
+          "message": "정답입니다! 깁스 자유 에너지 변화가 음수(ΔG = ΔH − TΔS < 0)이면 자발적 과정입니다."
+        },
+        {
+          "label": "ΔG > 0",
+          "correct": false,
+          "message": "ΔG가 양수이면 해당 조건에서 정반응은 비자발적입니다."
+        },
+        {
+          "label": "ΔS = 0",
+          "correct": false,
+          "message": "엔트로피 변화가 0이라는 것만으로는 자발성을 결정할 수 없습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-02",
+      "question": "탄소가 산소와 이중 결합하고 하이드록시기(–OH)와도 결합한 작용기(–COOH)는 무엇인가요?",
+      "answers": [
+        {
+          "label": "알데하이드",
+          "correct": false,
+          "message": "알데하이드는 –OH 기 없이 말단 카보닐기(–CHO)를 가집니다."
+        },
+        {
+          "label": "카복실산",
+          "correct": true,
+          "message": "맞습니다! –COOH 기는 아세트산 같은 카복실산의 특징입니다."
+        },
+        {
+          "label": "케톤",
+          "correct": false,
+          "message": "케톤은 두 탄소 기 사이에 카보닐 탄소가 결합한 구조입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-03",
+      "question": "양자역학에서 3d 부껍질에는 축퇴된 오비탈이 몇 개 존재하나요?",
+      "answers": [
+        {
+          "label": "3개",
+          "correct": false,
+          "message": "3개 오비탈은 p 부껍질(ml = −1, 0, +1)에 해당합니다."
+        },
+        {
+          "label": "7개",
+          "correct": false,
+          "message": "7개 오비탈은 f 부껍질(l = 3)에 해당합니다."
+        },
+        {
+          "label": "5개",
+          "correct": true,
+          "message": "정확합니다! l = 2일 때 ml은 5개의 값(−2, −1, 0, +1, +2)을 가지므로 3d 오비탈은 5개입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-04",
+      "question": "진핵생물 mRNA 가공 과정에서 번역 전 스플라이싱으로 제거되는 구간은 무엇인가요?",
+      "answers": [
+        {
+          "label": "인트론",
+          "correct": true,
+          "message": "정답입니다! 스플라이소좀이 비암호화 구간인 인트론을 잘라 내고 엑손을 연결합니다."
+        },
+        {
+          "label": "엑손",
+          "correct": false,
+          "message": "엑손은 성숙한 mRNA에 남아 연결되는 암호화 서열입니다."
+        },
+        {
+          "label": "코돈",
+          "correct": false,
+          "message": "코돈은 번역 중 tRNA가 읽는 3염기 조합입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-05",
+      "question": "유도 기전력이 자신을 발생시킨 자기 선속의 변화를 방해하는 방향으로 생긴다는 법칙은 무엇인가요?",
+      "answers": [
+        {
+          "label": "가우스 법칙",
+          "correct": false,
+          "message": "가우스 법칙은 닫힌 곡면을 지나는 전기 선속과 내부 전하의 관계를 나타냅니다."
+        },
+        {
+          "label": "렌츠의 법칙",
+          "correct": true,
+          "message": "맞습니다! 렌츠의 법칙은 패러데이 법칙의 음(-)부호를 설명하며 에너지 보존을 나타냅니다."
+        },
+        {
+          "label": "쿨롱 법칙",
+          "correct": false,
+          "message": "쿨롱 법칙은 정지한 점전하 사이의 정전기력을 나타냅니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-06",
+      "question": "발열 평형 반응 N₂(g) + 3H₂(g) ⇌ 2NH₃(g)에서 NH₃의 평형 수득률을 높이는 조건은 무엇인가요?",
+      "answers": [
+        {
+          "label": "온도 상승",
+          "correct": false,
+          "message": "발열 반응에 열을 가하면 평형이 반응물 쪽으로 이동합니다."
+        },
+        {
+          "label": "촉매 첨가",
+          "correct": false,
+          "message": "촉매는 평형 위치는 바꾸지 않고 평형 도달 속도만 빠르게 합니다."
+        },
+        {
+          "label": "압력 상승",
+          "correct": true,
+          "message": "맞습니다! 압력을 높이면 기체 몰수가 4몰에서 2몰로 줄어드는 쪽으로 평형이 이동합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-07",
+      "question": "열역학 제1법칙(ΔU = Q − W)에서 Q는 무엇을 의미하나요?",
+      "answers": [
+        {
+          "label": "가해진 열",
+          "correct": true,
+          "message": "정답입니다! 계의 내부 에너지는 계에 들어온 열만큼 증가하고 계가 한 일만큼 감소합니다."
+        },
+        {
+          "label": "엔트로피 변화",
+          "correct": false,
+          "message": "엔트로피 변화는 ΔS로 표기합니다."
+        },
+        {
+          "label": "엔탈피",
+          "correct": false,
+          "message": "엔탈피는 H = U + PV로 표기합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-08",
+      "question": "에텐(H₂C=CH₂)에서 각 탄소 원자의 혼성화는 무엇인가요?",
+      "answers": [
+        {
+          "label": "sp³",
+          "correct": false,
+          "message": "sp³ 혼성화는 에테인처럼 사면체 단일 결합 탄소에 해당합니다."
+        },
+        {
+          "label": "sp²",
+          "correct": true,
+          "message": "맞습니다! 각 알켄 탄소는 평면 삼각형 구조로 시그마 결합 3개와 파이 결합 1개를 형성합니다."
+        },
+        {
+          "label": "sp",
+          "correct": false,
+          "message": "sp 혼성화는 에타인처럼 직선형 삼중 결합 탄소에서 나타납니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-09",
+      "question": "같은 원자 내의 두 전자가 네 가지 양자수를 모두 동일하게 가질 수 없도록 금지하는 원리는 무엇인가요?",
+      "answers": [
+        {
+          "label": "훈트 규칙",
+          "correct": false,
+          "message": "훈트 규칙은 축퇴된 오비탈에 전자가 같은 스핀으로 하나씩 먼저 채워진다는 규칙입니다."
+        },
+        {
+          "label": "쌓음 원리",
+          "correct": false,
+          "message": "쌓음 원리는 에너지가 낮은 오비탈부터 전자가 채워진다는 원리입니다."
+        },
+        {
+          "label": "파울리 배타 원리",
+          "correct": true,
+          "message": "정답입니다! 파울리 배타 원리 때문에 한 오비탈에는 스핀이 반대인 전자 최대 두 개만 들어갑니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-10",
+      "question": "DNA 복제 중 새로운 DNA 가닥을 5'→3' 방향으로 합성하는 효소는 무엇인가요?",
+      "answers": [
+        {
+          "label": "DNA 중합 효소",
+          "correct": true,
+          "message": "맞습니다! DNA 중합 효소는 자라나는 가닥의 자유 3'-OH 말단에 dNTP를 붙여 나갑니다."
+        },
+        {
+          "label": "헬리케이스",
+          "correct": false,
+          "message": "헬리케이스는 복제 분기점에서 이중 나선을 풀어 줍니다."
+        },
+        {
+          "label": "토포이소머레이스",
+          "correct": false,
+          "message": "토포이소머레이스는 복제 분기점 앞쪽의 비틀림 장력을 해소합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-11",
+      "question": "600 K와 300 K 사이에서 작동하는 카르노 기관의 최대 이론 열효율은 얼마인가요?",
+      "answers": [
+        {
+          "label": "25%",
+          "correct": false,
+          "message": "비율을 확인해 보세요. 1 − (300 / 600) = 0.50입니다."
+        },
+        {
+          "label": "50%",
+          "correct": true,
+          "message": "정확합니다! η = 1 − Tc/Th = 1 − 300/600 = 0.50(50%)입니다."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75%가 되려면 150 K와 600 K처럼 Tc/Th = 0.25여야 합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-12",
+      "question": "비오-사바르 법칙과 앙페르 법칙에 따르면 직선 도선 주위에 회전하는 자기장을 만드는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "정지 전하",
+          "correct": false,
+          "message": "정지한 전하는 전기장만 만들고 자기장은 만들지 않습니다."
+        },
+        {
+          "label": "중력",
+          "correct": false,
+          "message": "중력장은 도선 주위에 자기장을 생성하지 않습니다."
+        },
+        {
+          "label": "정상 전류",
+          "correct": true,
+          "message": "정답입니다! 움직이는 전하(전류)가 동심원 모양의 자기력선을 만듭니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-13",
+      "question": "반응 지수 Q가 평형 상수 K보다 클 때(Q > K) 반응은 어느 쪽으로 진행하나요?",
+      "answers": [
+        {
+          "label": "반응물 쪽",
+          "correct": true,
+          "message": "맞습니다! K에 비해 생성물이 너무 많으므로 역반응이 우세하게 일어납니다."
+        },
+        {
+          "label": "생성물 쪽",
+          "correct": false,
+          "message": "정반응이 우세해지는 것은 Q < K일 때입니다."
+        },
+        {
+          "label": "순 이동 없음",
+          "correct": false,
+          "message": "순 이동이 0인 경우는 Q = K인 평형 상태일 때뿐입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-14",
+      "question": "산소 원자가 두 개의 알킬기 또는 아릴기 탄소 사이를 연결한 작용기(R–O–R')는 무엇인가요?",
+      "answers": [
+        {
+          "label": "에스터",
+          "correct": false,
+          "message": "에스터는 연결 산소 바로 옆에 카보닐기(R–COO–R')가 있습니다."
+        },
+        {
+          "label": "에터",
+          "correct": true,
+          "message": "맞습니다! 에터는 인접한 카보닐기 없이 R–O–R' 결합을 가집니다."
+        },
+        {
+          "label": "아마이드",
+          "correct": false,
+          "message": "아마이드는 카보닐 탄소가 질소 원자와 결합한 구조입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-15",
+      "question": "주양자수 n = 3일 때 허용되는 궤도 각운동량 양자수(l)의 값은 무엇인가요?",
+      "answers": [
+        {
+          "label": "1, 2, 3",
+          "correct": false,
+          "message": "l은 0부터 시작해 최대 n − 1까지만 가질 수 있습니다."
+        },
+        {
+          "label": "0, 1만 가능",
+          "correct": false,
+          "message": "n = 3에서는 l = 2(3d 부껍질)도 허용됩니다."
+        },
+        {
+          "label": "0, 1, 2",
+          "correct": true,
+          "message": "정답입니다! 0 ≤ l ≤ n − 1이므로 n = 3에서는 s(0), p(1), d(2) 부껍질이 가능합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-16",
+      "question": "대장균의 젖당 오페론에서 젖당이 없을 때 작동유전자(operator)에 결합해 전사를 막는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "젖당 억제 인자",
+          "correct": true,
+          "message": "맞습니다! 유도 물질인 알로락토스가 없으면 젖당 억제 인자가 작동유전자에 계속 결합해 있습니다."
+        },
+        {
+          "label": "RNA 헬리케이스",
+          "correct": false,
+          "message": "RNA 헬리케이스는 RNA 이중 가닥을 풀지, 젖당 오페론 스위치 역할을 하지 않습니다."
+        },
+        {
+          "label": "시그마 인자",
+          "correct": false,
+          "message": "시그마 인자는 RNA 중합 효소가 프로모터를 인식해 전사를 개시하도록 돕습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-17",
+      "question": "고립된 자기 단극자가 존재하지 않음을 뜻하는 맥스웰 방정식은 무엇인가요?",
+      "answers": [
+        {
+          "label": "패러데이 법칙",
+          "correct": false,
+          "message": "패러데이 법칙은 시간에 따른 자기 선속 변화와 회전하는 전기장을 연결합니다."
+        },
+        {
+          "label": "가우스 자기 법칙",
+          "correct": true,
+          "message": "정확합니다! ∇·B = 0은 임의의 닫힌 곡면을 통과하는 알짜 자기 선속이 0임을 뜻합니다."
+        },
+        {
+          "label": "앙페르-맥스웰 법칙",
+          "correct": false,
+          "message": "앙페르-맥스웰 법칙은 자기장의 회전과 전류 및 변위 전류의 관계를 나타냅니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-18",
+      "question": "약산 HA와 그 짝염기 A⁻로 이루어진 완충 용액에서 pH가 pKa와 같아지는 조건은 무엇인가요?",
+      "answers": [
+        {
+          "label": "[HA] = 0",
+          "correct": false,
+          "message": "약산 HA가 없으면 더 이상 짝산-짝염기 완충 용액이 아닙니다."
+        },
+        {
+          "label": "[A⁻] = 2[HA]",
+          "correct": false,
+          "message": "헨더슨-하셀발흐 식에 따라 이 경우 pH = pKa + log(2)가 됩니다."
+        },
+        {
+          "label": "[A⁻] = [HA]",
+          "correct": true,
+          "message": "정답입니다! log([A⁻]/[HA]) = log(1) = 0이므로 pH와 pKa가 같아집니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-19",
+      "question": "이상 기체가 가역 등온 팽창을 할 때 기체의 엔트로피는 어떻게 변하나요?",
+      "answers": [
+        {
+          "label": "증가한다",
+          "correct": true,
+          "message": "맞습니다! 부피가 커져 접근 가능한 미시 상태가 늘어나므로 ΔS = nR ln(V₂/V₁) > 0입니다."
+        },
+        {
+          "label": "감소한다",
+          "correct": false,
+          "message": "기체의 엔트로피가 줄어드는 것은 등온 팽창이 아니라 등온 압축일 때입니다."
+        },
+        {
+          "label": "0으로 유지된다",
+          "correct": false,
+          "message": "절대 엔트로피는 양수이며 부피 변화에 따라 달라집니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-20",
+      "question": "카복실산과 알코올이 반응하여 물을 제거하면서 결합하는 유기 반응은 무엇인가요?",
+      "answers": [
+        {
+          "label": "수소화 반응",
+          "correct": false,
+          "message": "수소화 반응은 다중 결합에 H₂를 첨가하는 반응입니다."
+        },
+        {
+          "label": "에스터화 반응",
+          "correct": true,
+          "message": "맞습니다! 피셔 에스터화 반응은 산과 알코올로부터 에스터와 물을 생성합니다."
+        },
+        {
+          "label": "오존 분해 반응",
+          "correct": false,
+          "message": "오존 분해 반응은 오존을 이용해 알켄이나 알카인을 절단합니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-21",
+      "question": "운동량이 p인 입자의 드브로이 파장 λ는 어떻게 표현되나요?",
+      "answers": [
+        {
+          "label": "λ = h·p",
+          "correct": false,
+          "message": "운동량이 클수록 파장은 길어지는 것이 아니라 더 짧아집니다."
+        },
+        {
+          "label": "λ = p/h",
+          "correct": false,
+          "message": "이 식은 단위가 뒤집혀 있으며 플랑크 상수 h에 반비례합니다."
+        },
+        {
+          "label": "λ = h/p",
+          "correct": true,
+          "message": "정답입니다! 플랑크 상수를 운동량으로 나눈 값이 물질파의 파장입니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-22",
+      "question": "CRISPR-Cas9 유전자 가위에서 Cas9 엔도뉴클레이스를 특정 DNA 표적으로 안내하는 것은 무엇인가요?",
+      "answers": [
+        {
+          "label": "가이드 RNA",
+          "correct": true,
+          "message": "맞습니다! 상보적인 가이드 RNA가 PAM 서열 옆의 표적 DNA 서열과 짝을 이룹니다."
+        },
+        {
+          "label": "DNA 연결 효소",
+          "correct": false,
+          "message": "DNA 연결 효소는 당-인산 골격의 끊어진 틈을 이어 붙이는 효소입니다."
+        },
+        {
+          "label": "샤페로닌",
+          "correct": false,
+          "message": "샤페로닌은 서열 특이적 DNA 표적화가 아니라 단백질 접힘을 돕습니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-23",
+      "question": "양전하 +q가 균일한 자기장 B에 수직한 속도 v로 움직일 때, 자기장이 전하에 한 일은 얼마인가요?",
+      "answers": [
+        {
+          "label": "qvB",
+          "correct": false,
+          "message": "qvB는 한 일이 아니라 자기력의 크기입니다."
+        },
+        {
+          "label": "0",
+          "correct": true,
+          "message": "정확합니다! 자기 로런츠 힘 q(v × B)는 항상 속도에 수직이므로 일을 하지 않습니다."
+        },
+        {
+          "label": "½mv²",
+          "correct": false,
+          "message": "½mv²은 운동 에너지이며, 순수한 자기장 안에서는 일정하게 유지됩니다."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-24",
+      "question": "298 K에서 어떤 반응의 평형 상수 K가 10⁻⁸일 때, 평형 상태에서 옳은 설명은 무엇인가요?",
+      "answers": [
+        {
+          "label": "생성물 우세",
+          "correct": false,
+          "message": "생성물이 우세한 경우는 K >> 1일 때입니다."
+        },
+        {
+          "label": "ΔG°가 음수",
+          "correct": false,
+          "message": "ΔG° = −RT ln K이고 K < 1이므로 ΔG°는 양수입니다."
+        },
+        {
+          "label": "반응물 우세",
+          "correct": true,
+          "message": "정답입니다! K가 매우 작으면(<< 1) 평형 상태에서 반응물이 압도적으로 많습니다."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-25",
+      "statement": "열역학 제2법칙에 따르면 고립계의 총엔트로피는 자발적 과정에서 결코 감소하지 않는다.",
+      "truth": true,
+      "explanation": "고립계의 자발적 과정에서는 총엔트로피가 증가(ΔS_total > 0)하며, 가역 극한에서만 변화량이 0이 됩니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-26",
+      "statement": "s 원자 오비탈에는 원자핵을 지나는 마디 평면이 하나 있다.",
+      "truth": false,
+      "explanation": "s 오비탈(l = 0)은 구형 대칭으로 각 마디가 0개이며, 핵을 지나는 마디 평면을 가지는 것은 p 오비탈입니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-27",
+      "statement": "흡열 반응의 온도를 높이면 평형 상수 K가 증가한다.",
+      "truth": true,
+      "explanation": "반트 호프 식에 의해 온도를 높이면 흡열 반응 쪽이 유리해져 K가 커집니다."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-28",
+      "statement": "교류 전원에 연결된 순수한 인덕터에서는 전류가 전압보다 90도 앞선다.",
+      "truth": false,
+      "explanation": "순수한 인덕터에서는 전압이 전류보다 90도 앞서고(전류가 뒤처짐), 전류가 앞서는 것은 축전기입니다."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-29",
+      "question": "대표적인 작용기에 따라 각 유기 분자를 분류하세요.",
+      "categories": [
+        "케톤",
+        "아민"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-29-a",
+          "label": "프로파논",
+          "category": "케톤",
+          "explanation": "프로파논(아세톤)은 두 메틸기와 결합한 내부 카보닐 탄소를 가집니다."
+        },
+        {
+          "id": "sci-l5-29-b",
+          "label": "메틸아민",
+          "category": "아민",
+          "explanation": "메틸아민(CH₃NH₂)은 탄소 기와 결합한 염기성 질소 원자를 포함합니다."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-30",
+      "question": "각 열역학 물리량을 상태 함수와 경로 함수로 분류하세요.",
+      "categories": [
+        "상태 함수",
+        "경로 함수"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-30-a",
+          "label": "엔탈피",
+          "category": "상태 함수",
+          "explanation": "엔탈피(H)는 거친 경로와 무관하게 계의 현재 상태에만 의존합니다."
+        },
+        {
+          "id": "sci-l5-30-b",
+          "label": "일",
+          "category": "경로 함수",
+          "explanation": "역학적 일은 두 상태 사이를 이동한 구체적인 열역학 경로에 따라 달라집니다."
+        }
+      ]
+    }
+  ]
+}

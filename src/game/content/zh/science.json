@@ -1,0 +1,3022 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-01",
+      "question": "哪颗明亮的恒星照亮了我们的白天并让地球保持温暖？",
+      "answers": [
+        {
+          "label": "太阳",
+          "correct": true,
+          "message": "没错！太阳是一颗恒星，每天为地球带来光和热。"
+        },
+        {
+          "label": "月亮",
+          "correct": false,
+          "message": "月亮在夜晚反射太阳光，自己不会产生热量。"
+        },
+        {
+          "label": "云朵",
+          "correct": false,
+          "message": "云朵是由微小的水滴组成的，甚至会遮挡阳光。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-02",
+      "question": "植物的哪个部分长在地下，负责吸收水分？",
+      "answers": [
+        {
+          "label": "叶子",
+          "correct": false,
+          "message": "叶子长在地面以上，负责吸收阳光来制造养分。"
+        },
+        {
+          "label": "根",
+          "correct": true,
+          "message": "答对了！根能把植物固定在土壤里并吸收水分。"
+        },
+        {
+          "label": "花瓣",
+          "correct": false,
+          "message": "花瓣是地面上花朵五颜六色的部分。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-03",
+      "question": "你用哪个感觉器官来听小鸟唱歌？",
+      "answers": [
+        {
+          "label": "眼睛",
+          "correct": false,
+          "message": "眼睛用来看形状和颜色，而不是听声音。"
+        },
+        {
+          "label": "鼻子",
+          "correct": false,
+          "message": "鼻子用来闻空气中的气味。"
+        },
+        {
+          "label": "耳朵",
+          "correct": true,
+          "message": "对啦！耳朵接收声波，这样你就能听见声音。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-04",
+      "question": "冰块变暖后会发生什么变化？",
+      "answers": [
+        {
+          "label": "会融化",
+          "correct": true,
+          "message": "是的！热量会让固态的冰变成液态的水。"
+        },
+        {
+          "label": "会结冰",
+          "correct": false,
+          "message": "结冰是液态水变得很冷时发生的，而不是变暖时。"
+        },
+        {
+          "label": "会发芽",
+          "correct": false,
+          "message": "种子才会发芽长成植物，冰是冻住的水。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-05",
+      "question": "哪种动物在水下用鳃呼吸？",
+      "answers": [
+        {
+          "label": "兔子",
+          "correct": false,
+          "message": "兔子生活在陆地上，用肺呼吸空气。"
+        },
+        {
+          "label": "金鱼",
+          "correct": true,
+          "message": "太棒了！金鱼用鳃从水中获取氧气。"
+        },
+        {
+          "label": "麻雀",
+          "correct": false,
+          "message": "麻雀是鸟类，用肺呼吸空气。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-06",
+      "question": "哪种天气会从云层中飘落冰冻的白色雪花？",
+      "answers": [
+        {
+          "label": "下雪",
+          "correct": true,
+          "message": "答对了！当空气结冰寒冷时，雪花会作为微小的冰晶落下来。"
+        },
+        {
+          "label": "刮风",
+          "correct": false,
+          "message": "风是流动的空气，不是落下的冰晶。"
+        },
+        {
+          "label": "下雨",
+          "correct": false,
+          "message": "雨是空气较暖时落下的液态水滴。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-07",
+      "question": "哪种感觉能让你分辨石头摸起来是粗糙还是光滑？",
+      "answers": [
+        {
+          "label": "味觉",
+          "correct": false,
+          "message": "味觉用舌头品尝酸甜等味道。"
+        },
+        {
+          "label": "触觉",
+          "correct": true,
+          "message": "没错！你的皮肤通过触觉感受物体的质地。"
+        },
+        {
+          "label": "嗅觉",
+          "correct": false,
+          "message": "嗅觉通过鼻子分辨气味。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-08",
+      "question": "下面哪一种是可以倒进杯子里的液体？",
+      "answers": [
+        {
+          "label": "木积木",
+          "correct": false,
+          "message": "木积木是固体，会保持自己的形状。"
+        },
+        {
+          "label": "小石子",
+          "correct": false,
+          "message": "小石子是坚硬的固体岩石。"
+        },
+        {
+          "label": "牛奶",
+          "correct": true,
+          "message": "答对了！牛奶是液体，会流动并变成杯子的形状。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-09",
+      "question": "绿叶需要天空中照下来的什么东西来帮助植物生长？",
+      "answers": [
+        {
+          "label": "阳光",
+          "correct": true,
+          "message": "是的！植物利用阳光制造生长所需的养分。"
+        },
+        {
+          "label": "月光",
+          "correct": false,
+          "message": "月光太微弱了，植物无法用它来制造养分。"
+        },
+        {
+          "label": "雪花",
+          "correct": false,
+          "message": "雪花是冻住的水，不能为叶子制造养分提供能量。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-10",
+      "question": "哪种动物是从蛋里孵出来的，而且身上有羽毛？",
+      "answers": [
+        {
+          "label": "小狗",
+          "correct": false,
+          "message": "小狗是胎生的哺乳动物，身上长着毛发。"
+        },
+        {
+          "label": "小鸭",
+          "correct": true,
+          "message": "对啦！小鸭是鸟类，从蛋里孵出来，长着柔软的羽毛。"
+        },
+        {
+          "label": "小猫",
+          "correct": false,
+          "message": "小猫是毛茸茸的哺乳动物，不是从蛋里孵出来的。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-11",
+      "question": "地球上的白天和黑夜是怎么形成的？",
+      "answers": [
+        {
+          "label": "云朵飘动",
+          "correct": false,
+          "message": "云朵可以遮住天空，但不会形成白天和黑夜。"
+        },
+        {
+          "label": "风在吹",
+          "correct": false,
+          "message": "风只是让空气流动，不会改变太阳照到地球的哪一面。"
+        },
+        {
+          "label": "地球自转",
+          "correct": true,
+          "message": "答对了！随着地球转动，面向太阳的一面是白天，背向太阳的一面是黑夜。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-12",
+      "question": "哪种饮品喝在舌头上感觉最冰冷？",
+      "answers": [
+        {
+          "label": "热可可",
+          "correct": false,
+          "message": "热可可是加热过的，不是冰冷的。"
+        },
+        {
+          "label": "冰水",
+          "correct": true,
+          "message": "是的！冰块会把水降到很低的温度。"
+        },
+        {
+          "label": "温汤",
+          "correct": false,
+          "message": "汤通常是温热或滚烫的。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-13",
+      "question": "植物的哪个部分支撑着叶子和花朵？",
+      "answers": [
+        {
+          "label": "茎",
+          "correct": true,
+          "message": "真棒！茎支撑着植物并把水分向上输送。"
+        },
+        {
+          "label": "种子",
+          "correct": false,
+          "message": "种子会长成新植物，而不是支撑叶子。"
+        },
+        {
+          "label": "土壤",
+          "correct": false,
+          "message": "土壤是植物生长的地方，不是植物身体的一部分。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-14",
+      "question": "哪种感觉能帮你闻到花朵的香甜气味？",
+      "answers": [
+        {
+          "label": "听觉",
+          "correct": false,
+          "message": "听觉用来听声音，不是闻气味。"
+        },
+        {
+          "label": "嗅觉",
+          "correct": true,
+          "message": "没错！鼻子可以察觉飘浮在空气中的气味。"
+        },
+        {
+          "label": "视觉",
+          "correct": false,
+          "message": "视觉让你看到花朵的颜色，而不是闻到香味。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-15",
+      "question": "下面哪一个是能保持自己形状的固体？",
+      "answers": [
+        {
+          "label": "苹果汁",
+          "correct": false,
+          "message": "苹果汁是液体，会溅出和流动。"
+        },
+        {
+          "label": "雨水",
+          "correct": false,
+          "message": "雨水是液体。"
+        },
+        {
+          "label": "勺子",
+          "correct": true,
+          "message": "答对了！勺子是固体，因为它能保持固定形状。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-16",
+      "question": "哪种动物靠强壮的后腿跳跃移动？",
+      "answers": [
+        {
+          "label": "青蛙",
+          "correct": true,
+          "message": "是的！青蛙用有力的后腿跳跃前进。"
+        },
+        {
+          "label": "蜗牛",
+          "correct": false,
+          "message": "蜗牛靠肌肉质地的一只腹足慢慢滑行。"
+        },
+        {
+          "label": "蚯蚓",
+          "correct": false,
+          "message": "蚯蚓在泥土里蠕动爬行。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-17",
+      "question": "雨后阳光穿过空气中的水滴时，天空中会出现什么？",
+      "answers": [
+        {
+          "label": "暴风雪",
+          "correct": false,
+          "message": "暴风雪是指伴随大风的强降雪天气。"
+        },
+        {
+          "label": "彩虹",
+          "correct": true,
+          "message": "对啦！小水滴会把阳光折射成五颜六色的彩虹。"
+        },
+        {
+          "label": "雾",
+          "correct": false,
+          "message": "雾是贴近地面的低云，不是彩色的拱桥。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-18",
+      "question": "苹果里面藏着什么，能够长成一棵新的苹果树？",
+      "answers": [
+        {
+          "label": "果汁",
+          "correct": false,
+          "message": "果汁是果实里甜美的液体，不能长成大树。"
+        },
+        {
+          "label": "果皮",
+          "correct": false,
+          "message": "果皮负责保护苹果的外层。"
+        },
+        {
+          "label": "种子",
+          "correct": true,
+          "message": "是的！种子能发芽并长成新的苹果树。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-19",
+      "question": "一年中通常哪个季节最炎热？",
+      "answers": [
+        {
+          "label": "夏季",
+          "correct": true,
+          "message": "答对了！夏天天气最暖热，日照时间也最长。"
+        },
+        {
+          "label": "冬季",
+          "correct": false,
+          "message": "冬季是一年中最寒冷的季节。"
+        },
+        {
+          "label": "秋季",
+          "correct": false,
+          "message": "秋季是夏天过后天气渐渐转凉的季节。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-20",
+      "question": "哪个感觉器官能帮你看到七星瓢虫的颜色？",
+      "answers": [
+        {
+          "label": "舌头",
+          "correct": false,
+          "message": "舌头用来品尝食物的味道。"
+        },
+        {
+          "label": "眼睛",
+          "correct": true,
+          "message": "没错！眼睛接收光线，让你看到颜色和形状。"
+        },
+        {
+          "label": "手",
+          "correct": false,
+          "message": "手能感受质地和冷热，不能看颜色。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-21",
+      "question": "哪种动物主要在夜晚醒着活动？",
+      "answers": [
+        {
+          "label": "蝴蝶",
+          "correct": false,
+          "message": "大多数蝴蝶在温暖的白天飞舞采花。"
+        },
+        {
+          "label": "知更鸟",
+          "correct": false,
+          "message": "知更鸟在白天找虫子吃和唱歌。"
+        },
+        {
+          "label": "猫头鹰",
+          "correct": true,
+          "message": "答对了！猫头鹰有大眼睛和敏锐的听力，适合夜间捕猎。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-22",
+      "question": "把液态水放进冰箱冷冻室后会发生什么？",
+      "answers": [
+        {
+          "label": "变成固体",
+          "correct": true,
+          "message": "是的！冷冻会让水降温直到变成固态的冰。"
+        },
+        {
+          "label": "沸腾",
+          "correct": false,
+          "message": "水在变得很烫时才会沸腾，冰冷时不会。"
+        },
+        {
+          "label": "变绿",
+          "correct": false,
+          "message": "冷冻改变的是水的状态，而不是颜色。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-23",
+      "question": "下面哪个是需要食物和水才能活下去的生物？",
+      "answers": [
+        {
+          "label": "玩具卡车",
+          "correct": false,
+          "message": "玩具卡车是非生物，不需要吃东西或喝水。"
+        },
+        {
+          "label": "小狗",
+          "correct": true,
+          "message": "答对了！小狗是有生命的动物，需要食物和水。"
+        },
+        {
+          "label": "石头",
+          "correct": false,
+          "message": "石头是非生物，不会生长也不会吃东西。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-24",
+      "question": "下面哪一项能散发出热量让房间变暖和？",
+      "answers": [
+        {
+          "label": "雪球",
+          "correct": false,
+          "message": "雪球非常冰冷，在温暖的房间里会融化。"
+        },
+        {
+          "label": "冰棒",
+          "correct": false,
+          "message": "冰棒是冻住的，摸起来很冰。"
+        },
+        {
+          "label": "篝火",
+          "correct": true,
+          "message": "是的！篝火里燃烧的木头会发出光和热。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-25",
+      "statement": "植物是生物，随着时间推移可以越长越高。",
+      "truth": true,
+      "explanation": "植物是有生命的：它们吸收水分、阳光和空气来生长并结出种子。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-26",
+      "statement": "固态的砖头在倒出来时会像水一样流动并改变形状。",
+      "truth": false,
+      "explanation": "固体会保持自己的形状，而液体会流动以适应容器的形状。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-27",
+      "statement": "你用舌头来品尝柠檬是不是酸的。",
+      "truth": true,
+      "explanation": "舌头上的味蕾能尝出酸、甜、咸、苦等味道。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-28",
+      "statement": "每天晚上太阳都会永远消失。",
+      "truth": false,
+      "explanation": "太阳一直在发光，只是晚上地球把你所在的那一面转到了背对太阳的方向。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-29",
+      "question": "请将每一项分类为固体或液体。",
+      "categories": [
+        "固体",
+        "液体"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-29-a",
+          "label": "铅笔",
+          "category": "固体",
+          "explanation": "铅笔是固体，因为它能保持自己的形状。"
+        },
+        {
+          "id": "sci-l1-29-b",
+          "label": "橙汁",
+          "category": "液体",
+          "explanation": "橙汁是液体，因为它可以被倾倒并流动。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-30",
+      "question": "请将每一项分类为生物或非生物。",
+      "categories": [
+        "生物",
+        "非生物"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-30-a",
+          "label": "橡树",
+          "category": "生物",
+          "explanation": "橡树会生长，利用阳光和水分，还会结出橡果。"
+        },
+        {
+          "id": "sci-l1-30-b",
+          "label": "玻璃弹珠",
+          "category": "非生物",
+          "explanation": "玻璃弹珠不会呼吸、生长，也不需要食物。"
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-01",
+      "question": "太阳系中哪颗行星离太阳最近？",
+      "answers": [
+        {
+          "label": "水星",
+          "correct": true,
+          "message": "答对了！水星是距离太阳最近的最内侧行星。"
+        },
+        {
+          "label": "火星",
+          "correct": false,
+          "message": "火星是距离太阳第四近的行星，比地球还远。"
+        },
+        {
+          "label": "土星",
+          "correct": false,
+          "message": "土星是一颗遥远的气态巨行星，拥有明亮的光环。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-02",
+      "question": "在食物链中，利用阳光自己制造养分的生物叫什么？",
+      "answers": [
+        {
+          "label": "捕食者",
+          "correct": false,
+          "message": "捕食者会猎捕并吃掉其他动物。"
+        },
+        {
+          "label": "生产者",
+          "correct": true,
+          "message": "没错！植物是生产者，因为它们能利用阳光生产养分。"
+        },
+        {
+          "label": "食腐动物",
+          "correct": false,
+          "message": "食腐动物以已经死亡的动物为食。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-03",
+      "question": "哪种物质状态会扩散并充满它所在的整个容器？",
+      "answers": [
+        {
+          "label": "固体",
+          "correct": false,
+          "message": "固体具有固定的形状和体积。"
+        },
+        {
+          "label": "液体",
+          "correct": false,
+          "message": "液体会呈现容器底部的形状，并保持体积不变。"
+        },
+        {
+          "label": "气体",
+          "correct": true,
+          "message": "对啦！气体微粒能自由运动并扩散充满整个空间。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-04",
+      "question": "一块磁铁的北极靠近另一块磁铁的南极时会怎样？",
+      "answers": [
+        {
+          "label": "互相吸引",
+          "correct": true,
+          "message": "答对了！异名磁极会互相拉近吸引。"
+        },
+        {
+          "label": "互相排斥",
+          "correct": false,
+          "message": "只有同名磁极（如北极和北极）才会互相推开。"
+        },
+        {
+          "label": "融化",
+          "correct": false,
+          "message": "磁铁只会产生吸引或排斥，不会融化。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-05",
+      "question": "人体中的哪个器官负责把血液泵送到全身血管？",
+      "answers": [
+        {
+          "label": "胃",
+          "correct": false,
+          "message": "胃在消化过程中负责分解食物。"
+        },
+        {
+          "label": "心脏",
+          "correct": true,
+          "message": "是的！心脏是一块强有力的肌肉，把血液泵向全身。"
+        },
+        {
+          "label": "肺",
+          "correct": false,
+          "message": "肺在你呼吸时把氧气吸入身体。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-06",
+      "question": "在蝴蝶的生命周期中，紧接在毛毛虫阶段之后的是哪个阶段？",
+      "answers": [
+        {
+          "label": "卵",
+          "correct": false,
+          "message": "卵是第一阶段，之后才会孵化出毛毛虫。"
+        },
+        {
+          "label": "成年蛾",
+          "correct": false,
+          "message": "蝴蝶的毛毛虫会变成成年蝴蝶，而不是飞蛾。"
+        },
+        {
+          "label": "蛹",
+          "correct": true,
+          "message": "答对了！在蛹的里面，毛毛虫会蜕变成美丽的蝴蝶。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-07",
+      "question": "哪种栖息地非常干燥、降雨极少，且长有仙人掌等植物？",
+      "answers": [
+        {
+          "label": "沙漠",
+          "correct": true,
+          "message": "是的！沙漠降雨很少，仙人掌把水分储存在茎里。"
+        },
+        {
+          "label": "雨林",
+          "correct": false,
+          "message": "雨林气候温暖且非常潮湿，降雨量很大。"
+        },
+        {
+          "label": "珊瑚礁",
+          "correct": false,
+          "message": "珊瑚礁是海底的海洋栖息地。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-08",
+      "question": "哪种金属能被磁铁强烈吸引？",
+      "answers": [
+        {
+          "label": "铝",
+          "correct": false,
+          "message": "铝虽然是金属，但普通磁铁吸不住它。"
+        },
+        {
+          "label": "铁",
+          "correct": true,
+          "message": "对啦！铁、钢、镍和钴都是磁性金属。"
+        },
+        {
+          "label": "铜",
+          "correct": false,
+          "message": "铜质硬币和铜线不会被条形磁铁吸引。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-09",
+      "question": "只吃植物的动物叫什么？",
+      "answers": [
+        {
+          "label": "肉食动物",
+          "correct": false,
+          "message": "肉食动物以其他动物为食。"
+        },
+        {
+          "label": "杂食动物",
+          "correct": false,
+          "message": "杂食动物既吃植物也吃动物。"
+        },
+        {
+          "label": "草食动物",
+          "correct": true,
+          "message": "答对了！像鹿和兔子这样的草食动物只吃植物。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-10",
+      "question": "液态水受热变成水蒸气的过程叫什么？",
+      "answers": [
+        {
+          "label": "蒸发",
+          "correct": true,
+          "message": "是的！蒸发会把液态水变成看不见的气态水蒸气。"
+        },
+        {
+          "label": "凝结",
+          "correct": false,
+          "message": "凝结是指水蒸气冷却变回小水滴。"
+        },
+        {
+          "label": "凝固",
+          "correct": false,
+          "message": "凝固会把液态水变成固态的冰。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-11",
+      "question": "哪颗行星以由冰和岩石组成的宽阔明亮光环而闻名？",
+      "answers": [
+        {
+          "label": "金星",
+          "correct": false,
+          "message": "金星是一颗被厚厚云层包裹的岩石行星，没有光环。"
+        },
+        {
+          "label": "土星",
+          "correct": true,
+          "message": "真准！土星拥有太阳系中最大、最明亮的行星环系统。"
+        },
+        {
+          "label": "火星",
+          "correct": false,
+          "message": "火星是红色行星，没有光环。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-12",
+      "question": "当你吸气时，胸腔里的哪个器官负责吸入氧气？",
+      "answers": [
+        {
+          "label": "肾脏",
+          "correct": false,
+          "message": "肾脏负责过滤血液中的废物。"
+        },
+        {
+          "label": "骨骼",
+          "correct": false,
+          "message": "骨骼支撑身体并保护器官，比如胸部的肋骨。"
+        },
+        {
+          "label": "肺",
+          "correct": true,
+          "message": "答对了！肺把空气中的氧气输送进血液。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-13",
+      "question": "蘑菇和蚯蚓在森林食物链中起什么作用？",
+      "answers": [
+        {
+          "label": "分解废物",
+          "correct": true,
+          "message": "是的！分解者能把枯叶和腐木分解成肥沃的土壤。"
+        },
+        {
+          "label": "制造阳光",
+          "correct": false,
+          "message": "只有像太阳这样的恒星才能产生阳光。"
+        },
+        {
+          "label": "冻结水",
+          "correct": false,
+          "message": "分解者循环利用养分，而不会让水结冰。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-14",
+      "question": "刚在水中孵化出来、长着尾巴并用鳃呼吸的小青蛙叫什么？",
+      "answers": [
+        {
+          "label": "幼虫",
+          "correct": false,
+          "message": "毛毛虫等昆虫宝宝通常叫幼虫，小青蛙有专门的名称。"
+        },
+        {
+          "label": "蝌蚪",
+          "correct": true,
+          "message": "对啦！蝌蚪用尾巴游泳，之后再长出腿和肺。"
+        },
+        {
+          "label": "幼崽",
+          "correct": false,
+          "message": "小狗、海豹或蝙蝠的宝宝才常被称为幼崽。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-15",
+      "question": "地球绕太阳公转一圈大约需要多长时间？",
+      "answers": [
+        {
+          "label": "一天",
+          "correct": false,
+          "message": "一天是地球自转一圈所需的时间。"
+        },
+        {
+          "label": "一个月",
+          "correct": false,
+          "message": "大约一个月是月球绕地球公转一圈的时间。"
+        },
+        {
+          "label": "一年",
+          "correct": true,
+          "message": "答对了！地球绕太阳公转一圈大约需要 365 天，也就是一年。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-16",
+      "question": "哪个人体系统支撑着身体并保护大脑等柔软器官？",
+      "answers": [
+        {
+          "label": "骨骼系统",
+          "correct": true,
+          "message": "是的！骨头组成骨骼系统，支撑你的身体并保护器官。"
+        },
+        {
+          "label": "消化系统",
+          "correct": false,
+          "message": "消化系统负责分解食物以获取能量。"
+        },
+        {
+          "label": "呼吸系统",
+          "correct": false,
+          "message": "呼吸系统负责吸入和呼出空气。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-17",
+      "question": "为什么北极熊有厚厚的白毛和一层脂肪？",
+      "answers": [
+        {
+          "label": "沙漠酷热",
+          "correct": false,
+          "message": "厚毛发和脂肪会让动物在炎热的沙漠里中暑。"
+        },
+        {
+          "label": "北极严寒",
+          "correct": true,
+          "message": "真准！浓密的毛发和脂肪层能在冰冷的北极锁住体温。"
+        },
+        {
+          "label": "深邃洞穴",
+          "correct": false,
+          "message": "北极熊生活在北极海冰上，而不是深洞穴里。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-18",
+      "question": "潮湿天气里，装有冷水的玻璃杯外壁会出现什么现象？",
+      "answers": [
+        {
+          "label": "霜晶",
+          "correct": false,
+          "message": "只有温度降到冰点以下才会结霜。"
+        },
+        {
+          "label": "蒸汽泡",
+          "correct": false,
+          "message": "水受热沸腾时才会产生蒸汽泡。"
+        },
+        {
+          "label": "凝结水珠",
+          "correct": true,
+          "message": "答对了！空气中温暖的水蒸气遇到冷杯壁会凝结成小水滴。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-19",
+      "question": "太阳系中体积最大的行星是哪一颗？",
+      "answers": [
+        {
+          "label": "木星",
+          "correct": true,
+          "message": "是的！木星是一颗巨行星，比其他所有行星加起来还要大。"
+        },
+        {
+          "label": "地球",
+          "correct": false,
+          "message": "地球是一颗中等大小的岩石行星，比气态巨行星小得多。"
+        },
+        {
+          "label": "海王星",
+          "correct": false,
+          "message": "海王星很大，但木星比它大得多。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-20",
+      "question": "指南针里的磁针为什么总是指向北方？",
+      "answers": [
+        {
+          "label": "阳光",
+          "correct": false,
+          "message": "阳光不会控制指南针的指针。"
+        },
+        {
+          "label": "地球磁场",
+          "correct": true,
+          "message": "对啦！地球就像一块大磁铁，会让带磁性的指针指向南北方向。"
+        },
+        {
+          "label": "海浪",
+          "correct": false,
+          "message": "指南针在远离海洋的陆地上同样能正常工作。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-21",
+      "question": "人体哪个部位通过神经传递信息，控制运动和思考？",
+      "answers": [
+        {
+          "label": "肝脏",
+          "correct": false,
+          "message": "肝脏负责净化血液并帮助消化。"
+        },
+        {
+          "label": "肋骨",
+          "correct": false,
+          "message": "肋骨是保护心脏和肺部的骨头。"
+        },
+        {
+          "label": "大脑",
+          "correct": true,
+          "message": "答对了！大脑是神经系统的控制中心。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-22",
+      "question": "在食物链“草 → 兔子 → 狐狸”中，哪种动物是兔子的捕食者？",
+      "answers": [
+        {
+          "label": "狐狸",
+          "correct": true,
+          "message": "是的！狐狸会猎捕并吃掉兔子。"
+        },
+        {
+          "label": "草",
+          "correct": false,
+          "message": "草是植物生产者，会被兔子吃掉。"
+        },
+        {
+          "label": "兔子",
+          "correct": false,
+          "message": "在这条食物链中，兔子是狐狸的猎物。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-23",
+      "question": "橡树是怎么繁殖出新的橡树的？",
+      "answers": [
+        {
+          "label": "产卵",
+          "correct": false,
+          "message": "鸟类和爬行动物等动物会产卵，树木不会。"
+        },
+        {
+          "label": "播下橡果",
+          "correct": true,
+          "message": "对啦！橡果就是橡树的种子，能发芽长成幼苗。"
+        },
+        {
+          "label": "吐丝结茧",
+          "correct": false,
+          "message": "蛾类幼虫等昆虫才会吐丝结茧。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-24",
+      "question": "哪种栖息地充满咸水并覆盖了地球大部分表面？",
+      "answers": [
+        {
+          "label": "池塘",
+          "correct": false,
+          "message": "池塘是面积很小的淡水水体。"
+        },
+        {
+          "label": "苔原",
+          "correct": false,
+          "message": "苔原是两极附近寒冷且没有高大树木的陆地。"
+        },
+        {
+          "label": "海洋",
+          "correct": true,
+          "message": "答对了！海洋充满咸水，覆盖了地球三分之二以上的面积。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-25",
+      "statement": "两块磁铁的北极靠近时会互相推开。",
+      "truth": true,
+      "explanation": "同极相斥（北极对北极，或南极对南极）会互相推开。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-26",
+      "statement": "月球和太阳一样能自己发光。",
+      "truth": false,
+      "explanation": "月球不会自己发光；我们能看到它，是因为太阳光照在月球表面后反射出来。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-27",
+      "statement": "水在地球上可以以固态、液态和气态三种形式存在。",
+      "truth": true,
+      "explanation": "冰是固态水，饮用水是液态水，而水蒸气是气态水。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-28",
+      "statement": "肌肉牵拉骨骼，帮助你的身体完成动作。",
+      "truth": true,
+      "explanation": "骨骼肌收缩时会跨越关节牵拉骨头，从而产生运动。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-29",
+      "question": "请根据磁铁是否能吸引这些材料进行分类。",
+      "categories": [
+        "有磁性",
+        "无磁性"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-29-a",
+          "label": "钢回形针",
+          "category": "有磁性",
+          "explanation": "钢里含有铁，所以磁铁能吸住钢回形针。"
+        },
+        {
+          "id": "sci-l2-29-b",
+          "label": "塑料尺",
+          "category": "无磁性",
+          "explanation": "塑料不含磁性金属，不会被磁铁吸引。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-30",
+      "question": "请根据生物在食物链中的角色进行分类。",
+      "categories": [
+        "生产者",
+        "消费者"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-30-a",
+          "label": "向日葵",
+          "category": "生产者",
+          "explanation": "向日葵利用阳光自己制造养分，因此是生产者。"
+        },
+        {
+          "id": "sci-l2-30-b",
+          "label": "蚱蜢",
+          "category": "消费者",
+          "explanation": "蚱蜢吃植物而不是自己制造食物，因此是消费者。"
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-01",
+      "question": "哪种亚原子粒子带负电荷？",
+      "answers": [
+        {
+          "label": "电子",
+          "correct": true,
+          "message": "答对了！电子是围绕原子核运动的带负电粒子。"
+        },
+        {
+          "label": "质子",
+          "correct": false,
+          "message": "质子位于原子核内，带正电荷。"
+        },
+        {
+          "label": "中子",
+          "correct": false,
+          "message": "中子不带电荷（呈电中性）。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-02",
+      "question": "在 pH 标度上，25 °C 时纯中性水的 pH 值是多少？",
+      "answers": [
+        {
+          "label": "pH 1",
+          "correct": false,
+          "message": "pH 为 1 表示非常强的酸性。"
+        },
+        {
+          "label": "pH 7",
+          "correct": true,
+          "message": "是的！pH 7 为中性——既不显酸性也不显碱性。"
+        },
+        {
+          "label": "pH 14",
+          "correct": false,
+          "message": "pH 为 14 表示非常强的碱性。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-03",
+      "question": "叶绿体中哪种绿色色素负责吸收光能进行光合作用？",
+      "answers": [
+        {
+          "label": "血红蛋白",
+          "correct": false,
+          "message": "血红蛋白在红细胞中负责运输氧气。"
+        },
+        {
+          "label": "角蛋白",
+          "correct": false,
+          "message": "角蛋白是头发和指甲中的结构蛋白。"
+        },
+        {
+          "label": "叶绿素",
+          "correct": true,
+          "message": "真准！叶绿素吸收阳光，为光合作用提供能量。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-04",
+      "question": "细胞的哪个结构控制物质进出细胞？",
+      "answers": [
+        {
+          "label": "细胞膜",
+          "correct": true,
+          "message": "答对了！细胞膜在细胞外围起着选择性屏障的作用。"
+        },
+        {
+          "label": "线粒体",
+          "correct": false,
+          "message": "线粒体负责从食物分子中释放能量。"
+        },
+        {
+          "label": "核糖体",
+          "correct": false,
+          "message": "核糖体在细胞内负责合成蛋白质。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-05",
+      "question": "哪种力把有质量的物体拉向地球中心？",
+      "answers": [
+        {
+          "label": "摩擦力",
+          "correct": false,
+          "message": "摩擦力会阻碍相互接触物体之间的相对滑动。"
+        },
+        {
+          "label": "重力",
+          "correct": true,
+          "message": "是的！万有引力/重力是有质量物体之间相互吸引的力。"
+        },
+        {
+          "label": "浮力",
+          "correct": false,
+          "message": "浮力是流体对物体施加的向上的力。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-06",
+      "question": "在电路中，容易让电流通过的材料叫什么？",
+      "answers": [
+        {
+          "label": "绝缘体",
+          "correct": false,
+          "message": "像橡胶和塑料这样的绝缘体会阻碍电流流动。"
+        },
+        {
+          "label": "电阻器",
+          "correct": false,
+          "message": "电阻器会减小电流，而不是让电流自由流过。"
+        },
+        {
+          "label": "导体",
+          "correct": true,
+          "message": "对啦！像铜这样的导体允许电子自由移动。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-07",
+      "question": "是什么决定了原子属于哪一种化学元素？",
+      "answers": [
+        {
+          "label": "质子数",
+          "correct": true,
+          "message": "答对了！原子序数等于质子数，它决定了元素的种类。"
+        },
+        {
+          "label": "原子大小",
+          "correct": false,
+          "message": "原子大小会随电子层和电荷变化，不能决定元素种类。"
+        },
+        {
+          "label": "温度",
+          "correct": false,
+          "message": "温度衡量粒子的热运动，而不是元素的种类。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-08",
+      "question": "植物在光合作用中从空气中吸收哪种气体来制造糖类？",
+      "answers": [
+        {
+          "label": "氮气",
+          "correct": false,
+          "message": "氮气占空气的大部分，但植物不能直接在光合作用中使用它。"
+        },
+        {
+          "label": "二氧化碳",
+          "correct": true,
+          "message": "是的！植物利用光能将二氧化碳和水合成为葡萄糖。"
+        },
+        {
+          "label": "氩气",
+          "correct": false,
+          "message": "氩气是一种不活泼气体，植物不会吸收利用。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-09",
+      "question": "哪个细胞器含有动植物细胞的 DNA 并指挥细胞活动？",
+      "answers": [
+        {
+          "label": "液泡",
+          "correct": false,
+          "message": "液泡用于储存水分、养分或废物。"
+        },
+        {
+          "label": "细胞质",
+          "correct": false,
+          "message": "细胞质是充满细胞内部的胶状液体。"
+        },
+        {
+          "label": "细胞核",
+          "correct": true,
+          "message": "答对了！在真核细胞中，细胞核保存遗传物质并调控细胞功能。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-10",
+      "question": "柠檬汁的 pH 值大约为 2，它属于哪种物质？",
+      "answers": [
+        {
+          "label": "酸性物质",
+          "correct": true,
+          "message": "是的！pH 值小于 7 的物质呈酸性。"
+        },
+        {
+          "label": "碱性物质",
+          "correct": false,
+          "message": "碱性物质的 pH 值大于 7。"
+        },
+        {
+          "label": "金属",
+          "correct": false,
+          "message": "金属是像铁或铜这样的固态元素，不是 pH 为 2 的溶液。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-11",
+      "question": "在一个有两个灯泡的串联电路中，拧掉其中一个灯泡会发生什么？",
+      "answers": [
+        {
+          "label": "都亮着",
+          "correct": false,
+          "message": "在串联电路中，电流只有一条通路。"
+        },
+        {
+          "label": "都熄灭",
+          "correct": true,
+          "message": "对啦！拆掉一个灯泡会断开唯一的通路，两个灯泡都会熄灭。"
+        },
+        {
+          "label": "一个更亮",
+          "correct": false,
+          "message": "断路会彻底切断电流，而不会让另一个灯泡更亮。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-12",
+      "question": "在生态系统中，以下哪一项是非生物因素？",
+      "answers": [
+        {
+          "label": "橡树",
+          "correct": false,
+          "message": "橡树是有生命的生物因素。"
+        },
+        {
+          "label": "细菌",
+          "correct": false,
+          "message": "细菌是活的微生物，属于生物因素。"
+        },
+        {
+          "label": "阳光",
+          "correct": true,
+          "message": "答对了！阳光、水、岩石和温度都属于非生物因素。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-13",
+      "question": "哪种结构存在于植物细胞中起坚硬支撑作用，而动物细胞没有？",
+      "answers": [
+        {
+          "label": "细胞壁",
+          "correct": true,
+          "message": "是的！植物细胞在细胞膜外侧有一层由纤维素构成的坚硬细胞壁。"
+        },
+        {
+          "label": "细胞膜",
+          "correct": false,
+          "message": "植物细胞和动物细胞都有细胞膜。"
+        },
+        {
+          "label": "细胞核",
+          "correct": false,
+          "message": "植物细胞和动物细胞都有细胞核。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-14",
+      "question": "用来测量力的国际标准单位（SI 单位）是什么？",
+      "answers": [
+        {
+          "label": "瓦特",
+          "correct": false,
+          "message": "瓦特衡量的是功率，即每秒消耗的能量。"
+        },
+        {
+          "label": "牛顿",
+          "correct": true,
+          "message": "真准！力的单位是牛顿（N）。"
+        },
+        {
+          "label": "伏特",
+          "correct": false,
+          "message": "伏特衡量的是电势差（电压）。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-15",
+      "question": "哪种元素的化学符号是 O，而且是人类呼吸所必需的？",
+      "answers": [
+        {
+          "label": "金",
+          "correct": false,
+          "message": "金的化学符号是 Au。"
+        },
+        {
+          "label": "锇",
+          "correct": false,
+          "message": "锇是一种致密的金属，化学符号是 Os。"
+        },
+        {
+          "label": "氧",
+          "correct": true,
+          "message": "答对了！氧的符号是 O，约占地球空气的 21%。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-16",
+      "question": "一本书静止地放在桌面上时，受力情况是怎样的？",
+      "answers": [
+        {
+          "label": "受力平衡",
+          "correct": true,
+          "message": "是的！重力向下拉书，桌面用相等大小的力向上支撑它。"
+        },
+        {
+          "label": "重力消失",
+          "correct": false,
+          "message": "重力仍然向下拉着书本，只是桌面托住了它。"
+        },
+        {
+          "label": "质量消失",
+          "correct": false,
+          "message": "书本的质量保持不变。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-17",
+      "question": "植物在光合作用过程中会向空气中释放哪种副产物气体？",
+      "answers": [
+        {
+          "label": "氦气",
+          "correct": false,
+          "message": "植物不会产生氦气。"
+        },
+        {
+          "label": "氧气",
+          "correct": true,
+          "message": "对啦！植物在光合作用中分解水时会释放氧气。"
+        },
+        {
+          "label": "甲烷",
+          "correct": false,
+          "message": "光合作用不会释放甲烷。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-18",
+      "question": "原子中心由质子和中子紧密聚集的核心叫什么？",
+      "answers": [
+        {
+          "label": "轨道",
+          "correct": false,
+          "message": "轨道是核心周围最可能出现电子的区域。"
+        },
+        {
+          "label": "分子",
+          "correct": false,
+          "message": "分子是两个或更多原子结合在一起形成的。"
+        },
+        {
+          "label": "原子核",
+          "correct": true,
+          "message": "答对了！原子几乎全部的质量都集中在原子核里。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-19",
+      "question": "如果蓝色石蕊试纸浸入某种液体后变成红色，说明这种液体是什么？",
+      "answers": [
+        {
+          "label": "酸性物质",
+          "correct": true,
+          "message": "是的！酸能让蓝色石蕊试纸变红。"
+        },
+        {
+          "label": "碱性物质",
+          "correct": false,
+          "message": "碱能让红色石蕊试纸变蓝。"
+        },
+        {
+          "label": "纯盐水",
+          "correct": false,
+          "message": "中性的食盐水不会让蓝色石蕊试纸变红。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-20",
+      "question": "一个区域内所有相互作用的生物和非生物部分总称为什么？",
+      "answers": [
+        {
+          "label": "种群",
+          "correct": false,
+          "message": "种群只包含某一区域内的同一种生物。"
+        },
+        {
+          "label": "生态系统",
+          "correct": true,
+          "message": "对啦！生态系统包括生物群落以及土壤、水等非生物因素。"
+        },
+        {
+          "label": "生物体",
+          "correct": false,
+          "message": "生物体指的是单个有生命的个体。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-21",
+      "question": "哪种减小摩擦力的物质能让自行车链条顺畅转动？",
+      "answers": [
+        {
+          "label": "砂纸",
+          "correct": false,
+          "message": "砂纸表面粗糙，会大大增加摩擦力。"
+        },
+        {
+          "label": "碎石",
+          "correct": false,
+          "message": "碎石会卡住并磨损转动的金属零件。"
+        },
+        {
+          "label": "润滑油",
+          "correct": true,
+          "message": "答对了！油可以作为润滑剂，降低金属表面之间的摩擦。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-22",
+      "question": "像蜜蜂采花蜜同时为花朵授粉这样，对双方都有利的共生关系叫什么？",
+      "answers": [
+        {
+          "label": "互利共生",
+          "correct": true,
+          "message": "是的！在互利共生中，双方都能获得益处。"
+        },
+        {
+          "label": "寄生",
+          "correct": false,
+          "message": "在寄生关系中，一方获益而另一方（宿主）受到损害。"
+        },
+        {
+          "label": "竞争",
+          "correct": false,
+          "message": "竞争是生物争夺同一种有限资源时发生的关系。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-23",
+      "question": "测量导线中流过的电流大小的仪器是什么？",
+      "answers": [
+        {
+          "label": "气压计",
+          "correct": false,
+          "message": "气压计用来测量大气压强。"
+        },
+        {
+          "label": "电流表",
+          "correct": true,
+          "message": "真准！电流表（安培表）以安培为单位测量电流。"
+        },
+        {
+          "label": "温度计",
+          "correct": false,
+          "message": "温度计用来测量温度。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-24",
+      "question": "把小苏打（碱）和白醋（酸）混合后，除了盐和水还会生成什么？",
+      "answers": [
+        {
+          "label": "液态铁",
+          "correct": false,
+          "message": "白醋和小苏打都不含铁元素。"
+        },
+        {
+          "label": "固态氧",
+          "correct": false,
+          "message": "该反应在室温下会产生气泡，而不是固态氧。"
+        },
+        {
+          "label": "二氧化碳",
+          "correct": true,
+          "message": "答对了！嘶嘶冒出的气泡就是二氧化碳气体。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-25",
+      "statement": "每种化合物都是由两种或两种以上不同元素通过化学键结合而成的。",
+      "truth": true,
+      "explanation": "像水（H₂O）这样的化合物，是由不同元素的原子通过化学键结合形成的。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-26",
+      "statement": "动物细胞里含有叶绿体，因此动物也能进行光合作用。",
+      "truth": false,
+      "explanation": "动物细胞没有叶绿体；只有植物、藻类和部分细菌能进行光合作用。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-27",
+      "statement": "在月球上你的重量比在地球上小，但你的质量保持不变。",
+      "truth": true,
+      "explanation": "质量是物体所含物质的多少，而重量取决于重力，月球上的重力更小。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-28",
+      "statement": "肥皂水这样的碱性溶液，其 pH 值低于 7。",
+      "truth": false,
+      "explanation": "碱的 pH 值大于 7；pH 值小于 7 的才是酸性溶液。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-29",
+      "question": "请将每种物质分类为酸或碱。",
+      "categories": [
+        "酸",
+        "碱"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-29-a",
+          "label": "食醋",
+          "category": "酸",
+          "explanation": "食醋含有乙酸（醋酸），pH 值大约在 2–3 之间。"
+        },
+        {
+          "id": "sci-l3-29-b",
+          "label": "小苏打",
+          "category": "碱",
+          "explanation": "小苏打溶于水后呈弱碱性，pH 值大约在 8–9 之间。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-30",
+      "question": "请将每种材料分类为导体或绝缘体。",
+      "categories": [
+        "导体",
+        "绝缘体"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-30-a",
+          "label": "铜导线",
+          "category": "导体",
+          "explanation": "铜拥有可以自由移动的电子，能够轻松导电。"
+        },
+        {
+          "id": "sci-l3-30-b",
+          "label": "橡胶手套",
+          "category": "绝缘体",
+          "explanation": "橡胶把电子束缚得很紧，从而阻断电流。"
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-01",
+      "question": "两个非金属原子通过共用电子对形成的是什么化学键？",
+      "answers": [
+        {
+          "label": "共价键",
+          "correct": true,
+          "message": "答对了！原子之间通过共用价电子形成共价键。"
+        },
+        {
+          "label": "离子键",
+          "correct": false,
+          "message": "离子键是通过电子转移形成正负离子而结合的。"
+        },
+        {
+          "label": "金属键",
+          "correct": false,
+          "message": "金属键涉及金属阳离子之间离域的自由电子海。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-02",
+      "question": "在 DNA 中，腺嘌呤（A）总是与哪种含氮碱基配对？",
+      "answers": [
+        {
+          "label": "胞嘧啶",
+          "correct": false,
+          "message": "胞嘧啶（C）与鸟嘌呤（G）配对，而不是腺嘌呤。"
+        },
+        {
+          "label": "胸腺嘧啶",
+          "correct": true,
+          "message": "是的！在 DNA 双螺旋结构中，A 与 T 配对，C 与 G 配对。"
+        },
+        {
+          "label": "鸟嘌呤",
+          "correct": false,
+          "message": "鸟嘌呤（G）与胞嘧啶（C）配对。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-03",
+      "question": "根据牛顿第二定律（F = ma），10 N 的合外力作用于 2 kg 的物体会产生多大加速度？",
+      "answers": [
+        {
+          "label": "20m/s²",
+          "correct": false,
+          "message": "应该用合外力除以质量（10 / 2），而不是相乘。"
+        },
+        {
+          "label": "0.2m/s²",
+          "correct": false,
+          "message": "那是质量除以力（2 / 10），而不是 F / m。"
+        },
+        {
+          "label": "5m/s²",
+          "correct": true,
+          "message": "对啦！a = F / m = 10 N / 2 kg = 5 m/s²。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-04",
+      "question": "在配平的反应式 2H₂ + O₂ → 2H₂O 中，1 摩尔 O₂ 能生成多少摩尔 H₂O？",
+      "answers": [
+        {
+          "label": "2摩尔",
+          "correct": true,
+          "message": "答对了！O₂ 与 H₂O 的物质的量之比为 1:2。"
+        },
+        {
+          "label": "1摩尔",
+          "correct": false,
+          "message": "1 摩尔 O₂ 提供两摩尔氧原子，足够生成两摩尔水。"
+        },
+        {
+          "label": "4摩尔",
+          "correct": false,
+          "message": "生成 4 摩尔水需要 2 摩尔 O₂。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-05",
+      "question": "在元素周期表中，同一周期从左向右移动时，原子半径通常如何变化？",
+      "answers": [
+        {
+          "label": "翻倍",
+          "correct": false,
+          "message": "增加质子会把电子云拉得更紧，而不是更大。"
+        },
+        {
+          "label": "减小",
+          "correct": true,
+          "message": "是的！更大的有效核电荷会把同一电子层的电子拉向原子核，使半径减小。"
+        },
+        {
+          "label": "保持不变",
+          "correct": false,
+          "message": "同周期从左到右有效核电荷增大，原子半径会缩小。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-06",
+      "question": "有氧呼吸的哪个阶段每个葡萄糖分子产生的 ATP 最多？",
+      "answers": [
+        {
+          "label": "糖酵解",
+          "correct": false,
+          "message": "糖酵解只净产生 2 个 ATP。"
+        },
+        {
+          "label": "发酵",
+          "correct": false,
+          "message": "发酵是无氧过程，仅从糖酵解获得 2 个 ATP。"
+        },
+        {
+          "label": "氧化磷酸化",
+          "correct": true,
+          "message": "真准！电子传递链和化学渗透产生了细胞中绝大多数 ATP。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-07",
+      "question": "一列波的频率为 5 Hz，波长为 4 m，它的波速是多少？",
+      "answers": [
+        {
+          "label": "20 m/s",
+          "correct": true,
+          "message": "答对了！波速 v = fλ = 5 Hz × 4 m = 20 m/s。"
+        },
+        {
+          "label": "9 m/s",
+          "correct": false,
+          "message": "波速等于频率乘以波长，而不是两者相加。"
+        },
+        {
+          "label": "1.25 m/s",
+          "correct": false,
+          "message": "应该用频率乘以波长，而不是相除。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-08",
+      "question": "在孟德尔遗传学中，两个杂合子亲本（Aa × Aa）杂交，后代中纯合隐性（aa）的比例是多少？",
+      "answers": [
+        {
+          "label": "50%",
+          "correct": false,
+          "message": "50% 的后代是杂合子（Aa），而不是纯合隐性。"
+        },
+        {
+          "label": "25%",
+          "correct": true,
+          "message": "是的！棋盘法显示比例为 1 AA : 2 Aa : 1 aa，因此 1/4（25%）为 aa。"
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75% 表现为显性性状（AA 或 Aa）。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-09",
+      "question": "光线从空气斜射入玻璃时发生偏折的现象叫什么？",
+      "answers": [
+        {
+          "label": "衍射",
+          "correct": false,
+          "message": "衍射是指波绕过障碍物边缘或穿过狭缝时发生扩散。"
+        },
+        {
+          "label": "偏振",
+          "correct": false,
+          "message": "偏振限制了横波振动的方向。"
+        },
+        {
+          "label": "折射",
+          "correct": true,
+          "message": "答对了！由于光进入新介质后传播速度改变，从而发生折射。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-10",
+      "question": "在氯化钠（NaCl）中，Na⁺ 和 Cl⁻ 离子是如何结合在一起的？",
+      "answers": [
+        {
+          "label": "静电吸引",
+          "correct": true,
+          "message": "是的！在离子晶格中，正负电荷之间产生强烈的静电吸引力。"
+        },
+        {
+          "label": "电子共享",
+          "correct": false,
+          "message": "钠是将一个价电子转移给氯，而不是双方均等共享。"
+        },
+        {
+          "label": "核聚变",
+          "correct": false,
+          "message": "化学键涉及外层电子，与原子核聚变无关。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-11",
+      "question": "二氧化碳（CO₂）的摩尔质量是多少（已知 C = 12 g/mol，O = 16 g/mol）？",
+      "answers": [
+        {
+          "label": "28g/mol",
+          "correct": false,
+          "message": "28 g/mol 是一氧化碳（CO）的摩尔质量，不是 CO₂。"
+        },
+        {
+          "label": "44g/mol",
+          "correct": true,
+          "message": "对啦！12 + 2×16 = 44 g/mol。"
+        },
+        {
+          "label": "40g/mol",
+          "correct": false,
+          "message": "再算一下：12 + 32 等于 44。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-12",
+      "question": "汽车急刹车时乘客身体会向前倾，这可以用哪条牛顿定律来解释？",
+      "answers": [
+        {
+          "label": "第二定律",
+          "correct": false,
+          "message": "第二定律描述的是合外力、质量与加速度的关系（F = ma）。"
+        },
+        {
+          "label": "第三定律",
+          "correct": false,
+          "message": "第三定律描述的是大小相等、方向相反的作用力与反作用力。"
+        },
+        {
+          "label": "第一定律",
+          "correct": true,
+          "message": "答对了！由于惯性（牛顿第一定律），你的身体会保持原本向前的运动状态。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-13",
+      "question": "哪种细胞代谢过程无需氧气就能在细胞质中将葡萄糖分解为丙酮酸？",
+      "answers": [
+        {
+          "label": "糖酵解",
+          "correct": true,
+          "message": "是的！糖酵解把一个 6 碳葡萄糖分子分解成两个 3 碳丙酮酸分子。"
+        },
+        {
+          "label": "柠檬酸循环",
+          "correct": false,
+          "message": "柠檬酸循环（克雷布斯循环）发生在线粒体基质中。"
+        },
+        {
+          "label": "卡尔文循环",
+          "correct": false,
+          "message": "卡尔文循环是在叶绿体中进行光合作用合成糖类的过程。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-14",
+      "question": "元素的哪种性质衡量其原子在化学键中吸引共用电子的能力？",
+      "answers": [
+        {
+          "label": "摩尔浓度",
+          "correct": false,
+          "message": "摩尔浓度（物质的量浓度）衡量溶液每升含有的溶质摩尔数。"
+        },
+        {
+          "label": "电负性",
+          "correct": true,
+          "message": "真准！氟是元素周期表中电负性最强的元素。"
+        },
+        {
+          "label": "延展性",
+          "correct": false,
+          "message": "延展性是指金属被拉成细丝或压成薄片的能力。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-15",
+      "question": "哪种透镜中间较厚，能将平行光线会聚到一个焦点？",
+      "answers": [
+        {
+          "label": "凹透镜",
+          "correct": false,
+          "message": "凹（发散）透镜中间较薄，会使光线发散。"
+        },
+        {
+          "label": "平面镜",
+          "correct": false,
+          "message": "平面镜反射光线，不会将平行光会聚成实焦点。"
+        },
+        {
+          "label": "凸透镜",
+          "correct": true,
+          "message": "答对了！凸（会聚）透镜使平行光线向内折射并相交于焦点。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-16",
+      "question": "以 DNA 为模板合成一条 RNA 拷贝（mRNA）的过程叫什么？",
+      "answers": [
+        {
+          "label": "转录",
+          "correct": true,
+          "message": "是的！RNA 聚合酶将 DNA 信息转录为信使 RNA（mRNA）。"
+        },
+        {
+          "label": "翻译",
+          "correct": false,
+          "message": "翻译是在核糖体上解码 mRNA 来合成多肽链的过程。"
+        },
+        {
+          "label": "复制",
+          "correct": false,
+          "message": "复制是将 DNA 拷贝成两个完全相同的 DNA 分子的过程。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-17",
+      "question": "游泳者用手向后推水时，水也会向前推她。这体现了哪条定律？",
+      "answers": [
+        {
+          "label": "欧姆定律",
+          "correct": false,
+          "message": "欧姆定律描述电路中电压、电流和电阻的关系。"
+        },
+        {
+          "label": "牛顿第三定律",
+          "correct": true,
+          "message": "对啦！每一个作用力都有一个作用在另一物体上、大小相等且方向相反的反作用力。"
+        },
+        {
+          "label": "斯涅尔定律",
+          "correct": false,
+          "message": "斯涅尔定律描述光波折射时的角度关系。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-18",
+      "question": "为什么氖和氩等第 18 族稀有气体在化学性质上如此不活泼？",
+      "answers": [
+        {
+          "label": "没有质子",
+          "correct": false,
+          "message": "所有元素的原子核中都含有质子。"
+        },
+        {
+          "label": "处于液态",
+          "correct": false,
+          "message": "稀有气体在室温下是气体，且物态并不能解释化学稳定性。"
+        },
+        {
+          "label": "满价电子层",
+          "correct": true,
+          "message": "答对了！最外层电子层被填满使它们在能量上非常稳定。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-19",
+      "question": "在反应 N₂ + 3H₂ → 2NH₃ 中，如果 1 mol N₂ 与 2 mol H₂ 反应，哪个是限量反应物？",
+      "answers": [
+        {
+          "label": "H₂",
+          "correct": true,
+          "message": "是的！1 mol N₂ 需要 3 mol H₂，因此只有 2 mol 的 H₂ 会先消耗完。"
+        },
+        {
+          "label": "N₂",
+          "correct": false,
+          "message": "2 mol H₂ 只需消耗 2/3 mol N₂，所以 N₂ 是过量的。"
+        },
+        {
+          "label": "NH₃",
+          "correct": false,
+          "message": "NH₃ 是生成物，不是反应物。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-20",
+      "question": "哪种电磁波的波长比可见紫光更短、频率更高？",
+      "answers": [
+        {
+          "label": "无线电波",
+          "correct": false,
+          "message": "无线电波的波长最长、频率最低。"
+        },
+        {
+          "label": "紫外线",
+          "correct": true,
+          "message": "真准！紫外线位于紫光外侧，能量更高、波长更短。"
+        },
+        {
+          "label": "红外线",
+          "correct": false,
+          "message": "红外线的波长比红光更长、频率更低。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-21",
+      "question": "两个相同原子之间（例如 Cl₂）形成的化学键极性如何？",
+      "answers": [
+        {
+          "label": "强离子键",
+          "correct": false,
+          "message": "离子键需要较大的电负性差异才能形成。"
+        },
+        {
+          "label": "极性共价键",
+          "correct": false,
+          "message": "极性共价键需要不同元素之间对电子的不均等共享。"
+        },
+        {
+          "label": "非极性共价键",
+          "correct": true,
+          "message": "答对了！相同原子的电负性完全相等，会均等地共享电子。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-22",
+      "question": "在线粒体电子传递链末端，哪种物质作为最终电子受体？",
+      "answers": [
+        {
+          "label": "氧气",
+          "correct": true,
+          "message": "是的！氧气接收电子并与 H⁺ 结合生成水。"
+        },
+        {
+          "label": "葡萄糖",
+          "correct": false,
+          "message": "葡萄糖是在糖酵解阶段被分解的起始燃料。"
+        },
+        {
+          "label": "乳酸",
+          "correct": false,
+          "message": "乳酸是在肌肉细胞无氧发酵过程中生成的。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-23",
+      "question": "哪种细胞分裂会产生四个基因各不相同的单倍体配子？",
+      "answers": [
+        {
+          "label": "有丝分裂",
+          "correct": false,
+          "message": "有丝分裂产生两个基因相同的二倍体子细胞。"
+        },
+        {
+          "label": "减数分裂",
+          "correct": true,
+          "message": "对啦！减数分裂使染色体数目减半，并通过交叉互换重组等位基因。"
+        },
+        {
+          "label": "二分裂",
+          "correct": false,
+          "message": "二分裂是细菌等原核生物的无性繁殖方式。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-24",
+      "question": "为什么在元素周期表中同一主族自下而上移动时，第一电离能通常增大？",
+      "answers": [
+        {
+          "label": "电子层更多",
+          "correct": false,
+          "message": "同一族中越靠上的元素电子层越少，而不是越多。"
+        },
+        {
+          "label": "原子半径更大",
+          "correct": false,
+          "message": "同一族自下而上原子半径是变小的。"
+        },
+        {
+          "label": "价电子更近",
+          "correct": true,
+          "message": "答对了！内层电子层较少时，价电子离原子核更近，因此更难被移走。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-25",
+      "statement": "在封闭的化学反应中，生成物的总质量等于反应物的总质量。",
+      "truth": true,
+      "explanation": "根据质量守恒定律，化学反应只是重排原子，既不会凭空产生也不会消灭原子。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-26",
+      "statement": "声波是电磁波，可以在真空的外太空中传播。",
+      "truth": false,
+      "explanation": "声音是机械波，需要空气、水或固体岩石等介质才能传播。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-27",
+      "statement": "DNA 双螺旋中的两条链呈反向平行排列。",
+      "truth": true,
+      "explanation": "一条链的方向是 5' 到 3'，而与其互补的另一条链方向是 3' 到 5'。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-28",
+      "statement": "以恒定速度沿直线运动的物体必定受到非零合外力的作用。",
+      "truth": false,
+      "explanation": "匀速直线运动意味着加速度为零，根据 F = ma，合外力也为零。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-29",
+      "question": "请根据主要化学键类型对每种化合物进行分类。",
+      "categories": [
+        "离子键",
+        "共价键"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-29-a",
+          "label": "氧化镁",
+          "category": "离子键",
+          "explanation": "MgO 由金属（Mg）和非金属（O）通过电子转移形成离子键。"
+        },
+        {
+          "id": "sci-l4-29-b",
+          "label": "甲烷",
+          "category": "共价键",
+          "explanation": "CH₄ 由非金属（C 和 H）通过共用电子对形成共价键。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-30",
+      "question": "请将每种波分类为横波或纵波。",
+      "categories": [
+        "横波",
+        "纵波"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-30-a",
+          "label": "可见光",
+          "category": "横波",
+          "explanation": "光波的电场和磁场振动方向垂直于波的传播方向。"
+        },
+        {
+          "id": "sci-l4-30-b",
+          "label": "空气声波",
+          "category": "纵波",
+          "explanation": "声波以与传播方向平行的疏密波形式传播。"
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-01",
+      "question": "在恒温恒压条件下，化学过程何时在热力学上是自发的？",
+      "answers": [
+        {
+          "label": "ΔG < 0",
+          "correct": true,
+          "message": "答对了！吉布斯自由能变负值（ΔG = ΔH − TΔS < 0）表示过程可自发进行。"
+        },
+        {
+          "label": "ΔG > 0",
+          "correct": false,
+          "message": "ΔG 为正表示正方向过程在该条件下非自发。"
+        },
+        {
+          "label": "ΔS = 0",
+          "correct": false,
+          "message": "仅凭熵变为零无法判定过程的自发性。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-02",
+      "question": "哪种官能团由一个碳原子与氧双键相连并同时连接一个羟基（–COOH）？",
+      "answers": [
+        {
+          "label": "醛",
+          "correct": false,
+          "message": "醛含有末端的醛基（–CHO），没有 –OH 羟基。"
+        },
+        {
+          "label": "羧酸",
+          "correct": true,
+          "message": "是的！–COOH 官能团是乙酸等羧酸的特征基团。"
+        },
+        {
+          "label": "酮",
+          "correct": false,
+          "message": "酮的羰基碳位于碳链内部，两端均连接碳基团。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-03",
+      "question": "在量子力学中，3d 亚层有多少个简并轨道？",
+      "answers": [
+        {
+          "label": "3个轨道",
+          "correct": false,
+          "message": "3 个轨道属于 p 亚层（ml = −1, 0, +1）。"
+        },
+        {
+          "label": "7个轨道",
+          "correct": false,
+          "message": "7 个轨道属于 f 亚层（l = 3）。"
+        },
+        {
+          "label": "5个轨道",
+          "correct": true,
+          "message": "真准！当 l = 2 时，ml 可取 5 个值（−2, −1, 0, +1, +2），对应五个 3d 轨道。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-04",
+      "question": "在真核生物 mRNA 加工过程中，翻译前会被剪接切除的片段是什么？",
+      "answers": [
+        {
+          "label": "内含子",
+          "correct": true,
+          "message": "答对了！剪接体会切除不编码的内含子，并将外显子连接起来。"
+        },
+        {
+          "label": "外显子",
+          "correct": false,
+          "message": "外显子是被保留并连接在成熟 mRNA 中的编码序列。"
+        },
+        {
+          "label": "密码子",
+          "correct": false,
+          "message": "密码子是翻译过程中由 tRNA 识别的三核苷酸序列。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-05",
+      "question": "哪条定律指出感应电动势总是反抗引起它的磁通量变化？",
+      "answers": [
+        {
+          "label": "高斯定律",
+          "correct": false,
+          "message": "高斯定律将穿过闭合曲面的电通量与内部电荷联系起来。"
+        },
+        {
+          "label": "楞次定律",
+          "correct": true,
+          "message": "是的！楞次定律决定了法拉第电磁感应定律中的负号，体现能量守恒。"
+        },
+        {
+          "label": "库仑定律",
+          "correct": false,
+          "message": "库仑定律给出了静止点电荷之间的静电力。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-06",
+      "question": "对于放热平衡反应 N₂(g) + 3H₂(g) ⇌ 2NH₃(g)，什么条件能提高 NH₃ 的平衡产率？",
+      "answers": [
+        {
+          "label": "升高温度",
+          "correct": false,
+          "message": "对放热反应加热会使平衡向反应物方向移动。"
+        },
+        {
+          "label": "加催化剂",
+          "correct": false,
+          "message": "催化剂能加快达到平衡的速度，但不会改变平衡位置。"
+        },
+        {
+          "label": "增大压强",
+          "correct": true,
+          "message": "对啦！增大压强会使平衡从 4 摩尔气体向 2 摩尔气体的方向移动。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-07",
+      "question": "在热力学第一定律（ΔU = Q − W）中，Q 代表什么？",
+      "answers": [
+        {
+          "label": "加入的热",
+          "correct": true,
+          "message": "答对了！内能随传入系统的热量而增加，随系统对外做功而减少。"
+        },
+        {
+          "label": "熵变",
+          "correct": false,
+          "message": "熵变通常用 ΔS 表示。"
+        },
+        {
+          "label": "焓",
+          "correct": false,
+          "message": "焓用 H = U + PV 表示。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-08",
+      "question": "乙烯（H₂C=CH₂）中每个碳原子的杂化方式是什么？",
+      "answers": [
+        {
+          "label": "sp³",
+          "correct": false,
+          "message": "sp³ 杂化对应乙烷等正四面体单键碳原子。"
+        },
+        {
+          "label": "sp²",
+          "correct": true,
+          "message": "是的！每个烯烃碳原子以平面三角形构型形成三个 σ 键外加一个 π 键。"
+        },
+        {
+          "label": "sp",
+          "correct": false,
+          "message": "sp 杂化出现在乙炔等直线形三键碳原子中。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-09",
+      "question": "哪条原理禁止同一个原子中的两个电子拥有完全相同的四个量子数？",
+      "answers": [
+        {
+          "label": "洪特规则",
+          "correct": false,
+          "message": "洪特规则指出电子会先以自旋平行方式分别占据简并轨道。"
+        },
+        {
+          "label": "构造原理",
+          "correct": false,
+          "message": "构造原理描述电子优先填充能量较低的轨道。"
+        },
+        {
+          "label": "泡利原理",
+          "correct": true,
+          "message": "答对了！根据泡利不相容原理，每个轨道最多容纳两个自旋相反的电子。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-10",
+      "question": "在 DNA 复制过程中，负责按 5'→3' 方向合成新 DNA 链的酶是什么？",
+      "answers": [
+        {
+          "label": "DNA聚合酶",
+          "correct": true,
+          "message": "是的！DNA 聚合酶将 dNTP 添加到生长链的游离 3'-OH 末端。"
+        },
+        {
+          "label": "解旋酶",
+          "correct": false,
+          "message": "解旋酶在复制叉处解开 DNA 双螺旋。"
+        },
+        {
+          "label": "拓扑异构酶",
+          "correct": false,
+          "message": "拓扑异构酶负责消除复制叉前方的超螺旋张力。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-11",
+      "question": "工作在 600 K 和 300 K 之间的卡诺热机，其最大理论效率是多少？",
+      "answers": [
+        {
+          "label": "25%",
+          "correct": false,
+          "message": "再算一下比值：1 − (300 / 600) = 0.50。"
+        },
+        {
+          "label": "50%",
+          "correct": true,
+          "message": "真准！η = 1 − Tc/Th = 1 − 300/600 = 0.50（50%）。"
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75% 的效率需要 Tc/Th = 0.25，例如 150 K 与 600 K。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-12",
+      "question": "根据毕奥-萨伐尔定律和安培定律，是什么在直导线周围产生了环绕的磁场？",
+      "answers": [
+        {
+          "label": "静电荷",
+          "correct": false,
+          "message": "静止的电荷只产生电场，不产生磁场。"
+        },
+        {
+          "label": "引力",
+          "correct": false,
+          "message": "引力场不会在导线周围产生磁场。"
+        },
+        {
+          "label": "稳恒电流",
+          "correct": true,
+          "message": "答对了！运动的电荷（电流）会在周围激发出同心圆状的磁感线。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-13",
+      "question": "当反应商 Q 大于平衡常数 K（Q > K）时，反应会向哪个方向进行？",
+      "answers": [
+        {
+          "label": "向反应物",
+          "correct": true,
+          "message": "是的！相对于 K 而言生成物过多，因此逆反应占主导。"
+        },
+        {
+          "label": "向生成物",
+          "correct": false,
+          "message": "当 Q < K 时，正反应占主导。"
+        },
+        {
+          "label": "无净移动",
+          "correct": false,
+          "message": "只有在平衡状态 Q = K 时才没有净移动。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-14",
+      "question": "由一个氧原子桥接两个烷基或芳基碳基团（R–O–R'）构成的官能团属于哪一类？",
+      "answers": [
+        {
+          "label": "酯",
+          "correct": false,
+          "message": "酯在桥接氧原子旁边带有一个羰基（R–COO–R'）。"
+        },
+        {
+          "label": "醚",
+          "correct": true,
+          "message": "对啦！醚具有 R–O–R' 键合结构，且相邻位置没有羰基。"
+        },
+        {
+          "label": "酰胺",
+          "correct": false,
+          "message": "酰胺将羰基碳与氮原子连接在一起。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-15",
+      "question": "当主量子数 n = 3 时，允许取哪些轨道角动量量子数（l）？",
+      "answers": [
+        {
+          "label": "1,2,3",
+          "correct": false,
+          "message": "l 从 0 开始取值，最大只到 n − 1。"
+        },
+        {
+          "label": "仅0和1",
+          "correct": false,
+          "message": "n = 3 还允许取 l = 2（即 3d 亚层）。"
+        },
+        {
+          "label": "0,1,2",
+          "correct": true,
+          "message": "答对了！由于 0 ≤ l ≤ n − 1，n = 3 允许存在 s(0)、p(1) 和 d(2) 亚层。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-16",
+      "question": "在大肠杆菌的乳糖操纵子中，缺乏乳糖时是什么结合在操纵基因序列上阻止转录？",
+      "answers": [
+        {
+          "label": "阻遏蛋白",
+          "correct": true,
+          "message": "是的！没有异乳糖诱导剂时，乳糖阻遏蛋白会一直结合在操纵基因上。"
+        },
+        {
+          "label": "RNA解旋酶",
+          "correct": false,
+          "message": "RNA 解旋酶用于解开 RNA 双链，而不是充当乳糖操纵子的开关。"
+        },
+        {
+          "label": "σ因子",
+          "correct": false,
+          "message": "σ 因子帮助 RNA 聚合酶识别启动子以起始转录。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-17",
+      "question": "哪条麦克斯韦方程表明孤立的磁单极子不存在？",
+      "answers": [
+        {
+          "label": "法拉第定律",
+          "correct": false,
+          "message": "法拉第定律把变化的磁通量与涡旋电场联系起来。"
+        },
+        {
+          "label": "磁高斯定律",
+          "correct": true,
+          "message": "真准！∇·B = 0 意味着穿过任意闭合曲面的净磁通量为零。"
+        },
+        {
+          "label": "安培定律",
+          "correct": false,
+          "message": "安培-麦克斯韦定律描述磁场旋度与电流及位移电流的关系。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-18",
+      "question": "对于由弱酸 HA 和共轭碱 A⁻ 组成的缓冲溶液，何时有 pH 等于 pKa？",
+      "answers": [
+        {
+          "label": "[HA] = 0",
+          "correct": false,
+          "message": "没有弱酸 HA 时，溶液不再是共轭缓冲溶液。"
+        },
+        {
+          "label": "[A⁻]=2[HA]",
+          "correct": false,
+          "message": "根据亨德森-哈塞尔巴尔赫方程，此时 pH = pKa + log(2)。"
+        },
+        {
+          "label": "[A⁻]=[HA]",
+          "correct": true,
+          "message": "答对了！因为 log([A⁻]/[HA]) = log(1) = 0，所以 pH 等于 pKa。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-19",
+      "question": "理想气体经历可逆等温膨胀时，其熵会如何变化？",
+      "answers": [
+        {
+          "label": "增大",
+          "correct": true,
+          "message": "是的！ΔS = nR ln(V₂/V₁) > 0，因为可供占据的体积微观状态增多了。"
+        },
+        {
+          "label": "减小",
+          "correct": false,
+          "message": "气体在等温压缩时熵才减小，而不是膨胀时。"
+        },
+        {
+          "label": "保持为零",
+          "correct": false,
+          "message": "绝对熵为正值，且会随体积改变。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-20",
+      "question": "哪类有机反应将羧酸和醇结合并脱去一分子水？",
+      "answers": [
+        {
+          "label": "加氢反应",
+          "correct": false,
+          "message": "加氢反应是在多重键上加成 H₂。"
+        },
+        {
+          "label": "酯化反应",
+          "correct": true,
+          "message": "对啦！费歇尔酯化反应由酸和醇生成酯和水。"
+        },
+        {
+          "label": "臭氧分解",
+          "correct": false,
+          "message": "臭氧分解利用臭氧裂解烯烃或炔烃。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-21",
+      "question": "动量为 p 的粒子的德布罗意波长 λ 是多少？",
+      "answers": [
+        {
+          "label": "λ=h·p",
+          "correct": false,
+          "message": "动量越大波长越短，而不是越长。"
+        },
+        {
+          "label": "λ=p/h",
+          "correct": false,
+          "message": "该表达式的量纲倒置，且应与 h 成正比。"
+        },
+        {
+          "label": "λ=h/p",
+          "correct": true,
+          "message": "答对了！普朗克常数除以动量就得到物质波波长。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-22",
+      "question": "在 CRISPR-Cas9 基因编辑中，什么引导 Cas9 核酸内切酶到达特定的 DNA 靶点？",
+      "answers": [
+        {
+          "label": "向导RNA",
+          "correct": true,
+          "message": "是的！互补的向导 RNA 会与 PAM 位点旁边的目标 DNA 序列配对。"
+        },
+        {
+          "label": "DNA连接酶",
+          "correct": false,
+          "message": "DNA 连接酶负责封闭糖-磷酸骨架上的切口。"
+        },
+        {
+          "label": "伴侣蛋白",
+          "correct": false,
+          "message": "分子伴侣协助蛋白质折叠，而不进行序列特异性的 DNA 靶向。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-23",
+      "question": "正点电荷 +q 以速度 v 垂直于匀强磁场 B 运动。磁场 B 对该电荷做多少功？",
+      "answers": [
+        {
+          "label": "qvB",
+          "correct": false,
+          "message": "qvB 是洛伦兹力的大小，而不是做的功。"
+        },
+        {
+          "label": "零功",
+          "correct": true,
+          "message": "真准！磁洛伦兹力 q(v × B) 始终垂直于速度方向，因此不做功。"
+        },
+        {
+          "label": "½mv²",
+          "correct": false,
+          "message": "½mv² 是动能，在纯磁场中动能保持不变。"
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-24",
+      "question": "若某反应在 298 K 时的平衡常数 K 为 10⁻⁸，平衡时哪个说法成立？",
+      "answers": [
+        {
+          "label": "生成物占优",
+          "correct": false,
+          "message": "只有当 K >> 1 时生成物才占主导。"
+        },
+        {
+          "label": "ΔG°为负",
+          "correct": false,
+          "message": "由于 ΔG° = −RT ln K 且 K < 1，因此 ΔG° 为正值。"
+        },
+        {
+          "label": "反应物占优",
+          "correct": true,
+          "message": "答对了！极小的 K（<< 1）说明平衡时反应物占绝对优势。"
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-25",
+      "statement": "根据热力学第二定律，孤立系统在自发过程中的总熵永远不会减少。",
+      "truth": true,
+      "explanation": "孤立系统中的自发过程会使总熵增加（ΔS_total > 0），仅在可逆极限下熵变为零。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-26",
+      "statement": "s 原子轨道存在一个穿过原子核的节面。",
+      "truth": false,
+      "explanation": "s 轨道（l = 0）呈球对称，没有角节面；p 轨道才有一个穿过原子核的节面。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-27",
+      "statement": "升高吸热反应的温度会增大其平衡常数 K。",
+      "truth": true,
+      "explanation": "根据范特霍夫方程，升高温度有利于吸热方向进行，从而增大 K。"
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-28",
+      "statement": "在连接交流电源的纯电感电路中，电流超前电压 90 度。",
+      "truth": false,
+      "explanation": "在纯电感中，电压超前电流 90 度（电流滞后电压）；在纯电容中才是电流超前电压。"
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-29",
+      "question": "请根据特征官能团对每种有机分子进行分类。",
+      "categories": [
+        "酮",
+        "胺"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-29-a",
+          "label": "丙酮",
+          "category": "酮",
+          "explanation": "丙酮含有一个连接两个甲基的内部羰基碳。"
+        },
+        {
+          "id": "sci-l5-29-b",
+          "label": "甲胺",
+          "category": "胺",
+          "explanation": "甲胺（CH₃NH₂）含有一个与碳基团相连的碱性氮原子。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-30",
+      "question": "请将每种热力学函数分类为状态函数或过程函数。",
+      "categories": [
+        "状态函数",
+        "过程函数"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-30-a",
+          "label": "焓",
+          "category": "状态函数",
+          "explanation": "焓（H）仅取决于系统当前的状态，与所经历的路径无关。"
+        },
+        {
+          "id": "sci-l5-30-b",
+          "label": "功",
+          "category": "过程函数",
+          "explanation": "机械功取决于状态之间具体的热力学过程路径。"
+        }
+      ]
+    }
+  ]
+}

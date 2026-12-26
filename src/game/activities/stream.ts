@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import type { WorldScene } from '../scenes/WorldScene';
 
@@ -12,7 +13,7 @@ export function createStream(this: WorldScene, question: ChoiceQuestion, index: 
   const msg = this.questionHeader(
     question.question,
     index,
-    'Hop along the branch and drop onto the right lily pad to cross the stream!'
+    t('hintStream')
   );
   const explanation = question.answers.find(a => a.correct)!.message;
 

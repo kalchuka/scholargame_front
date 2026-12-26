@@ -1,0 +1,1452 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-01",
+      "question": "塩水でできたとても大きな水の広がりはどれですか？",
+      "answers": [
+        { "label": "海", "correct": true, "message": "正解！海は塩水で地球の大部分をおおっています。" },
+        { "label": "砂漠", "correct": false, "message": "砂漠はとても乾燥した陸地で、水ではありません。" },
+        { "label": "森林", "correct": false, "message": "森林はたくさんの木でおおわれた陸地です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-02",
+      "question": "地面から空に向かって高くそびえ立つ、岩でできた地形を何と呼びますか？",
+      "answers": [
+        { "label": "谷", "correct": false, "message": "谷は丘や山のあいだにある低い土地です。" },
+        { "label": "山", "correct": true, "message": "よくできました！山は空に向かって高くそびえています。" },
+        { "label": "湖", "correct": false, "message": "湖は陸地に囲まれた水の集まりです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-03",
+      "question": "雨がほとんど降らず、砂や岩が多い場所はどれですか？",
+      "answers": [
+        { "label": "熱帯雨林", "correct": false, "message": "熱帯雨林はとてもたくさんの雨が降る場所です！" },
+        { "label": "池", "correct": false, "message": "池は小さな淡水の集まりです。" },
+        { "label": "砂漠", "correct": true, "message": "正解！砂漠は雨が少なく、とても乾燥した場所です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-04",
+      "question": "陸地の上を流れる長い淡水の流れを何と呼びますか？",
+      "answers": [
+        { "label": "川", "correct": true, "message": "大正解！川は陸地を流れて湖や海へと向かいます。" },
+        { "label": "丘", "correct": false, "message": "丘は盛り上がった土地で、流れる水ではありません。" },
+        { "label": "砂浜", "correct": false, "message": "砂浜は水辺のすぐ隣にある砂の土地です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-05",
+      "question": "ほとんどの地図で、上側にある方角はどれですか？",
+      "answers": [
+        { "label": "南", "correct": false, "message": "南はふつう地図の下側にあります。" },
+        { "label": "北", "correct": true, "message": "その通り！ほとんどの地図では上側が北を指しています。" },
+        { "label": "西", "correct": false, "message": "西はふつう地図の左側にあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-06",
+      "question": "「北」の反対の方角はどれですか？",
+      "answers": [
+        { "label": "東", "correct": false, "message": "北を向いたとき、東は右側にあります。" },
+        { "label": "西", "correct": false, "message": "北を向いたとき、西は左側にあります。" },
+        { "label": "南", "correct": true, "message": "正解！南は北のちょうど反対側です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-07",
+      "question": "ホッキョクグマが暮らしている可能性が最も高いのはどこですか？",
+      "answers": [
+        { "label": "寒い北極", "correct": true, "message": "正解！ホッキョクグマは氷と雪の北極の海で暮らしています。" },
+        { "label": "暑い砂漠", "correct": false, "message": "暑い砂漠はホッキョクグマには暑すぎます。" },
+        { "label": "熱帯のジャングル", "correct": false, "message": "熱帯のジャングルは暖かく雨が多い場所で、氷はありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-08",
+      "question": "探検家が東西南北を見つけるのに役立つ道具は何ですか？",
+      "answers": [
+        { "label": "温度計", "correct": false, "message": "温度計は暑さや寒さを測る道具です。" },
+        { "label": "方位磁針", "correct": true, "message": "いいね！方位磁針の針はいつも北を指します。" },
+        { "label": "定規", "correct": false, "message": "定規は物の長さを測る道具です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-09",
+      "question": "まわりをすべて水に囲まれた土地を何と呼びますか？",
+      "answers": [
+        { "label": "峡谷", "correct": false, "message": "峡谷は急な岩壁に挟まれた深い谷です。" },
+        { "label": "平野", "correct": false, "message": "平野は広くて平らな土地です。" },
+        { "label": "島", "correct": true, "message": "その通り！島は水に囲まれた土地のことです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-10",
+      "question": "色分けされた地球儀で、青い部分はふつう何を表していますか？",
+      "answers": [
+        { "label": "水", "correct": true, "message": "正解！地球儀や地図の青色は海や湖などの水を表します。" },
+        { "label": "木々", "correct": false, "message": "木々や森林はふつう緑色で表されます。" },
+        { "label": "砂", "correct": false, "message": "砂の砂漠はふつう黄色や黄土色で表されます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-11",
+      "question": "背の高い木がたくさん集まって生えている場所は何ですか？",
+      "answers": [
+        { "label": "氷河", "correct": false, "message": "氷河はゆっくりと動く巨大な氷の川です。" },
+        { "label": "森", "correct": true, "message": "すばらしい！森にはたくさんの木や動物がいます。" },
+        { "label": "海", "correct": false, "message": "海は塩水の広がりであり、陸の木々ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-12",
+      "question": "毎朝、太陽はどの方角から昇るように見えますか？",
+      "answers": [
+        { "label": "西", "correct": false, "message": "西は夕方に太陽が沈む方角です。" },
+        { "label": "南", "correct": false, "message": "太陽は南ではなく東から昇ります。" },
+        { "label": "東", "correct": true, "message": "正解！毎朝、太陽は東から昇ります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-13",
+      "question": "夕方、太陽はどの方角に沈むように見えますか？",
+      "answers": [
+        { "label": "西", "correct": true, "message": "正解！1日の終わりに太陽は西へ沈みます。" },
+        { "label": "東", "correct": false, "message": "東は太陽が昇る方角で、沈む方角ではありません。" },
+        { "label": "北", "correct": false, "message": "太陽は西のほうへ沈みます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-14",
+      "question": "丘がほとんどなく、広くて平らな土地を何と呼びますか？",
+      "answers": [
+        { "label": "山頂", "correct": false, "message": "山頂は山のとがったいちばん高い場所です。" },
+        { "label": "平野", "correct": true, "message": "その通り！平野は広くて平らで、農業にも向いた土地です。" },
+        { "label": "滝", "correct": false, "message": "滝は川の水が崖から落ちる場所です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-15",
+      "question": "私たちの惑星「地球」全体を丸いボールの形に表した模型を何と呼びますか？",
+      "answers": [
+        { "label": "方位磁針", "correct": false, "message": "方位磁針は北や南などの方角を示す道具です。" },
+        { "label": "ポスター", "correct": false, "message": "ポスターは平らですが、地球はボールのように丸い形をしています。" },
+        { "label": "地球儀", "correct": true, "message": "よくできました！地球儀は地球の丸い模型です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-16",
+      "question": "一年中、厚い雪と氷でおおわれている場所はどれですか？",
+      "answers": [
+        { "label": "南極", "correct": true, "message": "正解！南極大陸は一年中こおったままです。" },
+        { "label": "晴れた砂浜", "correct": false, "message": "晴れた砂浜は暖かく砂があり、氷におおわれてはいません。" },
+        { "label": "乾燥した砂漠", "correct": false, "message": "ほとんどの砂漠は暑くて乾燥しており、一年中氷に覆われてはいません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-17",
+      "question": "まわりを陸地に囲まれた水の集まりを何と呼びますか？",
+      "answers": [
+        { "label": "海", "correct": false, "message": "海はとても大きく、大陸のまわりでつながっています。" },
+        { "label": "湖", "correct": true, "message": "大正解！湖は陸地に囲まれた水です。" },
+        { "label": "山", "correct": false, "message": "山は高い岩の土地です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-18",
+      "question": "暑くて乾燥した砂漠に暮らす動物はどれですか？",
+      "answers": [
+        { "label": "ペンギン", "correct": false, "message": "ペンギンは海の近くの寒い氷の場所が大好きです。" },
+        { "label": "クジラ", "correct": false, "message": "クジラは深い海の水の中で暮らしています。" },
+        { "label": "ラクダ", "correct": true, "message": "正解！ラクダは暑くて砂の多い砂漠に適した体をしています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-19",
+      "question": "山よりも小さく、なだらかで丸みのある斜面を持つ高台は何ですか？",
+      "answers": [
+        { "label": "丘", "correct": true, "message": "正解！丘は山より低く盛り上がった土地です。" },
+        { "label": "海", "correct": false, "message": "海は巨大な塩水の広がりです。" },
+        { "label": "川", "correct": false, "message": "川は流れる淡水です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-20",
+      "question": "貝殻が見つかり、波が砂に打ち寄せる場所はどこですか？",
+      "answers": [
+        { "label": "深い洞窟", "correct": false, "message": "洞窟は地下にある暗い空洞です。" },
+        { "label": "砂浜", "correct": true, "message": "いいね！砂浜（ビーチ）は海沿いの砂や小石の土地です。" },
+        { "label": "山頂", "correct": false, "message": "山頂は空高くにあり、海の波からは遠く離れています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-21",
+      "question": "北を向いて立っているとき、あなたの右手にある方角はどれですか？",
+      "answers": [
+        { "label": "南", "correct": false, "message": "北を向くと、南はちょうどあなたの後ろになります。" },
+        { "label": "西", "correct": false, "message": "北を向くと、西はあなたの左手になります。" },
+        { "label": "東", "correct": true, "message": "正解！北を向くと東が右側にきます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-22",
+      "question": "2つの山のあいだにある低い土地を何と呼びますか？",
+      "answers": [
+        { "label": "谷", "correct": true, "message": "その通り！谷は丘や山のあいだの低い場所です。" },
+        { "label": "島", "correct": false, "message": "島は水に囲まれた土地です。" },
+        { "label": "雲", "correct": false, "message": "雲は土地の上の空に浮かんでいます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-23",
+      "question": "とても暖かく湿っていて、カラフルな鳥がたくさんいる森はどれですか？",
+      "answers": [
+        { "label": "雪のツンドラ", "correct": false, "message": "ツンドラは凍えるほど寒く、木がありません。" },
+        { "label": "熱帯雨林", "correct": true, "message": "正解！熱帯雨林は暖かく雨が多く、野生動物がたくさんいます。" },
+        { "label": "氷冠", "correct": false, "message": "氷冠は固い氷だけでできており、木はありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-24",
+      "question": "凍えるほど寒い日が続くと、池の水はどうなりますか？",
+      "answers": [
+        { "label": "砂になる", "correct": false, "message": "水が冷えても砂にはなりません。" },
+        { "label": "沸騰して消える", "correct": false, "message": "沸騰は水がとても熱くなったときに起こります。" },
+        { "label": "こおって氷になる", "correct": true, "message": "その通り！氷点下の寒さで液体の水は固体の氷になります。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-25",
+      "statement": "地球の表面は、乾いた陸地よりも水の面積のほうが広い。",
+      "truth": true,
+      "explanation": "その通り！地球表面の約71%は主に海などの水でおおわれています。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-26",
+      "statement": "地球上のすべての砂漠は、熱くてやわらかい砂だけでできている。",
+      "truth": false,
+      "explanation": "ちがいます！岩だらけの砂漠もあり、南極のような寒冷砂漠は氷でおおわれています。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-27",
+      "statement": "川は高い土地から低い土地へ向かって下流に流れる。",
+      "truth": true,
+      "explanation": "その通り！重力が川の水を湖や海のある低いほうへ引っぱります。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-28",
+      "statement": "方位磁針では、東と西はすぐ隣り合って並んでいる。",
+      "truth": false,
+      "explanation": "ちがいます！東と西は方位磁針の反対側にあります。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-29",
+      "question": "それぞれを「陸」か「水」に分類してください。",
+      "categories": ["陸", "水"],
+      "items": [
+        { "id": "geo-l1-29-1", "label": "山", "category": "陸", "explanation": "山は岩でできた高い陸地です。" },
+        { "id": "geo-l1-29-2", "label": "海", "category": "水", "explanation": "海は塩水でできたとても大きな水の広がりです。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-30",
+      "question": "それぞれの場所を「暑い場所」か「寒い場所」に分類してください。",
+      "categories": ["暑い場所", "寒い場所"],
+      "items": [
+        { "id": "geo-l1-30-1", "label": "サハラ砂漠", "category": "暑い場所", "explanation": "サハラ砂漠は日差しが強く、日中はとても暑くなります。" },
+        { "id": "geo-l1-30-2", "label": "北極", "category": "寒い場所", "explanation": "北極は凍えるほど寒く、海氷でおおわれています。" }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-01",
+      "question": "地球にはいくつの大陸がありますか？",
+      "answers": [
+        { "label": "7つ", "correct": true, "message": "正解！アジア、アフリカ、北アメリカ、南アメリカ、南極、ヨーロッパ、オーストラリアの7つの大陸があります。" },
+        { "label": "5つ", "correct": false, "message": "大洋は5つですが、大陸は7つです。" },
+        { "label": "9つ", "correct": false, "message": "もう一度数えてみましょう。地球には7つの大陸があります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-02",
+      "question": "面積と人口の両方で最も大きい大陸はどれですか？",
+      "answers": [
+        { "label": "ヨーロッパ", "correct": false, "message": "ヨーロッパは比較的小さな大陸のひとつです。" },
+        { "label": "アジア", "correct": true, "message": "正解！アジアは最大の大陸で、世界の半数以上の人々が暮らしています。" },
+        { "label": "オーストラリア", "correct": false, "message": "オーストラリアは最も小さい大陸です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-03",
+      "question": "地球上で最も大きく、最も深い海（大洋）はどれですか？",
+      "answers": [
+        { "label": "大西洋", "correct": false, "message": "大西洋は2番目に大きな大洋です。" },
+        { "label": "インド洋", "correct": false, "message": "インド洋は大西洋や太平洋よりも小さいです。" },
+        { "label": "太平洋", "correct": true, "message": "大正解！太平洋は地球の表面の約3分の1を占めています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-04",
+      "question": "北極と南極のちょうど真ん中で、地球のまわりを一周する架空の線を何と呼びますか？",
+      "answers": [
+        { "label": "赤道", "correct": true, "message": "正解！赤道は地球を北半球と南半球の2つに分けます。" },
+        { "label": "国境", "correct": false, "message": "国境は国と国を分ける線であり、地球を南北に分けるものではありません。" },
+        { "label": "海岸線", "correct": false, "message": "海岸線は陸と海が接する線です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-05",
+      "question": "エッフェル塔を見に行くとしたら、どの大陸に行きますか？",
+      "answers": [
+        { "label": "アフリカ", "correct": false, "message": "エッフェル塔はヨーロッパにあるフランスに建っています。" },
+        { "label": "ヨーロッパ", "correct": true, "message": "その通り！エッフェル塔はヨーロッパのフランス・パリにあります。" },
+        { "label": "南アメリカ", "correct": false, "message": "南アメリカはパリから大西洋を隔てた反対側にあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-06",
+      "question": "1つの国でありながら大陸でもある場所はどれですか？",
+      "answers": [
+        { "label": "アジア", "correct": false, "message": "アジアには50近くの国があります。" },
+        { "label": "アフリカ", "correct": false, "message": "アフリカには54の国があります。" },
+        { "label": "オーストラリア", "correct": true, "message": "いいね！オーストラリアは1つの国であると同時に最も小さい大陸でもあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-07",
+      "question": "溶岩や火山灰を噴出する開口部（火口）を持つ山を何と呼びますか？",
+      "answers": [
+        { "label": "火山", "correct": true, "message": "大正解！火山はマグマや溶岩と呼ばれる溶けた岩石を噴き出します。" },
+        { "label": "台地", "correct": false, "message": "台地（高原）は噴火のない平らな頂上を持つ高地です。" },
+        { "label": "半島", "correct": false, "message": "半島は三方を水に囲まれた土地のことです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-08",
+      "question": "地図上で記号や色が何を意味しているかを説明する部分を何と呼びますか？",
+      "answers": [
+        { "label": "タイトル", "correct": false, "message": "タイトルはその地図が全体として何を示しているかを伝えます。" },
+        { "label": "凡例", "correct": true, "message": "正解！凡例（地図記号の解説）を見れば、それぞれの記号の意味がわかります。" },
+        { "label": "グリッド", "correct": false, "message": "グリッドは地図上のマス目の位置を探すのに使います。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-09",
+      "question": "万里の長城がある国はどれですか？",
+      "answers": [
+        { "label": "ブラジル", "correct": false, "message": "ブラジルは南アメリカにあり、アマゾン川で有名です。" },
+        { "label": "エジプト", "correct": false, "message": "エジプトは大ピラミッドで有名です。" },
+        { "label": "中国", "correct": true, "message": "正解！万里の長城は中国を数千キロにわたって伸びています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-10",
+      "question": "最も冷たく、北極のまわりに広がっている大洋はどれですか？",
+      "answers": [
+        { "label": "北極海", "correct": true, "message": "正解！北極海は最も小さく、最も冷たい大洋です。" },
+        { "label": "インド洋", "correct": false, "message": "インド洋はアジアやアフリカの近くにある、ほとんどが暖かい海です。" },
+        { "label": "大西洋", "correct": false, "message": "大西洋はアメリカ大陸とヨーロッパ・アフリカの間に広がっています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-11",
+      "question": "古代のギザの大ピラミッドはどの国に建っていますか？",
+      "answers": [
+        { "label": "メキシコ", "correct": false, "message": "メキシコには古代マヤやアステカのピラミッドがありますが、ギザではありません。" },
+        { "label": "エジプト", "correct": true, "message": "よくできました！ギザはエジプトのナイル川沿いにあります。" },
+        { "label": "インド", "correct": false, "message": "インドはタージ・マハルで有名です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-12",
+      "question": "地図の「縮尺」は、何を知るために役立ちますか？",
+      "answers": [
+        { "label": "天気", "correct": false, "message": "天気を表すのは雨や晴れの記号であり、縮尺ではありません。" },
+        { "label": "人口", "correct": false, "message": "人口はそこに住んでいる人の数を表します。" },
+        { "label": "実際の距離", "correct": true, "message": "正解！縮尺を使うと、地図上のセンチメートルを実際のキロメートルに換算できます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-13",
+      "question": "最大の熱帯砂漠（サハラ砂漠）があり、54の国がある大陸はどれですか？",
+      "answers": [
+        { "label": "アフリカ", "correct": true, "message": "大正解！アフリカは国の数が最も多く、広大なサハラ砂漠があります。" },
+        { "label": "南極", "correct": false, "message": "南極には国がなく、冷たい氷の砂漠です。" },
+        { "label": "北アメリカ", "correct": false, "message": "北アメリカには23の国がありますが、サハラ砂漠はありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-14",
+      "question": "北アメリカとヨーロッパを隔てている大洋はどれですか？",
+      "answers": [
+        { "label": "南極海", "correct": false, "message": "南極海は南極大陸のまわりを取り囲んでいます。" },
+        { "label": "大西洋", "correct": true, "message": "正解！船や飛行機は北アメリカとヨーロッパの間で大西洋を横断します。" },
+        { "label": "インド洋", "correct": false, "message": "インド洋はアフリカ・アジア・オーストラリアの間にあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-15",
+      "question": "海の中で近くに集まった多くの島の集まりを何と呼びますか？",
+      "answers": [
+        { "label": "峡谷", "correct": false, "message": "峡谷は川によって削られた深い谷です。" },
+        { "label": "オアシス", "correct": false, "message": "オアシスは砂漠の中で水が湧き、植物が育つ場所です。" },
+        { "label": "群島（列島）", "correct": true, "message": "すごい！日本やハワイなどは群島（列島）の例です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-16",
+      "question": "アメリカのニューヨーク港に建っている有名な建造物はどれですか？",
+      "answers": [
+        { "label": "自由の女神", "correct": true, "message": "正解！自由の女神像はニューヨークのリバティ島に建っています。" },
+        { "label": "ビッグ・ベン", "correct": false, "message": "ビッグ・ベンの時計塔はイギリスのロンドンにあります。" },
+        { "label": "コロッセオ", "correct": false, "message": "コロッセオはイタリアのローマにある古代の円形闘技場です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-17",
+      "question": "定住者のいる都市や国が存在しない大陸はどれですか？",
+      "answers": [
+        { "label": "南アメリカ", "correct": false, "message": "南アメリカには12の国があり、サンパウロなどの巨大都市があります。" },
+        { "label": "南極", "correct": true, "message": "正解！南極では科学者たちが観測基地に一時的に滞在するだけです。" },
+        { "label": "ヨーロッパ", "correct": false, "message": "ヨーロッパには40以上の国と多くの歴史的な都市があります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-18",
+      "question": "地図上で東西南北を示す図柄を何と呼びますか？",
+      "answers": [
+        { "label": "地図の枠線", "correct": false, "message": "枠線は地図の端を囲む線にすぎません。" },
+        { "label": "索引", "correct": false, "message": "索引は地名を五十音順やアルファベット順に並べた一覧です。" },
+        { "label": "方位記号", "correct": true, "message": "その通り！方位記号（コンパスローズ）は地図上の基本方位を示します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-19",
+      "question": "中国の東に位置し、富士山で知られる大きな島国はどれですか？",
+      "answers": [
+        { "label": "日本", "correct": true, "message": "よくできました！日本は雪をかぶった富士山のある島国です。" },
+        { "label": "ブラジル", "correct": false, "message": "ブラジルは南アメリカにある大きな国で、島国ではありません。" },
+        { "label": "カナダ", "correct": false, "message": "カナダは北アメリカにあり、中国の東にはありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-20",
+      "question": "フロリダやイタリアのように、三方を水に囲まれた土地を何と呼びますか？",
+      "answers": [
+        { "label": "島", "correct": false, "message": "島は四方すべてを水に囲まれた土地です。" },
+        { "label": "半島", "correct": true, "message": "正解！半島は海に突き出し、一方だけが本土とつながっています。" },
+        { "label": "三角州", "correct": false, "message": "三角州（デルタ）は河口に土砂が堆積してできた地形です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-21",
+      "question": "氷におおわれた南極大陸を取り囲んでいる大洋はどれですか？",
+      "answers": [
+        { "label": "北極海", "correct": false, "message": "北極海は地球の反対側、北極のまわりにあります。" },
+        { "label": "大西洋", "correct": false, "message": "大西洋はもっと北のほうで南極海と接しています。" },
+        { "label": "南極海", "correct": true, "message": "正解！南極海（南氷洋）は南極大陸のまわりをぐるりと囲んでいます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-22",
+      "question": "政治地図（行政地図）で、国のあいだに引かれた破線や実線はふつう何を示していますか？",
+      "answers": [
+        { "label": "国境", "correct": true, "message": "正解！政治地図は国や州などの境界（国境）を示します。" },
+        { "label": "川", "correct": false, "message": "川はふつう曲がりくねった青い線で描かれます。" },
+        { "label": "雲", "correct": false, "message": "国の地図に雲は描かれません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-23",
+      "question": "インドのアグラにある有名な白い大理石の霊廟（記念碑）はどれですか？",
+      "answers": [
+        { "label": "マチュ・ピチュ", "correct": false, "message": "マチュ・ピチュはペルーにある古代インカ帝国の遺跡です。" },
+        { "label": "タージ・マハル", "correct": true, "message": "正解！タージ・マハルはインドの世界的に有名な歴史的建造物です。" },
+        { "label": "シドニー・オペラハウス", "correct": false, "message": "シドニー・オペラハウスはオーストラリアにあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-24",
+      "question": "北アメリカにあり、カエデの葉が描かれた赤と白の国旗を持つ国はどれですか？",
+      "answers": [
+        { "label": "メキシコ", "correct": false, "message": "メキシコの国旗は緑・白・赤で、中央にワシが描かれています。" },
+        { "label": "アメリカ合衆国", "correct": false, "message": "アメリカの国旗は星としま模様（星条旗）です。" },
+        { "label": "カナダ", "correct": true, "message": "大正解！カナダの国旗には鮮やかな赤いカエデの葉が描かれています。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-25",
+      "statement": "赤道近くの地域は、おおむね一年中暖かい。",
+      "truth": true,
+      "explanation": "その通り！赤道付近では一年を通して太陽光が強く当たるため、気温が暖かく保たれます。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-26",
+      "statement": "グリーンランドは7つの大陸のうちの1つである。",
+      "truth": false,
+      "explanation": "ちがいます！グリーンランドは世界最大の島で、地理的には北アメリカ大陸の一部です。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-27",
+      "statement": "地球上の火山はすべて乾いた陸地にだけ存在する。",
+      "truth": false,
+      "explanation": "ちがいます！何千もの活火山が深い海底で噴火しています。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-28",
+      "statement": "インド洋という名前は、インドという国名に由来している。",
+      "truth": true,
+      "explanation": "その通り！インドの大きな三角形の半島がインド洋に深く突き出しています。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-29",
+      "question": "それぞれの名前を「大陸」か「大洋」に分類してください。",
+      "categories": ["大陸", "大洋"],
+      "items": [
+        { "id": "geo-l2-29-1", "label": "南アメリカ", "category": "大陸", "explanation": "南アメリカは7つの大陸の1つです。" },
+        { "id": "geo-l2-29-2", "label": "大西洋", "category": "大洋", "explanation": "大西洋は地球上で2番目に大きな大洋です。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-30",
+      "question": "それぞれの建造物を「ヨーロッパ」か「アジア」に分類してください。",
+      "categories": ["ヨーロッパ", "アジア"],
+      "items": [
+        { "id": "geo-l2-30-1", "label": "コロッセオ", "category": "ヨーロッパ", "explanation": "コロッセオはヨーロッパのイタリア・ローマにあります。" },
+        { "id": "geo-l2-30-2", "label": "万里の長城", "category": "アジア", "explanation": "万里の長城はアジアの中国にあります。" }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-01",
+      "question": "日本の首都はどこですか？",
+      "answers": [
+        { "label": "東京", "correct": true, "message": "正解！東京は日本の首都であり、世界最大の都市圏です。" },
+        { "label": "京都", "correct": false, "message": "京都はかつての日本の都ですが、現在の首都ではありません。" },
+        { "label": "大阪", "correct": false, "message": "大阪は日本の主要な港湾都市ですが、首都ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-02",
+      "question": "地球上で最も流量（水の量）が多い川はどれですか？",
+      "answers": [
+        { "label": "ナイル川", "correct": false, "message": "ナイル川はアフリカ最長の川ですが、水量はアマゾン川のほうがはるかに多いです。" },
+        { "label": "アマゾン川", "correct": true, "message": "正解！アマゾン川は世界中の川から海に流れ込む水のおよそ5分の1を占めています。" },
+        { "label": "ドナウ川", "correct": false, "message": "ドナウ川はヨーロッパを流れる川で、ずっと小さいです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-03",
+      "question": "南アメリカの西端に沿って連なる山脈はどれですか？",
+      "answers": [
+        { "label": "アルプス山脈", "correct": false, "message": "アルプス山脈はヨーロッパ中南部に広がっています。" },
+        { "label": "ロッキー山脈", "correct": false, "message": "ロッキー山脈は北アメリカ西部にあります。" },
+        { "label": "アンデス山脈", "correct": true, "message": "大正解！アンデス山脈は世界で最も長い大陸山脈です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-04",
+      "question": "オーストラリアの首都はどこですか？",
+      "answers": [
+        { "label": "キャンベラ", "correct": true, "message": "よくできました！キャンベラはシドニーとメルボルンの間に計画都市として作られた首都です。" },
+        { "label": "シドニー", "correct": false, "message": "シドニーはオーストラリア最大の都市ですが、首都ではありません。" },
+        { "label": "メルボルン", "correct": false, "message": "メルボルンは主要な文化都市ですが、首都ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-05",
+      "question": "経度0°にあり、イギリスのグリニッジを通る基準線は何ですか？",
+      "answers": [
+        { "label": "赤道", "correct": false, "message": "赤道は経度ではなく緯度0°の線です。" },
+        { "label": "本初子午線", "correct": true, "message": "正解！本初子午線は東半球と西半球を分ける基準線です。" },
+        { "label": "北回帰線", "correct": false, "message": "北回帰線はおよそ北緯23.5°にある緯線です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-06",
+      "question": "アジアで最も長い川はどれですか？",
+      "answers": [
+        { "label": "ガンジス川", "correct": false, "message": "ガンジス川はインドの重要な大河ですが、長江より短いです。" },
+        { "label": "メコン川", "correct": false, "message": "メコン川は東南アジアを流れ、長江より短いです。" },
+        { "label": "長江", "correct": true, "message": "正解！中国を約6,300 kmにわたって流れる長江がアジア最長の川です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-07",
+      "question": "地球最高峰のエベレスト山が位置する山脈はどれですか？",
+      "answers": [
+        { "label": "ヒマラヤ山脈", "correct": true, "message": "正解！エベレストはヒマラヤ山脈にあり、標高8,849 mです。" },
+        { "label": "アルプス山脈", "correct": false, "message": "ヨーロッパのアルプス山脈の最高峰はモンブランです。" },
+        { "label": "ウラル山脈", "correct": false, "message": "ウラル山脈はヨーロッパとアジアの境界にある低い山脈です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-08",
+      "question": "緯線はどの基準線から北または南への距離を測るものですか？",
+      "answers": [
+        { "label": "日付変更線", "correct": false, "message": "国際日付変更線は経度180°付近にあります。" },
+        { "label": "赤道", "correct": true, "message": "正解！緯度は赤道の0°から両極の90°までで表されます。" },
+        { "label": "本初子午線", "correct": false, "message": "本初子午線から東西に測るのは経度です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-09",
+      "question": "ブラジルの首都はどこですか？",
+      "answers": [
+        { "label": "リオデジャネイロ", "correct": false, "message": "リオは1960年までブラジルの首都でしたが、その後内陸へ移されました。" },
+        { "label": "サンパウロ", "correct": false, "message": "サンパウロはブラジル最大の都市ですが、首都ではありません。" },
+        { "label": "ブラジリア", "correct": true, "message": "いいね！ブラジリアは1960年に計画都市としてブラジルの首都になりました。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-10",
+      "question": "北回帰線と南回帰線のあいだに位置する気候帯はどれですか？",
+      "answers": [
+        { "label": "熱帯", "correct": true, "message": "正解！熱帯は直射日光を強く受け、冬の霜が降りない気候帯です。" },
+        { "label": "寒帯", "correct": false, "message": "寒帯は北極圏・南極圏の内側に位置します。" },
+        { "label": "温帯", "correct": false, "message": "温帯は回帰線と極圏のあいだに位置します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-11",
+      "question": "4つの半球（北半球・南半球・東半球・西半球）すべてにまたがっている大陸はどれですか？",
+      "answers": [
+        { "label": "ヨーロッパ", "correct": false, "message": "ヨーロッパはすべて北半球に位置しています。" },
+        { "label": "アフリカ", "correct": true, "message": "すばらしい！アフリカ大陸は赤道と本初子午線の両方が通っています。" },
+        { "label": "北アメリカ", "correct": false, "message": "北アメリカは北半球と西半球にあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-12",
+      "question": "地中海に向かって北へ流れるアフリカの川はどれですか？",
+      "answers": [
+        { "label": "コンゴ川", "correct": false, "message": "コンゴ川は西へ向かって大西洋に流れ込みます。" },
+        { "label": "ザンベジ川", "correct": false, "message": "ザンベジ川は東へ向かってインド洋に流れ込みます。" },
+        { "label": "ナイル川", "correct": true, "message": "正解！ナイル川はスーダンとエジプトを通って北へ流れ、地中海に注ぎます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-13",
+      "question": "カナダの首都はどこですか？",
+      "answers": [
+        { "label": "オタワ", "correct": true, "message": "正解！オタワはオンタリオ州のオタワ川沿いにあります。" },
+        { "label": "トロント", "correct": false, "message": "トロントはカナダ最大の都市ですが、国の首都ではありません。" },
+        { "label": "バンクーバー", "correct": false, "message": "バンクーバーは太平洋側の主要な港湾都市ですが、首都ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-14",
+      "question": "フランスやイタリアからスイス、オーストリアへと連なるヨーロッパの山脈はどれですか？",
+      "answers": [
+        { "label": "ピレネー山脈", "correct": false, "message": "ピレネー山脈はフランスとスペインの国境を成しています。" },
+        { "label": "アルプス山脈", "correct": true, "message": "その通り！アルプス山脈は中央ヨーロッパを三日月状に連なっています。" },
+        { "label": "カルパティア山脈", "correct": false, "message": "カルパティア山脈は中東欧にかけて弧を描いて伸びています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-15",
+      "question": "春・夏・秋・冬の四季がはっきりしている地域が多い気候帯はどれですか？",
+      "answers": [
+        { "label": "寒帯", "correct": false, "message": "寒帯はほぼ一年中寒い気候です。" },
+        { "label": "熱帯", "correct": false, "message": "熱帯には寒い冬がなく、通常は雨季と乾季に分かれます。" },
+        { "label": "温帯", "correct": true, "message": "正解！中緯度の温帯では4つの季節がはっきりと現れます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-16",
+      "question": "大韓民国（韓国）の首都はどこですか？",
+      "answers": [
+        { "label": "ソウル", "correct": true, "message": "大正解！ソウルは漢江（ハンガン）沿いにある韓国の首都です。" },
+        { "label": "釜山", "correct": false, "message": "釜山は韓国最大の港湾都市ですが、首都ではありません。" },
+        { "label": "平壌", "correct": false, "message": "平壌は朝鮮民主主義人民共和国（北朝鮮）の首都です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-17",
+      "question": "本初子午線から東または西へどれだけ離れているかを表す座標は何ですか？",
+      "answers": [
+        { "label": "緯度", "correct": false, "message": "緯度は赤道から南北への角度を表します。" },
+        { "label": "経度", "correct": true, "message": "正解！経線は極から極へと伸び、東西の位置を表します。" },
+        { "label": "標高", "correct": false, "message": "標高は海面からの高さを表します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-18",
+      "question": "エジプトの首都はどの都市ですか？",
+      "answers": [
+        { "label": "アレクサンドリア", "correct": false, "message": "アレクサンドリアはエジプトの有名な地中海の港湾都市ですが、首都ではありません。" },
+        { "label": "ルクソール", "correct": false, "message": "ルクソールはエジプト南部の古代神殿で知られる都市です。" },
+        { "label": "カイロ", "correct": true, "message": "正解！カイロはナイル川のデルタ近くにあるエジプトの首都です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-19",
+      "question": "アメリカ合衆国とメキシコの国境の大部分を形成している北アメリカの川はどれですか？",
+      "answers": [
+        { "label": "リオ・グランデ川", "correct": true, "message": "正解！メキシコではリオ・ブラボと呼ばれ、テキサス州とメキシコの境を流れています。" },
+        { "label": "ミシシッピ川", "correct": false, "message": "ミシシッピ川はアメリカ合衆国の中央部を南へ流れています。" },
+        { "label": "セントローレンス川", "correct": false, "message": "セントローレンス川はアメリカとカナダの国境付近を流れています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-20",
+      "question": "北半球が夏のとき、南半球はどの季節になりますか？",
+      "answers": [
+        { "label": "夏", "correct": false, "message": "地軸の傾きにより、両半球の季節は反対になります。" },
+        { "label": "冬", "correct": true, "message": "その通り！北半球が太陽に傾いているとき、南半球は太陽から離れる向きになります。" },
+        { "label": "春", "correct": false, "message": "片方の半球の春は、もう片方の半球の秋にあたります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-21",
+      "question": "ケニアの首都はどこですか？",
+      "answers": [
+        { "label": "モンバサ", "correct": false, "message": "モンバサはインド洋に面したケニアの主要沿岸都市です。" },
+        { "label": "アディスアベバ", "correct": false, "message": "アディスアベバは隣国エチオピアの首都です。" },
+        { "label": "ナイロビ", "correct": true, "message": "正解！ナイロビはケニアの首都であり最大の都市です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-22",
+      "question": "南緯23.5°付近を示す緯線はどれですか？",
+      "answers": [
+        { "label": "南回帰線", "correct": true, "message": "正解！南回帰線（やぎ座回帰線）はおよそ南緯23.5°に位置します。" },
+        { "label": "北回帰線", "correct": false, "message": "北回帰線はおよそ北緯23.5°に位置します。" },
+        { "label": "北極圏", "correct": false, "message": "北極圏ははるか北の北緯66.5°に位置します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-23",
+      "question": "オーストリア、ハンガリー、ルーマニアなど10か国を流れるヨーロッパの大河はどれですか？",
+      "answers": [
+        { "label": "テムズ川", "correct": false, "message": "テムズ川はイングランド南部だけを流れています。" },
+        { "label": "ドナウ川", "correct": true, "message": "よくできました！ドナウ川は世界で最も多くの国を通過する川です。" },
+        { "label": "セーヌ川", "correct": false, "message": "セーヌ川はフランスのパリを流れる川です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-24",
+      "question": "北極点から南極点まで、緯度は何度離れていますか？",
+      "answers": [
+        { "label": "90度", "correct": false, "message": "90°は赤道から片方の極までの距離にすぎません。" },
+        { "label": "360度", "correct": false, "message": "360°は地球をぐるりと一周した角度です。" },
+        { "label": "180度", "correct": true, "message": "大正解！北緯90°から南緯90°までは合計180度の緯度差があります。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-25",
+      "statement": "緯線は赤道と平行に走っており、互いに交わることはない。",
+      "truth": true,
+      "explanation": "その通り！そのため緯線は英語で「parallels（平行線）」とも呼ばれます。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-26",
+      "statement": "イスタンブールはトルコの首都である。",
+      "truth": false,
+      "explanation": "ちがいます！イスタンブールはトルコ最大の都市ですが、首都はアンカラです。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-27",
+      "statement": "ヒマラヤ山脈は現在も少しずつ高くなり続けている。",
+      "truth": true,
+      "explanation": "その通り！インドプレートが現在も北へ向かってユーラシアプレートを押し続けています。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-28",
+      "statement": "南アメリカ大陸のすべての地点は南半球に位置している。",
+      "truth": false,
+      "explanation": "ちがいます！コロンビアやベネズエラ、ブラジル北部などの南アメリカ北部は赤道より北にあります。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-29",
+      "question": "それぞれを「首都」か「山脈」に分類してください。",
+      "categories": ["首都", "山脈"],
+      "items": [
+        { "id": "geo-l3-29-1", "label": "オタワ", "category": "首都", "explanation": "オタワはカナダの首都です。" },
+        { "id": "geo-l3-29-2", "label": "アンデス", "category": "山脈", "explanation": "アンデスは南アメリカ西部に連なる大山脈です。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-30",
+      "question": "それぞれの用語を「緯度」か「経度」に分類してください。",
+      "categories": ["緯度", "経度"],
+      "items": [
+        { "id": "geo-l3-30-1", "label": "赤道", "category": "緯度", "explanation": "赤道は緯度0°の線です。" },
+        { "id": "geo-l3-30-2", "label": "本初子午線", "category": "経度", "explanation": "本初子午線は経度0°の線です。" }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-01",
+      "question": "収束型境界で、密度の大きい海洋地殻と軽い大陸地殻がぶつかると何が起きますか？",
+      "answers": [
+        { "label": "沈み込み", "correct": true, "message": "正解！重い海洋プレートが大陸プレートの下に沈み込み、海溝や火山帯を作ります。" },
+        { "label": "海底拡大", "correct": false, "message": "海底拡大はプレートが互いに離れる発散型境界で起こります。" },
+        { "label": "トランスフォーム断層", "correct": false, "message": "トランスフォーム断層はプレートどうしが水平にすれ違うときに生じます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-02",
+      "question": "永久凍土と呼ばれる凍った下層土を持ち、夏がとても短いバイオームはどれですか？",
+      "answers": [
+        { "label": "サバンナ", "correct": false, "message": "サバンナは一年中気温が高い熱帯の草原です。" },
+        { "label": "ツンドラ", "correct": true, "message": "正解！北極ツンドラや高山ツンドラには木のない平原と永久凍土があります。" },
+        { "label": "硬葉樹林", "correct": false, "message": "チャパラル（硬葉低木林）は温暖な地中海性気候の低木地帯です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-03",
+      "question": "同緯度のカナダ東部と比べて、西ヨーロッパの冬をはるかに穏やかに保っている暖かい大西洋の海流はどれですか？",
+      "answers": [
+        { "label": "フンボルト海流", "correct": false, "message": "フンボルト海流は南アメリカ西岸を流れる冷たい太平洋の海流です。" },
+        { "label": "ラブラドル海流", "correct": false, "message": "ラブラドル海流はカナダ東部沖を南下する冷たい北極由来の海流です。" },
+        { "label": "メキシコ湾流", "correct": true, "message": "大正解！メキシコ湾流と北大西洋海流が暖かい熱帯の海水を北東へ運んでいます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-04",
+      "question": "人口転換モデルにおいて、出生率が高く死亡率が急激に下がり、人口が急増するのはどの段階ですか？",
+      "answers": [
+        { "label": "第2段階", "correct": true, "message": "正解！衛生環境・食料・医療の改善により、第2段階では死亡率が大きく低下します。" },
+        { "label": "第1段階", "correct": false, "message": "第1段階では出生率も死亡率も高く、人口増加はゆるやかです。" },
+        { "label": "第4段階", "correct": false, "message": "第4段階では出生率と死亡率の両方が低くなります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-05",
+      "question": "流域（集水域）とは何ですか？",
+      "answers": [
+        { "label": "給水塔", "correct": false, "message": "給水塔は人工の貯水施設であり、自然の地形ではありません。" },
+        { "label": "水が流れ込む土地", "correct": true, "message": "正解！降った雨や雪解け水が1つの共通の川や湾に集まる土地の範囲を指します。" },
+        { "label": "深い海溝", "correct": false, "message": "海溝は海の下にある沈み込み帯の谷です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-06",
+      "question": "大西洋中央海嶺のような中央海嶺を生み出すプレート境界の種類はどれですか？",
+      "answers": [
+        { "label": "収束型", "correct": false, "message": "収束型境界ではプレートが離れるのではなく押し合います。" },
+        { "label": "トランスフォーム型", "correct": false, "message": "トランスフォーム型境界では新しい海洋地殻を作らずに横ずれします。" },
+        { "label": "発散型", "correct": true, "message": "その通り！発散型境界でプレートが離れると、上昇したマグマが新しい海洋地殻を作ります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-07",
+      "question": "人口が1,000万人以上の都市を指す言葉は何ですか？",
+      "answers": [
+        { "label": "メガシティ", "correct": true, "message": "正解！東京、デリー、サンパウロなどはメガシティです。" },
+        { "label": "首位都市", "correct": false, "message": "首位都市（プライメイトシティ）は1,000万人という基準に関わらず、第2の都市より突出して大きい都市を指します。" },
+        { "label": "エッジシティ", "correct": false, "message": "エッジシティは従来の都心の外側に発達した郊外のビジネス拠点です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-08",
+      "question": "ペルーとチリの沿岸を北上し、豊かな漁業資源を支えている寒流はどれですか？",
+      "answers": [
+        { "label": "黒潮", "correct": false, "message": "黒潮は日本付近を流れる暖かい西太平洋の海流です。" },
+        { "label": "フンボルト海流", "correct": true, "message": "正解！フンボルト（ペルー）海流の冷たい湧昇流が膨大なカタクチイワシの群れを養います。" },
+        { "label": "アガラス海流", "correct": false, "message": "アガラス海流はアフリカ南東部沖を流れる暖かいインド洋の海流です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-09",
+      "question": "地中海と紅海を直接結んでいる人工の水路はどれですか？",
+      "answers": [
+        { "label": "パナマ運河", "correct": false, "message": "パナマ運河は大西洋と太平洋を結んでいます。" },
+        { "label": "キール運河", "correct": false, "message": "キール運河はドイツで北海とバルト海を結んでいます。" },
+        { "label": "スエズ運河", "correct": true, "message": "大正解！1869年に開通したスエズ運河により、船はアフリカを回らずに欧州とアジアを行き来できます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-10",
+      "question": "トウヒやマツなどの針葉樹が優占し、陸上で最大の面積を持つバイオームはどれですか？",
+      "answers": [
+        { "label": "タイガ", "correct": true, "message": "正解！北方針葉樹林（タイガ）はカナダ北部、スカンジナビア、ロシアに広がっています。" },
+        { "label": "熱帯雨林", "correct": false, "message": "熱帯雨林は生物多様性が最も高いですが、面積ではタイガに及びません。" },
+        { "label": "温帯草原", "correct": false, "message": "草原は常緑の針葉樹ではなくイネ科の草本が中心です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-11",
+      "question": "東アジアと地中海世界を結んでいた古代の陸上交易路網はどれですか？",
+      "answers": [
+        { "label": "琥珀の道", "correct": false, "message": "琥珀の道は主にバルト海とイタリアを結んでいた道です。" },
+        { "label": "シルクロード", "correct": true, "message": "正解！シルクロードはユーラシア大陸を横断して絹・香辛料・紙・文化を運びました。" },
+        { "label": "オレゴン・トレイル", "correct": false, "message": "オレゴン・トレイルは19世紀のアメリカにおける移住路です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-12",
+      "question": "山脈の風下側に「雨陰砂漠」ができる原因は何ですか？",
+      "answers": [
+        { "label": "海の潮汐", "correct": false, "message": "潮汐は月や太陽の引力によるもので、山脈が原因ではありません。" },
+        { "label": "高温のマグマ", "correct": false, "message": "地下のマグマが山の空気を乾燥させるわけではありません。" },
+        { "label": "乾いた下降気流", "correct": true, "message": "正解！風上側で冷えて雨を降らせた空気が、風下側では暖かく乾いた風となって吹き降ります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-13",
+      "question": "ヒートアイランド現象で、都市部が周辺の農村部より暖かくなりやすいのはなぜですか？",
+      "answers": [
+        { "label": "暗い舗装面", "correct": true, "message": "正解！アスファルトやコンクリート・排熱が熱を蓄え、日陰を作る樹木も少ないためです。" },
+        { "label": "標高が高い", "correct": false, "message": "標高が高いと空気は暖かくなるのではなく冷たくなります。" },
+        { "label": "川が多い", "correct": false, "message": "水域は通常、都市を熱するのではなく気温変化を和らげます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-14",
+      "question": "ある流域と隣の流域を隔てる地形上の境界を何と呼びますか？",
+      "answers": [
+        { "label": "氾濫原", "correct": false, "message": "氾濫原は流路のわきにある平らな谷底の土地です。" },
+        { "label": "分水界", "correct": true, "message": "その通り！尾根や高地の分水界によって、雨が別々の水系へと流れ分かれます。" },
+        { "label": "三角江", "correct": false, "message": "三角江（エスチュアリー）は河口で潮汐の塩水と混ざる場所です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-15",
+      "question": "ヒマラヤ山脈の南にある三角形のインド亜大陸から成るアジアの地域はどれですか？",
+      "answers": [
+        { "label": "東南アジア", "correct": false, "message": "東南アジアにはインドシナ半島やマレー諸島が含まれます。" },
+        { "label": "中央アジア", "correct": false, "message": "中央アジアにはカザフスタンやウズベキスタンなどのステップ地帯が含まれます。" },
+        { "label": "南アジア", "correct": true, "message": "正解！南アジアにはインド、パキスタン、バングラデシュ、ネパール、ブータン、スリランカが含まれます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-16",
+      "question": "カリフォルニア州のサンアンドレアス断層は、どの種類のプレート境界の有名な例ですか？",
+      "answers": [
+        { "label": "トランスフォーム", "correct": true, "message": "正解！太平洋プレートと北アメリカプレートがそこで横方向にすれ違っています。" },
+        { "label": "発散型", "correct": false, "message": "発散型プレート境界では互いに遠ざかる動きをします。" },
+        { "label": "沈み込み型", "correct": false, "message": "沈み込み型では片方のプレートがもう一方の下に潜り込みます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-17",
+      "question": "人口転換モデルの第3段階で、出生率が低下する主な要因は何ですか？",
+      "answers": [
+        { "label": "飢饉の多発", "correct": false, "message": "第3段階の出生率低下は絶え間ない飢饉ではなく経済発展に伴って起こります。" },
+        { "label": "都市化", "correct": true, "message": "正解！都市生活、教育の普及、乳児死亡率の低下、女性の社会進出などにより家族規模が小さくなります。" },
+        { "label": "平均寿命の短縮", "correct": false, "message": "第3段階では平均寿命はさらに延び続けます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-18",
+      "question": "乾燥に強いアカシアの木が点在するアフリカの熱帯草原バイオームはどれですか？",
+      "answers": [
+        { "label": "タイガ", "correct": false, "message": "タイガは寒い北方の針葉樹林です。" },
+        { "label": "ツンドラ", "correct": false, "message": "ツンドラは寒くて木のない地域です。" },
+        { "label": "サバンナ", "correct": true, "message": "大正解！サバンナは雨季と乾季がはっきりしており、草食動物の大きな群れが見られます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-19",
+      "question": "アフリカの角にあり、紅海の入り口であるバブ・エル・マンデブ海峡に面している国はどれですか？",
+      "answers": [
+        { "label": "ジブチ", "correct": true, "message": "正解！ジブチは紅海とアデン湾を結ぶ戦略的な要衝に位置しています。" },
+        { "label": "モロッコ", "correct": false, "message": "モロッコはジブラルタル海峡に近い北西アフリカにあります。" },
+        { "label": "ボツワナ", "correct": false, "message": "ボツワナはアフリカ南部の内陸国です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-20",
+      "question": "人々が農村から町や都市へと移り住む現象を表す言葉は何ですか？",
+      "answers": [
+        { "label": "逆都市化", "correct": false, "message": "逆都市化は都市を離れて農村地域へ戻る動きです。" },
+        { "label": "都市化", "correct": true, "message": "正解！都市化により、国の人口に占める都市居住者の割合が高まります。" },
+        { "label": "砂漠化", "correct": false, "message": "砂漠化は肥沃な土地が砂漠へと劣化していく現象です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-21",
+      "question": "深層の熱塩循環（グローバル・コンベヤーベルト）を駆動している主な要因は何ですか？",
+      "answers": [
+        { "label": "サンゴ礁", "correct": false, "message": "サンゴ礁は浅瀬の生態系であり、地球規模の深層海流を動かすものではありません。" },
+        { "label": "川の三角州", "correct": false, "message": "川の三角州は局地的な沿岸水域にしか影響しません。" },
+        { "label": "海水の密度", "correct": true, "message": "正解！冷たくて塩分の高い水は密度が大きいため極域の海で沈み込み、深層循環を生み出します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-22",
+      "question": "ペルーとチチカカ湖を共有している南アメリカの内陸国はどれですか？",
+      "answers": [
+        { "label": "ボリビア", "correct": true, "message": "正解！ボリビアとペルーはアンデス高地のチチカカ湖を共有しています。" },
+        { "label": "エクアドル", "correct": false, "message": "エクアドルはペルーの北にあり、太平洋に面しています。" },
+        { "label": "ウルグアイ", "correct": false, "message": "ウルグアイはブラジルとアルゼンチンの間の大西洋岸にあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-23",
+      "question": "川が平らで広い海岸平野に入ると、流れの速さと運搬していた土砂はどうなりますか？",
+      "answers": [
+        { "label": "急激に速くなる", "correct": false, "message": "傾斜が緩やかになると重力の働きが弱まり、流れは遅くなります。" },
+        { "label": "土砂を堆積させる", "correct": true, "message": "その通り！遅くなった水は運搬力を失い、シルトなどを堆積させて氾濫原や三角州を作ります。" },
+        { "label": "完全にこおる", "correct": false, "message": "川の流速が落ちたからといって自動的に水はこおりません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-24",
+      "question": "地震や火山噴火が多発するため「環太平洋造山帯（リング・オブ・ファイア）」と呼ばれる地域はどこですか？",
+      "answers": [
+        { "label": "北極海盆", "correct": false, "message": "北極海盆には沈み込み帯の火山はずっと少ないです。" },
+        { "label": "サハラ盆地", "correct": false, "message": "サハラは古く安定した大陸楯状地の上にあります。" },
+        { "label": "太平洋の縁辺部", "correct": true, "message": "大正解！太平洋を取り巻く沈み込み帯には地球の火山の約75%が集中しています。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-25",
+      "statement": "北半球の表層海流は、大きな環流（ジャイア）を作って概ね時計回りに循環する。",
+      "truth": true,
+      "explanation": "その通り！コリオリの力が北半球で動く海流を右向きに曲げるため、時計回りの環流が生まれます。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-26",
+      "statement": "すべての砂漠は、赤道付近に位置していることだけが原因で形成される。",
+      "truth": false,
+      "explanation": "ちがいます！多くの熱帯砂漠は乾燥した下降気流が生じる緯度30°付近にあり、ほかにも雨陰や内陸奥地にできるものがあります。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-27",
+      "statement": "人口転換モデルの第4段階にある国は、通常、高齢化が進み自然増加率がゼロまたは低い。",
+      "truth": true,
+      "explanation": "その通り！低い出生率と長い平均寿命の組み合わせにより、人口ピラミッドは高齢層へシフトします。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-28",
+      "statement": "パナマ運河は、大西洋から太平洋へ向かって厳密に東から西へ走っている。",
+      "truth": false,
+      "explanation": "ちがいます！パナマのS字型の地形のため、大西洋（カリブ海）側から太平洋側へ抜ける船は実際には南東へ進みます。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-29",
+      "question": "それぞれの海流を「寒流」か「暖流」に分類してください。",
+      "categories": ["寒流", "暖流"],
+      "items": [
+        { "id": "geo-l4-29-1", "label": "フンボルト海流", "category": "寒流", "explanation": "フンボルト海流は南極方面からの冷たい水をペルー沖へ北上させます。" },
+        { "id": "geo-l4-29-2", "label": "メキシコ湾流", "category": "暖流", "explanation": "メキシコ湾流は熱帯大西洋の暖かい水を北へ運びます。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-30",
+      "question": "それぞれのプレート現象を「発散型」か「収束型」に分類してください。",
+      "categories": ["発散型", "収束型"],
+      "items": [
+        { "id": "geo-l4-30-1", "label": "中央海嶺", "category": "発散型", "explanation": "プレートが互いに引き離される場所でマグマが上昇し、海嶺が形成されます。" },
+        { "id": "geo-l4-30-2", "label": "沈み込み海溝", "category": "収束型", "explanation": "収束するプレートの片方がもう一方の下に曲がり込んで沈み込む場所に深い海溝ができます。" }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-01",
+      "question": "ケッペンの気候区分において、記号「Csa」はどの気候を表していますか？",
+      "answers": [
+        { "label": "地中海性気候", "correct": true, "message": "正解！'C'は温帯、's'は夏に乾燥、'a'は暑い夏を表し、典型的な地中海性気候です。" },
+        { "label": "熱帯モンスーン気候", "correct": false, "message": "熱帯モンスーン気候はケッペン区分で「Am」と表記されます。" },
+        { "label": "亜寒帯気候", "correct": false, "message": "亜寒帯気候は「Dfc」のように「D」（冷帯・亜寒帯）群に属します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-02",
+      "question": "ペルシャ湾とオマーン湾・アラビア海を結ぶ海上交通の要衝（チョークポイント）はどれですか？",
+      "answers": [
+        { "label": "ボスポラス海峡", "correct": false, "message": "ボスポラス海峡は黒海とマルマラ海を結んでいます。" },
+        { "label": "ホルムズ海峡", "correct": true, "message": "正解！世界の石油液体輸送量のおよそ5分の1がホルムズ海峡を通過します。" },
+        { "label": "マラッカ海峡", "correct": false, "message": "マラッカ海峡はマレーシアとスマトラ島の間にあります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-03",
+      "question": "エルニーニョ現象のとき、太平洋の貿易風と東部太平洋の海面水温はどうなりますか？",
+      "answers": [
+        { "label": "風が弱まらず強まる", "correct": false, "message": "貿易風が強まり東部の海水が冷たくなるのは、エルニーニョではなくラニーニャ現象の特徴です。" },
+        { "label": "湧昇が急増する", "correct": false, "message": "エルニーニョ現象のあいだは、ペルー沖の冷たい栄養塩の湧昇は大きく弱まります。" },
+        { "label": "風が弱まる", "correct": true, "message": "大正解！貿易風が弱まるか逆転し、暖かい海水が南アメリカ側へ東に流れ込みます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-04",
+      "question": "ドリーネや鍾乳洞、伏流水が見られるカルスト地形は、主にどの岩石の化学的溶食によって形成されますか？",
+      "answers": [
+        { "label": "石灰岩", "correct": true, "message": "正解！弱酸性の地下水が石灰岩やドロマイトなどの炭酸塩岩を溶かします。" },
+        { "label": "玄武岩", "correct": false, "message": "玄武岩は火成岩（火山岩）であり、急速な溶食を受けにくいです。" },
+        { "label": "花崗岩", "correct": false, "message": "花崗岩はカルスト洞窟ではなく、主にドーム状地形やトールへ風化します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-05",
+      "question": "ヴァルター・クリスタラーの中心地理論で、隙間や重なりなく商圏を最も効率よくモデル化する図形は何ですか？",
+      "answers": [
+        { "label": "円", "correct": false, "message": "円を並べると隙間ができたり重なったりしてしまいます。" },
+        { "label": "六角形", "correct": true, "message": "正解！正六角形は隙間なく敷き詰められ、円に近い最小移動距離を近似できます。" },
+        { "label": "三角形", "correct": false, "message": "正三角形は六角形よりも角が中心からずっと遠くなります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-06",
+      "question": "インドネシアのスマトラ島とマレー半島を隔て、インド洋と南シナ海を結ぶ海峡はどれですか？",
+      "answers": [
+        { "label": "ベーリング海峡", "correct": false, "message": "ベーリング海峡はシベリアとアラスカを隔てています。" },
+        { "label": "ドーバー海峡", "correct": false, "message": "ドーバー海峡はイギリスとフランスを隔てています。" },
+        { "label": "マラッカ海峡", "correct": true, "message": "正解！マラッカ海峡は地球上で最も交通量の多い航路のひとつです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-07",
+      "question": "地形学において「三日月湖（河跡湖）」とは何ですか？",
+      "answers": [
+        { "label": "切り離された蛇行跡", "correct": true, "message": "正解！川が蛇行のくびれをショートカットすると、残された湾曲部が三日月湖になります。" },
+        { "label": "圏谷湖", "correct": false, "message": "氷河のカール（圏谷）の中にできた湖はターン（圏谷湖）と呼ばれます。" },
+        { "label": "火口湖", "correct": false, "message": "火口湖やカルデラ湖は火山のくぼみに形成されます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-08",
+      "question": "ケッペン気候区分において、可能蒸発散量が降水量を上回る乾燥・半乾燥気候を表す大文字記号はどれですか？",
+      "answers": [
+        { "label": "A群", "correct": false, "message": "A群は湿潤な熱帯気候を表します。" },
+        { "label": "B群", "correct": true, "message": "正解！BWh（熱帯砂漠）やBSk（寒冷ステップ）などがB群に属します。" },
+        { "label": "E群", "correct": false, "message": "E群は極地のツンドラ（ET）および氷雪気候（EF）を表します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-09",
+      "question": "ヨハン・フォン・チューネンの農業立地論で、酪農と近郊園芸が最も内側の圏に配置される理由はどれですか？",
+      "answers": [
+        { "label": "土壌が痩せている", "correct": false, "message": "チューネンは平原全体で土壌の肥沃度が均一であると仮定しました。" },
+        { "label": "地代が安い", "correct": false, "message": "中心都市に最も近い土地ほど競合地代が最も高くなります。" },
+        { "label": "輸送費が高い", "correct": true, "message": "大正解！傷みやすくかさばる品物は輸送費が高いため、市場のすぐ近くに立地する必要があります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-10",
+      "question": "イスタンブールをヨーロッパ側とアジア側に分けながら、黒海とマルマラ海を結ぶトルコの海峡はどれですか？",
+      "answers": [
+        { "label": "ボスポラス海峡", "correct": true, "message": "正解！ダーダネルス海峡とともにボスポラス海峡はトルコ海峡を構成します。" },
+        { "label": "ジブラルタル海峡", "correct": false, "message": "ジブラルタル海峡は地中海と大西洋を結んでいます。" },
+        { "label": "バブ・エル・マンデブ", "correct": false, "message": "バブ・エル・マンデブ海峡は紅海とアデン湾を結んでいます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-11",
+      "question": "氷床の下で形成される流線型の細長いティル（氷礫土）の丘で、急な斜面が氷の流れてきた側を向く氷河地形はどれですか？",
+      "answers": [
+        { "label": "エスカー", "correct": false, "message": "エスカーは氷河底の融氷水流によって堆積した蛇行する砂利の堤です。" },
+        { "label": "ドラムリン", "correct": true, "message": "正解！ドラムリンは氷床の下で「卵を並べた籠」のような群れをなして現れることがあります。" },
+        { "label": "モレーン", "correct": false, "message": "モレーンは氷河の先端や側面に押し出された未分級の岩屑の堤です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-12",
+      "question": "イマニュエル・ウォーラーステインの世界システム論では、世界経済の中で国々はどのように分類されますか？",
+      "answers": [
+        { "label": "第1/第2/第3世界", "correct": false, "message": "第1〜第3世界は冷戦期の地政学的な区分であり、ウォーラーステインの経済的3区分ではありません。" },
+        { "label": "北/南/東", "correct": false, "message": "ウォーラーステインは資本主義世界経済を方位ではなく機能によって分類しました。" },
+        { "label": "中核/半周辺/周辺", "correct": true, "message": "正解！中核・半周辺・周辺という区分が、世界的な生産における不均等な役割を表します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-13",
+      "question": "中国の桂林に見られるような、熱帯のカルスト平原の上に切り立って残った急峻な石灰岩の円錐丘は何ですか？",
+      "answers": [
+        { "label": "タワーカルスト", "correct": true, "message": "正解！タワーカルスト（塔状カルスト・モゴテ）は長期間にわたる熱帯での石灰岩溶食後に形成されます。" },
+        { "label": "ヤルダン", "correct": false, "message": "ヤルダンは乾燥砂漠で風食によって刻まれた細長い稜線です。" },
+        { "label": "インゼルベルク", "correct": false, "message": "インゼルベルク（残丘）はウルルのように通常は花崗岩や片麻岩からなる孤立した岩山です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-14",
+      "question": "ケッペン区分で、シカゴのように夏が暑く年中降水がある湿潤大陸性気候を表す記号はどれですか？",
+      "answers": [
+        { "label": "Af", "correct": false, "message": "「Af」は熱帯雨林気候です。" },
+        { "label": "Dfa", "correct": true, "message": "その通り！「D」は冷帯（大陸性）、「f」は年中降水、「a」は暑い夏を意味します。" },
+        { "label": "Cfb", "correct": false, "message": "「Cfb」はロンドンやシアトルのような西岸海洋性気候です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-15",
+      "question": "1904年のハルフォード・マッキンダーの地政学理論で、世界支配を可能にするとされたユーラシア内陸の地域はどれですか？",
+      "answers": [
+        { "label": "リムランド", "correct": false, "message": "リムランド理論はのちにニコラス・スパイクマンがマッキンダーに対抗して提唱しました。" },
+        { "label": "海洋ベルト", "correct": false, "message": "シーパワー（制海権）理論を主に唱えたのはアルフレッド・セイヤー・マハンです。" },
+        { "label": "ハートランド", "correct": true, "message": "正解！マッキンダーは、資源豊かなユーラシアのハートランドが海洋勢力から隔絶されていると論じました。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-16",
+      "question": "沿岸漂砂が湾の入り口を横切るように砂を堆積させ、潟湖（ラグーン）をほぼ閉じ込めてできる海岸地形はどれですか？",
+      "answers": [
+        { "label": "湾口砂州", "correct": true, "message": "正解！砂嘴が湾の入り口全体にわたって伸びると湾口砂州になります。" },
+        { "label": "海食柱", "correct": false, "message": "海食柱（シースタック）は海食洞のアーチが崩れて残った侵食柱です。" },
+        { "label": "フィヨルド", "correct": false, "message": "フィヨルドはU字型の氷食谷に海水が浸入してできた地形です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-17",
+      "question": "エルニーニョ現象のとき、赤道太平洋上で弱まったり分裂したりする大気循環セルはどれですか？",
+      "answers": [
+        { "label": "極循環セル", "correct": false, "message": "極循環セルは緯度60°以上の高緯度で働きます。" },
+        { "label": "ウォーカー循環", "correct": true, "message": "大正解！東西方向のウォーカー循環では、対流の中心が中央・東部太平洋側へと反転します。" },
+        { "label": "フェレル循環", "correct": false, "message": "フェレル循環は中緯度（30°〜60°）で働く循環です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-18",
+      "question": "地形学において「アイソスタシーによる隆起（後氷期隆起）」とは何を表していますか？",
+      "answers": [
+        { "label": "玄武岩の噴火", "correct": false, "message": "玄武岩の噴火は火山活動であり、地殻の浮力によるものではありません。" },
+        { "label": "砂丘の移動", "correct": false, "message": "砂丘の移動は風による運搬作用です。" },
+        { "label": "地殻の隆起", "correct": true, "message": "正解！重い更新世の氷床が融解したあと、押し下げられていたリソスフェアがゆっくりと浮き上がります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-19",
+      "question": "エルンスト・ラヴェンシュタインの「移動の法則」で定式化された重力モデル的知見はどれですか？",
+      "answers": [
+        { "label": "短距離移動が多い", "correct": true, "message": "正解！ラヴェンシュタインは、多くの移住者が短距離を段階的に移動することを指摘しました。" },
+        { "label": "極地への集中", "correct": false, "message": "人口移動は極地ではなく経済的機会のある場所へ向かいます。" },
+        { "label": "逆流が起きない", "correct": false, "message": "ラヴェンシュタインは、すべての移住の流れには必ず逆方向の流れが生まれると明記しています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-20",
+      "question": "急な山あいの川が平坦な谷に出たところで、砂利や砂を扇形に広く堆積させてできる地形はどれですか？",
+      "answers": [
+        { "label": "自然堤防", "correct": false, "message": "自然堤防は成熟した氾濫原の流路沿いに形成される微高地です。" },
+        { "label": "扇状地", "correct": true, "message": "正解！急激な勾配の低下により網状流の山地河川が粗い堆積物を扇状に落とします。" },
+        { "label": "ケーム", "correct": false, "message": "ケームは氷河の融解によって残された成層漂礫土の丘です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-21",
+      "question": "中心地理論において、財やサービスの「到達範囲（レンジ）」とは何ですか？",
+      "answers": [
+        { "label": "最小必要人口", "correct": false, "message": "事業を維持するために必要な最小限の人口は「閾値（スレッショルド）」です。" },
+        { "label": "利益率", "correct": false, "message": "利益率は会計上の指標であり、クリスタラーの空間変数ではありません。" },
+        { "label": "最大移動距離", "correct": true, "message": "大正解！到達範囲とは、消費者がその財を買うために移動してもよいと考える最大距離のことです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-22",
+      "question": "シチリア島とイタリア本土を隔てている主な海峡はどれですか？",
+      "answers": [
+        { "label": "メッシーナ海峡", "correct": true, "message": "正解！狭いメッシーナ海峡がシチリア島とカラブリア半島を隔てています。" },
+        { "label": "オトラント海峡", "correct": false, "message": "オトラント海峡はイタリア南東部とアルバニアを隔てています。" },
+        { "label": "ボニファチョ海峡", "correct": false, "message": "ボニファチョ海峡はコルシカ島とサルデーニャ島を隔てています。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-23",
+      "question": "まとまった岩塊や土塊が、湾曲したスプーン状のすべり面に沿って回転しながら滑り落ちるマスムーブメントはどれですか？",
+      "answers": [
+        { "label": "土壌クリープ", "correct": false, "message": "土壌クリープは地表の風化層が目に見えないほどゆっくり斜面を下る現象です。" },
+        { "label": "スランプ", "correct": true, "message": "正解！回転性のスランプ（地すべり）は三日月状の滑落崖と傾いた土塊を残します。" },
+        { "label": "落石", "correct": false, "message": "落石は急な崖から岩片がはがれて自由落下する現象です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-24",
+      "question": "ロンドン、バンクーバー、ウェリントン（穏やかで年中湿潤、夏は涼しい）に当てはまるケッペン気候区分はどれですか？",
+      "answers": [
+        { "label": "BWh", "correct": false, "message": "「BWh」はカイロやフェニックスのような暑い亜熱帯砂漠気候です。" },
+        { "label": "Aw", "correct": false, "message": "「Aw」は冬に乾季があるサバナ気候です。" },
+        { "label": "Cfb", "correct": true, "message": "正解！「Cfb」は涼しい夏を持つ海洋性気候（西岸海洋性気候）を表します。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-25",
+      "statement": "順位・規模法則（ランクサイズルール）のもとでは、都市システムで3番目に大きい都市の人口は、最大都市のおよそ3分の1になる。",
+      "truth": true,
+      "explanation": "その通り！ジップの順位・規模法則では、n番目の都市の人口は最大都市の約 1/n になるとされます。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-26",
+      "statement": "エルニーニョ現象は常にペルー沿岸に深刻な干ばつをもたらし、オーストラリア全域に激しいモンスーン洪水を引き起こす。",
+      "truth": false,
+      "explanation": "ちがいます！エルニーニョは通常、ペルーやエクアドル沿岸に大雨と洪水をもたらし、オーストラリア東部やインドネシアに干ばつをもたらします。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-27",
+      "statement": "鍾乳石（つらら石）は洞窟の天井から垂れ下がり、石筍は洞窟の床から上向きに成長する。",
+      "truth": true,
+      "explanation": "その通り！どちらも洞窟内で滴り落ちる水から炭酸カルシウムが沈殿してできる洞窟生成物です。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-28",
+      "statement": "アルフレッド・ウェーバーの最小費用立地論では、清涼飲料水のボトリングのような重量増加型産業は、市場ではなく原材料の近くに立地する傾向がある。",
+      "truth": false,
+      "explanation": "ちがいます！重量増加型産業は重い水や体積を増した製品を長距離輸送するのを避けるため、市場の近くに立地します。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-29",
+      "question": "それぞれの地形を「氷河地形」か「カルスト地形」に分類してください。",
+      "categories": ["氷河地形", "カルスト地形"],
+      "items": [
+        { "id": "geo-l5-29-1", "label": "ドラムリン", "category": "氷河地形", "explanation": "ドラムリンは動く氷床の下で形作られた流線型の氷礫土の丘です。" },
+        { "id": "geo-l5-29-2", "label": "ドリーネ", "category": "カルスト地形", "explanation": "ドリーネ（シンクホール）は可溶性の基盤岩が溶けて陥没した場所に形成されます。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-30",
+      "question": "それぞれの重要な海峡を「欧州・中東」か「アジア太平洋」に分類してください。",
+      "categories": ["欧州・中東", "アジア太平洋"],
+      "items": [
+        { "id": "geo-l5-30-1", "label": "ホルムズ海峡", "category": "欧州・中東", "explanation": "ホルムズ海峡は中東のイランとオマーン・UAEのあいだに位置しています。" },
+        { "id": "geo-l5-30-2", "label": "マラッカ海峡", "category": "アジア太平洋", "explanation": "マラッカ海峡は東南アジアでインド洋と南シナ海を結んでいます。" }
+      ]
+    }
+  ]
+}

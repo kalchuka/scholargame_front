@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import type { SectionHeader } from './questions';
 import type { WorldScene } from '../scenes/WorldScene';
@@ -25,7 +26,7 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
   const message = this.questionHeader(
     question.question,
     index,
-    'Press F / PICK near the right answer sack, then carry it onto the bamboo tray!'
+    t('hintBridge')
   );
   const explanation = question.answers.find(a => a.correct)!.message;
 
@@ -154,7 +155,7 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
         this.completeActivity(question.id);
         this.tone(440, 0);
         this.playGateCreak();
-        message.setText(`Correct! ${answerMessage} Cross the bridge!`);
+        message.setText(`${t('correctPrefix')} ${answerMessage} ${t('crossBridgeSuffix')}`);
 
         // Subtle wooden creak sway on the bamboo tower & overhead beam as the counterweight descends.
         this.tweens.add({ targets: [tower, overheadBeam], angle: 1.2, duration: 240, yoyo: true, ease: 'Sine.easeInOut' });
@@ -201,7 +202,7 @@ export function createBridge(this: WorldScene, question: ChoiceQuestion, index: 
       } else {
         this.recordMistake(question.id, question.question, explanation);
         this.tone(180, 0);
-        message.setText(`"${label}" wasn't right! The platform barely budged — try another sack.`);
+        message.setText(t('wrongBridgeSack', { label }));
         // 1:1 linked tug: tray dips down 14 px and sunken platform nudges up 14 px, then both rebound.
         this.tweens.addCounter({
           from: 0,

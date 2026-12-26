@@ -1,4 +1,5 @@
 import { style } from '../ui/style';
+import { t } from '../i18n';
 import type { WorldScene } from '../scenes/WorldScene';
 
 export function createAudioControls(this: WorldScene) {
@@ -29,7 +30,7 @@ export function createAudioControls(this: WorldScene) {
 
 export function updateSoundButton(this: WorldScene, muted = this.sound.mute) {
   const shortcut = this.sys.game.device.input.touch ? '' : ' (M)';
-  this.soundButton.setText(`Som: ${muted ? 'desligado' : 'ligado'}${shortcut}`);
+  this.soundButton.setText(`${muted ? t('soundOff') : t('soundOn')}${shortcut}`);
 }
 
 export function toggleSound(this: WorldScene) {
@@ -174,4 +175,46 @@ export function playSkid(this: WorldScene, shush = false) {
   gain.gain.exponentialRampToValueAtTime(0.001, time + 0.22);
   source.connect(filter).connect(gain).connect(sound.destination);
   source.start(time);
+}
+
+export function playJackpot(this: WorldScene) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  const now = ctx.currentTime;
+
+  const bell = (freq: number, start: number, dur: number, vol = 0.14) => {
+    const osc = ctx.createOscillator();
+    const overtone = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'triangle';
+    overtone.type = 'sine';
+    osc.frequency.setValueAtTime(freq, start);
+    overtone.frequency.setValueAtTime(freq * 2.01, start);
+    gain.gain.setValueAtTime(0.001, start);
+    gain.gain.linearRampToValueAtTime(vol, start + 0.01);
+    gain.gain.exponentialRampToValueAtTime(0.001, start + dur);
+    osc.connect(gain);
+    overtone.connect(gain);
+    gain.connect(sound.destination);
+    osc.start(start); overtone.start(start);
+    osc.stop(start + dur + 0.02); overtone.stop(start + dur + 0.02);
+  };
+
+  // Rapid arcade jackpot arpeggio + shimmering high coin clinks
+  const run = [1046.5, 1318.5, 1568.0, 2093.0, 1568.0, 2093.0, 2637.0];
+  run.forEach((freq, i) => {
+    bell(freq, now + i * 0.055, i === run.length - 1 ? 0.55 : 0.14, i === run.length - 1 ? 0.16 : 0.12);
+  });
+
+  // Celebratory metallic coin-cascade clinks trailing underneath
+  const clinks = [2793, 3136, 3520, 2960, 3951, 3520, 4186];
+  clinks.forEach((freq, i) => {
+    bell(freq, now + 0.12 + i * 0.065, 0.11, 0.06);
+  });
+
+  // Final rich major-chord jackpot ring-out (C6 + E6 + G6 + C7)
+  for (const freq of [1046.5, 1318.5, 1568.0, 2093.0]) {
+    bell(freq, now + 0.42, 0.62, 0.075);
+  }
 }

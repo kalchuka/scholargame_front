@@ -1,0 +1,1452 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-01",
+      "question": "Lequel est une immense étendue d'eau salée ?",
+      "answers": [
+        { "label": "Océan", "correct": true, "message": "Oui ! Les océans recouvrent la majeure partie de la Terre d'eau salée." },
+        { "label": "Désert", "correct": false, "message": "Un désert est une terre très sèche, pas de l'eau." },
+        { "label": "Forêt", "correct": false, "message": "Une forêt est une terre couverte de nombreux arbres." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-02",
+      "question": "Comment appelle-t-on un relief rocheux très élevé qui monte haut au-dessus du sol ?",
+      "answers": [
+        { "label": "Vallée", "correct": false, "message": "Une vallée est une terre basse entre des collines ou des montagnes." },
+        { "label": "Montagne", "correct": true, "message": "Bravo ! Une montagne s'élève très haut vers le ciel." },
+        { "label": "Lac", "correct": false, "message": "Un lac est de l'eau entourée de terre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-03",
+      "question": "Quel endroit reçoit très peu de pluie et est souvent sableux ou rocheux ?",
+      "answers": [
+        { "label": "Forêt tropicale", "correct": false, "message": "Une forêt tropicale humide reçoit énormément de pluie !" },
+        { "label": "Mare", "correct": false, "message": "Une mare est une petite étendue d'eau douce." },
+        { "label": "Désert", "correct": true, "message": "Exact ! Les déserts sont des endroits très secs avec peu de pluie." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-04",
+      "question": "Qu'est-ce qu'un long cours d'eau douce qui coule à travers les terres ?",
+      "answers": [
+        { "label": "Rivière", "correct": true, "message": "Dans le mille ! Les rivières coulent à travers les terres vers les lacs ou les océans." },
+        { "label": "Colline", "correct": false, "message": "Une colline est une terre surélevée, pas de l'eau qui coule." },
+        { "label": "Plage", "correct": false, "message": "Une plage est une terre sableuse juste au bord de l'eau." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-05",
+      "question": "Quelle direction se trouve en haut de la plupart des cartes ?",
+      "answers": [
+        { "label": "Sud", "correct": false, "message": "Le Sud est généralement en bas d'une carte." },
+        { "label": "Nord", "correct": true, "message": "C'est exact ! Le Nord pointe vers le haut de la plupart des cartes." },
+        { "label": "Ouest", "correct": false, "message": "L'Ouest est généralement du côté gauche d'une carte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-06",
+      "question": "Quelle direction est opposée au Nord ?",
+      "answers": [
+        { "label": "Est", "correct": false, "message": "L'Est est à ta droite quand tu fais face au Nord." },
+        { "label": "Ouest", "correct": false, "message": "L'Ouest est à ta gauche quand tu fais face au Nord." },
+        { "label": "Sud", "correct": true, "message": "Oui ! Le Sud est directement opposé au Nord." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-07",
+      "question": "Où les ours polaires vivent-ils le plus probablement ?",
+      "answers": [
+        { "label": "Arctique glacial", "correct": true, "message": "Exact ! Les ours polaires vivent sur la mer glacée et la neige de l'Arctique." },
+        { "label": "Désert chaud", "correct": false, "message": "Les déserts chauds sont bien trop chauds pour les ours polaires." },
+        { "label": "Jungle tropicale", "correct": false, "message": "Les jungles tropicales sont chaudes et pluvieuses, pas glacées." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-08",
+      "question": "Quel outil aide les explorateurs à trouver le Nord, le Sud, l'Est et l'Ouest ?",
+      "answers": [
+        { "label": "Thermomètre", "correct": false, "message": "Un thermomètre mesure s'il fait chaud ou froid." },
+        { "label": "Boussole", "correct": true, "message": "Super ! L'aiguille d'une boussole pointe toujours vers le Nord." },
+        { "label": "Règle", "correct": false, "message": "Une règle mesure la longueur d'un objet." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-09",
+      "question": "Quel mot décrit une terre qui a de l'eau tout autour ?",
+      "answers": [
+        { "label": "Canyon", "correct": false, "message": "Un canyon est une vallée profonde aux parois rocheuses escarpées." },
+        { "label": "Plaine", "correct": false, "message": "Une plaine est une grande terre plate." },
+        { "label": "Île", "correct": true, "message": "Bravo ! Une île est une terre entourée d'eau." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-10",
+      "question": "Sur un globe coloré, que montre généralement la partie bleue ?",
+      "answers": [
+        { "label": "L'eau", "correct": true, "message": "Oui ! Le bleu sur les globes et les cartes représente les océans, mers et lacs." },
+        { "label": "Les arbres", "correct": false, "message": "Les arbres et les forêts sont généralement représentés en vert." },
+        { "label": "Le sable", "correct": false, "message": "Les déserts de sable sont généralement jaunes ou beiges." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-11",
+      "question": "Quel endroit compte beaucoup de grands arbres poussant tout près les uns des autres ?",
+      "answers": [
+        { "label": "Glacier", "correct": false, "message": "Un glacier est une immense rivière de glace qui avance lentement." },
+        { "label": "Forêt", "correct": true, "message": "Génial ! Les forêts regorgent d'arbres et d'animaux sauvages." },
+        { "label": "Océan", "correct": false, "message": "Un océan est de l'eau salée, pas des arbres sur terre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-12",
+      "question": "Dans quelle direction le Soleil semble-t-il se lever chaque matin ?",
+      "answers": [
+        { "label": "Ouest", "correct": false, "message": "Le Soleil se couche à l'Ouest le soir." },
+        { "label": "Sud", "correct": false, "message": "Le Soleil se lève à l'Est, pas au Sud." },
+        { "label": "Est", "correct": true, "message": "Exact ! Chaque matin, le Soleil se lève à l'Est." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-13",
+      "question": "Dans quelle direction le Soleil semble-t-il se coucher le soir ?",
+      "answers": [
+        { "label": "Ouest", "correct": true, "message": "Oui ! Le Soleil se couche à l'Ouest à la fin de la journée." },
+        { "label": "Est", "correct": false, "message": "Le Soleil se lève à l'Est, il ne s'y couche pas." },
+        { "label": "Nord", "correct": false, "message": "Le Soleil se couche vers l'Ouest." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-14",
+      "question": "Comment appelle-t-on une vaste terre plate avec très peu de collines ?",
+      "answers": [
+        { "label": "Sommet", "correct": false, "message": "Un sommet est la pointe la plus haute d'une montagne." },
+        { "label": "Plaine", "correct": true, "message": "Exact ! Une plaine est une grande terre plate idéale pour l'agriculture." },
+        { "label": "Cascade", "correct": false, "message": "Une cascade est l'endroit où une rivière tombe d'une falaise." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-15",
+      "question": "Comment appelle-t-on une maquette ronde de toute notre planète Terre ?",
+      "answers": [
+        { "label": "Boussole", "correct": false, "message": "Une boussole indique les directions comme le Nord et le Sud." },
+        { "label": "Affiche", "correct": false, "message": "Une affiche est plate, alors que la Terre est ronde comme une balle." },
+        { "label": "Globe", "correct": true, "message": "Bien joué ! Un globe est un modèle sphérique de la Terre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-16",
+      "question": "Quel endroit est recouvert d'une épaisse couche de neige et de glace toute l'année ?",
+      "answers": [
+        { "label": "Pôle Sud", "correct": true, "message": "Oui ! L'Antarctique au pôle Sud reste gelé toute l'année." },
+        { "label": "Plage ensoleillée", "correct": false, "message": "Une plage ensoleillée est chaude avec du sable, pas couverte de glace." },
+        { "label": "Désert sec", "correct": false, "message": "La plupart des déserts sont chauds et secs, pas glacés toute l'année." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-17",
+      "question": "Comment appelle-t-on une étendue d'eau entourée de terre de tous côtés ?",
+      "answers": [
+        { "label": "Océan", "correct": false, "message": "Les océans sont immenses et reliés autour des continents." },
+        { "label": "Lac", "correct": true, "message": "Super ! Un lac est de l'eau entourée de terre." },
+        { "label": "Montagne", "correct": false, "message": "Une montagne est une haute terre rocheuse." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-18",
+      "question": "Quel animal vit dans un désert chaud et sec ?",
+      "answers": [
+        { "label": "Manchot", "correct": false, "message": "Les manchots aiment les endroits froids et glacés près des océans." },
+        { "label": "Baleine", "correct": false, "message": "Les baleines vivent dans les profondeurs de l'océan." },
+        { "label": "Chameau", "correct": true, "message": "Exact ! Les chameaux sont adaptés aux déserts chauds et sableux." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-19",
+      "question": "Qu'est-ce qui est plus petit qu'une montagne et a des pentes douces et arrondies ?",
+      "answers": [
+        { "label": "Colline", "correct": true, "message": "Oui ! Une colline est un terrain surélevé, moins haut qu'une montagne." },
+        { "label": "Océan", "correct": false, "message": "Un océan est une immense étendue d'eau salée." },
+        { "label": "Rivière", "correct": false, "message": "Une rivière est de l'eau douce qui coule." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-20",
+      "question": "Où trouverais-tu des coquillages et des vagues venant s'échouer sur le sable ?",
+      "answers": [
+        { "label": "Grotte profonde", "correct": false, "message": "Une grotte est un espace creux et sombre sous terre." },
+        { "label": "Plage", "correct": true, "message": "Bien ! Une plage est un rivage de sable ou de galets au bord de la mer." },
+        { "label": "Cime montagne", "correct": false, "message": "Les cimes des montagnes sont haut dans le ciel, loin des vagues." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-21",
+      "question": "Si tu fais face au Nord, quelle direction se trouve à ta droite ?",
+      "answers": [
+        { "label": "Sud", "correct": false, "message": "Le Sud est directement derrière toi quand tu fais face au Nord." },
+        { "label": "Ouest", "correct": false, "message": "L'Ouest est à ta gauche quand tu fais face au Nord." },
+        { "label": "Est", "correct": true, "message": "Exact ! Face au Nord, l'Est se trouve à ta droite." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-22",
+      "question": "Comment appelle-t-on la terre basse située entre deux montagnes ?",
+      "answers": [
+        { "label": "Vallée", "correct": true, "message": "Bravo ! Une vallée se situe en contrebas entre des collines ou des montagnes." },
+        { "label": "Île", "correct": false, "message": "Une île est une terre entourée d'eau." },
+        { "label": "Nuage", "correct": false, "message": "Un nuage flotte dans le ciel au-dessus de la terre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-23",
+      "question": "Quel type de forêt est très chaud, humide et rempli d'oiseaux colorés ?",
+      "answers": [
+        { "label": "Toundra neigeuse", "correct": false, "message": "La toundra est glaciale et sans arbres." },
+        { "label": "Forêt tropicale", "correct": true, "message": "Oui ! Les forêts tropicales humides sont chaudes, pluvieuses et pleines de vie sauvage." },
+        { "label": "Calotte glaciaire", "correct": false, "message": "Une calotte glaciaire est de la glace solide sans aucun arbre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-24",
+      "question": "Qu'arrive-t-il à l'eau d'une mare quand le temps reste glacial ?",
+      "answers": [
+        { "label": "Devient sable", "correct": false, "message": "L'eau ne se transforme pas en sable quand il fait froid." },
+        { "label": "Bout vite", "correct": false, "message": "L'ébullition arrive quand l'eau devient très chaude." },
+        { "label": "Gèle en glace", "correct": true, "message": "Exact ! Le gel transforme l'eau liquide en glace solide." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-25",
+      "statement": "La Terre a plus d'eau à sa surface que de terre ferme.",
+      "truth": true,
+      "explanation": "Vrai ! Environ 71 % de la surface de la Terre est couverte d'eau, surtout dans les océans."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-26",
+      "statement": "Chaque désert sur Terre est couvert uniquement de sable chaud et fin.",
+      "truth": false,
+      "explanation": "Faux ! Certains déserts sont rocheux, et les déserts froids comme l'Antarctique sont couverts de glace."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-27",
+      "statement": "Une rivière coule en descendant d'un terrain élevé vers un terrain plus bas.",
+      "truth": true,
+      "explanation": "Vrai ! La gravité entraîne l'eau des rivières vers le bas, en direction des lacs, des mers ou des océans."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-28",
+      "statement": "L'Est et l'Ouest sont juste à côté l'un de l'autre sur une boussole.",
+      "truth": false,
+      "explanation": "Faux ! L'Est et l'Ouest se trouvent sur des côtés opposés de la boussole."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-29",
+      "question": "Classe chaque élément dans Terre ou Eau.",
+      "categories": ["Terre", "Eau"],
+      "items": [
+        { "id": "geo-l1-29-1", "label": "Montagne", "category": "Terre", "explanation": "Une montagne est un haut relief rocheux sur la terre ferme." },
+        { "id": "geo-l1-29-2", "label": "Océan", "category": "Eau", "explanation": "Un océan est une immense étendue d'eau salée." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-30",
+      "question": "Classe chaque lieu dans Endroit chaud ou Endroit froid.",
+      "categories": ["Endroit chaud", "Endroit froid"],
+      "items": [
+        { "id": "geo-l1-30-1", "label": "Désert du Sahara", "category": "Endroit chaud", "explanation": "Le désert du Sahara est ensoleillé et très chaud pendant la journée." },
+        { "id": "geo-l1-30-2", "label": "Pôle Nord", "category": "Endroit froid", "explanation": "Le pôle Nord est glacial et recouvert de banquise." }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-01",
+      "question": "Combien y a-t-il de continents sur Terre ?",
+      "answers": [
+        { "label": "Sept", "correct": true, "message": "Exact ! La Terre compte 7 continents : Asie, Afrique, Amérique du Nord, Amérique du Sud, Antarctique, Europe et Océanie (Australie)." },
+        { "label": "Cinq", "correct": false, "message": "Il y a 5 océans, mais 7 continents." },
+        { "label": "Neuf", "correct": false, "message": "Compte encore : la Terre a 7 continents." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-02",
+      "question": "Quel continent est le plus grand à la fois par sa superficie et sa population ?",
+      "answers": [
+        { "label": "Europe", "correct": false, "message": "L'Europe est l'un des plus petits continents." },
+        { "label": "Asie", "correct": true, "message": "Oui ! L'Asie est le plus grand continent et abrite plus de la moitié de l'humanité." },
+        { "label": "Australie", "correct": false, "message": "L'Australie (Océanie) est le plus petit continent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-03",
+      "question": "Quel océan est le plus vaste et le plus profond de la Terre ?",
+      "answers": [
+        { "label": "Océan Atlantique", "correct": false, "message": "L'Atlantique est le deuxième plus grand océan." },
+        { "label": "Océan Indien", "correct": false, "message": "L'océan Indien est plus petit que l'Atlantique et le Pacifique." },
+        { "label": "Océan Pacifique", "correct": true, "message": "Dans le mille ! L'océan Pacifique couvre près d'un tiers de la surface terrestre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-04",
+      "question": "Quelle ligne imaginaire entoure le milieu de la Terre, à mi-chemin entre les deux pôles ?",
+      "answers": [
+        { "label": "Équateur", "correct": true, "message": "Exact ! L'équateur divise la Terre en hémisphère Nord et hémisphère Sud." },
+        { "label": "Frontière", "correct": false, "message": "Une frontière sépare des pays, pas les deux moitiés de la Terre." },
+        { "label": "Littoral", "correct": false, "message": "Un littoral est l'endroit où la terre rencontre la mer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-05",
+      "question": "Sur quel continent peux-tu visiter la tour Eiffel ?",
+      "answers": [
+        { "label": "Afrique", "correct": false, "message": "La tour Eiffel est en France, qui se trouve en Europe." },
+        { "label": "Europe", "correct": true, "message": "Exact ! La tour Eiffel se dresse à Paris, en France, en Europe." },
+        { "label": "Amérique du Sud", "correct": false, "message": "L'Amérique du Sud se trouve de l'autre côté de l'océan Atlantique par rapport à Paris." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-06",
+      "question": "Quel continent correspond aussi à un seul pays ?",
+      "answers": [
+        { "label": "Asie", "correct": false, "message": "L'Asie compte près de 50 pays." },
+        { "label": "Afrique", "correct": false, "message": "L'Afrique compte 54 pays." },
+        { "label": "Australie", "correct": true, "message": "Super ! L'Australie est à la fois un pays et le plus petit continent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-07",
+      "question": "Qu'est-ce qu'une montagne dotée d'une ouverture pouvant projeter de la lave et des cendres ?",
+      "answers": [
+        { "label": "Volcan", "correct": true, "message": "Boum ! Les volcans libèrent de la roche fondue appelée magma ou lave." },
+        { "label": "Plateau", "correct": false, "message": "Un plateau est une terre élevée au sommet plat, sans éruptions." },
+        { "label": "Péninsule", "correct": false, "message": "Une péninsule est une terre entourée d'eau sur trois côtés." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-08",
+      "question": "Quelle partie d'une carte explique la signification des symboles et des couleurs ?",
+      "answers": [
+        { "label": "Titre", "correct": false, "message": "Le titre indique ce que montre la carte dans son ensemble." },
+        { "label": "Légende", "correct": true, "message": "Oui ! La légende révèle le sens de chaque symbole sur la carte." },
+        { "label": "Grille", "correct": false, "message": "Une grille aide à repérer des cases sur une carte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-09",
+      "question": "Quel pays abrite la Grande Muraille ?",
+      "answers": [
+        { "label": "Brésil", "correct": false, "message": "Le Brésil est en Amérique du Sud, célèbre pour l'Amazonie." },
+        { "label": "Égypte", "correct": false, "message": "L'Égypte est célèbre pour les grandes pyramides." },
+        { "label": "Chine", "correct": true, "message": "Exact ! La Grande Muraille s'étend sur des milliers de kilomètres à travers la Chine." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-10",
+      "question": "Quel océan est le plus froid et entoure le pôle Nord ?",
+      "answers": [
+        { "label": "Océan Arctique", "correct": true, "message": "Oui ! L'océan Arctique est le plus petit et le plus froid des océans." },
+        { "label": "Océan Indien", "correct": false, "message": "L'océan Indien est surtout une eau chaude près de l'Asie et de l'Afrique." },
+        { "label": "Océan Atlantique", "correct": false, "message": "L'Atlantique s'étend entre les Amériques, l'Europe et l'Afrique." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-11",
+      "question": "Dans quel pays se dressent les anciennes grandes pyramides de Gizeh ?",
+      "answers": [
+        { "label": "Mexique", "correct": false, "message": "Le Mexique possède d'anciennes pyramides mayas et aztèques, pas Gizeh." },
+        { "label": "Égypte", "correct": true, "message": "Bien joué ! Gizeh se trouve en Égypte, au bord du Nil." },
+        { "label": "Inde", "correct": false, "message": "L'Inde est célèbre pour le Taj Mahal." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-12",
+      "question": "Que te permet de calculer l'échelle d'une carte ?",
+      "answers": [
+        { "label": "La météo", "correct": false, "message": "Les symboles météo montrent la pluie ou le soleil, pas l'échelle." },
+        { "label": "La population", "correct": false, "message": "La population indique combien de personnes vivent à un endroit." },
+        { "label": "Distance réelle", "correct": true, "message": "Exact ! Une échelle convertit les centimètres de la carte en kilomètres réels." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-13",
+      "question": "Quel continent possède le plus grand désert chaud (Sahara) et 54 pays ?",
+      "answers": [
+        { "label": "Afrique", "correct": true, "message": "Dans le mille ! L'Afrique compte le plus grand nombre de pays et l'immense désert du Sahara." },
+        { "label": "Antarctique", "correct": false, "message": "L'Antarctique n'a aucun pays et est un désert froid et glacé." },
+        { "label": "Amérique du Nord", "correct": false, "message": "L'Amérique du Nord compte 23 pays et n'abrite pas le Sahara." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-14",
+      "question": "Quel océan sépare l'Amérique du Nord de l'Europe ?",
+      "answers": [
+        { "label": "Océan Austral", "correct": false, "message": "L'océan Austral entoure l'Antarctique." },
+        { "label": "Océan Atlantique", "correct": true, "message": "Oui ! Les bateaux et les avions traversent l'Atlantique entre l'Amérique du Nord et l'Europe." },
+        { "label": "Océan Indien", "correct": false, "message": "L'océan Indien s'étend entre l'Afrique, l'Asie et l'Australie." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-15",
+      "question": "Comment appelle-t-on un groupe de nombreuses îles proches les unes des autres dans la mer ?",
+      "answers": [
+        { "label": "Canyon", "correct": false, "message": "Un canyon est une gorge profonde creusée par une rivière." },
+        { "label": "Oasis", "correct": false, "message": "Une oasis est un point d'eau fertile dans un désert." },
+        { "label": "Archipel", "correct": true, "message": "Super mot ! Le Japon et Hawaï sont des exemples d'archipels." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-16",
+      "question": "Quel célèbre monument se dresse dans le port de New York aux États-Unis ?",
+      "answers": [
+        { "label": "Statue Liberté", "correct": true, "message": "Exact ! La statue de la Liberté se trouve sur Liberty Island à New York." },
+        { "label": "Big Ben", "correct": false, "message": "La tour de l'horloge Big Ben se trouve à Londres, en Angleterre." },
+        { "label": "Colisée", "correct": false, "message": "Le Colisée est un amphithéâtre antique à Rome, en Italie." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-17",
+      "question": "Quel continent n'a ni villes permanentes ni pays ?",
+      "answers": [
+        { "label": "Amérique du Sud", "correct": false, "message": "L'Amérique du Sud compte 12 pays et d'immenses villes comme São Paulo." },
+        { "label": "Antarctique", "correct": true, "message": "Oui ! Seuls des scientifiques séjournent temporairement dans des stations de recherche en Antarctique." },
+        { "label": "Europe", "correct": false, "message": "L'Europe compte plus de 40 pays et de nombreuses villes historiques." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-18",
+      "question": "Comment appelle-t-on le dessin sur une carte qui indique le Nord, le Sud, l'Est et l'Ouest ?",
+      "answers": [
+        { "label": "Cadre carte", "correct": false, "message": "Le cadre délimite simplement les bords de la carte." },
+        { "label": "Index", "correct": false, "message": "Un index est une liste alphabétique des noms de lieux." },
+        { "label": "Rose des vents", "correct": true, "message": "Exact ! Une rose des vents indique les points cardinaux sur une carte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-19",
+      "question": "Quel grand pays insulaire se trouve à l'est de la Chine et est connu pour le mont Fuji ?",
+      "answers": [
+        { "label": "Japon", "correct": true, "message": "Bravo ! Le Japon est une nation insulaire abritant le mont Fuji enneigé." },
+        { "label": "Brésil", "correct": false, "message": "Le Brésil est un grand pays d'Amérique du Sud, pas une île." },
+        { "label": "Canada", "correct": false, "message": "Le Canada est en Amérique du Nord, pas à l'est de la Chine." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-20",
+      "question": "Qu'est-ce qu'une terre entourée d'eau sur trois côtés, comme la Floride ou l'Italie ?",
+      "answers": [
+        { "label": "Île", "correct": false, "message": "Une île est entourée d'eau de tous les côtés." },
+        { "label": "Péninsule", "correct": true, "message": "Oui ! Une péninsule s'avance dans l'eau et reste reliée au continent d'un côté." },
+        { "label": "Delta", "correct": false, "message": "Un delta est formé par les sédiments déposés à l'embouchure d'un fleuve." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-21",
+      "question": "Quel océan entoure le continent glacé de l'Antarctique ?",
+      "answers": [
+        { "label": "Océan Arctique", "correct": false, "message": "L'océan Arctique est à l'opposé de la Terre, autour du pôle Nord." },
+        { "label": "Océan Atlantique", "correct": false, "message": "L'Atlantique rejoint l'océan Austral plus au nord." },
+        { "label": "Océan Austral", "correct": true, "message": "Exact ! L'océan Austral fait tout le tour de l'Antarctique." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-22",
+      "question": "Sur une carte politique, que montrent généralement les traits pleins ou pointillés entre pays ?",
+      "answers": [
+        { "label": "Frontières", "correct": true, "message": "Oui ! Les cartes politiques indiquent les frontières des pays et des régions." },
+        { "label": "Rivières", "correct": false, "message": "Les rivières sont généralement dessinées en lignes bleues sinueuses." },
+        { "label": "Nuages", "correct": false, "message": "Les cartes politiques ne dessinent pas les nuages." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-23",
+      "question": "Quel célèbre monument en marbre blanc se trouve à Agra, en Inde ?",
+      "answers": [
+        { "label": "Machu Picchu", "correct": false, "message": "Le Machu Picchu est une ancienne cité inca au Pérou." },
+        { "label": "Taj Mahal", "correct": true, "message": "Exact ! Le Taj Mahal est un monument mondialement connu en Inde." },
+        { "label": "Opéra Sydney", "correct": false, "message": "L'opéra de Sydney se trouve en Australie." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-24",
+      "question": "Quel pays d'Amérique du Nord a un drapeau rouge et blanc orné d'une feuille d'érable ?",
+      "answers": [
+        { "label": "Mexique", "correct": false, "message": "Le drapeau du Mexique est vert, blanc et rouge avec un aigle." },
+        { "label": "États-Unis", "correct": false, "message": "Le drapeau américain porte des étoiles et des bandes." },
+        { "label": "Canada", "correct": true, "message": "Dans le mille ! Le drapeau du Canada arbore une feuille d'érable rouge vif." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-25",
+      "statement": "Les lieux proches de l'équateur sont généralement chauds toute l'année.",
+      "truth": true,
+      "explanation": "Vrai ! La lumière du Soleil frappe directement l'équateur toute l'année, maintenant des températures chaudes."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-26",
+      "statement": "Le Groenland est l'un des sept continents.",
+      "truth": false,
+      "explanation": "Faux ! Le Groenland est la plus grande île du monde, rattachée au continent nord-américain."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-27",
+      "statement": "Tous les volcans de la Terre se trouvent uniquement sur la terre ferme.",
+      "truth": false,
+      "explanation": "Faux ! Des milliers de volcans actifs entrent en éruption au fond des océans."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-28",
+      "statement": "L'océan Indien doit son nom au pays de l'Inde.",
+      "truth": true,
+      "explanation": "Vrai ! La grande péninsule triangulaire de l'Inde s'avance profondément dans l'océan Indien."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-29",
+      "question": "Classe chaque nom dans Continent ou Océan.",
+      "categories": ["Continent", "Océan"],
+      "items": [
+        { "id": "geo-l2-29-1", "label": "Amérique du Sud", "category": "Continent", "explanation": "L'Amérique du Sud est l'un des sept continents." },
+        { "id": "geo-l2-29-2", "label": "Atlantique", "category": "Océan", "explanation": "L'Atlantique est le deuxième plus grand océan de la Terre." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-30",
+      "question": "Classe chaque monument dans Europe ou Asie.",
+      "categories": ["Europe", "Asie"],
+      "items": [
+        { "id": "geo-l2-30-1", "label": "Colisée", "category": "Europe", "explanation": "Le Colisée se trouve à Rome, en Italie, en Europe." },
+        { "id": "geo-l2-30-2", "label": "Grande Muraille", "category": "Asie", "explanation": "La Grande Muraille se trouve en Chine, en Asie." }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-01",
+      "question": "Quelle est la capitale du Japon ?",
+      "answers": [
+        { "label": "Tokyo", "correct": true, "message": "Exact ! Tokyo est la capitale du Japon et la plus grande agglomération du monde." },
+        { "label": "Kyoto", "correct": false, "message": "Kyoto était l'ancienne capitale impériale du Japon, pas la capitale actuelle." },
+        { "label": "Osaka", "correct": false, "message": "Osaka est une grande ville portuaire japonaise, pas la capitale." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-02",
+      "question": "Quel fleuve transporte le plus grand volume d'eau de tous les fleuves de la Terre ?",
+      "answers": [
+        { "label": "Le Nil", "correct": false, "message": "Le Nil est le plus long fleuve d'Afrique, mais l'Amazone charrie beaucoup plus d'eau." },
+        { "label": "L'Amazone", "correct": true, "message": "Oui ! L'Amazone déverse environ un cinquième de toute l'eau fluviale atteignant les océans." },
+        { "label": "Le Danube", "correct": false, "message": "Le Danube coule en Europe et est bien plus modeste." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-03",
+      "question": "Quelle chaîne de montagnes longe la bordure occidentale de l'Amérique du Sud ?",
+      "answers": [
+        { "label": "Les Alpes", "correct": false, "message": "Les Alpes s'étendent dans le sud et le centre de l'Europe." },
+        { "label": "Les Rocheuses", "correct": false, "message": "Les montagnes Rocheuses se trouvent dans l'ouest de l'Amérique du Nord." },
+        { "label": "Les Andes", "correct": true, "message": "Dans le mille ! La cordillère des Andes est la plus longue chaîne de montagnes continentale au monde." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-04",
+      "question": "Quelle est la capitale de l'Australie ?",
+      "answers": [
+        { "label": "Canberra", "correct": true, "message": "Super ! Canberra a été construite exprès comme capitale entre Sydney et Melbourne." },
+        { "label": "Sydney", "correct": false, "message": "Sydney est la plus grande ville d'Australie, pas sa capitale." },
+        { "label": "Melbourne", "correct": false, "message": "Melbourne est une grande ville culturelle, pas la capitale." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-05",
+      "question": "Quelle ligne se situe à 0° de longitude et passe par Greenwich, en Angleterre ?",
+      "answers": [
+        { "label": "Équateur", "correct": false, "message": "L'équateur se trouve à 0° de latitude, pas de longitude." },
+        { "label": "Méridien origine", "correct": true, "message": "Exact ! Le méridien de Greenwich (méridien d'origine) sépare les hémisphères Est et Ouest." },
+        { "label": "Tropique Cancer", "correct": false, "message": "Le tropique du Cancer est un parallèle situé vers 23,5° N." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-06",
+      "question": "Quel est le plus long fleuve d'Asie ?",
+      "answers": [
+        { "label": "Le Gange", "correct": false, "message": "Le Gange est majeur en Inde, mais plus court que le Yangtsé." },
+        { "label": "Le Mékong", "correct": false, "message": "Le Mékong traverse l'Asie du Sud-Est et est plus court." },
+        { "label": "Le Yangtsé", "correct": true, "message": "Oui ! Long de 6 300 km en Chine, le Yangtsé (Chang Jiang) est le plus long fleuve d'Asie." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-07",
+      "question": "Quelle chaîne de montagnes abrite le mont Everest, le plus haut sommet de la Terre ?",
+      "answers": [
+        { "label": "Himalaya", "correct": true, "message": "Exact ! Le mont Everest culmine à 8 849 mètres dans l'Himalaya." },
+        { "label": "Les Alpes", "correct": false, "message": "Le mont Blanc est le plus haut sommet des Alpes européennes." },
+        { "label": "Monts Oural", "correct": false, "message": "L'Oural forme une limite peu élevée entre l'Europe et l'Asie." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-08",
+      "question": "Les lignes de latitude mesurent la distance au nord ou au sud de quelle ligne ?",
+      "answers": [
+        { "label": "Ligne date", "correct": false, "message": "La ligne internationale de changement de date est proche de 180° de longitude." },
+        { "label": "Équateur", "correct": true, "message": "Oui ! La latitude va de 0° à l'équateur jusqu'à 90° à chaque pôle." },
+        { "label": "Méridien origine", "correct": false, "message": "La longitude se mesure à l'est ou à l'ouest du méridien d'origine." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-09",
+      "question": "Quelle est la capitale du Brésil ?",
+      "answers": [
+        { "label": "Rio de Janeiro", "correct": false, "message": "Rio a été la capitale du Brésil jusqu'en 1960, avant son transfert à l'intérieur des terres." },
+        { "label": "São Paulo", "correct": false, "message": "São Paulo est la plus grande ville du Brésil, pas sa capitale." },
+        { "label": "Brasília", "correct": true, "message": "Bien ! Brasília est devenue la capitale planifiée du Brésil en 1960." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-10",
+      "question": "Quelle zone climatique se trouve entre le tropique du Cancer et le tropique du Capricorne ?",
+      "answers": [
+        { "label": "Zone tropicale", "correct": true, "message": "Exact ! La zone tropicale reçoit un fort ensoleillement direct et ne connaît pas de gel hivernal." },
+        { "label": "Zone polaire", "correct": false, "message": "Les zones polaires se situent à l'intérieur des cercles polaires arctique et antarctique." },
+        { "label": "Zone tempérée", "correct": false, "message": "Les zones tempérées se situent entre les tropiques et les cercles polaires." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-11",
+      "question": "Quel continent s'étend dans les quatre hémisphères (Nord, Sud, Est et Ouest) ?",
+      "answers": [
+        { "label": "Europe", "correct": false, "message": "L'Europe se trouve entièrement dans l'hémisphère Nord." },
+        { "label": "Afrique", "correct": true, "message": "Bravo ! L'équateur et le méridien de Greenwich traversent tous deux l'Afrique." },
+        { "label": "Amérique du Nord", "correct": false, "message": "L'Amérique du Nord se trouve dans les hémisphères Nord et Ouest." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-12",
+      "question": "Quel fleuve africain coule vers le nord jusqu'à la mer Méditerranée ?",
+      "answers": [
+        { "label": "Fleuve Congo", "correct": false, "message": "Le Congo coule vers l'ouest dans l'océan Atlantique." },
+        { "label": "Fleuve Zambèze", "correct": false, "message": "Le Zambèze coule vers l'est dans l'océan Indien." },
+        { "label": "Le Nil", "correct": true, "message": "Oui ! Le Nil coule vers le nord à travers le Soudan et l'Égypte jusqu'à la Méditerranée." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-13",
+      "question": "Quelle est la capitale du Canada ?",
+      "answers": [
+        { "label": "Ottawa", "correct": true, "message": "Exact ! Ottawa est située le long de la rivière des Outaouais en Ontario." },
+        { "label": "Toronto", "correct": false, "message": "Toronto est la plus grande ville du Canada, pas sa capitale fédérale." },
+        { "label": "Vancouver", "correct": false, "message": "Vancouver est un grand port sur le Pacifique, pas la capitale." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-14",
+      "question": "Quelle chaîne de montagnes européenne s'étend de la France et de l'Italie jusqu'en Suisse et en Autriche ?",
+      "answers": [
+        { "label": "Pyrénées", "correct": false, "message": "Les Pyrénées forment la frontière entre la France et l'Espagne." },
+        { "label": "Alpes", "correct": true, "message": "Exact ! Les Alpes forment un grand croissant à travers l'Europe centrale." },
+        { "label": "Carpates", "correct": false, "message": "Les Carpates décrivent un arc en Europe centrale et orientale." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-15",
+      "question": "Dans quelle zone climatique la plupart des régions connaissent-elles quatre saisons bien distinctes : printemps, été, automne et hiver ?",
+      "answers": [
+        { "label": "Zone polaire", "correct": false, "message": "Les zones polaires restent froides presque toute l'année." },
+        { "label": "Zone tropicale", "correct": false, "message": "Les zones tropicales ont plutôt une saison humide et une saison sèche sans hiver froid." },
+        { "label": "Zone tempérée", "correct": true, "message": "Oui ! Les zones tempérées aux latitudes moyennes ont quatre saisons marquées." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-16",
+      "question": "Quelle est la capitale de la Corée du Sud ?",
+      "answers": [
+        { "label": "Séoul", "correct": true, "message": "Dans le mille ! Séoul est la capitale de la Corée du Sud sur le fleuve Han." },
+        { "label": "Busan", "correct": false, "message": "Busan est le plus grand port de Corée du Sud, pas la capitale." },
+        { "label": "Pyongyang", "correct": false, "message": "Pyongyang est la capitale de la Corée du Nord." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-17",
+      "question": "Quelle coordonnée indique à quelle distance à l'est ou à l'ouest du méridien d'origine se trouve un lieu ?",
+      "answers": [
+        { "label": "Latitude", "correct": false, "message": "La latitude mesure la distance au nord et au sud de l'équateur." },
+        { "label": "Longitude", "correct": true, "message": "Exact ! Les méridiens de longitude relient les pôles et mesurent la position est-ouest." },
+        { "label": "Altitude", "correct": false, "message": "L'altitude mesure la hauteur au-dessus du niveau de la mer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-18",
+      "question": "Quelle ville est la capitale de l'Égypte ?",
+      "answers": [
+        { "label": "Alexandrie", "correct": false, "message": "Alexandrie est le célèbre port méditerranéen de l'Égypte, pas sa capitale." },
+        { "label": "Louxor", "correct": false, "message": "Louxor est connue pour ses temples antiques dans le sud de l'Égypte." },
+        { "label": "Le Caire", "correct": true, "message": "Oui ! Le Caire est la capitale de l'Égypte, près du delta du Nil." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-19",
+      "question": "Quel fleuve d'Amérique du Nord forme une grande partie de la frontière entre les États-Unis et le Mexique ?",
+      "answers": [
+        { "label": "Rio Grande", "correct": true, "message": "Exact ! Appelé Río Bravo au Mexique, il longe la frontière entre le Texas et le Mexique." },
+        { "label": "Mississippi", "correct": false, "message": "Le Mississippi coule vers le sud à travers le centre des États-Unis." },
+        { "label": "Saint-Laurent", "correct": false, "message": "Le Saint-Laurent coule dans la région frontalière entre les États-Unis et le Canada." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-20",
+      "question": "Quand c'est l'été dans l'hémisphère Nord, quelle saison est-ce dans l'hémisphère Sud ?",
+      "answers": [
+        { "label": "Été", "correct": false, "message": "L'inclinaison de la Terre donne aux deux hémisphères des saisons opposées." },
+        { "label": "Hiver", "correct": true, "message": "Exact ! Quand l'hémisphère Nord s'incline vers le Soleil, l'hémisphère Sud s'en détourne." },
+        { "label": "Printemps", "correct": false, "message": "Le printemps dans un hémisphère correspond à l'automne dans l'autre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-21",
+      "question": "Quelle est la capitale du Kenya ?",
+      "answers": [
+        { "label": "Mombasa", "correct": false, "message": "Mombasa est la principale ville côtière du Kenya sur l'océan Indien." },
+        { "label": "Addis-Abeba", "correct": false, "message": "Addis-Abeba est la capitale de l'Éthiopie voisine." },
+        { "label": "Nairobi", "correct": true, "message": "Oui ! Nairobi est la capitale et la plus grande ville du Kenya." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-22",
+      "question": "Quel parallèle marque environ 23,5° Sud ?",
+      "answers": [
+        { "label": "Capricorne", "correct": true, "message": "Exact ! Le tropique du Capricorne se situe vers 23,5° Sud." },
+        { "label": "Cancer", "correct": false, "message": "Le tropique du Cancer se situe vers 23,5° Nord." },
+        { "label": "Cercle arctique", "correct": false, "message": "Le cercle polaire arctique est bien plus au nord, à 66,5° Nord." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-23",
+      "question": "Quel grand fleuve européen traverse dix pays, dont l'Autriche, la Hongrie et la Roumanie ?",
+      "answers": [
+        { "label": "Tamise", "correct": false, "message": "La Tamise ne coule que dans le sud de l'Angleterre." },
+        { "label": "Danube", "correct": true, "message": "Super ! Le Danube traverse plus de pays que n'importe quel autre fleuve sur Terre." },
+        { "label": "Seine", "correct": false, "message": "La Seine traverse Paris, en France." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-24",
+      "question": "Combien de degrés de latitude séparent le pôle Nord du pôle Sud ?",
+      "answers": [
+        { "label": "90 degrés", "correct": false, "message": "90° est seulement la distance entre l'équateur et un pôle." },
+        { "label": "360 degrés", "correct": false, "message": "360° correspond à un tour complet autour de la Terre." },
+        { "label": "180 degrés", "correct": true, "message": "Dans le mille ! De 90° N à 90° S, il y a 180 degrés de latitude." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-25",
+      "statement": "Les lignes de latitude sont parallèles à l'équateur et ne se touchent jamais.",
+      "truth": true,
+      "explanation": "Vrai ! C'est pourquoi les lignes de latitude sont aussi appelées des parallèles."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-26",
+      "statement": "Istanbul est la capitale de la Turquie.",
+      "truth": false,
+      "explanation": "Faux ! Istanbul est la plus grande ville de Turquie, mais Ankara en est la capitale."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-27",
+      "statement": "L'Himalaya continue encore aujourd'hui de s'élever lentement.",
+      "truth": true,
+      "explanation": "Vrai ! La plaque tectonique indienne continue de pousser vers le nord contre l'Eurasie."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-28",
+      "statement": "Chaque point d'Amérique du Sud se trouve dans l'hémisphère Sud.",
+      "truth": false,
+      "explanation": "Faux ! Le nord de l'Amérique du Sud — dont la Colombie, le Venezuela et le nord du Brésil — se trouve au nord de l'équateur."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-29",
+      "question": "Classe chaque élément dans Capitale ou Chaîne de montagnes.",
+      "categories": ["Capitale", "Montagnes"],
+      "items": [
+        { "id": "geo-l3-29-1", "label": "Ottawa", "category": "Capitale", "explanation": "Ottawa est la capitale du Canada." },
+        { "id": "geo-l3-29-2", "label": "Andes", "category": "Montagnes", "explanation": "Les Andes forment la grande chaîne de montagnes le long de l'ouest de l'Amérique du Sud." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-30",
+      "question": "Classe chaque terme de coordonnée dans Latitude ou Longitude.",
+      "categories": ["Latitude", "Longitude"],
+      "items": [
+        { "id": "geo-l3-30-1", "label": "Équateur", "category": "Latitude", "explanation": "L'équateur correspond à 0° de latitude." },
+        { "id": "geo-l3-30-2", "label": "Méridien d'origine", "category": "Longitude", "explanation": "Le méridien d'origine correspond à 0° de longitude." }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-01",
+      "question": "Que se passe-t-il à une frontière de plaques convergente quand une croûte océanique dense rencontre une croûte continentale plus légère ?",
+      "answers": [
+        { "label": "Subduction", "correct": true, "message": "Exact ! La plaque océanique plus dense plonge sous la plaque continentale, créant fosses et volcans." },
+        { "label": "Expansion océanique", "correct": false, "message": "L'expansion des fonds océaniques a lieu aux limites divergentes où les plaques s'écartent." },
+        { "label": "Faille transformante", "correct": false, "message": "Les failles transformantes apparaissent quand les plaques coulissent horizontalement." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-02",
+      "question": "Quel biome possède un sous-sol gelé en permanence appelé pergélisol (permafrost) et des étés très courts ?",
+      "answers": [
+        { "label": "Savane", "correct": false, "message": "Les savanes sont des prairies tropicales aux températures chaudes toute l'année." },
+        { "label": "Toundra", "correct": true, "message": "Oui ! La toundra arctique et alpine se caractérise par des plaines sans arbres et le pergélisol." },
+        { "label": "Chaparral", "correct": false, "message": "Le chaparral est une formation arbustive douce de type méditerranéen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-03",
+      "question": "Quel courant marin chaud de l'Atlantique garde l'Europe de l'Ouest bien plus douce en hiver que l'est du Canada à la même latitude ?",
+      "answers": [
+        { "label": "Courant Humboldt", "correct": false, "message": "Le courant de Humboldt est un courant froid du Pacifique au large de l'Amérique du Sud." },
+        { "label": "Courant Labrador", "correct": false, "message": "Le courant du Labrador amène des eaux arctiques froides vers le sud le long de l'est du Canada." },
+        { "label": "Gulf Stream", "correct": true, "message": "Dans le mille ! Le Gulf Stream et la dérive nord-atlantique transportent des eaux tropicales chaudes vers le nord-est." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-04",
+      "question": "Dans le modèle de transition démographique, quelle phase combine forte natalité, baisse rapide de la mortalité et forte croissance démographique ?",
+      "answers": [
+        { "label": "Phase 2", "correct": true, "message": "Exact ! Les progrès sanitaires, alimentaires et médicaux font chuter fortement la mortalité en phase 2." },
+        { "label": "Phase 1", "correct": false, "message": "La phase 1 associe forte natalité et forte mortalité, maintenant une croissance lente." },
+        { "label": "Phase 4", "correct": false, "message": "La phase 4 associe faible natalité et faible mortalité." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-05",
+      "question": "Qu'est-ce qu'un bassin versant (ou bassin hydrographique) ?",
+      "answers": [
+        { "label": "Château d'eau", "correct": false, "message": "Un château d'eau est un réservoir artificiel, pas un bassin naturel." },
+        { "label": "Territoire drainé", "correct": true, "message": "Oui ! Un bassin versant est tout le territoire dont les pluies et la fonte des neiges convergent vers un même cours d'eau ou une baie." },
+        { "label": "Fosse océanique", "correct": false, "message": "Les fosses océaniques sont des vallées sous-marines de subduction." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-06",
+      "question": "Quel type de limite de plaques crée les dorsales médio-océaniques comme la dorsale médio-atlantique ?",
+      "answers": [
+        { "label": "Convergente", "correct": false, "message": "Les limites convergentes rapprochent les plaques au lieu de les écarter." },
+        { "label": "Transformante", "correct": false, "message": "Les limites transformantes font coulisser les plaques latéralement sans créer de nouvelle croûte océanique." },
+        { "label": "Divergente", "correct": true, "message": "Exact ! Quand les plaques s'écartent aux limites divergentes, la remontée de magma fabrique une nouvelle croûte océanique." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-07",
+      "question": "Quel terme désigne une ville (ou agglomération) comptant 10 millions d'habitants ou plus ?",
+      "answers": [
+        { "label": "Mégapole", "correct": true, "message": "Exact ! Des métropoles comme Tokyo, Delhi et São Paulo sont des mégapoles (mégacités)." },
+        { "label": "Ville primatiale", "correct": false, "message": "Une ville primatiale domine largement la deuxième ville d'un pays, indépendamment du seuil des 10 millions." },
+        { "label": "Ville périphérique", "correct": false, "message": "Une edge city est un pôle d'affaires en banlieue hors du centre-ville historique." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-08",
+      "question": "Quel courant marin froid remonte vers le nord le long des côtes du Pérou et du Chili, nourrissant de riches zones de pêche ?",
+      "answers": [
+        { "label": "Courant Kuroshio", "correct": false, "message": "Le Kuroshio est un courant chaud du Pacifique occidental près du Japon." },
+        { "label": "Courant Humboldt", "correct": true, "message": "Oui ! La remontée d'eaux froides du courant de Humboldt (ou du Pérou) nourrit d'immenses bancs d'anchois." },
+        { "label": "Courant Aiguilles", "correct": false, "message": "Le courant des Aiguilles est un courant chaud de l'océan Indien au large du sud-est de l'Afrique." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-09",
+      "question": "Quelle voie navigable artificielle relie directement la mer Méditerranée à la mer Rouge ?",
+      "answers": [
+        { "label": "Canal Panama", "correct": false, "message": "Le canal de Panama relie l'océan Atlantique et l'océan Pacifique." },
+        { "label": "Canal Kiel", "correct": false, "message": "Le canal de Kiel relie la mer du Nord et la mer Baltique en Allemagne." },
+        { "label": "Canal Suez", "correct": true, "message": "Dans le mille ! Ouvert en 1869, le canal de Suez permet aux navires de relier l'Europe à l'Asie sans contourner l'Afrique." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-10",
+      "question": "Quel est le plus vaste biome terrestre par sa superficie, dominé par les conifères à aiguilles comme l'épicéa et le pin ?",
+      "answers": [
+        { "label": "Taïga", "correct": true, "message": "Exact ! La forêt boréale (taïga) s'étend à travers le nord du Canada, la Scandinavie et la Russie." },
+        { "label": "Forêt tropicale", "correct": false, "message": "Les forêts tropicales humides ont la plus forte biodiversité, mais couvrent une surface moindre que la taïga." },
+        { "label": "Prairie tempérée", "correct": false, "message": "Les prairies sont dominées par les graminées, pas par les conifères persistants." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-11",
+      "question": "Quel ancien réseau commercial terrestre reliait l'Asie de l'Est au monde méditerranéen ?",
+      "answers": [
+        { "label": "Route de l'ambre", "correct": false, "message": "La route de l'ambre reliait surtout la mer Baltique à l'Italie." },
+        { "label": "Route de soie", "correct": true, "message": "Oui ! La route de la soie transportait soie, épices, papier et idées à travers l'Eurasie." },
+        { "label": "Piste de l'Oregon", "correct": false, "message": "La piste de l'Oregon était une route migratoire du XIXe siècle aux États-Unis." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-12",
+      "question": "Qu'est-ce qui provoque un désert d'ombre pluviométrique sur le versant sous le vent d'une chaîne de montagnes ?",
+      "answers": [
+        { "label": "Marées océaniques", "correct": false, "message": "Les marées sont causées par la gravité lunaire et solaire, pas par les montagnes." },
+        { "label": "Magma brûlant", "correct": false, "message": "Le magma souterrain n'assèche pas l'air en montagne." },
+        { "label": "Air sec descendant", "correct": true, "message": "Exact ! L'air refroidit et pleut sur le versant au vent, puis redescend chaud et sec sur le versant sous le vent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-13",
+      "question": "Pourquoi les villes sont-elles souvent plus chaudes que les campagnes voisines (effet d'îlot de chaleur urbain) ?",
+      "answers": [
+        { "label": "Revêtements sombres", "correct": true, "message": "Oui ! L'asphalte, le béton et la chaleur rejetée emmagasinent la chaleur avec moins d'arbres pour ombrager le sol." },
+        { "label": "Altitude élevée", "correct": false, "message": "Une altitude plus élevée rend au contraire l'air plus frais." },
+        { "label": "Plus de fleuves", "correct": false, "message": "Les plans d'eau modèrent généralement les températures au lieu de chauffer les villes." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-14",
+      "question": "Quel élément sépare un bassin versant d'un bassin versant voisin ?",
+      "answers": [
+        { "label": "Plaine inondable", "correct": false, "message": "Une plaine inondable est une terre basse bordant le lit d'un cours d'eau." },
+        { "label": "Ligne partage", "correct": true, "message": "Exact ! Une crête ou ligne de partage des eaux dirige la pluie sur des pentes opposées vers des bassins différents." },
+        { "label": "Estuaire", "correct": false, "message": "Un estuaire est l'embouchure d'un fleuve soumise aux marées océaniques." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-15",
+      "question": "Quelle région d'Asie est formée par le sous-continent indien triangulaire au sud de l'Himalaya ?",
+      "answers": [
+        { "label": "Asie Sud-Est", "correct": false, "message": "L'Asie du Sud-Est inclut l'Indochine et l'archipel malais." },
+        { "label": "Asie centrale", "correct": false, "message": "L'Asie centrale comprend le Kazakhstan, l'Ouzbékistan et les steppes voisines." },
+        { "label": "Asie du Sud", "correct": true, "message": "Exact ! L'Asie du Sud comprend l'Inde, le Pakistan, le Bangladesh, le Népal, le Bhoutan et le Sri Lanka." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-16",
+      "question": "La faille de San Andreas en Californie est un exemple célèbre de quel type de limite de plaques ?",
+      "answers": [
+        { "label": "Transformante", "correct": true, "message": "Oui ! Les plaques pacifique et nord-américaine y glissent latéralement l'une contre l'autre." },
+        { "label": "Divergente", "correct": false, "message": "Les plaques divergentes s'écartent l'une de l'autre." },
+        { "label": "Subduction", "correct": false, "message": "La subduction fait plonger une plaque sous une autre." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-17",
+      "question": "Dans le modèle de transition démographique, qu'est-ce qui entraîne généralement la baisse de la natalité en phase 3 ?",
+      "answers": [
+        { "label": "Vagues de famine", "correct": false, "message": "La baisse de la phase 3 accompagne le développement économique, pas une famine permanente." },
+        { "label": "L'urbanisation", "correct": true, "message": "Exact ! La vie urbaine, l'éducation, la baisse de mortalité infantile et l'accès des femmes à l'emploi réduisent la taille des familles." },
+        { "label": "Vies plus courtes", "correct": false, "message": "L'espérance de vie continue d'augmenter pendant la phase 3." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-18",
+      "question": "Quel biome africain est une prairie tropicale parsemée d'acacias résistants à la sécheresse ?",
+      "answers": [
+        { "label": "Taïga", "correct": false, "message": "La taïga est une forêt froide de conifères du Nord." },
+        { "label": "Toundra", "correct": false, "message": "La toundra est froide et sans arbres." },
+        { "label": "Savane", "correct": true, "message": "Dans le mille ! Les savanes ont des saisons sèche et humide marquées et de grands troupeaux herbivores." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-19",
+      "question": "Quel pays de la Corne de l'Afrique borde directement le détroit de Bab el-Mandeb à l'entrée de la mer Rouge ?",
+      "answers": [
+        { "label": "Djibouti", "correct": true, "message": "Oui ! Djibouti occupe un point de passage stratégique entre la mer Rouge et le golfe d'Aden." },
+        { "label": "Maroc", "correct": false, "message": "Le Maroc se situe au nord-ouest de l'Afrique, près du détroit de Gibraltar." },
+        { "label": "Botswana", "correct": false, "message": "Le Botswana est un pays enclavé d'Afrique australe." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-20",
+      "question": "Quel terme décrit le déplacement des populations des campagnes agricoles vers les villes ?",
+      "answers": [
+        { "label": "Rurbanisation", "correct": false, "message": "La rurbanisation ou contre-urbanisation correspond au départ des villes vers les zones rurales." },
+        { "label": "Urbanisation", "correct": true, "message": "Exact ! L'urbanisation augmente la part de la population d'un pays vivant en ville." },
+        { "label": "Désertification", "correct": false, "message": "La désertification est la dégradation de terres fertiles en désert." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-21",
+      "question": "Qu'est-ce qui entraîne la circulation thermohaline profonde (le grand tapis roulant océanique mondial) ?",
+      "answers": [
+        { "label": "Récifs coralliens", "correct": false, "message": "Les récifs coralliens sont des écosystèmes peu profonds, pas des moteurs des courants profonds." },
+        { "label": "Deltas fluviaux", "correct": false, "message": "Les deltas n'influencent que les eaux côtières locales." },
+        { "label": "Densité de l'eau", "correct": true, "message": "Oui ! L'eau froide et salée, plus dense, plonge dans les mers polaires et alimente la circulation profonde." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-22",
+      "question": "Quel pays enclavé d'Amérique du Sud partage le lac Titicaca avec le Pérou ?",
+      "answers": [
+        { "label": "Bolivie", "correct": true, "message": "Exact ! La Bolivie et le Pérou se partagent le lac Titicaca en haute altitude dans les Andes." },
+        { "label": "Équateur", "correct": false, "message": "L'Équateur borde l'océan Pacifique au nord du Pérou." },
+        { "label": "Uruguay", "correct": false, "message": "L'Uruguay se situe sur la côte atlantique entre le Brésil et l'Argentine." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-23",
+      "question": "Qu'arrive-t-il à la vitesse d'un fleuve et à sa charge sédimentaire lorsqu'il arrive dans une vaste plaine côtière plate ?",
+      "answers": [
+        { "label": "Accélère fortement", "correct": false, "message": "Une pente plus faible réduit l'effet de la gravité et ralentit l'eau." },
+        { "label": "Dépose sédiments", "correct": true, "message": "Exact ! L'eau plus lente perd de son énergie et dépose le limon, bâtissant plaines alluviales et deltas." },
+        { "label": "Gèle d'un coup", "correct": false, "message": "La vitesse du fleuve ne fait pas geler l'eau automatiquement." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-24",
+      "question": "Quelle région est surnommée la ceinture de feu en raison de ses fréquents séismes et volcans ?",
+      "answers": [
+        { "label": "Bassin arctique", "correct": false, "message": "Le bassin arctique compte bien moins de volcans de subduction." },
+        { "label": "Bassin saharien", "correct": false, "message": "Le Sahara repose sur un vieux bouclier continental stable." },
+        { "label": "Pourtour Pacifique", "correct": true, "message": "Dans le mille ! Les zones de subduction autour du Pacifique concentrent environ 75 % des volcans terrestres." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-25",
+      "statement": "Les courants océaniques de surface dans l'hémisphère Nord circulent généralement dans le sens horaire en grands gyres.",
+      "truth": true,
+      "explanation": "Vrai ! L'effet de Coriolis dévie les courants vers la droite dans l'hémisphère Nord, formant des gyres horaires."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-26",
+      "statement": "Tous les déserts existent uniquement parce qu'ils sont situés près de l'équateur.",
+      "truth": false,
+      "explanation": "Faux ! La plupart des déserts chauds se trouvent vers 30° N/S sous de l'air sec descendant, tandis que d'autres naissent en ombre pluviométrique ou loin des côtes."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-27",
+      "statement": "Un pays en phase 4 de la transition démographique a généralement une population vieillissante et une croissance naturelle faible ou nulle.",
+      "truth": true,
+      "explanation": "Vrai ! Une faible natalité combinée à une longue espérance de vie déplace la pyramide des âges vers les générations plus âgées."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-28",
+      "statement": "Le canal de Panama suit un tracé strictement d'est en ouest entre l'Atlantique et le Pacifique.",
+      "truth": false,
+      "explanation": "Faux ! En raison de la forme en S de l'isthme de Panama, les navires allant de l'Atlantique (Caraïbes) au Pacifique naviguent en fait vers le sud-est."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-29",
+      "question": "Classe chaque courant dans Courant froid ou Courant chaud.",
+      "categories": ["Courant froid", "Courant chaud"],
+      "items": [
+        { "id": "geo-l4-29-1", "label": "Courant de Humboldt", "category": "Courant froid", "explanation": "Le courant de Humboldt apporte des eaux fraîches d'origine antarctique vers le nord le long du Pérou." },
+        { "id": "geo-l4-29-2", "label": "Gulf Stream", "category": "Courant chaud", "explanation": "Le Gulf Stream transporte des eaux chaudes de l'Atlantique tropical vers le nord." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-30",
+      "question": "Classe chaque processus tectonique dans Divergent ou Convergent.",
+      "categories": ["Divergent", "Convergent"],
+      "items": [
+        { "id": "geo-l4-30-1", "label": "Dorsale océanique", "category": "Divergent", "explanation": "Le magma remonte pour former des dorsales là où les plaques s'écartent." },
+        { "id": "geo-l4-30-2", "label": "Fosse de subduction", "category": "Convergent", "explanation": "Des fosses profondes se forment lorsqu'une plaque convergente plonge sous une autre." }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-01",
+      "question": "Dans la classification climatique de Köppen, que décrit le code « Csa » ?",
+      "answers": [
+        { "label": "Méditerranéen", "correct": true, "message": "Exact ! « C » signifie tempéré, « s » été sec et « a » été chaud : le climat méditerranéen classique." },
+        { "label": "Mousson tropicale", "correct": false, "message": "La mousson tropicale est codée « Am » dans le système de Köppen." },
+        { "label": "Subarctique", "correct": false, "message": "Les climats subarctiques appartiennent au groupe « D » (continental), comme « Dfc »." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-02",
+      "question": "Quel point de passage maritime relie le golfe Persique au golfe d'Oman et à la mer d'Arabie ?",
+      "answers": [
+        { "label": "Bosphore", "correct": false, "message": "Le Bosphore relie la mer Noire à la mer de Marmara." },
+        { "label": "Détroit d'Ormuz", "correct": true, "message": "Oui ! Environ un cinquième des hydrocarbures liquides mondiaux transite par le détroit d'Ormuz." },
+        { "label": "Détroit de Malacca", "correct": false, "message": "Le détroit de Malacca se situe entre la Malaisie et Sumatra." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-03",
+      "question": "Lors d'un épisode El Niño, qu'advient-il des alizés du Pacifique et de la température de surface dans le Pacifique oriental ?",
+      "answers": [
+        { "label": "Alizés se renforcent", "correct": false, "message": "Des alizés renforcés et des eaux orientales plus froides caractérisent La Niña, pas El Niño." },
+        { "label": "Upwelling s'intensifie", "correct": false, "message": "La remontée d'eaux froides riches en nutriments faiblit fortement au large du Pérou pendant El Niño." },
+        { "label": "Alizés faiblissent", "correct": true, "message": "Dans le mille ! Les alizés faiblissent ou s'inversent, laissant l'eau chaude refluer vers l'est vers l'Amérique du Sud." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-04",
+      "question": "La topographie karstique — avec dolines, grottes et pertes — se forme surtout par dissolution chimique de quelle roche ?",
+      "answers": [
+        { "label": "Calcaire", "correct": true, "message": "Exact ! Les eaux souterraines légèrement acides dissolvent les roches carbonatées comme le calcaire et la dolomie." },
+        { "label": "Basalte", "correct": false, "message": "Le basalte est une roche volcanique ignée résistante à une dissolution rapide." },
+        { "label": "Granite", "correct": false, "message": "Le granite s'altère surtout en dômes ou chaos granitiques plutôt qu'en cavernes karstiques." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-05",
+      "question": "Dans la théorie des lieux centraux de Walter Christaller, quelle figure géométrique modélise le mieux des aires de marché sans chevauchement ?",
+      "answers": [
+        { "label": "Le cercle", "correct": false, "message": "Les cercles laissent des zones non desservies ou se chevauchent lorsqu'on les juxtapose." },
+        { "label": "L'hexagone", "correct": true, "message": "Oui ! Les hexagones pavent le plan sans vide tout en approchant la distance minimale d'un cercle." },
+        { "label": "Le triangle", "correct": false, "message": "Les triangles équilatéraux ont des sommets beaucoup plus éloignés du centre que les hexagones." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-06",
+      "question": "Quel détroit sépare Sumatra (Indonésie) de la péninsule Malaise et relie l'océan Indien à la mer de Chine méridionale ?",
+      "answers": [
+        { "label": "Détroit Béring", "correct": false, "message": "Le détroit de Béring sépare la Sibérie de l'Alaska." },
+        { "label": "Pas de Calais", "correct": false, "message": "Le pas de Calais sépare l'Angleterre de la France." },
+        { "label": "Détroit Malacca", "correct": true, "message": "Exact ! Le détroit de Malacca est l'une des voies maritimes les plus fréquentées au monde." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-07",
+      "question": "En géomorphologie, qu'est-ce qu'un bras mort (lac en croissant / oxbow lake) ?",
+      "answers": [
+        { "label": "Méandre recoupé", "correct": true, "message": "Oui ! Lorsqu'une rivière recoupe le col d'un méandre serré, la boucle abandonnée forme un bras mort." },
+        { "label": "Lac de cirque", "correct": false, "message": "Un lac dans un cirque glaciaire est un lac de cirque (tarn)." },
+        { "label": "Lac de cratère", "correct": false, "message": "Les lacs de cratère ou de caldeira se forment dans des dépressions volcaniques." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-08",
+      "question": "Quelle lettre principale de Köppen désigne les climats secs arides et semi-arides, où l'évaporation potentielle dépasse les précipitations ?",
+      "answers": [
+        { "label": "Groupe A", "correct": false, "message": "Le groupe A couvre les climats tropicaux humides." },
+        { "label": "Groupe B", "correct": true, "message": "Exact ! BWh (désert chaud) et BSk (steppe froide) appartiennent au groupe B." },
+        { "label": "Groupe E", "correct": false, "message": "Le groupe E couvre la toundra polaire (ET) et les calottes glaciaires (EF)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-09",
+      "question": "Dans le modèle agricole de Johann von Thünen, pourquoi les produits laitiers et le maraîchage occupent-ils l'anneau le plus proche de la ville ?",
+      "answers": [
+        { "label": "Sol pauvre", "correct": false, "message": "Von Thünen supposait une fertilité du sol uniforme sur toute la plaine." },
+        { "label": "Terre bon marché", "correct": false, "message": "Les terres les plus proches de la ville centrale ont la rente foncière la plus élevée." },
+        { "label": "Coût transport élevé", "correct": true, "message": "Dans le mille ! Les denrées périssables et volumineuses coûtent cher à transporter et doivent rester près du marché." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-10",
+      "question": "Quel détroit turc divise Istanbul entre Europe et Asie tout en reliant la mer Noire à la mer de Marmara ?",
+      "answers": [
+        { "label": "Le Bosphore", "correct": true, "message": "Exact ! Avec les Dardanelles, le Bosphore forme les détroits turcs." },
+        { "label": "Gibraltar", "correct": false, "message": "Le détroit de Gibraltar relie la Méditerranée à l'Atlantique." },
+        { "label": "Bab el-Mandeb", "correct": false, "message": "Bab el-Mandeb relie la mer Rouge au golfe d'Aden." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-11",
+      "question": "Quel modelé glaciaire est une colline allongée et profilée de till dont le versant le plus raide fait face à la provenance de la glace ?",
+      "answers": [
+        { "label": "Esker", "correct": false, "message": "Un esker est une crête sinueuse de graviers déposée par un cours d'eau sous-glaciaire." },
+        { "label": "Drumlin", "correct": true, "message": "Oui ! Les drumlins apparaissent souvent en essaims sous les inlandsis." },
+        { "label": "Moraine", "correct": false, "message": "Une moraine est un cordon non trié poussé sur le front ou les flancs d'un glacier." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-12",
+      "question": "Dans la théorie des systèmes-monde d'Immanuel Wallerstein, comment les pays sont-ils classés dans l'économie mondiale ?",
+      "answers": [
+        { "label": "Tiers-Monde", "correct": false, "message": "Premier/Deuxième/Tiers-Monde était une division géopolitique de la guerre froide, pas la triade économique de Wallerstein." },
+        { "label": "Nord/Sud/Est", "correct": false, "message": "Wallerstein a divisé l'économie-monde capitaliste selon des fonctions économiques, pas selon les points cardinaux." },
+        { "label": "Centre/Semi/Périphérie", "correct": true, "message": "Exact ! Centre, semi-périphérie et périphérie décrivent des rôles inégaux dans la production mondiale." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-13",
+      "question": "Comment appelle-t-on un piton calcaire escarpé se dressant au-dessus d'une plaine karstique tropicale, comme à Guilin en Chine ?",
+      "answers": [
+        { "label": "Karst à tourelles", "correct": true, "message": "Oui ! Le karst à tourelles (ou mogotes) résulte d'une dissolution prolongée du calcaire en climat tropical." },
+        { "label": "Yardang", "correct": false, "message": "Un yardang est une crête sculptée par le vent dans un désert aride." },
+        { "label": "Inselberg", "correct": false, "message": "Les inselbergs sont généralement des dômes isolés granitiques ou gneissiques, comme Uluru." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-14",
+      "question": "Quel code climatique de Köppen représente un climat continental humide sans saison sèche et à été chaud (ex. Chicago) ?",
+      "answers": [
+        { "label": "Af", "correct": false, "message": "« Af » désigne la forêt tropicale humide." },
+        { "label": "Dfa", "correct": true, "message": "Exact ! « D » signifie continental, « f » précipitations toute l'année et « a » été chaud." },
+        { "label": "Cfb", "correct": false, "message": "« Cfb » désigne un climat océanique, comme à Londres ou Seattle." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-15",
+      "question": "Selon la théorie géopolitique de Halford Mackinder (1904), le contrôle de quelle région intérieure eurasiatique donnait la domination mondiale ?",
+      "answers": [
+        { "label": "Rimland", "correct": false, "message": "La théorie du Rimland a été proposée plus tard par Nicholas Spykman en réponse à Mackinder." },
+        { "label": "Ceinture maritime", "correct": false, "message": "La théorie de la puissance navale appartenait surtout à Alfred Thayer Mahan." },
+        { "label": "Heartland", "correct": true, "message": "Exact ! Mackinder soutenait que le Heartland eurasiatique, riche en ressources, était à l'abri de la puissance maritime." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-16",
+      "question": "Quel relief littoral se forme lorsque la dérive littorale dépose du sable en travers de l'entrée d'une baie, fermant presque une lagune ?",
+      "answers": [
+        { "label": "Cordon littoral", "correct": true, "message": "Oui ! Une flèche littorale qui s'étend d'un bout à l'autre de la baie forme un cordon de fermeture (baymouth bar)." },
+        { "label": "Stack marin", "correct": false, "message": "Un stack (aiguille marine) est un pilier d'érosion subsistant après l'effondrement d'une arche." },
+        { "label": "Fjord", "correct": false, "message": "Un fjord est une profonde vallée glaciaire en auge envahie par la mer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-17",
+      "question": "Pendant El Niño, quelle cellule de circulation atmosphérique au-dessus du Pacifique équatorial faiblit ou se scinde ?",
+      "answers": [
+        { "label": "Cellule polaire", "correct": false, "message": "Les cellules polaires opèrent au-dessus de 60° de latitude." },
+        { "label": "Cellule de Walker", "correct": true, "message": "Dans le mille ! La circulation zonale de Walker inverse la convection vers le Pacifique central et oriental." },
+        { "label": "Cellule de Ferrel", "correct": false, "message": "Les cellules de Ferrel opèrent aux latitudes moyennes (de 30° à 60°)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-18",
+      "question": "Que décrit le « rebond isostatique » (relèvement post-glaciaire) en géomorphologie ?",
+      "answers": [
+        { "label": "Éruption basaltique", "correct": false, "message": "Une éruption basaltique est une extrusion volcanique, pas une poussée crustale." },
+        { "label": "Dérive des dunes", "correct": false, "message": "La migration des dunes relève du transport éolien." },
+        { "label": "Soulèvement crustal", "correct": true, "message": "Exact ! Après la fonte des lourds inlandsis du Pléistocène, la lithosphère enfoncée remonte lentement." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-19",
+      "question": "Quel principe de modèle gravitaire a été formulé dans les lois des migrations d'Ernst Ravenstein ?",
+      "answers": [
+        { "label": "Courtes distances", "correct": true, "message": "Oui ! Ravenstein a observé que la plupart des migrants parcourent de courtes distances, souvent par étapes." },
+        { "label": "Attrait polaire", "correct": false, "message": "Les flux migratoires s'orientent vers les débouchés économiques, pas vers les pôles." },
+        { "label": "Aucun retour", "correct": false, "message": "Ravenstein a précisément noté que chaque courant migratoire engendre un contre-courant." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-20",
+      "question": "Quel dépôt en éventail de graviers et de sables se forme là où un torrent montagnard escarpé débouche dans une vallée plate ?",
+      "answers": [
+        { "label": "Levée naturelle", "correct": false, "message": "Les levées naturelles sont des berges surélevées le long des cours d'eau de plaine." },
+        { "label": "Cône alluvial", "correct": true, "message": "Exact ! La rupture brutale de pente fait déposer les matériaux grossiers en cône de déjection." },
+        { "label": "Kame", "correct": false, "message": "Un kame est un monticule de dépôts stratifiés laissé par la fonte de la glace." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-21",
+      "question": "Dans la théorie des lieux centraux, qu'est-ce que la « portée » (range) d'un bien ou d'un service ?",
+      "answers": [
+        { "label": "Population minimale", "correct": false, "message": "La population minimale nécessaire pour rentabiliser un service est le « seuil »." },
+        { "label": "Marge bénéficiaire", "correct": false, "message": "La marge bénéficiaire est une notion comptable, pas une variable spatiale de Christaller." },
+        { "label": "Distance maximale", "correct": true, "message": "Dans le mille ! La portée est la distance maximale que les consommateurs acceptent de parcourir pour un bien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-22",
+      "question": "Quel grand détroit sépare la Sicile de la péninsule italienne ?",
+      "answers": [
+        { "label": "Détroit Messine", "correct": true, "message": "Oui ! L'étroit détroit de Messine sépare la Sicile de la Calabre." },
+        { "label": "Canal d'Otrante", "correct": false, "message": "Le canal d'Otrante sépare le sud-est de l'Italie de l'Albanie." },
+        { "label": "Bouches Bonifacio", "correct": false, "message": "Les bouches de Bonifacio séparent la Corse et la Sardaigne." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-23",
+      "question": "Quel mouvement de masse se produit lorsqu'un bloc cohérent glisse vers le bas le long d'une surface de rupture courbe en forme de cuillère ?",
+      "answers": [
+        { "label": "Reptation du sol", "correct": false, "message": "La reptation (creep) est un basculement imperceptiblement lent du régolithe de surface." },
+        { "label": "Glissement rotationnel", "correct": true, "message": "Exact ! Les glissements rotationnels (slumps) laissent des escarpements en croissant et des blocs basculés." },
+        { "label": "Éboulement rocheux", "correct": false, "message": "Un éboulement implique une chute libre de fragments détachés de falaises abruptes." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-24",
+      "question": "Quel code climatique de Köppen caractérise Londres, Vancouver et Wellington (doux, humide toute l'année, étés frais) ?",
+      "answers": [
+        { "label": "BWh", "correct": false, "message": "« BWh » correspond à un désert chaud subtropical comme Le Caire ou Phoenix." },
+        { "label": "Aw", "correct": false, "message": "« Aw » correspond à une savane tropicale à hiver sec." },
+        { "label": "Cfb", "correct": true, "message": "Oui ! « Cfb » désigne les climats océaniques tempérés à étés frais." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-25",
+      "statement": "Selon la loi rang-taille, la troisième plus grande ville d'un système urbain compte environ un tiers de la population de la plus grande ville.",
+      "truth": true,
+      "explanation": "Vrai ! La loi rang-taille de Zipf énonce que la n-ième ville a environ 1/n de la population de la première ville."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-26",
+      "statement": "El Niño provoque systématiquement une grave sécheresse sur la côte du Pérou et de fortes inondations de mousson en Australie.",
+      "truth": false,
+      "explanation": "Faux ! El Niño apporte généralement de fortes pluies et inondations sur les côtes du Pérou et de l'Équateur, et une sécheresse en Australie orientale et en Indonésie."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-27",
+      "statement": "Les stalactites pendent du plafond des grottes, tandis que les stalagmites s'élèvent depuis le sol des grottes.",
+      "truth": true,
+      "explanation": "Vrai ! Ce sont deux spéléothèmes formés par la précipitation de carbonate de calcium à partir de l'eau qui s'égoutte."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-28",
+      "statement": "Dans la théorie du moindre coût d'Alfred Weber, les industries à gain de poids (comme l'embouteillage de sodas) s'implantent près des matières premières plutôt que des marchés.",
+      "truth": false,
+      "explanation": "Faux ! Les industries à gain de poids (gain de masse/volume) s'implantent près des marchés pour éviter de transporter sur de longues distances un lourd volume d'eau ajouté."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-29",
+      "question": "Classe chaque modelé dans Glaciaire ou Karstique.",
+      "categories": ["Glaciaire", "Karstique"],
+      "items": [
+        { "id": "geo-l5-29-1", "label": "Drumlin", "category": "Glaciaire", "explanation": "Un drumlin est un dépôt de till profilé façonné sous une calotte glaciaire en mouvement." },
+        { "id": "geo-l5-29-2", "label": "Doline", "category": "Karstique", "explanation": "Une doline se forme là où la roche soluble se dissout et s'effondre." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-30",
+      "question": "Classe chaque détroit stratégique dans Europe/Moyen-Orient ou Asie-Pacifique.",
+      "categories": ["Europe/Moyen-Orient", "Asie-Pacifique"],
+      "items": [
+        { "id": "geo-l5-30-1", "label": "Détroit d'Ormuz", "category": "Europe/Moyen-Orient", "explanation": "Ormuz se situe entre l'Iran et Oman/les Émirats arabes unis au Moyen-Orient." },
+        { "id": "geo-l5-30-2", "label": "Détroit de Malacca", "category": "Asie-Pacifique", "explanation": "Malacca relie l'océan Indien et la mer de Chine méridionale en Asie du Sud-Est." }
+      ]
+    }
+  ]
+}

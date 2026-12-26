@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { BUG_SPEED } from '../worlds/jungle/world';
 import { INK, style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import { BURROW_OPENING, BURROW_DEPTH } from '../systems/bugBurrows';
 import type { WorldScene } from '../scenes/WorldScene';
@@ -37,7 +38,7 @@ const BRICK_WIDTH = BRICK_TILE_SIZE * BRICK_TILES;
 
 export function createBrickQuestion(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index, 'Jump into the correct brick from below.');
+  const msg = this.questionHeader(question.question, index, t('hintBricks'));
   const explanation = question.answers.find(answer => answer.correct)!.message;
   const bricks: {
     x: number;
@@ -115,7 +116,7 @@ export function createBrickQuestion(this: WorldScene, question: ChoiceQuestion, 
 
 export function createQuestion(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index, 'Jump and slash an answer rope with J / ATQ.');
+  const msg = this.questionHeader(question.question, index, t('hintRopes'));
   const explanation = question.answers.find(answer => answer.correct)!.message;
   const targets: ReturnType<WorldScene['createAnswerTarget']>[] = [];
   question.answers.forEach((answer, i) => {
@@ -137,7 +138,7 @@ export function createQuestion(this: WorldScene, question: ChoiceQuestion, index
 
 export function createBugQuestion(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index, 'Jump on the answer! Correct: +1 point | Wrong: -1 point');
+  const msg = this.questionHeader(question.question, index, t('hintBugs'));
   const left = offset + 75, right = offset + 885;
   const openingW = BURROW_OPENING * 2, openingH = 22;
   // Bugs and a sinking player are visible above the ground line, and down inside the dark tunnel opening.

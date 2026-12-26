@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { INK, style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import type { WorldScene } from '../scenes/WorldScene';
 
@@ -22,7 +23,7 @@ const GATE_OPEN_ANGLE = 0;    // leaf lies along the far side of the path
 
 export function createGuardian(this: WorldScene, questions: ChoiceQuestion[], index: number) {
   const offset = index * 960;
-  const message = this.questionHeader('', index, 'Jump into the correct bricks three times to open the wooden gate.');
+  const message = this.questionHeader('', index, t('hintGuardian'));
   const labels: Phaser.GameObjects.Text[] = [];
   const bricks: {
     x: number;

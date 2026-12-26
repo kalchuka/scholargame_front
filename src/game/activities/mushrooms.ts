@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import type { WorldScene } from '../scenes/WorldScene';
 
@@ -127,7 +128,7 @@ function ensureMushroomTextures(scene: WorldScene) {
 export function createMushrooms(this: WorldScene, question: ChoiceQuestion, index: number) {
   ensureMushroomTextures(this);
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index, 'Bounce on the giant mushrooms to grab the right canopy lantern!');
+  const msg = this.questionHeader(question.question, index, t('hintMushrooms'));
   const explanation = question.answers.find(answer => answer.correct)!.message;
   const lanterns: { container: Phaser.GameObjects.Container; icon: Phaser.GameObjects.Image; baseX: number }[] = [];
 

@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
 import { style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion, TrueFalseQuestion } from '../systems/questionPlan';
 import type { SectionHeader } from './questions';
 import type { WorldScene } from '../scenes/WorldScene';
@@ -36,9 +37,7 @@ export function createShield(this: WorldScene, question: TrueFalseQuestion | Cho
     : question.explanation;
 
   const message = this.questionHeader(prompt, index,
-    isChoice
-      ? 'Hold K / DEF to block wrong answers. Let the correct answer hit you!'
-      : 'Hold K / DEF to block false statements. Let true statements hit you.');
+    isChoice ? t('hintShieldChoice') : t('hintShieldTF'));
   for (const key of ['dragon-forward', 'dragon-backward', 'dragon-idle']) {
     if (!this.anims.exists(key)) {
       this.anims.create({ key, frames: this.anims.generateFrameNumbers(key, { start: 0, end: 7 }), frameRate: key === 'dragon-idle' ? 5 : 8, repeat: -1 });

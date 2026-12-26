@@ -1,0 +1,1452 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-01",
+      "question": "Was davon ist eine riesige Fläche aus salzigem Wasser?",
+      "answers": [
+        { "label": "Ozean", "correct": true, "message": "Ja! Ozeane bedecken den größten Teil der Erde mit Salzwasser." },
+        { "label": "Wüste", "correct": false, "message": "Eine Wüste ist sehr trockenes Land, kein Wasser." },
+        { "label": "Wald", "correct": false, "message": "Ein Wald ist Land, das mit vielen Bäumen bedeckt ist." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-02",
+      "question": "Wie nennt man eine sehr hohe, felsige Landform, die weit über den Boden hinausragt?",
+      "answers": [
+        { "label": "Tal", "correct": false, "message": "Ein Tal ist tief gelegenes Land zwischen Hügeln oder Bergen." },
+        { "label": "Berg", "correct": true, "message": "Super! Ein Berg ragt hoch in den Himmel hinauf." },
+        { "label": "See", "correct": false, "message": "Ein See ist Wasser, das von Land umgeben ist." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-03",
+      "question": "Welcher Ort bekommt sehr wenig Regen und ist oft sandig oder felsig?",
+      "answers": [
+        { "label": "Regenwald", "correct": false, "message": "In einem Regenwald fällt sehr, sehr viel Regen!" },
+        { "label": "Teich", "correct": false, "message": "Ein Teich ist ein kleines Gewässer mit Süßwasser." },
+        { "label": "Wüste", "correct": true, "message": "Richtig! Wüsten sind sehr trockene Gebiete mit kaum Regen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-04",
+      "question": "Was ist ein langer Strom aus Süßwasser, der über das Land fließt?",
+      "answers": [
+        { "label": "Fluss", "correct": true, "message": "Volltreffer! Flüsse fließen über das Land in Seen oder Meere." },
+        { "label": "Hügel", "correct": false, "message": "Ein Hügel ist erhöhtes Land, kein fließendes Wasser." },
+        { "label": "Strand", "correct": false, "message": "Ein Strand ist sandiges Land direkt neben dem Wasser." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-05",
+      "question": "Welche Himmelsrichtung ist auf den meisten Landkarten oben?",
+      "answers": [
+        { "label": "Süden", "correct": false, "message": "Süden ist auf einer Karte meistens unten." },
+        { "label": "Norden", "correct": true, "message": "Genau! Norden zeigt auf den meisten Karten nach oben." },
+        { "label": "Westen", "correct": false, "message": "Westen ist auf einer Karte meistens links." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-06",
+      "question": "Welche Himmelsrichtung liegt dem Norden genau gegenüber?",
+      "answers": [
+        { "label": "Osten", "correct": false, "message": "Osten ist rechts von dir, wenn du nach Norden schaust." },
+        { "label": "Westen", "correct": false, "message": "Westen ist links von dir, wenn du nach Norden schaust." },
+        { "label": "Süden", "correct": true, "message": "Ja! Süden liegt dem Norden direkt gegenüber." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-07",
+      "question": "Wo leben Eisbären am ehesten?",
+      "answers": [
+        { "label": "Kalte Arktis", "correct": true, "message": "Richtig! Eisbären leben auf dem eisigen Meer und im Schnee der Arktis." },
+        { "label": "Heiße Wüste", "correct": false, "message": "Heiße Wüsten sind für Eisbären viel zu warm." },
+        { "label": "Tropischer Dschungel", "correct": false, "message": "Tropische Dschungel sind warm und regnerisch, nicht eisig." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-08",
+      "question": "Welches Werkzeug hilft Entdeckern, Norden, Süden, Osten und Westen zu finden?",
+      "answers": [
+        { "label": "Thermometer", "correct": false, "message": "Ein Thermometer misst, wie heiß oder kalt es ist." },
+        { "label": "Kompass", "correct": true, "message": "Super! Eine Kompassnadel zeigt immer nach Norden." },
+        { "label": "Lineal", "correct": false, "message": "Ein Lineal misst, wie lang etwas ist." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-09",
+      "question": "Welches Wort beschreibt Land, das rundherum von Wasser umgeben ist?",
+      "answers": [
+        { "label": "Canyon", "correct": false, "message": "Ein Canyon ist eine tiefe Schlucht mit steilen Felswänden." },
+        { "label": "Ebene", "correct": false, "message": "Eine Ebene ist weites, flaches Land." },
+        { "label": "Insel", "correct": true, "message": "Du hast es! Eine Insel ist Land, das von Wasser umgeben ist." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-10",
+      "question": "Was zeigt auf einem bunten Globus meistens die blaue Farbe an?",
+      "answers": [
+        { "label": "Wasser", "correct": true, "message": "Ja! Blau zeigt auf Globen und Karten Ozeane, Meere und Seen." },
+        { "label": "Bäume", "correct": false, "message": "Bäume und Wälder werden meistens grün gezeichnet." },
+        { "label": "Sand", "correct": false, "message": "Sandige Wüsten sind meistens gelb oder hellbraun." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-11",
+      "question": "An welchem Ort wachsen viele hohe Bäume dicht nebeneinander?",
+      "answers": [
+        { "label": "Gletscher", "correct": false, "message": "Ein Gletscher ist ein riesiger, langsam fließender Eisstrom." },
+        { "label": "Wald", "correct": true, "message": "Toll! Wälder sind voller Bäume und Waldtiere." },
+        { "label": "Ozean", "correct": false, "message": "Ein Ozean besteht aus Salzwasser, nicht aus Bäumen an Land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-12",
+      "question": "Aus welcher Himmelsrichtung geht die Sonne jeden Morgen auf?",
+      "answers": [
+        { "label": "Westen", "correct": false, "message": "Im Westen geht die Sonne am Abend unter." },
+        { "label": "Süden", "correct": false, "message": "Die Sonne geht im Osten auf, nicht im Süden." },
+        { "label": "Osten", "correct": true, "message": "Richtig! Jeden Morgen geht die Sonne im Osten auf." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-13",
+      "question": "In welcher Himmelsrichtung geht die Sonne am Abend unter?",
+      "answers": [
+        { "label": "Westen", "correct": true, "message": "Ja! Am Ende des Tages geht die Sonne im Westen unter." },
+        { "label": "Osten", "correct": false, "message": "Im Osten geht die Sonne auf, dort geht sie nicht unter." },
+        { "label": "Norden", "correct": false, "message": "Die Sonne geht im Westen unter." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-14",
+      "question": "Wie nennt man weites, flaches Land mit nur sehr wenigen Hügeln?",
+      "answers": [
+        { "label": "Gipfel", "correct": false, "message": "Ein Gipfel ist die Spitze eines Berges." },
+        { "label": "Ebene", "correct": true, "message": "Genau! Eine Ebene ist großes, flaches Land, das sich gut für Äcker eignet." },
+        { "label": "Wasserfall", "correct": false, "message": "Ein Wasserfall ist eine Stelle, an der ein Fluss über eine Klippe stürzt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-15",
+      "question": "Wie heißt ein rundes Modell unseres ganzen Planeten Erde?",
+      "answers": [
+        { "label": "Kompass", "correct": false, "message": "Ein Kompass zeigt Himmelsrichtungen wie Norden und Süden." },
+        { "label": "Poster", "correct": false, "message": "Ein Poster ist flach, während die Erde rund wie ein Ball ist." },
+        { "label": "Globus", "correct": true, "message": "Gut gemacht! Ein Globus ist ein kugelförmiges Modell der Erde." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-16",
+      "question": "Welcher Ort ist das ganze Jahr über mit dickem Schnee und Eis bedeckt?",
+      "answers": [
+        { "label": "Südpol", "correct": true, "message": "Ja! Die Antarktis am Südpol bleibt das ganze Jahr gefroren." },
+        { "label": "Sonniger Strand", "correct": false, "message": "Ein sonniger Strand ist warm und sandig, nicht eisbedeckt." },
+        { "label": "Trockene Wüste", "correct": false, "message": "Die meisten Wüsten sind heiß und trocken, nicht das ganze Jahr vereist." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-17",
+      "question": "Wie nennt man ein Gewässer, das rundherum von Land umgeben ist?",
+      "answers": [
+        { "label": "Ozean", "correct": false, "message": "Ozeane sind riesig und umgeben die Kontinente." },
+        { "label": "See", "correct": true, "message": "Prima! Ein See ist Wasser, das von Land umschlossen ist." },
+        { "label": "Berg", "correct": false, "message": "Ein Berg ist hohes, felsiges Land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-18",
+      "question": "Welches Tier lebt in einer heißen, trockenen Wüste?",
+      "answers": [
+        { "label": "Pinguin", "correct": false, "message": "Pinguine mögen kalte, eisige Orte am Meer." },
+        { "label": "Wal", "correct": false, "message": "Wale leben tief im Wasser der Ozeane." },
+        { "label": "Kamel", "correct": true, "message": "Richtig! Kamele sind perfekt an heiße, sandige Wüsten angepasst." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-19",
+      "question": "Was ist kleiner als ein Berg und hat sanfte, runde Hänge?",
+      "answers": [
+        { "label": "Hügel", "correct": true, "message": "Ja! Ein Hügel ist erhöhtes Land, aber niedriger als ein Berg." },
+        { "label": "Ozean", "correct": false, "message": "Ein Ozean ist eine riesige Menge Salzwasser." },
+        { "label": "Fluss", "correct": false, "message": "Ein Fluss ist fließendes Süßwasser." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-20",
+      "question": "Wo findest du Muscheln und Wellen, die auf den Sand rollen?",
+      "answers": [
+        { "label": "Tiefe Höhle", "correct": false, "message": "Eine Höhle ist ein dunkler Hohlraum unter der Erde." },
+        { "label": "Strand", "correct": true, "message": "Schön! Ein Strand ist sandiges oder steiniges Land am Meer." },
+        { "label": "Berggipfel", "correct": false, "message": "Berggipfel liegen hoch oben und fern von Meereswellen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-21",
+      "question": "Wenn du nach Norden schaust, welche Richtung ist dann rechts von dir?",
+      "answers": [
+        { "label": "Süden", "correct": false, "message": "Süden liegt direkt hinter dir, wenn du nach Norden schaust." },
+        { "label": "Westen", "correct": false, "message": "Westen liegt links von dir, wenn du nach Norden schaust." },
+        { "label": "Osten", "correct": true, "message": "Richtig! Wenn du nach Norden blickst, liegt Osten rechts." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-22",
+      "question": "Wie nennt man das tiefe Land zwischen zwei Bergen?",
+      "answers": [
+        { "label": "Tal", "correct": true, "message": "Du hast es! Ein Tal liegt tief zwischen Hügeln oder Bergen." },
+        { "label": "Insel", "correct": false, "message": "Eine Insel ist Land, das von Wasser umgeben ist." },
+        { "label": "Wolke", "correct": false, "message": "Eine Wolke schwebt hoch am Himmel über dem Land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-23",
+      "question": "Welche Art von Wald ist sehr warm, nass und voller bunter Vögel?",
+      "answers": [
+        { "label": "Schnee-Tundra", "correct": false, "message": "Die Tundra ist eiskalt und ohne Bäume." },
+        { "label": "Regenwald", "correct": true, "message": "Ja! Regenwälder sind warm, regnerisch und voller Tiere." },
+        { "label": "Eiskappe", "correct": false, "message": "Eine Eiskappe besteht aus festem Eis ohne Bäume." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-24",
+      "question": "Was passiert mit Wasser in einem Teich, wenn es draußen dauerhaft eiskalt bleibt?",
+      "answers": [
+        { "label": "Wird zu Sand", "correct": false, "message": "Wasser verwandelt sich bei Kälte nicht in Sand." },
+        { "label": "Verdampft", "correct": false, "message": "Wasser kocht und verdampft, wenn es sehr heiß wird." },
+        { "label": "Gefriert zu Eis", "correct": true, "message": "Genau! Frostige Temperaturen verwandeln flüssiges Wasser in festes Eis." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-25",
+      "statement": "Auf der Erdoberfläche gibt es mehr Wasser als trockenes Land.",
+      "truth": true,
+      "explanation": "Wahr! Etwa 71 % der Erdoberfläche sind von Wasser bedeckt, vor allem von den Ozeanen."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-26",
+      "statement": "Jede Wüste auf der Erde besteht nur aus heißem, weichem Sand.",
+      "truth": false,
+      "explanation": "Falsch! Manche Wüsten sind steinig, und kalte Wüsten wie die Antarktis sind von Eis bedeckt."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-27",
+      "statement": "Ein Fluss fließt bergab von höherem Land in Richtung tieferes Land.",
+      "truth": true,
+      "explanation": "Wahr! Die Schwerkraft zieht Flusswasser bergab zu Seen, Meeren oder Ozeanen."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-28",
+      "statement": "Osten und Westen liegen auf einem Kompass direkt nebeneinander.",
+      "truth": false,
+      "explanation": "Falsch! Osten und Westen liegen auf einem Kompass genau gegenüber."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-29",
+      "question": "Ordne jedes Merkmal als Land oder Wasser ein.",
+      "categories": ["Land", "Wasser"],
+      "items": [
+        { "id": "geo-l1-29-1", "label": "Berg", "category": "Land", "explanation": "Ein Berg ist hohes, felsiges Land." },
+        { "id": "geo-l1-29-2", "label": "Ozean", "category": "Wasser", "explanation": "Ein Ozean ist ein riesiges Salzwassergewässer." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-30",
+      "question": "Ordne jeden Ort als Heißer Ort oder Kalter Ort ein.",
+      "categories": ["Heißer Ort", "Kalter Ort"],
+      "items": [
+        { "id": "geo-l1-30-1", "label": "Sahara", "category": "Heißer Ort", "explanation": "In der Sahara scheint viel Sonne und tagsüber ist es sehr heiß." },
+        { "id": "geo-l1-30-2", "label": "Nordpol", "category": "Kalter Ort", "explanation": "Am Nordpol ist es eiskalt und alles ist mit Meereis bedeckt." }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-01",
+      "question": "Wie viele Kontinente gibt es auf der Erde?",
+      "answers": [
+        { "label": "Sieben", "correct": true, "message": "Richtig! Die Erde hat 7 Kontinente: Asien, Afrika, Nordamerika, Südamerika, Antarktis, Europa und Australien." },
+        { "label": "Fünf", "correct": false, "message": "Es gibt 5 Ozeane, aber 7 Kontinente." },
+        { "label": "Neun", "correct": false, "message": "Zähle noch einmal – die Erde hat 7 Kontinente." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-02",
+      "question": "Welcher Kontinent ist sowohl nach der Fläche als auch nach der Einwohnerzahl der größte?",
+      "answers": [
+        { "label": "Europa", "correct": false, "message": "Europa gehört zu den kleineren Kontinenten." },
+        { "label": "Asien", "correct": true, "message": "Ja! Asien ist der größte Kontinent und Heimat von über der Hälfte aller Menschen." },
+        { "label": "Australien", "correct": false, "message": "Australien ist der kleinste Kontinent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-03",
+      "question": "Welcher Ozean ist der größte und tiefste auf der Erde?",
+      "answers": [
+        { "label": "Atlantischer Ozean", "correct": false, "message": "Der Atlantik ist der zweitgrößte Ozean." },
+        { "label": "Indischer Ozean", "correct": false, "message": "Der Indische Ozean ist kleiner als Atlantik und Pazifik." },
+        { "label": "Pazifischer Ozean", "correct": true, "message": "Volltreffer! Der Pazifik bedeckt fast ein Drittel der Erdoberfläche." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-04",
+      "question": "Welche gedachte Linie läuft genau in der Mitte um die Erde, auf halbem Weg zwischen den Polen?",
+      "answers": [
+        { "label": "Äquator", "correct": true, "message": "Richtig! Der Äquator teilt die Erde in eine Nord- und eine Südhalbkugel." },
+        { "label": "Grenze", "correct": false, "message": "Eine Grenze trennt Länder, nicht die Erdhälften." },
+        { "label": "Küstenlinie", "correct": false, "message": "Eine Küstenlinie ist die Stelle, an der Land auf Meer trifft." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-05",
+      "question": "Auf welchem Kontinent steht der Eiffelturm?",
+      "answers": [
+        { "label": "Afrika", "correct": false, "message": "Der Eiffelturm steht in Frankreich, und das liegt in Europa." },
+        { "label": "Europa", "correct": true, "message": "Genau! Der Eiffelturm steht in Paris in Frankreich, also in Europa." },
+        { "label": "Südamerika", "correct": false, "message": "Südamerika liegt jenseits des Atlantiks von Paris aus." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-06",
+      "question": "Welcher Kontinent ist gleichzeitig ein einziger Staat?",
+      "answers": [
+        { "label": "Asien", "correct": false, "message": "In Asien liegen fast 50 Länder." },
+        { "label": "Afrika", "correct": false, "message": "Afrika hat 54 Länder." },
+        { "label": "Australien", "correct": true, "message": "Toll! Australien ist sowohl ein Staat als auch der kleinste Kontinent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-07",
+      "question": "Wie nennt man einen Berg mit einer Öffnung, aus der Lava und Asche ausbrechen können?",
+      "answers": [
+        { "label": "Vulkan", "correct": true, "message": "Bumm! Vulkane schleudern geschmolzenes Gestein namens Magma oder Lava heraus." },
+        { "label": "Hochebene", "correct": false, "message": "Eine Hochebene (Plateau) ist flaches Hochland ohne Ausbrüche." },
+        { "label": "Halbinsel", "correct": false, "message": "Eine Halbinsel ist an drei Seiten von Wasser umgebenes Land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-08",
+      "question": "Welcher Teil einer Karte erklärt, was die Symbole und Farben bedeuten?",
+      "answers": [
+        { "label": "Titel", "correct": false, "message": "Der Titel sagt dir, was die Karte insgesamt zeigt." },
+        { "label": "Legende", "correct": true, "message": "Ja! Die Kartenlegende erklärt die Bedeutung jedes Symbols." },
+        { "label": "Suchgitter", "correct": false, "message": "Ein Suchgitter hilft dir, Planquadrate auf einer Karte zu finden." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-09",
+      "question": "In welchem Land steht die Chinesische Mauer?",
+      "answers": [
+        { "label": "Brasilien", "correct": false, "message": "Brasilien liegt in Südamerika und ist berühmt für den Amazonas." },
+        { "label": "Ägypten", "correct": false, "message": "Ägypten ist berühmt für die großen Pyramiden." },
+        { "label": "China", "correct": true, "message": "Richtig! Die Chinesische Mauer erstreckt sich tausende Kilometer quer durch China." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-10",
+      "question": "Welcher Ozean ist der kälteste und liegt rund um den Nordpol?",
+      "answers": [
+        { "label": "Arktischer Ozean", "correct": true, "message": "Ja! Der Arktische Ozean ist der kleinste und kälteste Ozean." },
+        { "label": "Indischer Ozean", "correct": false, "message": "Der Indische Ozean besteht meist aus warmem Wasser bei Asien und Afrika." },
+        { "label": "Atlantischer Ozean", "correct": false, "message": "Der Atlantik erstreckt sich zwischen Amerika, Europa und Afrika." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-11",
+      "question": "In welchem Land stehen die antiken Großen Pyramiden von Gizeh?",
+      "answers": [
+        { "label": "Mexiko", "correct": false, "message": "Mexiko hat Pyramiden der Maya und Azteken, nicht von Gizeh." },
+        { "label": "Ägypten", "correct": true, "message": "Super! Gizeh liegt in Ägypten am Fluss Nil." },
+        { "label": "Indien", "correct": false, "message": "Indien ist berühmt für das Taj Mahal." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-12",
+      "question": "Was hilft dir der Maßstab einer Karte zu bestimmen?",
+      "answers": [
+        { "label": "Wetter", "correct": false, "message": "Wettersymbole zeigen Regen oder Sonne, nicht den Maßstab." },
+        { "label": "Einwohnerzahl", "correct": false, "message": "Die Einwohnerzahl gibt an, wie viele Menschen dort leben." },
+        { "label": "Echte Entfernung", "correct": true, "message": "Richtig! Ein Maßstab rechnet Zentimeter auf der Karte in echte Kilometer um." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-13",
+      "question": "Welcher Kontinent hat die größte heiße Wüste (Sahara) und 54 Länder?",
+      "answers": [
+        { "label": "Afrika", "correct": true, "message": "Volltreffer! Afrika hat die meisten Länder und die riesige Sahara." },
+        { "label": "Antarktis", "correct": false, "message": "Die Antarktis hat keine Länder und ist eine kalte Eiswüste." },
+        { "label": "Nordamerika", "correct": false, "message": "Nordamerika hat 23 Länder und keine Sahara." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-14",
+      "question": "Welcher Ozean trennt Nordamerika von Europa?",
+      "answers": [
+        { "label": "Südlicher Ozean", "correct": false, "message": "Der Südliche Ozean umgibt die Antarktis." },
+        { "label": "Atlantischer Ozean", "correct": true, "message": "Ja! Schiffe und Flugzeuge überqueren zwischen Nordamerika und Europa den Atlantik." },
+        { "label": "Indischer Ozean", "correct": false, "message": "Der Indische Ozean liegt zwischen Afrika, Asien und Australien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-15",
+      "question": "Wie nennt man eine Gruppe vieler nah beieinander liegender Inseln im Meer?",
+      "answers": [
+        { "label": "Canyon", "correct": false, "message": "Ein Canyon ist eine tiefe Schlucht, die von einem Fluss geformt wurde." },
+        { "label": "Oase", "correct": false, "message": "Eine Oase ist eine fruchtbare Wasserstelle in einer Wüste." },
+        { "label": "Archipel", "correct": true, "message": "Starkes Wort! Japan und Hawaii sind Beispiele für Archipele." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-16",
+      "question": "Welches berühmte Wahrzeichen steht im Hafen von New York in den USA?",
+      "answers": [
+        { "label": "Freiheitsstatue", "correct": true, "message": "Richtig! Die Freiheitsstatue steht auf Liberty Island in New York." },
+        { "label": "Big Ben", "correct": false, "message": "Der Uhrturm mit Big Ben steht in London in England." },
+        { "label": "Kolosseum", "correct": false, "message": "Das Kolosseum ist eine antike Arena in Rom in Italien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-17",
+      "question": "Welcher Kontinent hat keine dauerhaften Städte oder Länder?",
+      "answers": [
+        { "label": "Südamerika", "correct": false, "message": "Südamerika hat 12 Länder und riesige Städte wie São Paulo." },
+        { "label": "Antarktis", "correct": true, "message": "Ja! In der Antarktis leben nur Forschende zeitweise auf Forschungsstationen." },
+        { "label": "Europa", "correct": false, "message": "Europa hat über 40 Länder und viele historische Städte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-18",
+      "question": "Wie heißt das Zeichen auf einer Karte, das Norden, Süden, Osten und Westen anzeigt?",
+      "answers": [
+        { "label": "Kartenrand", "correct": false, "message": "Der Kartenrand rahmt nur die Karte ein." },
+        { "label": "Register", "correct": false, "message": "Ein Register ist eine alphabetische Liste von Ortsnamen." },
+        { "label": "Windrose", "correct": true, "message": "Genau! Eine Windrose (Kompassrose) zeigt die Himmelsrichtungen auf der Karte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-19",
+      "question": "Welcher große Inselstaat liegt östlich von China und ist für den Berg Fuji bekannt?",
+      "answers": [
+        { "label": "Japan", "correct": true, "message": "Toll! Japan ist ein Inselstaat und die Heimat des schneebedeckten Fuji." },
+        { "label": "Brasilien", "correct": false, "message": "Brasilien ist ein großes Land in Südamerika, keine Insel." },
+        { "label": "Kanada", "correct": false, "message": "Kanada liegt in Nordamerika, nicht östlich von China." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-20",
+      "question": "Was ist Land, das auf drei Seiten von Wasser umgeben ist, wie Florida oder Italien?",
+      "answers": [
+        { "label": "Insel", "correct": false, "message": "Eine Insel ist an allen Seiten von Wasser umgeben." },
+        { "label": "Halbinsel", "correct": true, "message": "Ja! Eine Halbinsel ragt ins Wasser und ist an einer Seite mit dem Festland verbunden." },
+        { "label": "Delta", "correct": false, "message": "Ein Delta ist abgelagerter Boden an der Mündung eines Flusses." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-21",
+      "question": "Welcher Ozean umgibt den eisigen Kontinent Antarktika?",
+      "answers": [
+        { "label": "Arktischer Ozean", "correct": false, "message": "Der Arktische Ozean liegt am entgegengesetzten Ende der Erde am Nordpol." },
+        { "label": "Atlantischer Ozean", "correct": false, "message": "Der Atlantik trifft weiter nördlich auf den Südlichen Ozean." },
+        { "label": "Südlicher Ozean", "correct": true, "message": "Richtig! Der Südliche Ozean umfließt die gesamte Antarktis." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-22",
+      "question": "Was zeigen gestrichelte oder durchgezogene Linien zwischen Ländern auf einer politischen Karte meistens an?",
+      "answers": [
+        { "label": "Grenzen", "correct": true, "message": "Ja! Politische Karten zeigen Staats- und Ländergrenzen." },
+        { "label": "Flüsse", "correct": false, "message": "Flüsse werden meistens als geschlängelte blaue Linien gezeichnet." },
+        { "label": "Wolken", "correct": false, "message": "Auf Länderkarten werden keine Wolken eingezeichnet." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-23",
+      "question": "Welches berühmte Bauwerk aus weißem Marmor steht in Agra in Indien?",
+      "answers": [
+        { "label": "Machu Picchu", "correct": false, "message": "Machu Picchu ist eine alte Inkastadt in Peru." },
+        { "label": "Taj Mahal", "correct": true, "message": "Richtig! Das Taj Mahal ist ein weltberühmtes Wahrzeichen in Indien." },
+        { "label": "Oper von Sydney", "correct": false, "message": "Das Opernhaus von Sydney steht in Australien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-24",
+      "question": "Welches Land in Nordamerika hat eine rot-weiße Flagge mit einem Ahornblatt?",
+      "answers": [
+        { "label": "Mexiko", "correct": false, "message": "Mexikos Flagge ist grün, weiß und rot mit einem Adler." },
+        { "label": "USA", "correct": false, "message": "Die US-Flagge hat Sterne und Streifen." },
+        { "label": "Kanada", "correct": true, "message": "Volltreffer! Kanadas Flagge trägt ein leuchtend rotes Ahornblatt." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-25",
+      "statement": "Orte nahe dem Äquator sind meistens das ganze Jahr über warm.",
+      "truth": true,
+      "explanation": "Wahr! Das Sonnenlicht trifft den Äquator das ganze Jahr über direkt und hält die Temperaturen warm."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-26",
+      "statement": "Grönland ist einer der sieben Kontinente.",
+      "truth": false,
+      "explanation": "Falsch! Grönland ist die größte Insel der Welt und gehört zum Kontinent Nordamerika."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-27",
+      "statement": "Alle Vulkane auf der Erde befinden sich nur an Land.",
+      "truth": false,
+      "explanation": "Falsch! Tausende aktive Vulkane brechen tief unter Wasser auf dem Meeresboden aus."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-28",
+      "statement": "Der Indische Ozean ist nach dem Land Indien benannt.",
+      "truth": true,
+      "explanation": "Wahr! Indiens große dreieckige Halbinsel ragt weit in den Indischen Ozean hinein."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-29",
+      "question": "Ordne jeden Namen als Kontinent oder Ozean ein.",
+      "categories": ["Kontinent", "Ozean"],
+      "items": [
+        { "id": "geo-l2-29-1", "label": "Südamerika", "category": "Kontinent", "explanation": "Südamerika ist einer der sieben Kontinente." },
+        { "id": "geo-l2-29-2", "label": "Atlantik", "category": "Ozean", "explanation": "Der Atlantik ist der zweitgrößte Ozean der Erde." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-30",
+      "question": "Ordne jedes Wahrzeichen nach Europa oder Asien ein.",
+      "categories": ["Europa", "Asien"],
+      "items": [
+        { "id": "geo-l2-30-1", "label": "Kolosseum", "category": "Europa", "explanation": "Das Kolosseum steht in Rom in Italien und damit in Europa." },
+        { "id": "geo-l2-30-2", "label": "Chinesische Mauer", "category": "Asien", "explanation": "Die Chinesische Mauer liegt in China in Asien." }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-01",
+      "question": "Wie heißt die Hauptstadt von Japan?",
+      "answers": [
+        { "label": "Tokio", "correct": true, "message": "Richtig! Tokio ist die Hauptstadt Japans und die größte Metropolregion der Welt." },
+        { "label": "Kyoto", "correct": false, "message": "Kyoto war die alte Kaiserstadt Japans, nicht die heutige Hauptstadt." },
+        { "label": "Osaka", "correct": false, "message": "Osaka ist eine große japanische Hafenstadt, aber nicht die Hauptstadt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-02",
+      "question": "Welcher Fluss führt die größte Wassermenge aller Flüsse der Erde?",
+      "answers": [
+        { "label": "Nil", "correct": false, "message": "Der Nil ist Afrikas längster Fluss, doch der Amazonas führt weitaus mehr Wasser." },
+        { "label": "Amazonas", "correct": true, "message": "Ja! Der Amazonas leitet rund ein Fünftel alles Flusswassers ins Meer." },
+        { "label": "Donau", "correct": false, "message": "Die Donau fließt durch Europa und ist viel kleiner." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-03",
+      "question": "Welches Gebirge verläuft entlang des westlichen Randes von Südamerika?",
+      "answers": [
+        { "label": "Alpen", "correct": false, "message": "Die Alpen erstrecken sich quer durch das südliche Mitteleuropa." },
+        { "label": "Rocky Mountains", "correct": false, "message": "Die Rocky Mountains liegen im Westen Nordamerikas." },
+        { "label": "Anden", "correct": true, "message": "Volltreffer! Die Anden sind die längste kontinentale Gebirgskette der Welt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-04",
+      "question": "Wie heißt die Hauptstadt von Australien?",
+      "answers": [
+        { "label": "Canberra", "correct": true, "message": "Prima! Canberra wurde eigens als australische Hauptstadt zwischen Sydney und Melbourne gebaut." },
+        { "label": "Sydney", "correct": false, "message": "Sydney ist Australiens größte Stadt, aber nicht die Hauptstadt." },
+        { "label": "Melbourne", "correct": false, "message": "Melbourne ist eine bedeutende Kulturstadt, nicht die Hauptstadt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-05",
+      "question": "Welche Linie liegt bei 0° Längengrad und verläuft durch Greenwich in England?",
+      "answers": [
+        { "label": "Äquator", "correct": false, "message": "Der Äquator liegt bei 0° Breitengrad, nicht Längengrad." },
+        { "label": "Nullmeridian", "correct": true, "message": "Richtig! Der Nullmeridian trennt die östliche und westliche Hemisphäre." },
+        { "label": "Wendekreis des Krebses", "correct": false, "message": "Der Nördliche Wendekreis ist ein Breitengrad bei etwa 23,5° Nord." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-06",
+      "question": "Welcher ist der längste Fluss Asiens?",
+      "answers": [
+        { "label": "Ganges", "correct": false, "message": "Der Ganges ist ein großer Fluss in Indien, aber kürzer als der Jangtse." },
+        { "label": "Mekong", "correct": false, "message": "Der Mekong fließt durch Südostasien und ist kürzer." },
+        { "label": "Jangtse", "correct": true, "message": "Ja! Mit 6.300 km Länge quer durch China ist der Jangtse (Jangtsekiang) der längste Fluss Asiens." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-07",
+      "question": "In welchem Gebirge liegt der Mount Everest, der höchste Berg der Erde?",
+      "answers": [
+        { "label": "Himalaja", "correct": true, "message": "Richtig! Der Mount Everest ragt im Himalaja 8.849 Meter hoch auf." },
+        { "label": "Alpen", "correct": false, "message": "Der Mont Blanc ist der höchste Gipfel der europäischen Alpen." },
+        { "label": "Ural", "correct": false, "message": "Das Uralgebirge bildet eine niedrigere Grenze zwischen Europa und Asien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-08",
+      "question": "Breitengrade messen den Abstand nördlich oder südlich welcher Linie?",
+      "answers": [
+        { "label": "Datumsgrenze", "correct": false, "message": "Die Internationale Datumsgrenze verläuft nahe 180° Länge." },
+        { "label": "Äquator", "correct": true, "message": "Ja! Die geografische Breite reicht von 0° am Äquator bis 90° an den Polen." },
+        { "label": "Nullmeridian", "correct": false, "message": "Die geografische Länge wird östlich oder westlich des Nullmeridians gemessen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-09",
+      "question": "Wie heißt die Hauptstadt von Brasilien?",
+      "answers": [
+        { "label": "Rio de Janeiro", "correct": false, "message": "Rio war bis 1960 Hauptstadt, bevor sie ins Landesinnere verlegt wurde." },
+        { "label": "São Paulo", "correct": false, "message": "São Paulo ist Brasiliens größte Stadt, nicht die Hauptstadt." },
+        { "label": "Brasília", "correct": true, "message": "Schön! Brasília wurde 1960 Brasiliens geplante Hauptstadt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-10",
+      "question": "Welche Klimazone liegt zwischen dem Nördlichen und dem Südlichen Wendekreis?",
+      "answers": [
+        { "label": "Tropenzone", "correct": true, "message": "Richtig! Die Tropenzone erhält direktes Sonnenlicht und kennt keinen Winterfrost." },
+        { "label": "Polarzone", "correct": false, "message": "Polarzonen liegen innerhalb des Nord- und Südpolarkreises." },
+        { "label": "Gemäßigte Zone", "correct": false, "message": "Die gemäßigten Zonen liegen zwischen den Wendekreisen und den Polarkreisen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-11",
+      "question": "Welcher Kontinent liegt in allen vier Hemisphären (Nord, Süd, Ost und West)?",
+      "answers": [
+        { "label": "Europa", "correct": false, "message": "Europa liegt vollständig auf der Nordhalbkugel." },
+        { "label": "Afrika", "correct": true, "message": "Stark! Sowohl der Äquator als auch der Nullmeridian verlaufen durch Afrika." },
+        { "label": "Nordamerika", "correct": false, "message": "Nordamerika liegt auf der Nord- und Westhalbkugel." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-12",
+      "question": "Welcher afrikanische Fluss fließt nordwärts ins Mittelmeer?",
+      "answers": [
+        { "label": "Kongo", "correct": false, "message": "Der Kongo fließt westwärts in den Atlantischen Ozean." },
+        { "label": "Sambesi", "correct": false, "message": "Der Sambesi fließt ostwärts in den Indischen Ozean." },
+        { "label": "Nil", "correct": true, "message": "Ja! Der Nil fließt nordwärts durch den Sudan und Ägypten bis ins Mittelmeer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-13",
+      "question": "Wie heißt die Hauptstadt von Kanada?",
+      "answers": [
+        { "label": "Ottawa", "correct": true, "message": "Richtig! Ottawa liegt am Ottawa River in Ontario." },
+        { "label": "Toronto", "correct": false, "message": "Toronto ist Kanadas größte Stadt, aber nicht die Landeshauptstadt." },
+        { "label": "Vancouver", "correct": false, "message": "Vancouver ist eine bedeutende Hafenstadt am Pazifik, nicht die Hauptstadt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-14",
+      "question": "Welches europäische Gebirge erstreckt sich von Frankreich und Italien über die Schweiz bis nach Österreich?",
+      "answers": [
+        { "label": "Pyrenäen", "correct": false, "message": "Die Pyrenäen bilden die Grenze zwischen Frankreich und Spanien." },
+        { "label": "Alpen", "correct": true, "message": "Genau! Die Alpen bilden einen großen Bogen durch Mitteleuropa." },
+        { "label": "Karpaten", "correct": false, "message": "Die Karpaten ziehen sich durch Mittel- und Osteuropa." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-15",
+      "question": "In welcher Klimazone gibt es meist vier ausgeprägte Jahreszeiten: Frühling, Sommer, Herbst und Winter?",
+      "answers": [
+        { "label": "Polarzone", "correct": false, "message": "Polarzonen bleiben fast das ganze Jahr über kalt." },
+        { "label": "Tropenzone", "correct": false, "message": "In den Tropen gibt es meist Regen- und Trockenzeiten statt kalter Winter." },
+        { "label": "Gemäßigte Zone", "correct": true, "message": "Ja! Die gemäßigten Zonen der mittleren Breiten haben vier deutliche Jahreszeiten." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-16",
+      "question": "Wie heißt die Hauptstadt von Südkorea?",
+      "answers": [
+        { "label": "Seoul", "correct": true, "message": "Volltreffer! Seoul ist Südkoreas Hauptstadt am Han-Fluss." },
+        { "label": "Busan", "correct": false, "message": "Busan ist Südkoreas größte Hafenstadt, nicht die Hauptstadt." },
+        { "label": "Pjöngjang", "correct": false, "message": "Pjöngjang ist die Hauptstadt von Nordkorea." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-17",
+      "question": "Welche Koordinate gibt an, wie weit östlich oder westlich ein Ort vom Nullmeridian liegt?",
+      "answers": [
+        { "label": "Breitengrad", "correct": false, "message": "Der Breitengrad misst Nord und Süd vom Äquator aus." },
+        { "label": "Längengrad", "correct": true, "message": "Richtig! Längenkreise laufen von Pol zu Pol und messen Ost-West." },
+        { "label": "Höhenmeter", "correct": false, "message": "Die Höhe gibt den Abstand über dem Meeresspiegel an." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-18",
+      "question": "Welche Stadt ist die Hauptstadt von Ägypten?",
+      "answers": [
+        { "label": "Alexandria", "correct": false, "message": "Alexandria ist Ägyptens berühmter Mittelmeerhafen, nicht die Hauptstadt." },
+        { "label": "Luxor", "correct": false, "message": "Luxor ist für antike Tempel im Süden Ägyptens bekannt." },
+        { "label": "Kairo", "correct": true, "message": "Ja! Kairo ist Ägyptens Hauptstadt nahe dem Nildelta." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-19",
+      "question": "Welcher nordamerikanische Fluss bildet einen Großteil der Grenze zwischen den USA und Mexiko?",
+      "answers": [
+        { "label": "Rio Grande", "correct": true, "message": "Richtig! In Mexiko Río Bravo genannt, bildet er die Grenze zwischen Texas und Mexiko." },
+        { "label": "Mississippi", "correct": false, "message": "Der Mississippi fließt mitten durch die Vereinigten Staaten nach Süden." },
+        { "label": "Sankt-Lorenz-Strom", "correct": false, "message": "Der Sankt-Lorenz-Strom fließt entlang der US-kanadischen Grenzregion." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-20",
+      "question": "Welche Jahreszeit herrscht auf der Südhalbkugel, wenn auf der Nordhalbkugel Sommer ist?",
+      "answers": [
+        { "label": "Sommer", "correct": false, "message": "Durch die Erdneigung haben beide Halbkugeln entgegengesetzte Jahreszeiten." },
+        { "label": "Winter", "correct": true, "message": "Genau! Während sich die Nordhalbkugel der Sonne zuneigt, neigt sich die Südhalbkugel von ihr weg." },
+        { "label": "Frühling", "correct": false, "message": "Frühling auf einer Halbkugel entspricht Herbst auf der anderen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-21",
+      "question": "Wie heißt die Hauptstadt von Kenia?",
+      "answers": [
+        { "label": "Mombasa", "correct": false, "message": "Mombasa ist Kenias wichtigste Küstenstadt am Indischen Ozean." },
+        { "label": "Addis Abeba", "correct": false, "message": "Addis Abeba ist die Hauptstadt des Nachbarlandes Äthiopien." },
+        { "label": "Nairobi", "correct": true, "message": "Ja! Nairobi ist die Hauptstadt und größte Stadt Kenias." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-22",
+      "question": "Welcher Breitenkreis markiert 23,5° Süd?",
+      "answers": [
+        { "label": "Südlicher Wendekreis", "correct": true, "message": "Richtig! Der Südliche Wendekreis (Wendekreis des Steinbocks) liegt bei rund 23,5° Süd." },
+        { "label": "Nördlicher Wendekreis", "correct": false, "message": "Der Nördliche Wendekreis liegt bei rund 23,5° Nord." },
+        { "label": "Nordpolarkreis", "correct": false, "message": "Der Nordpolarkreis liegt weit im Norden bei 66,5° Nord." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-23",
+      "question": "Welcher große europäische Fluss fließt durch zehn Länder, darunter Österreich, Ungarn und Rumänien?",
+      "answers": [
+        { "label": "Themse", "correct": false, "message": "Die Themse fließt nur durch Südengland." },
+        { "label": "Donau", "correct": true, "message": "Toll! Die Donau durchfließt mehr Länder als jeder andere Fluss der Erde." },
+        { "label": "Seine", "correct": false, "message": "Die Seine fließt durch Paris in Frankreich." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-24",
+      "question": "Wie viele Breitengrade trennen den Nordpol vom Südpol?",
+      "answers": [
+        { "label": "90 Grad", "correct": false, "message": "90° ist nur der Abstand vom Äquator bis zu einem Pol." },
+        { "label": "360 Grad", "correct": false, "message": "360° ist ein ganzer Kreis rund um die Erde." },
+        { "label": "180 Grad", "correct": true, "message": "Volltreffer! Von 90° Nord bis 90° Süd liegen genau 180 Breitengrade." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-25",
+      "statement": "Breitenkreise verlaufen parallel zum Äquator und berühren einander nie.",
+      "truth": true,
+      "explanation": "Wahr! Deshalb werden Breitenkreise auch Parallelkreise genannt."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-26",
+      "statement": "Istanbul ist die Hauptstadt der Türkei.",
+      "truth": false,
+      "explanation": "Falsch! Istanbul ist zwar die größte Stadt der Türkei, aber Ankara ist die Hauptstadt."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-27",
+      "statement": "Der Himalaja wächst auch heute noch langsam in die Höhe.",
+      "truth": true,
+      "explanation": "Wahr! Die Indische Platte drückt weiterhin nach Norden gegen Eurasien."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-28",
+      "statement": "Jeder Punkt Südamerikas liegt auf der Südhalbkugel.",
+      "truth": false,
+      "explanation": "Falsch! Der Norden Südamerikas – darunter Kolumbien, Venezuela und Nordbrasilien – liegt nördlich des Äquators."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-29",
+      "question": "Ordne jeden Begriff als Hauptstadt oder Gebirge ein.",
+      "categories": ["Hauptstadt", "Gebirge"],
+      "items": [
+        { "id": "geo-l3-29-1", "label": "Ottawa", "category": "Hauptstadt", "explanation": "Ottawa ist die Hauptstadt von Kanada." },
+        { "id": "geo-l3-29-2", "label": "Anden", "category": "Gebirge", "explanation": "Die Anden sind die große Gebirgskette im Westen Südamerikas." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-30",
+      "question": "Ordne jeden Koordinatenbegriff als Breitengrad oder Längengrad ein.",
+      "categories": ["Breitengrad", "Längengrad"],
+      "items": [
+        { "id": "geo-l3-30-1", "label": "Äquator", "category": "Breitengrad", "explanation": "Der Äquator liegt bei 0° geografischer Breite." },
+        { "id": "geo-l3-30-2", "label": "Nullmeridian", "category": "Längengrad", "explanation": "Der Nullmeridian liegt bei 0° geografischer Länge." }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-01",
+      "question": "Was geschieht an einer konvergenten Plattengrenze, wenn dichte ozeanische Kruste auf leichtere kontinentale Kruste trifft?",
+      "answers": [
+        { "label": "Subduktion", "correct": true, "message": "Richtig! Die dichtere ozeanische Platte taucht unter die kontinentale Platte ab und bildet Tiefseegräben sowie Vulkane." },
+        { "label": "Ozeanbodenspreizung", "correct": false, "message": "Ozeanbodenspreizung tritt an divergenten Grenzen auf, wo Platten auseinanderdriften." },
+        { "label": "Transformstörung", "correct": false, "message": "Transformstörungen entstehen, wenn Platten seitlich aneinander vorbeigleiten." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-02",
+      "question": "Welches Biom besitzt dauerhaft gefrorenen Unterboden (Permafrost) und sehr kurze Sommer?",
+      "answers": [
+        { "label": "Savanne", "correct": false, "message": "Savannen sind tropische Grasländer mit ganzjährig warmen Temperaturen." },
+        { "label": "Tundra", "correct": true, "message": "Ja! Arktische und alpine Tundren zeichnen sich durch baumlose Ebenen und Permafrost aus." },
+        { "label": "Hartlaubgehölz", "correct": false, "message": "Hartlaubvegetation (Chaparral/Macchia) wächst in milden mediterranen Klimazonen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-03",
+      "question": "Welche warme Meeresströmung im Atlantik hält die Winter in Westeuropa viel milder als im gleich weit nördlichen Ostkanada?",
+      "answers": [
+        { "label": "Humboldtstrom", "correct": false, "message": "Der Humboldtstrom ist eine kalte Pazifikströmung vor der Westküste Südamerikas." },
+        { "label": "Labradorstrom", "correct": false, "message": "Der Labradorstrom führt kaltes arktisches Wasser an Ostkanada vorbei nach Süden." },
+        { "label": "Golfstrom", "correct": true, "message": "Volltreffer! Der Golfstrom und der Nordatlantikstrom führen warmes Tropenwasser nach Nordosten." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-04",
+      "question": "Welche Phase im Modell des demografischen Übergangs weist hohe Geburtenraten, stark fallende Sterberaten und rasantes Bevölkerungswachstum auf?",
+      "answers": [
+        { "label": "Phase 2", "correct": true, "message": "Richtig! Verbesserungen bei Hygiene, Ernährung und Medizin senken in Phase 2 die Sterberaten drastisch." },
+        { "label": "Phase 1", "correct": false, "message": "Phase 1 hat sowohl hohe Geburten- als auch hohe Sterberaten bei langsamem Wachstum." },
+        { "label": "Phase 4", "correct": false, "message": "Phase 4 weist sowohl niedrige Geburten- als auch niedrige Sterberaten auf." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-05",
+      "question": "Was ist ein Einzugsgebiet (Flusseinzugsgebiet)?",
+      "answers": [
+        { "label": "Wasserturm", "correct": false, "message": "Ein Wasserturm ist ein Bauwerk zur Wasserspeicherung, kein natürliches Becken." },
+        { "label": "Entwässertes Gebiet", "correct": true, "message": "Ja! Ein Einzugsgebiet umfasst das gesamte Land, dessen Regen- und Schmelzwasser in denselben Fluss oder dieselbe Bucht abfließt." },
+        { "label": "Tiefseegraben", "correct": false, "message": "Tiefseegräben sind untermeerische Subduktionstäler." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-06",
+      "question": "Welche Art von Plattengrenze bildet mittelozeanische Rücken wie den Mittelatlantischen Rücken?",
+      "answers": [
+        { "label": "Konvergent", "correct": false, "message": "Konvergente Grenzen drücken Platten zusammen, statt sie auseinanderzuziehen." },
+        { "label": "Transform", "correct": false, "message": "An Transformgrenzen gleiten Platten seitlich aneinander vorbei ohne neue Kruste zu bilden." },
+        { "label": "Divergent", "correct": true, "message": "Genau! Wo Platten auseinanderweichen, steigt Magma auf und bildet neue ozeanische Kruste." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-07",
+      "question": "Wie nennt man eine Stadt bzw. Agglomeration mit 10 Millionen oder mehr Einwohnern?",
+      "answers": [
+        { "label": "Megastadt", "correct": true, "message": "Richtig! Städte wie Tokio, Delhi und São Paulo sind Megastädte (Megacities)." },
+        { "label": "Primatstadt", "correct": false, "message": "Eine Primatstadt ist überproportional größer als die zweitgrößte Stadt eines Landes, unabhängig von der 10-Millionen-Marke." },
+        { "label": "Edge City", "correct": false, "message": "Eine Edge City ist ein suburbanes Geschäftszentrum außerhalb einer traditionellen Innenstadt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-08",
+      "question": "Welche kalte Meeresströmung fließt entlang der Küste Perus und Chiles nordwärts und speist fischreiche Gewässer?",
+      "answers": [
+        { "label": "Kuroshio", "correct": false, "message": "Der Kuroshio ist eine warme Strömung im Westpazifik bei Japan." },
+        { "label": "Humboldtstrom", "correct": true, "message": "Ja! Kaltes Auftriebswasser im Humboldtstrom (Perustrom) ernährt riesige Sardellenschwärme." },
+        { "label": "Agulhasstrom", "correct": false, "message": "Der Agulhasstrom ist eine warme Strömung des Indischen Ozeans vor Südostafrika." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-09",
+      "question": "Welche künstliche Wasserstraße verbindet das Mittelmeer direkt mit dem Roten Meer?",
+      "answers": [
+        { "label": "Panamakanal", "correct": false, "message": "Der Panamakanal verbindet den Atlantik mit dem Pazifik." },
+        { "label": "Nord-Ostsee-Kanal", "correct": false, "message": "Der Nord-Ostsee-Kanal verbindet Nordsee und Ostsee in Deutschland." },
+        { "label": "Sueskanal", "correct": true, "message": "Volltreffer! Der 1869 eröffnete Sueskanal erspart Schiffen zwischen Europa und Asien die Umrundung Afrikas." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-10",
+      "question": "Welches ist flächenmäßig das größte Landbiom der Erde, geprägt von Nadelbäumen wie Fichten und Kiefern?",
+      "answers": [
+        { "label": "Taiga", "correct": true, "message": "Richtig! Der boreale Nadelwald (Taiga) erstreckt sich über Nordkanada, Skandinavien und Russland." },
+        { "label": "Tropischer Regenwald", "correct": false, "message": "Tropische Regenwälder haben die höchste Artenvielfalt, bedecken aber weniger Fläche als die Taiga." },
+        { "label": "Gemäßigtes Grasland", "correct": false, "message": "Grasländer werden von Gräsern geprägt, nicht von immergrünen Nadelbäumen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-11",
+      "question": "Welches antike Überland-Handelsnetz verband Ostasien mit dem Mittelmeerraum?",
+      "answers": [
+        { "label": "Bernsteinstraße", "correct": false, "message": "Die Bernsteinstraße verlief vor allem zwischen Ostsee und Italien." },
+        { "label": "Seidenstraße", "correct": true, "message": "Ja! Über die Seidenstraße gelangten Seide, Gewürze, Papier und Ideen quer durch Eurasien." },
+        { "label": "Oregon Trail", "correct": false, "message": "Der Oregon Trail war eine Auswandererroute im 19. Jahrhundert in den USA." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-12",
+      "question": "Was verursacht eine Regenschattenwüste auf der windabgewandten (Lee-)Seite eines Gebirges?",
+      "answers": [
+        { "label": "Meeresgezeiten", "correct": false, "message": "Gezeiten entstehen durch Mond- und Sonnenanziehung, nicht durch Gebirge." },
+        { "label": "Heißes Magma", "correct": false, "message": "Unterirdisches Magma trocknet keine Gebirgsluft aus." },
+        { "label": "Trockene Sinkluft", "correct": true, "message": "Richtig! Luft regnet beim Aufstieg an der Luvseite ab und sinkt auf der Leeseite warm und trocken herab." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-13",
+      "question": "Warum sind Städte oft wärmer als das umliegende Umland (städtische Wärmeinsel)?",
+      "answers": [
+        { "label": "Dunkler Asphalt", "correct": true, "message": "Ja! Asphalt, Beton und Abwärme speichern Hitze, während weniger Bäume Schatten spenden." },
+        { "label": "Größere Höhe", "correct": false, "message": "Größere Höhenlage macht die Luft kühler, nicht wärmer." },
+        { "label": "Mehr Flüsse", "correct": false, "message": "Gewässer gleichen Temperaturen meist aus, statt Städte aufzuheizen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-14",
+      "question": "Was trennt ein Flusseinzugsgebiet vom benachbarten Einzugsgebiet?",
+      "answers": [
+        { "label": "Überschwemmungsebene", "correct": false, "message": "Eine Überschwemmungsebene (Aue) ist flaches Talland neben einem Flussbett." },
+        { "label": "Wasserscheide", "correct": true, "message": "Genau! Ein Höhenrücken als Wasserscheide lenkt Regen auf gegenüberliegende Hänge in verschiedene Becken." },
+        { "label": "Ästuar", "correct": false, "message": "Ein Ästuar ist ein trichterförmiger Mündungsbereich unter Gezeiteneinfluss." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-15",
+      "question": "Welche Region Asiens wird vom dreieckigen indischen Subkontinent südlich des Himalajas gebildet?",
+      "answers": [
+        { "label": "Südostasien", "correct": false, "message": "Südostasien umfasst Hinterindien und den Malaiischen Archipel." },
+        { "label": "Zentralasien", "correct": false, "message": "Zentralasien umfasst Kasachstan, Usbekistan und benachbarte Steppen." },
+        { "label": "Südasien", "correct": true, "message": "Richtig! Südasien umfasst Indien, Pakistan, Bangladesch, Nepal, Bhutan und Sri Lanka." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-16",
+      "question": "Die San-Andreas-Verwerfung in Kalifornien ist ein berühmtes Beispiel für welche Art von Plattengrenze?",
+      "answers": [
+        { "label": "Transform", "correct": true, "message": "Ja! Dort gleiten die Pazifische und die Nordamerikanische Platte seitlich aneinander vorbei." },
+        { "label": "Divergent", "correct": false, "message": "An divergenten Grenzen bewegen sich Platten voneinander weg." },
+        { "label": "Subduktion", "correct": false, "message": "Bei einer Subduktion taucht eine Platte unter eine andere ab." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-17",
+      "question": "Was führt im Modell des demografischen Übergangs in Phase 3 typischerweise zum Rückgang der Geburtenraten?",
+      "answers": [
+        { "label": "Hungersnöte", "correct": false, "message": "Der Rückgang in Phase 3 erfolgt im Zuge wirtschaftlicher Entwicklung, nicht durch ständige Hungersnöte." },
+        { "label": "Urbanisierung", "correct": true, "message": "Richtig! Stadtleben, Bildung, geringere Kindersterblichkeit und Berufschancen für Frauen verkleinern Familien." },
+        { "label": "Kürzere Lebenserwartung", "correct": false, "message": "Die Lebenserwartung steigt in Phase 3 weiter an." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-18",
+      "question": "Welches afrikanische Biom ist eine tropische Graslandschaft mit einzelnen trockenresistenten Akazien?",
+      "answers": [
+        { "label": "Taiga", "correct": false, "message": "Die Taiga ist ein kalter nördlicher Nadelwald." },
+        { "label": "Tundra", "correct": false, "message": "Die Tundra ist kalt und baumlos." },
+        { "label": "Savanne", "correct": true, "message": "Volltreffer! Savannen haben ausgeprägte Regen- und Trockenzeiten sowie große Weidetierherden." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-19",
+      "question": "Welcher Staat am Horn von Afrika liegt direkt an der Meerenge Bab el-Mandeb am Eingang zum Roten Meer?",
+      "answers": [
+        { "label": "Dschibuti", "correct": true, "message": "Ja! Dschibuti liegt an einem strategischen Nadelöhr zwischen Rotem Meer und Golf von Aden." },
+        { "label": "Marokko", "correct": false, "message": "Marokko liegt in Nordwestafrika nahe der Straße von Gibraltar." },
+        { "label": "Botswana", "correct": false, "message": "Botswana ist ein Binnenstaat im südlichen Afrika." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-20",
+      "question": "Welcher Begriff beschreibt den Zuzug von Menschen vom Land in Städte?",
+      "answers": [
+        { "label": "Desurbanisierung", "correct": false, "message": "Desurbanisierung bezeichnet den Wegzug aus Städten zurück aufs Land." },
+        { "label": "Urbanisierung", "correct": true, "message": "Richtig! Urbanisierung (Verstädterung) erhöht den Anteil der Stadtbevölkerung." },
+        { "label": "Desertifikation", "correct": false, "message": "Desertifikation ist die Verödung fruchtbaren Bodens zur Wüste." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-21",
+      "question": "Was treibt die Tiefenzirkulation der Ozeane (thermohaline Zirkulation / globales Förderband) an?",
+      "answers": [
+        { "label": "Korallenriffe", "correct": false, "message": "Korallenriffe sind flache Ökosysteme und treiben keine globalen Tiefenströmungen an." },
+        { "label": "Flussdeltas", "correct": false, "message": "Flussdeltas beeinflussen nur lokale Küstengewässer." },
+        { "label": "Wasserdichte", "correct": true, "message": "Ja! Kaltes, salzreiches Wasser hat eine höhere Dichte, sinkt in Polarmeeren ab und treibt die Tiefenströmung an." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-22",
+      "question": "Welches südamerikanische Land ist ein Binnenstaat und teilt sich den Titicacasee mit Peru?",
+      "answers": [
+        { "label": "Bolivien", "correct": true, "message": "Richtig! Bolivien und Peru teilen sich den hoch in den Anden gelegenen Titicacasee." },
+        { "label": "Ecuador", "correct": false, "message": "Ecuador grenzt nördlich von Peru an den Pazifik." },
+        { "label": "Uruguay", "correct": false, "message": "Uruguay liegt an der Atlantikküste zwischen Brasilien und Argentinien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-23",
+      "question": "Was passiert mit der Fließgeschwindigkeit und der Sedimentfracht eines Flusses, wenn er in eine flache Küstenebene eintritt?",
+      "answers": [
+        { "label": "Beschleunigt stark", "correct": false, "message": "Flacheres Gefälle verringert die Schwerkraftwirkung und bremst das Wasser." },
+        { "label": "Lagert Sediment ab", "correct": true, "message": "Genau! Langsameres Wasser verliert Transportkraft und lagert Schluff ab – so entstehen Auen und Deltas." },
+        { "label": "Gefriert sofort", "correct": false, "message": "Geringere Fließgeschwindigkeit lässt Wasser nicht automatisch gefrieren." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-24",
+      "question": "Welche Region ist wegen ihrer häufigen Erdbeben und Vulkane als Pazifischer Feuerring bekannt?",
+      "answers": [
+        { "label": "Arktisches Becken", "correct": false, "message": "Das Arktische Becken hat weitaus weniger Subduktionsvulkane." },
+        { "label": "Saharabecken", "correct": false, "message": "Die Sahara liegt auf einem alten, stabilen Kontinentalschild." },
+        { "label": "Pazifikrand", "correct": true, "message": "Volltreffer! Subduktionszonen rund um den Pazifik beherbergen rund 75 % aller Vulkane der Erde." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-25",
+      "statement": "Oberflächenströmungen der Ozeane kreisen auf der Nordhalbkugel meist im Uhrzeigersinn in großen Wirbeln.",
+      "truth": true,
+      "explanation": "Wahr! Die Corioliskraft lenkt Strömungen auf der Nordhalbkugel nach rechts ab und erzeugt Wirbel im Uhrzeigersinn."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-26",
+      "statement": "Alle Wüsten entstehen ausschließlich dadurch, dass sie direkt am Äquator liegen.",
+      "truth": false,
+      "explanation": "Falsch! Die meisten heißen Wüsten liegen bei rund 30° N/S unter absinkender Trockenluft, andere im Regenschatten oder tief im Kontinent."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-27",
+      "statement": "Ein Land in Phase 4 des demografischen Übergangs hat meist eine alternde Bevölkerung und kaum oder kein natürliches Wachstum.",
+      "truth": true,
+      "explanation": "Wahr! Niedrige Geburtenraten zusammen mit hoher Lebenserwartung verschieben die Alterspyramide nach oben."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-28",
+      "statement": "Der Panamakanal verläuft streng von Osten nach Westen vom Atlantik zum Pazifik.",
+      "truth": false,
+      "explanation": "Falsch! Wegen der S-Kurven-Form Panamas fahren Schiffe vom Atlantik (Karibik) zum Pazifik tatsächlich Richtung Südosten."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-29",
+      "question": "Ordne jede Strömung als Kalte Strömung oder Warme Strömung ein.",
+      "categories": ["Kalte Strömung", "Warme Strömung"],
+      "items": [
+        { "id": "geo-l4-29-1", "label": "Humboldtstrom", "category": "Kalte Strömung", "explanation": "Der Humboldtstrom führt kühles Wasser aus antarktischen Breiten entlang Perus nach Norden." },
+        { "id": "geo-l4-29-2", "label": "Golfstrom", "category": "Warme Strömung", "explanation": "Der Golfstrom transportiert warmes Wasser aus dem tropischen Atlantik nach Norden." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-30",
+      "question": "Ordne jeden Plattenprozess als Divergent oder Konvergent ein.",
+      "categories": ["Divergent", "Konvergent"],
+      "items": [
+        { "id": "geo-l4-30-1", "label": "Mittelozeanischer Rücken", "category": "Divergent", "explanation": "Dort weichen Platten auseinander und aufsteigendes Magma bildet Rücken." },
+        { "id": "geo-l4-30-2", "label": "Tiefseegraben", "category": "Konvergent", "explanation": "Tiefe Gräben entstehen, wo eine konvergierende Platte unter eine andere abtaucht." }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-01",
+      "question": "Was beschreibt der Code 'Csa' in der Klimaklassifikation nach Köppen?",
+      "answers": [
+        { "label": "Mittelmeerklima", "correct": true, "message": "Richtig! 'C' steht für warmgemäßigt, 's' für sommertrocken und 'a' für heiße Sommer – klassisches Mittelmeerklima." },
+        { "label": "Tropischer Monsun", "correct": false, "message": "Tropisches Monsunklima trägt im Köppen-System den Code 'Am'." },
+        { "label": "Subarktisches Klima", "correct": false, "message": "Subarktische Klimate gehören zur Gruppe 'D' (boreal/kontinental), etwa 'Dfc'." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-02",
+      "question": "Welches maritime Nadelöhr verbindet den Persischen Golf mit dem Golf von Oman und dem Arabischen Meer?",
+      "answers": [
+        { "label": "Bosporus", "correct": false, "message": "Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer." },
+        { "label": "Straße von Hormus", "correct": true, "message": "Ja! Rund ein Fünftel der weltweit verschifften Erdölprodukte passiert die Straße von Hormus." },
+        { "label": "Straße von Malakka", "correct": false, "message": "Die Straße von Malakka liegt zwischen Malaysia und Sumatra." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-03",
+      "question": "Was geschieht während eines El-Niño-Ereignisses mit den pazifischen Passatwinden und der Meerestemperatur im Ostpazifik?",
+      "answers": [
+        { "label": "Winde werden stärker", "correct": false, "message": "Stärkere Passatwinde und kälteres Ostwasser kennzeichnen La Niña, nicht El Niño." },
+        { "label": "Auftrieb nimmt zu", "correct": false, "message": "Der kalte, nährstoffreiche Auftrieb vor Peru schwächt sich bei El Niño stark ab." },
+        { "label": "Winde schwächen ab", "correct": true, "message": "Volltreffer! Die Passatwinde flauen ab oder kehren sich um, sodass warmes Wasser ostwärts nach Südamerika schwappt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-04",
+      "question": "Durch chemische Lösung welches Gesteins entsteht vor allem Karsttopografie mit Dolinen, Höhlen und Flussversickerungen?",
+      "answers": [
+        { "label": "Kalkstein", "correct": true, "message": "Richtig! Leicht saures Grundwasser löst Karbonatgesteine wie Kalkstein und Dolomit auf." },
+        { "label": "Basalt", "correct": false, "message": "Basalt ist ein vulkanisches Ergussgestein, das schneller Lösung widersteht." },
+        { "label": "Granit", "correct": false, "message": "Granit verwittert eher zu Wollsackformen oder Kuppen als zu Karsthöhlen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-05",
+      "question": "Welche geometrische Form beschreibt in Walter Christallers Theorie der zentralen Orte lückenlose, nicht überlappende Marktgebiete am besten?",
+      "answers": [
+        { "label": "Kreis", "correct": false, "message": "Kreise lassen beim Aneinanderlegen unversorgte Lücken oder überlappen einander." },
+        { "label": "Sechseck", "correct": true, "message": "Ja! Sechsecke (Hexagone) parkettieren lückenlos und nähern minimale Kreiswege optimal an." },
+        { "label": "Dreieck", "correct": false, "message": "Gleichseitige Dreiecke haben Ecken, die viel weiter vom Zentrum entfernt sind als bei Sechsecken." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-06",
+      "question": "Welche Meerenge trennt Sumatra (Indonesien) von der Malaiischen Halbinsel und verbindet den Indischen Ozean mit dem Südchinesischen Meer?",
+      "answers": [
+        { "label": "Beringstraße", "correct": false, "message": "Die Beringstraße trennt Sibirien und Alaska." },
+        { "label": "Straße von Dover", "correct": false, "message": "Die Straße von Dover trennt England und Frankreich." },
+        { "label": "Straße von Malakka", "correct": true, "message": "Richtig! Die Straße von Malakka zählt zu den meistbefahrenen Schifffahrtsrouten der Erde." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-07",
+      "question": "Was ist ein Altarmsee (Totarm) in der Geomorphologie?",
+      "answers": [
+        { "label": "Abgeschnittener Mäander", "correct": true, "message": "Ja! Durchbricht ein Fluss den engen Hals eines Mäanders, bleibt die abgeschnittene Schleife als Altarmsee zurück." },
+        { "label": "Karsee", "correct": false, "message": "Ein See in einem eiszeitlichen Kar heißt Karsee." },
+        { "label": "Kratersee", "correct": false, "message": "Krater- oder Calderaseen entstehen in vulkanischen Senken." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-08",
+      "question": "Welcher Hauptbuchstabe nach Köppen bezeichnet aride und semiaride Trockenklimate, bei denen die potenzielle Verdunstung den Niederschlag übersteigt?",
+      "answers": [
+        { "label": "Gruppe A", "correct": false, "message": "Gruppe A umfasst feuchte Tropenklimate." },
+        { "label": "Gruppe B", "correct": true, "message": "Richtig! BWh (heiße Wüste) und BSk (kalte Steppe) gehören zur Gruppe B." },
+        { "label": "Gruppe E", "correct": false, "message": "Gruppe E umfasst polare Tundra- (ET) und Eiskappenklimate (EF)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-09",
+      "question": "Warum liegen in Johann von Thünens landwirtschaftlichem Landnutzungsmodell Milchviehhaltung und Gartenbau im innersten Ring?",
+      "answers": [
+        { "label": "Armer Boden", "correct": false, "message": "Von Thünen nahm in seinem isolierten Staat überall gleiche Bodenfruchtbarkeit an." },
+        { "label": "Billiges Land", "correct": false, "message": "Flächen nahe der zentralen Stadt erzielen die höchsten Bodenrenten." },
+        { "label": "Hohe Transportkosten", "correct": true, "message": "Volltreffer! Verderbliche und sperrige Güter verursachen hohe Transportkosten und müssen marktnah liegen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-10",
+      "question": "Welche türkische Meerenge teilt das europäische vom asiatischen Istanbul und verbindet das Schwarze Meer mit dem Marmarameer?",
+      "answers": [
+        { "label": "Bosporus", "correct": true, "message": "Richtig! Zusammen mit den Dardanellen bildet der Bosporus die Türkischen Meerengen." },
+        { "label": "Gibraltar", "correct": false, "message": "Die Straße von Gibraltar verbindet das Mittelmeer mit dem Atlantik." },
+        { "label": "Bab el-Mandeb", "correct": false, "message": "Bab el-Mandeb verbindet das Rote Meer mit dem Golf von Aden." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-11",
+      "question": "Welche glaziale Landform ist ein länglicher, stromlinienförmiger Hügel aus Geschiebemergel, dessen steileres Ende in Herkunftsrichtung des Eises weist?",
+      "answers": [
+        { "label": "Os (Esker)", "correct": false, "message": "Ein Os ist ein geschlängelter Kieswall aus einem subglazialen Schmelzwasserfluss." },
+        { "label": "Drumlin", "correct": true, "message": "Ja! Drumlins treten unter Eisschilden oft schwarmartig als ‚Eierkorblandschaft‘ auf." },
+        { "label": "Moräne", "correct": false, "message": "Eine Moräne ist ein unsortierter Schuttwall am Rand oder an der Seite eines Gletschers." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-12",
+      "question": "Wie werden Staaten in Immanuel Wallersteins Weltsystem-Theorie in der Weltwirtschaft eingeteilt?",
+      "answers": [
+        { "label": "Erste/Zweite/Dritte", "correct": false, "message": "Erste/Zweite/Dritte Welt war eine geopolitische Einteilung des Kalten Krieges, nicht Wallersteins Triade." },
+        { "label": "Nord/Süd/Ost", "correct": false, "message": "Wallerstein gliederte die kapitalistische Weltwirtschaft funktional, nicht nach Himmelsrichtungen." },
+        { "label": "Zentrum/Semi/Peripherie", "correct": true, "message": "Richtig! Zentrum (Kern), Semiperipherie und Peripherie beschreiben ungleiche Rollen in der globalen Produktion." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-13",
+      "question": "Wie nennt man einen steilwandigen Kalksteinkegel über einer tropischen Karstebene, wie etwa in Guilin (China)?",
+      "answers": [
+        { "label": "Turmkarst", "correct": true, "message": "Ja! Turmkarst (Mogoten) entsteht nach langanhaltender tropischer Kalksteinlösung." },
+        { "label": "Yardang", "correct": false, "message": "Ein Yardang ist ein vom Wind geschliffener Rücken in einer Trockenwüste." },
+        { "label": "Inselberg", "correct": false, "message": "Inselberge sind meist vereinzelte Granit- oder Gneiskuppeln wie der Uluru." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-14",
+      "question": "Welcher Köppen-Klimacode steht für ein feuchtes Kontinentalklima mit warmen/heißen Sommern ohne Trockenzeit (z. B. Chicago)?",
+      "answers": [
+        { "label": "Af", "correct": false, "message": "'Af' steht für tropisches Regenwaldklima." },
+        { "label": "Dfa", "correct": true, "message": "Genau! 'D' ist kontinental/boreal, 'f' bedeutet ganzjährig Niederschlag und 'a' steht für heiße Sommer." },
+        { "label": "Cfb", "correct": false, "message": "'Cfb' steht für Seeklima (ozeanisches Klima) wie in London oder Seattle." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-15",
+      "question": "Die Kontrolle welcher eurasischen Binnenregion ermöglichte laut Halford Mackinders Theorie von 1904 die Weltherrschaft?",
+      "answers": [
+        { "label": "Rimland", "correct": false, "message": "Die Rimland-Theorie wurde später von Nicholas Spykman als Gegenentwurf zu Mackinder formuliert." },
+        { "label": "Seemachtgürtel", "correct": false, "message": "Die Theorie der Seemacht stammte vor allem von Alfred Thayer Mahan." },
+        { "label": "Heartland", "correct": true, "message": "Richtig! Mackinder argumentierte, das rohstoffreiche eurasische Heartland (Herzland) sei vor Seemacht geschützt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-16",
+      "question": "Welche Küstenform entsteht, wenn Küstenversatz Sand quer über die Öffnung einer Bucht ablagert und fast eine Lagune abschließt?",
+      "answers": [
+        { "label": "Nehrung", "correct": true, "message": "Ja! Wächst ein Strandhaken quer über eine Buchtöffnung, entsteht eine Nehrung." },
+        { "label": "Brandungspfeiler", "correct": false, "message": "Ein Brandungspfeiler (Sea Stack) bleibt zurück, wenn ein Felsentor einstürzt." },
+        { "label": "Fjord", "correct": false, "message": "Ein Fjord ist ein tiefes, U-förmiges Gletschertal, das vom Meer überflutet wurde." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-17",
+      "question": "Welche atmosphärische Zirkulationszelle über dem äquatorialen Pazifik schwächt sich während El Niño ab oder teilt sich?",
+      "answers": [
+        { "label": "Polarzelle", "correct": false, "message": "Polarzellen wirken oberhalb von 60° Breite." },
+        { "label": "Walker-Zirkulation", "correct": true, "message": "Volltreffer! Die ost-westliche Walker-Zirkulation verlagert die Konvektion in den zentralen und östlichen Pazifik." },
+        { "label": "Ferrel-Zelle", "correct": false, "message": "Ferrel-Zellen wirken in den mittleren Breiten (30° bis 60°)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-18",
+      "question": "Was beschreibt die ‚isostatische Ausgleichsbewegung‘ (postglaziale Landhebung) in der Geomorphologie?",
+      "answers": [
+        { "label": "Basaltausbruch", "correct": false, "message": "Ein Basaltausbruch ist vulkanischer Austritt, kein Auftrieb der Erdkruste." },
+        { "label": "Dünenwanderung", "correct": false, "message": "Dünenwanderung ist äolischer Sandtransport." },
+        { "label": "Krustenhebung", "correct": true, "message": "Richtig! Nachdem schwere pleistozäne Eisschilde abschmelzen, hebt sich die eingedrückte Lithosphäre langsam wieder." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-19",
+      "question": "Welche Aussage zum Gravitationsmodell formulierte Ernst Ravenstein in seinen Migrationsgesetzen?",
+      "answers": [
+        { "label": "Kurze Distanzen", "correct": true, "message": "Ja! Ravenstein beobachtete, dass die meisten Migranten kurze Strecken zurücklegen, oft etappenweise." },
+        { "label": "Polarer Sog", "correct": false, "message": "Wanderungsströme richten sich auf wirtschaftliche Zentren, nicht auf Polarbreiten." },
+        { "label": "Keine Rückwanderung", "correct": false, "message": "Ravenstein betonte ausdrücklich, dass jeder Wanderungsstrom einen Gegenstrom erzeugt." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-20",
+      "question": "Welche Landform ist eine breite, fächerförmige Ablagerung aus Kies und Sand am Übergang eines steilen Gebirgsbachs in ein flaches Tal?",
+      "answers": [
+        { "label": "Uferwall", "correct": false, "message": "Natürliche Uferwälle entstehen entlang reifer Flussläufe in Überschwemmungsebenen." },
+        { "label": "Schwemmfächer", "correct": true, "message": "Richtig! Der plötzliche Gefälleverlust lässt Gebirgsbäche grobes Geröll fächerförmig ablagern." },
+        { "label": "Kames", "correct": false, "message": "Ein Kame ist ein geschichteter Schmelzwasserhügel am Rand schmelzenden Gletschereises." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-21",
+      "question": "Was ist in der Theorie der zentralen Orte die ‚Reichweite‘ eines Gutes oder einer Dienstleistung?",
+      "answers": [
+        { "label": "Mindestbevölkerung", "correct": false, "message": "Die Mindestbevölkerung für den Betrieb eines Angebots ist der Schwellenwert." },
+        { "label": "Gewinnspanne", "correct": false, "message": "Die Gewinnspanne ist eine betriebswirtschaftliche Kennzahl, keine Raumvariable bei Christaller." },
+        { "label": "Max. Wegstrecke", "correct": true, "message": "Volltreffer! Die Reichweite ist die maximale Entfernung, die Verbraucher für ein Gut zurücklegen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-22",
+      "question": "Welche bedeutende Meerenge trennt Sizilien vom italienischen Festland?",
+      "answers": [
+        { "label": "Straße von Messina", "correct": true, "message": "Ja! Die schmale Straße von Messina trennt Sizilien von Kalabrien." },
+        { "label": "Straße von Otranto", "correct": false, "message": "Die Straße von Otranto trennt Südostitalien von Albanien." },
+        { "label": "Straße von Bonifacio", "correct": false, "message": "Die Straße von Bonifacio trennt Korsika und Sardinien." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-23",
+      "question": "Welche Massenbewegung tritt auf, wenn ein zusammenhängender Gesteins- oder Bodenblock entlang einer gekrümmten, löffelförmigen Gleitfläche abrutscht?",
+      "answers": [
+        { "label": "Bodenkriechen", "correct": false, "message": "Bodenkriechen ist ein unmerklich langsames hangabwärtiges Wandern der Deckschicht." },
+        { "label": "Rotationsrutschung", "correct": true, "message": "Richtig! Rotationsrutschungen hinterlassen halbmondförmige Abrisskanten und verkippte Schollen." },
+        { "label": "Steinschlag", "correct": false, "message": "Beim Steinschlag lösen sich einzelne Fragmente im freien Fall von Steilwänden." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-24",
+      "question": "Welcher Köppen-Klimacode kennzeichnet London, Vancouver und Wellington (mild, ganzjährig feucht, kühle Sommer)?",
+      "answers": [
+        { "label": "BWh", "correct": false, "message": "'BWh' ist ein heißes subtropisches Wüstenklima wie in Kairo oder Phoenix." },
+        { "label": "Aw", "correct": false, "message": "'Aw' ist tropisches Savannenklima mit winterlicher Trockenzeit." },
+        { "label": "Cfb", "correct": true, "message": "Ja! 'Cfb' bezeichnet ozeanische Seeklimate mit kühlen Sommern." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-25",
+      "statement": "Nach der Rank-Size-Rule (Rang-Größe-Regel) hat die drittgrößte Stadt eines Städtesystems etwa ein Drittel der Einwohnerzahl der größten Stadt.",
+      "truth": true,
+      "explanation": "Wahr! Nach Zipfs Rang-Größe-Regel besitzt die n-tgrößte Stadt ungefähr 1/n der Bevölkerung der größten Stadt."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-26",
+      "statement": "El Niño verursacht regelmäßig schwere Dürren an der Küste Perus und heftige Monsunüberschwemmungen in ganz Australien.",
+      "truth": false,
+      "explanation": "Falsch! El Niño bringt typischerweise starke Regenfälle und Überschwemmungen nach Peru/Ecuador sowie Dürren nach Ostaustralien und Indonesien."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-27",
+      "statement": "Stalaktiten hängen von Höhlendecken herab, während Stalagmiten vom Höhlenboden nach oben wachsen.",
+      "truth": true,
+      "explanation": "Wahr! Beide sind Tropfsteine (Speläotheme), die durch Kalkausfällung aus tropfendem Höhlenwasser entstehen."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-28",
+      "statement": "In Alfred Webers Standorttheorie siedeln sich gewichtserhöhende Industrien (wie Getränkeabfüllung) eher nahe den Rohstoffen als nahe den Märkten an.",
+      "truth": false,
+      "explanation": "Falsch! Gewichtserhöhende Betriebe liegen marktnah, um das teure Transportieren von viel zugesetztem Wasser über weite Strecken zu vermeiden."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-29",
+      "question": "Ordne jede Landform als Glazial oder Karst ein.",
+      "categories": ["Glazial", "Karst"],
+      "items": [
+        { "id": "geo-l5-29-1", "label": "Drumlin", "category": "Glazial", "explanation": "Ein Drumlin ist stromlinienförmiger Geschiebemergel, der unter einem bewegten Eisschild geformt wurde." },
+        { "id": "geo-l5-29-2", "label": "Doline", "category": "Karst", "explanation": "Eine Doline entsteht durch Lösung und Einsturz löslicher Karstgesteine." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-30",
+      "question": "Ordne jede strategische Meerenge als Europa/Nahost oder Asien-Pazifik ein.",
+      "categories": ["Europa/Nahost", "Asien-Pazifik"],
+      "items": [
+        { "id": "geo-l5-30-1", "label": "Straße von Hormus", "category": "Europa/Nahost", "explanation": "Hormus liegt zwischen Iran und Oman/VAE im Nahen Osten." },
+        { "id": "geo-l5-30-2", "label": "Straße von Malakka", "category": "Asien-Pazifik", "explanation": "Malakka verbindet den Indischen Ozean und das Südchinesische Meer in Südostasien." }
+      ]
+    }
+  ]
+}

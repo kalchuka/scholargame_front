@@ -1,0 +1,1552 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-01",
+      "question": "Qual parte do computador tem teclas com letras e números para digitar?",
+      "answers": [
+        { "label": "Teclado", "correct": true, "message": "Sim! Você aperta as teclas de um teclado para digitar letras e números." },
+        { "label": "Mouse", "correct": false, "message": "Um mouse move a setinha na tela em vez de digitar letras." },
+        { "label": "Caixa de som", "correct": false, "message": "A caixa de som toca sons, enquanto o teclado permite digitar." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-02",
+      "question": "O que você move com a mão para apontar e clicar na tela do computador?",
+      "answers": [
+        { "label": "Impressora", "correct": false, "message": "Uma impressora coloca imagens e palavras no papel." },
+        { "label": "Mouse", "correct": true, "message": "Correto! Mexer o mouse move a pequena seta na tela." },
+        { "label": "Webcam", "correct": false, "message": "Uma webcam grava vídeo, enquanto o mouse move o ponteiro." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-03",
+      "question": "Onde aparecem as imagens, os jogos e as palavras para você enxergar?",
+      "answers": [
+        { "label": "Tela", "correct": true, "message": "Muito bem! A tela mostra tudo o que o computador está exibindo." },
+        { "label": "Teclado", "correct": false, "message": "Você digita no teclado, mas olha para a tela." },
+        { "label": "Microfone", "correct": false, "message": "O microfone capta a sua voz em vez de mostrar imagens." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-04",
+      "question": "Que tipo de computador achatado você controla tocando na tela com o dedo?",
+      "answers": [
+        { "label": "Mousepad", "correct": false, "message": "Um mousepad é um tapetinho macio para o mouse deslizar." },
+        { "label": "Teclado", "correct": false, "message": "Um teclado usa botões em vez de toques com o dedo no vidro." },
+        { "label": "Tablet", "correct": true, "message": "Sim! Um tablet tem tela sensível ao toque para tocar e deslizar." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-05",
+      "question": "O que acontece quando você toca no ícone de um aplicativo no tablet?",
+      "answers": [
+        { "label": "Ele abre", "correct": true, "message": "Certo! Tocar em um ícone abre aquele aplicativo ou jogo." },
+        { "label": "Ele imprime", "correct": false, "message": "Tocar no ícone de um app abre o app na tela, não imprime." },
+        { "label": "Ele carrega", "correct": false, "message": "Conectar o cabo carrega a bateria; tocar no ícone abre o app." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-06",
+      "question": "Se um estranho mandar uma mensagem para você na internet, para quem você deve contar na hora?",
+      "answers": [
+        { "label": "Para ninguém", "correct": false, "message": "Nunca guarde segredo sobre mensagens estranhas ou assustadoras na internet." },
+        { "label": "Adulto confiável", "correct": true, "message": "Boa escolha! Sempre conte para um pai, mãe, professor ou adulto de confiança." },
+        { "label": "O estranho", "correct": false, "message": "Não responda a estranhos na internet; peça ajuda a um adulto de confiança." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-07",
+      "question": "O que você deve fazer para guardar seu desenho em segurança antes de fechar o aplicativo?",
+      "answers": [
+        { "label": "Salvar", "correct": true, "message": "Sim! Salvar guarda seu trabalho para que você possa abri-lo de novo depois." },
+        { "label": "Desligar tudo", "correct": false, "message": "Tirar da tomada pode fazer você perder o seu desenho." },
+        { "label": "Esconder", "correct": false, "message": "Você precisa salvar seu trabalho para que o computador se lembre dele." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-08",
+      "question": "Do que um robô precisa para saber o que fazer?",
+      "answers": [
+        { "label": "Passos claros", "correct": true, "message": "Exatamente! Robôs seguem instruções claras, passo a passo." },
+        { "label": "Boa sorte", "correct": false, "message": "Robôs não sabem adivinhar; eles precisam de passos exatos dados por uma pessoa." },
+        { "label": "Varinha mágica", "correct": false, "message": "Robôs não usam mágica; eles seguem instruções passo a passo." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-09",
+      "question": "Qual peça permite que o computador toque músicas e sons de jogos?",
+      "answers": [
+        { "label": "Scanner", "correct": false, "message": "Um scanner copia imagens do papel para dentro do computador." },
+        { "label": "Caixa de som", "correct": true, "message": "Sim! Caixas de som reproduzem músicas, vozes e efeitos sonoros." },
+        { "label": "Mouse", "correct": false, "message": "O mouse move o ponteiro; as caixas de som produzem som." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-10",
+      "question": "Qual tecla do teclado cria um espaço entre duas palavras?",
+      "answers": [
+        { "label": "Barra de espaço", "correct": true, "message": "Muito bem! A tecla comprida da barra de espaço coloca um espaço entre as palavras." },
+        { "label": "Tecla Esc", "correct": false, "message": "A tecla Esc geralmente fecha um menu ou tela de jogo." },
+        { "label": "Número um", "correct": false, "message": "Apertar 1 digita o número 1, não um espaço em branco." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-11",
+      "question": "O que acontece quando você aperta a tecla Backspace enquanto digita?",
+      "answers": [
+        { "label": "Muda a cor", "correct": false, "message": "Backspace não muda a cor; ele apaga letras." },
+        { "label": "Apaga a letra", "correct": true, "message": "Sim! Backspace apaga a letra logo atrás do cursor." },
+        { "label": "Desliga tudo", "correct": false, "message": "Só o botão de ligar/desligar desliga o computador." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-12",
+      "question": "Qual informação você NUNCA deve contar para estranhos na internet?",
+      "answers": [
+        { "label": "Seu endereço", "correct": true, "message": "Correto! Mantenha dados pessoais como o endereço de casa em sigilo." },
+        { "label": "Cor favorita", "correct": false, "message": "Seu endereço de casa é privado e muito mais importante de proteger." },
+        { "label": "Dia ensolarado", "correct": false, "message": "Dizer que está sol não revela onde você mora." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-13",
+      "question": "Como você deve carregar um tablet ou notebook de uma mesa para outra?",
+      "answers": [
+        { "label": "Com um dedo", "correct": false, "message": "Segurar um aparelho com um dedo só facilita deixá-lo cair." },
+        { "label": "Pelo fio", "correct": false, "message": "Carregar pelo fio pode arrebentar o cabo ou derrubar o aparelho." },
+        { "label": "Com duas mãos", "correct": true, "message": "Ótimo! Segure sempre um tablet ou notebook com segurança usando as duas mãos." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-14",
+      "question": "Um robô de brinquedo precisa alcançar uma estrela dois passos à frente. Quais passos funcionam?",
+      "answers": [
+        { "label": "Frente, Frente", "correct": true, "message": "Legal! Andar para frente duas vezes leva o robô dois passos adiante." },
+        { "label": "Pular, Girar", "correct": false, "message": "Pular e girar no lugar não vão levá-lo dois passos à frente." },
+        { "label": "Trás, Trás", "correct": false, "message": "Ir para trás duas vezes afasta o robô da estrela." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-15",
+      "question": "Qual botão do mouse você costuma apertar uma vez para selecionar alguma coisa?",
+      "answers": [
+        { "label": "Rodinha", "correct": false, "message": "A rodinha rola a página para cima e para baixo." },
+        { "label": "Botão esquerdo", "correct": true, "message": "Sim! Um clique simples com o botão esquerdo seleciona botões e itens." },
+        { "label": "Parte de baixo", "correct": false, "message": "A parte de baixo do mouse desliza sobre a mesa." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-16",
+      "question": "O que faz clicar no ícone Salvar (muitas vezes um pequeno disquete)?",
+      "answers": [
+        { "label": "Apaga o arquivo", "correct": false, "message": "Um ícone de lixeira apaga coisas, enquanto Salvar as guarda." },
+        { "label": "Guarda o trabalho", "correct": true, "message": "Isso mesmo! Salvar guarda o seu projeto com segurança." },
+        { "label": "Toca música", "correct": false, "message": "Salvar guarda o seu trabalho em vez de tocar música." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-17",
+      "question": "Por que é inteligente manter comida e bebidas longe do teclado?",
+      "answers": [
+        { "label": "Líquidos estragam", "correct": true, "message": "Sim! Migalhas e bebidas derramadas podem estragar o teclado." },
+        { "label": "Teclas comem", "correct": false, "message": "Teclados não comem, mas líquidos derramados com certeza os estragam." },
+        { "label": "Fica pesado", "correct": false, "message": "O perigo real é o líquido e as migalhas danificarem os circuitos." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-18",
+      "question": "Se aparecer uma janela dizendo que você ganhou um prêmio grátis na internet, o que você deve fazer?",
+      "answers": [
+        { "label": "Clicar rápido", "correct": false, "message": "Janelas com prêmios surpresa costumam ser armadilhas e não devem ser clicadas." },
+        { "label": "Digitar nome", "correct": false, "message": "Nunca digite seu nome em uma janela pop-up estranha." },
+        { "label": "Chamar adulto", "correct": true, "message": "Bom pensamento! Pergunte a um pai, mãe ou professor antes de clicar em pop-ups." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-19",
+      "question": "Qual pequeno símbolo na tela mostra para onde o seu mouse está apontando?",
+      "answers": [
+        { "label": "Ponteiro", "correct": true, "message": "Sim! O ponteiro em forma de seta ou mãozinha acompanha o mouse." },
+        { "label": "Bateria", "correct": false, "message": "O ícone da bateria mostra quanta energia ainda resta." },
+        { "label": "Relógio", "correct": false, "message": "O relógio mostra as horas, não onde o mouse aponta." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-20",
+      "question": "O que um notebook tem que permite levá-lo por aí sem precisar ligar na tomada?",
+      "answers": [
+        { "label": "Rodinhas", "correct": false, "message": "Notebooks não andam sobre rodinhas; eles funcionam com bateria." },
+        { "label": "Bateria", "correct": true, "message": "Correto! Uma bateria recarregável alimenta o notebook fora da tomada." },
+        { "label": "Tanque de gás", "correct": false, "message": "Computadores usam eletricidade de uma bateria, não combustível." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-21",
+      "question": "Para escovar os dentes como um robô, qual passo deve vir PRIMEIRO?",
+      "answers": [
+        { "label": "Enxaguar boca", "correct": false, "message": "Enxaguar vem no final, depois de escovar." },
+        { "label": "Pegar escova", "correct": true, "message": "Certo! Você precisa pegar a escova antes de colocar pasta nela." },
+        { "label": "Guardar escova", "correct": false, "message": "Guardar a escova é o último passo." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-22",
+      "question": "O que você deve usar se quiser ouvir um vídeo baixinho sem incomodar outras pessoas?",
+      "answers": [
+        { "label": "Fones de ouvido", "correct": true, "message": "Sim! Os fones de ouvido levam o som só para as suas orelhas." },
+        { "label": "Microfone", "correct": false, "message": "O microfone grava a sua voz; os fones levam o som até você." },
+        { "label": "Teclado", "correct": false, "message": "O teclado serve para digitar, não para ouvir." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-23",
+      "question": "Em um tablet, como você move uma página para cima ou para baixo com o dedo?",
+      "answers": [
+        { "label": "Sacudir forte", "correct": false, "message": "Sacudir o tablet pode fazer você derrubá-lo." },
+        { "label": "Deslizar o dedo", "correct": true, "message": "Sim! Deslizar o dedo pela tela faz a página rolar." },
+        { "label": "Assoprar", "correct": false, "message": "Telas sensíveis ao toque respondem ao deslizar do dedo, não a sopros." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-24",
+      "question": "Quando você termina de usar um computador compartilhado na escola, qual é um bom hábito?",
+      "answers": [
+        { "label": "Salvar e fechar", "correct": true, "message": "Incrível! Salve seu trabalho e feche os aplicativos para a próxima pessoa." },
+        { "label": "Desligar monitor", "correct": false, "message": "Deixe os cabos conectados; apenas salve e feche corretamente." },
+        { "label": "Apertar teclas", "correct": false, "message": "Apertar teclas aleatórias pode mudar as configurações de outra pessoa." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-25",
+      "statement": "Um robô consegue adivinhar o que você quer mesmo se você der os passos na ordem errada.",
+      "truth": false,
+      "explanation": "Robôs seguem instruções na ordem exata em que são dadas, então a ordem dos passos importa."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-26",
+      "statement": "Salvar seu trabalho permite abrir seu desenho ou história novamente amanhã.",
+      "truth": true,
+      "explanation": "Quando você salva um arquivo, o computador o guarda para que não suma ao fechar o aplicativo."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-27",
+      "statement": "É seguro contar para qualquer pessoa em um jogo online o seu nome completo verdadeiro e a sua escola.",
+      "truth": false,
+      "explanation": "Nunca compartilhe dados pessoais como nome completo, escola ou endereço com estranhos na internet."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-28",
+      "statement": "Tocar com o dedo na tela de um tablet funciona como clicar com o mouse em um computador de mesa.",
+      "truth": true,
+      "explanation": "Em um tablet com tela sensível ao toque, o toque do seu dedo escolhe botões e abre aplicativos assim como o clique do mouse."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-29",
+      "question": "Classifique cada item em Peça de Computador ou Regra de Segurança.",
+      "categories": ["Peça do PC", "Regra Segura"],
+      "items": [
+        {
+          "id": "cmp-l1-29-1",
+          "label": "Teclado",
+          "category": "Peça do PC",
+          "explanation": "Um teclado é uma peça física do computador usada para digitar."
+        },
+        {
+          "id": "cmp-l1-29-2",
+          "label": "Chamar adulto",
+          "category": "Regra Segura",
+          "explanation": "Pedir ajuda a um adulto de confiança antes de clicar em links estranhos mantém você seguro na internet."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-30",
+      "question": "Classifique cada ação em Salva o Trabalho ou Pode Perder o Trabalho.",
+      "categories": ["Salva Trabalho", "Perde Trabalho"],
+      "items": [
+        {
+          "id": "cmp-l1-30-1",
+          "label": "Clicar Salvar",
+          "category": "Salva Trabalho",
+          "explanation": "Clicar em Salvar guarda seu desenho ou texto com segurança no aparelho."
+        },
+        {
+          "id": "cmp-l1-30-2",
+          "label": "Puxar tomada",
+          "category": "Perde Trabalho",
+          "explanation": "Puxar o cabo de força antes de salvar pode fazer o trabalho não salvo desaparecer."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-01",
+      "question": "Qual termo descreve as partes físicas de um computador que você pode tocar?",
+      "answers": [
+        { "label": "Hardware", "correct": true, "message": "Correto! Hardware inclui peças que você pode tocar, como monitores e teclados." },
+        { "label": "Software", "correct": false, "message": "Software são os códigos e aplicativos dentro do computador, não peças físicas." },
+        { "label": "Navegador", "correct": false, "message": "Um navegador é um programa de software usado para visitar sites." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-02",
+      "question": "Qual destes é um exemplo de software?",
+      "answers": [
+        { "label": "App de desenho", "correct": true, "message": "Sim! Aplicativos e programas são softwares que rodam no hardware." },
+        { "label": "Cabo USB", "correct": false, "message": "Um cabo USB é um hardware físico que você pode segurar." },
+        { "label": "Mouse do PC", "correct": false, "message": "Um mouse é um dispositivo físico de entrada." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-03",
+      "question": "Qual dispositivo envia informações PARA DENTRO do computador?",
+      "answers": [
+        { "label": "Impressora", "correct": false, "message": "Uma impressora é um dispositivo de saída porque envia páginas para fora." },
+        { "label": "Microfone", "correct": true, "message": "Legal! Um microfone capta a sua voz para dentro como entrada." },
+        { "label": "Caixa de som", "correct": false, "message": "Uma caixa de som envia áudio para fora, então é um dispositivo de saída." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-04",
+      "question": "Qual dispositivo entrega informações DO computador PARA você?",
+      "answers": [
+        { "label": "Monitor", "correct": true, "message": "Certo! Um monitor exibe imagens para os seus olhos." },
+        { "label": "Teclado", "correct": false, "message": "Um teclado é um dispositivo de entrada porque você digita dados nele." },
+        { "label": "Webcam", "correct": false, "message": "Uma webcam captura vídeo como entrada para o computador." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-05",
+      "question": "Qual programa você abre para ver sites na internet?",
+      "answers": [
+        { "label": "Calculadora", "correct": false, "message": "Uma calculadora resolve contas de matemática, não páginas da web." },
+        { "label": "Navegador web", "correct": true, "message": "Sim! Navegadores como Chrome, Safari ou Firefox abrem sites." },
+        { "label": "Bloco de Notas", "correct": false, "message": "O Bloco de Notas edita arquivos de texto simples, em vez de navegar na web." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-06",
+      "question": "Qual senha é a mais forte e mais difícil de adivinhar?",
+      "answers": [
+        { "label": "123456", "correct": false, "message": "Listas simples de números são as primeiras senhas que invasores tentam." },
+        { "label": "senha", "correct": false, "message": "Palavras comuns como 'senha' são muito fáceis de adivinhar." },
+        { "label": "Azul!Sapo92", "correct": true, "message": "Ótima escolha! Misturar letras, números e símbolos cria uma senha forte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-07",
+      "question": "Na programação, como chamamos um comando que repete os mesmos passos várias vezes?",
+      "answers": [
+        { "label": "Um laço", "correct": true, "message": "Exatamente! Um laço (loop) repete instruções sem precisar escrevê-las várias vezes." },
+        { "label": "Uma pasta", "correct": false, "message": "Uma pasta organiza arquivos; um laço repete código." },
+        { "label": "Um pixel", "correct": false, "message": "Um pixel é um pontinho luminoso na tela." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-08",
+      "question": "Como você pode manter muitos trabalhos escolares e fotos organizados e fáceis de achar?",
+      "answers": [
+        { "label": "Apagar tudo", "correct": false, "message": "Apagar remove seus arquivos em vez de organizá-los." },
+        { "label": "Usar pastas", "correct": true, "message": "Sim! Pastas agrupam arquivos relacionados de forma organizada." },
+        { "label": "Renomear todos", "correct": false, "message": "Dar nomes ajuda, mas pastas mantêm grupos de arquivos organizados." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-09",
+      "question": "O que significa um ícone de cadeado ao lado do endereço de um site no navegador?",
+      "answers": [
+        { "label": "Site quebrado", "correct": false, "message": "O cadeado não significa quebrado; ele indica conexão segura." },
+        { "label": "Conexão segura", "correct": true, "message": "Sim! O cadeado significa que os dados enviados ao site são protegidos." },
+        { "label": "Sem internet", "correct": false, "message": "O cadeado aparece quando você está conectado com segurança a um site." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-10",
+      "question": "Se um laço diz 'Repita 4 vezes: Pular', quantas vezes o personagem pula?",
+      "answers": [
+        { "label": "4 vezes", "correct": true, "message": "Na mosca! O laço executa o passo Pular 4 vezes." },
+        { "label": "1 vez", "correct": false, "message": "O número 4 na repetição faz acontecer quatro vezes, não uma." },
+        { "label": "8 vezes", "correct": false, "message": "Há apenas um Pular dentro do laço de 4 repetições, então ele roda 4 vezes." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-11",
+      "question": "Como se chama um único documento, foto ou música salvo no computador?",
+      "answers": [
+        { "label": "Um fio", "correct": false, "message": "Um fio conecta o hardware; dados salvos são guardados como arquivo." },
+        { "label": "Um arquivo", "correct": true, "message": "Correto! Cada documento, foto ou música salvo é um arquivo." },
+        { "label": "Um cursor", "correct": false, "message": "Um cursor mostra onde está o mouse ou a posição de digitação." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-12",
+      "question": "O que é uma 'sequência' em programação?",
+      "answers": [
+        { "label": "Passos em ordem", "correct": true, "message": "Sim! Uma sequência é um conjunto de passos executados em ordem." },
+        { "label": "Tela quebrada", "correct": false, "message": "Uma sequência é a ordem passo a passo das instruções." },
+        { "label": "Código secreto", "correct": false, "message": "Uma sequência significa simplesmente instruções acontecendo uma após a outra." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-13",
+      "question": "Qual endereço de site parece mais com uma URL real e segura de buscador?",
+      "answers": [
+        { "label": "kiddle.co", "correct": true, "message": "Sim! Endereços curtos e com grafia correta como kiddle.co parecem reais." },
+        { "label": "ganhe-gratis-xyz.ru", "correct": false, "message": "Endereços estranhos de prêmios grátis costumam ser inseguros." },
+        { "label": "g00gle-premio.biz", "correct": false, "message": "Usar zeros no lugar de 'o' é um truque comum em links falsos." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-14",
+      "question": "O que acontece quando você copia um arquivo e o cola em outra pasta?",
+      "answers": [
+        { "label": "Original some", "correct": false, "message": "Isso acontece ao recortar ou mover; copiar mantém os dois." },
+        { "label": "Cria uma cópia", "correct": true, "message": "Correto! Copiar e colar coloca uma segunda cópia na nova pasta." },
+        { "label": "Imprime papel", "correct": false, "message": "Copiar e colar acontece dentro das pastas, não na impressora." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-15",
+      "question": "Como se chama um erro em um programa de computador?",
+      "answers": [
+        { "label": "Um bug", "correct": true, "message": "Sim! Programadores chamam um erro de código de bug." },
+        { "label": "Uma folha", "correct": false, "message": "Erros de programação são chamados de bugs, não folhas." },
+        { "label": "Um clique", "correct": false, "message": "Um clique é apertar o botão do mouse, enquanto um erro é um bug." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-16",
+      "question": "O que significa 'depurar' (debugging) quando você escreve código?",
+      "answers": [
+        { "label": "Apagar o PC", "correct": false, "message": "Depurar corrige o código sem apagar tudo." },
+        { "label": "Corrigir erros", "correct": true, "message": "Legal! Depurar significa encontrar e corrigir bugs no seu programa." },
+        { "label": "Comprar software", "correct": false, "message": "Depuração é o processo de encontrar e consertar erros no código." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-17",
+      "question": "Para onde os arquivos geralmente vão primeiro quando você os apaga em um computador?",
+      "answers": [
+        { "label": "Lixeira", "correct": true, "message": "Certo! Arquivos apagados ficam na Lixeira até ela ser esvaziada." },
+        { "label": "Internet", "correct": false, "message": "Apagar um arquivo não o envia para a internet." },
+        { "label": "Impressora", "correct": false, "message": "Arquivos apagados vão para a Lixeira, não para a impressora." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-18",
+      "question": "Você deve usar exatamente a mesma senha para todos os jogos e contas da escola?",
+      "answers": [
+        { "label": "Sim, mais fácil", "correct": false, "message": "Se um site vazar essa senha, todas as suas contas ficarão em risco." },
+        { "label": "Não, arriscado", "correct": true, "message": "Esperto! Senhas diferentes mantêm suas outras contas seguras se uma vazar." },
+        { "label": "Só números", "correct": false, "message": "Senhas só com números são fracas, e repetir senhas é inseguro." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-19",
+      "question": "Qual dispositivo de hardware pode funcionar TANTO como entrada quanto como saída?",
+      "answers": [
+        { "label": "Tela sensível", "correct": true, "message": "Sim! Uma tela sensível ao toque (touchscreen) mostra imagens para fora e recebe toques para dentro." },
+        { "label": "Mouse", "correct": false, "message": "Um mouse comum apenas envia cliques e movimentos para dentro." },
+        { "label": "Caixa de som", "correct": false, "message": "Uma caixa de som apenas envia áudio para fora." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-20",
+      "question": "O que você digita em um buscador para encontrar informações na internet?",
+      "answers": [
+        { "label": "Sua senha", "correct": false, "message": "Nunca digite senhas privadas em uma barra de busca." },
+        { "label": "Palavras-chave", "correct": true, "message": "Correto! Digitar palavras-chave claras ajuda o buscador a encontrar respostas." },
+        { "label": "Espaço em branco", "correct": false, "message": "Um buscador precisa de palavras-chave para saber o que procurar." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-21",
+      "question": "O que conecta milhões de computadores ao redor do mundo para que possam trocar dados?",
+      "answers": [
+        { "label": "A internet", "correct": true, "message": "Sim! A internet é uma rede gigante que interliga computadores no mundo todo." },
+        { "label": "Um teclado", "correct": false, "message": "Um teclado se conecta a um computador, não ao mundo inteiro." },
+        { "label": "Uma pasta", "correct": false, "message": "Uma pasta guarda arquivos em um aparelho em vez de ligar computadores." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-22",
+      "question": "Em um navegador, o que faz o botão da seta Voltar?",
+      "answers": [
+        { "label": "Fecha o app", "correct": false, "message": "O botão X fecha a janela; a seta Voltar vai para a página anterior." },
+        { "label": "Página anterior", "correct": true, "message": "Certo! Clicar em Voltar leva você de volta à página que acabou de visitar." },
+        { "label": "Salva imagem", "correct": false, "message": "O botão Voltar muda de página em vez de salvar imagens." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-23",
+      "question": "Qual nome de arquivo é mais fácil de entender depois?",
+      "answers": [
+        { "label": "RelatorioEspaco.pdf", "correct": true, "message": "Sim! Nomes de arquivo claros dizem o que há dentro sem precisar abrir." },
+        { "label": "asdfgh123.pdf", "correct": false, "message": "Letras aleatórias dificultam saber sobre o que é o arquivo." },
+        { "label": "NovoDoc(9).pdf", "correct": false, "message": "Nomes genéricos como NovoDoc(9) confundem muito rápido." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-24",
+      "question": "Um personagem desenha um quadrado usando: Repita 4 vezes (Avance 10, Vire 90). Por que um laço ajuda aqui?",
+      "answers": [
+        { "label": "Código menor", "correct": true, "message": "Exatamente! Laços deixam o código mais curto e limpo do que repetir linhas." },
+        { "label": "Adiciona som", "correct": false, "message": "Laços repetem ações; eles não adicionam som por conta própria." },
+        { "label": "Carrega bateria", "correct": false, "message": "Laços organizam o código em vez de carregar a bateria." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-25",
+      "statement": "O software pode ser tocado com as mãos assim como um teclado ou monitor.",
+      "truth": false,
+      "explanation": "O hardware é físico e tocável, enquanto o software consiste em programas e códigos."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-26",
+      "statement": "Uma impressora é um dispositivo de saída porque envia texto e imagens do computador para o papel.",
+      "truth": true,
+      "explanation": "Os dados saem do computador para o papel, tornando a impressora um dispositivo de saída."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-27",
+      "statement": "Compartilhar sua senha com seu melhor amigo é totalmente seguro.",
+      "truth": false,
+      "explanation": "Nem mesmo bons amigos devem saber suas senhas; mantenha as senhas em sigilo (exceto com pais/responsáveis)."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-28",
+      "statement": "Colocar pastas dentro de outras pastas ajuda a organizar projetos grandes.",
+      "truth": true,
+      "explanation": "Pastas aninhadas (subpastas) permitem agrupar arquivos por matéria, data ou projeto."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-29",
+      "question": "Classifique cada item em Hardware ou Software.",
+      "categories": ["Hardware", "Software"],
+      "items": [
+        {
+          "id": "cmp-l2-29-1",
+          "label": "Monitor",
+          "category": "Hardware",
+          "explanation": "Um monitor é uma tela física que você pode tocar, portanto é hardware."
+        },
+        {
+          "id": "cmp-l2-29-2",
+          "label": "Navegador web",
+          "category": "Software",
+          "explanation": "Um navegador web é um programa de computador, portanto é software."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-30",
+      "question": "Classifique cada dispositivo em Dispositivo de Entrada ou Dispositivo de Saída.",
+      "categories": ["Entrada", "Saída"],
+      "items": [
+        {
+          "id": "cmp-l2-30-1",
+          "label": "Teclado",
+          "category": "Entrada",
+          "explanation": "O teclado envia toques de teclas para dentro do computador como entrada."
+        },
+        {
+          "id": "cmp-l2-30-2",
+          "label": "Caixas de som",
+          "category": "Saída",
+          "explanation": "As caixas de som enviam áudio para fora do computador até seus ouvidos."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-01",
+      "question": "Quais dois dígitos o sistema numérico binário utiliza?",
+      "answers": [
+        { "label": "0 e 1", "correct": true, "message": "Correto! Computadores representam todos os dados em binário usando 0s e 1s." },
+        { "label": "1 e 2", "correct": false, "message": "O binário começa em 0 e usa apenas 0 e 1." },
+        { "label": "0 a 9", "correct": false, "message": "0 a 9 é o sistema decimal (base 10), não o binário." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-02",
+      "question": "Quantos bits formam um byte?",
+      "answers": [
+        { "label": "4 bits", "correct": false, "message": "4 bits formam um nibble; um byte completo tem 8 bits." },
+        { "label": "8 bits", "correct": true, "message": "Sim! Um byte equivale a 8 bits." },
+        { "label": "16 bits", "correct": false, "message": "16 bits equivalem a dois bytes." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-03",
+      "question": "Qual é o valor decimal (base 10) do número binário 0101?",
+      "answers": [
+        { "label": "3", "correct": false, "message": "3 em binário é 0011 (2 + 1)." },
+        { "label": "5", "correct": true, "message": "Boa conta! Em 0101, a casa do 4 e a casa do 1 estão ligadas: 4 + 1 = 5." },
+        { "label": "10", "correct": false, "message": "10 em binário é 1010 (8 + 2)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-04",
+      "question": "Qual peça do computador age como o 'cérebro' que busca e executa instruções?",
+      "answers": [
+        { "label": "CPU", "correct": true, "message": "Certo! A Unidade Central de Processamento (CPU) executa as instruções dos programas." },
+        { "label": "SSD", "correct": false, "message": "Um SSD armazena arquivos a longo prazo, enquanto a CPU processa instruções." },
+        { "label": "Roteador", "correct": false, "message": "Um roteador direciona tráfego de rede em vez de executar instruções locais da CPU." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-05",
+      "question": "Para que serve a memória RAM em um computador?",
+      "answers": [
+        { "label": "Resfriar ventoinhas", "correct": false, "message": "Ventoinhas resfriam o hardware; a RAM é memória temporária rápida." },
+        { "label": "Memória ativa", "correct": true, "message": "Sim! A RAM guarda aplicativos e dados em execução enquanto o aparelho está ligado." },
+        { "label": "Tinta de impressão", "correct": false, "message": "RAM significa Memória de Acesso Aleatório dentro do computador." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-06",
+      "question": "Qual linguagem define a estrutura e os títulos de uma página web?",
+      "answers": [
+        { "label": "HTML", "correct": true, "message": "Correto! O HTML usa tags como <h1> e <p> para estruturar o conteúdo web." },
+        { "label": "SQL", "correct": false, "message": "SQL consulta bancos de dados em vez de estruturar páginas web." },
+        { "label": "PNG", "correct": false, "message": "PNG é um formato de arquivo de imagem, não uma linguagem de marcação web." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-07",
+      "question": "Qual linguagem controla cores, fontes e layout em uma página web?",
+      "answers": [
+        { "label": "HTML", "correct": false, "message": "O HTML constrói a estrutura, enquanto o CSS adiciona o estilo visual." },
+        { "label": "CSS", "correct": true, "message": "Na mosca! Folhas de Estilo em Cascata (CSS) estilizam a aparência do HTML." },
+        { "label": "BIOS", "correct": false, "message": "A BIOS inicializa o hardware quando você liga o PC." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-08",
+      "question": "Em HTML, qual tag cria o maior título principal?",
+      "answers": [
+        { "label": "<h1>", "correct": true, "message": "Sim! <h1> é a tag de título padrão de nível mais alto e maior destaque." },
+        { "label": "<h6>", "correct": false, "message": "<h6> é o menor nível de título, não o maior." },
+        { "label": "<p>", "correct": false, "message": "<p> cria um parágrafo comum de texto." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-09",
+      "question": "Na programação, o que é um contêiner nomeado que armazena um valor que pode mudar?",
+      "answers": [
+        { "label": "Constante", "correct": false, "message": "Uma constante permanece fixa, enquanto uma variável pode mudar." },
+        { "label": "Variável", "correct": true, "message": "Certo! Uma variável armazena dados como pontuação ou vidas que mudam enquanto o programa roda." },
+        { "label": "Comentário", "correct": false, "message": "Um comentário é uma anotação para humanos que o computador ignora." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-10",
+      "question": "O que uma estrutura condicional 'if / else' (se / senão) permite que um programa faça?",
+      "answers": [
+        { "label": "Tomar decisões", "correct": true, "message": "Sim! Condicionais escolhem ações diferentes dependendo de uma condição ser verdadeira ou falsa." },
+        { "label": "Carregar mais rápido", "correct": false, "message": "Condicionais no código controlam lógica, não carregamento de bateria." },
+        { "label": "Desenhar bordas", "correct": false, "message": "O CSS desenha bordas; if/else escolhe entre caminhos no código." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-11",
+      "question": "Se pontos = 12, o que acontece em: se pontos >= 10 então imprima('Venceu') senão imprima('Tente de novo')?",
+      "answers": [
+        { "label": "Imprime Tente", "correct": false, "message": "Como 12 é maior ou igual a 10, o ramo 'se' (if) é executado." },
+        { "label": "Imprime Venceu", "correct": true, "message": "Correto! 12 >= 10 é verdadeiro, então o programa imprime 'Venceu'." },
+        { "label": "Imprime ambos", "correct": false, "message": "Apenas um ramo de um if/else é executado por vez." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-12",
+      "question": "O que é um conjunto passo a passo de regras criado para resolver um problema?",
+      "answers": [
+        { "label": "Algoritmo", "correct": true, "message": "Sim! Um algoritmo é um procedimento claro para resolver uma tarefa." },
+        { "label": "Navegador", "correct": false, "message": "Um navegador é um software para ver sites, não uma receita geral para resolver problemas." },
+        { "label": "Phishing", "correct": false, "message": "Phishing é um golpe online, não um método de resolução de problemas." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-13",
+      "question": "O que é 'phishing' em cibersegurança?",
+      "answers": [
+        { "label": "Teste de velocidade", "correct": false, "message": "Phishing é um golpe, não um teste de velocidade da internet." },
+        { "label": "Golpe falso", "correct": true, "message": "Correto! O phishing usa e-mails ou mensagens falsas para enganar você e roubar senhas." },
+        { "label": "Disco rígido", "correct": false, "message": "Um disco rígido armazena dados; o phishing tenta roubá-los." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-14",
+      "question": "Qual pista costuma sinalizar um e-mail de phishing?",
+      "answers": [
+        { "label": "Ameaça urgente", "correct": true, "message": "Sim! Golpistas criam urgência falsa como 'Aja em 10 minutos ou perca sua conta!'" },
+        { "label": "Professor conhecido", "correct": false, "message": "Uma mensagem real do endereço escolar verificado do seu professor é normal." },
+        { "label": "Sem links", "correct": false, "message": "E-mails de phishing geralmente empurram você a clicar em um link suspeito." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-15",
+      "question": "Qual tipo de armazenamento mantém suas fotos e aplicativos mesmo depois de desligar o computador?",
+      "answers": [
+        { "label": "RAM", "correct": false, "message": "A RAM é apagada quando a energia é desligada." },
+        { "label": "Unidade SSD", "correct": true, "message": "Certo! Armazenamento secundário como um SSD mantém arquivos salvos sem energia." },
+        { "label": "Cache da CPU", "correct": false, "message": "O cache da CPU é uma memória temporária minúscula dentro do processador." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-16",
+      "question": "Em CSS, o que a regra 'color: blue;' altera?",
+      "answers": [
+        { "label": "Cor do texto", "correct": true, "message": "Sim! A propriedade CSS 'color' define a cor do texto." },
+        { "label": "Tamanho da fonte", "correct": false, "message": "O tamanho da fonte é definido por 'font-size', não por 'color'." },
+        { "label": "Título da aba", "correct": false, "message": "A tag HTML <title> define o título da aba do navegador." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-17",
+      "question": "Qual é a representação binária do número decimal 8?",
+      "answers": [
+        { "label": "0100", "correct": false, "message": "0100 vale 4 em decimal." },
+        { "label": "1000", "correct": true, "message": "Correto! Em binário de 4 bits, o bit mais à esquerda é a casa do 8: 1000." },
+        { "label": "1010", "correct": false, "message": "1010 equivale a 8 + 2 = 10." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-18",
+      "question": "Por que ativar a Autenticação em Dois Fatores (2FA) protege sua conta?",
+      "answers": [
+        { "label": "Segunda verificação", "correct": true, "message": "Sim! Mesmo com a sua senha, um invasor não consegue entrar sem o segundo código." },
+        { "label": "Apaga histórico", "correct": false, "message": "A 2FA verifica sua identidade; ela não apaga o histórico do navegador." },
+        { "label": "Turbina Wi-Fi", "correct": false, "message": "A 2FA é uma etapa de segurança no login, não um amplificador de Wi-Fi." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-19",
+      "question": "Qual tag HTML cria um hiperlink clicável para outra página web?",
+      "answers": [
+        { "label": "<img>", "correct": false, "message": "<img> incorpora uma imagem na página." },
+        { "label": "<a>", "correct": true, "message": "Sim! A tag âncora <a> com um atributo href cria links." },
+        { "label": "<br>", "correct": false, "message": "<br> insere uma única quebra de linha." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-20",
+      "question": "O que acontece com dados guardados apenas na RAM se faltar energia de repente?",
+      "answers": [
+        { "label": "São perdidos", "correct": true, "message": "Correto! A RAM é memória volátil, então dados não salvos somem sem energia." },
+        { "label": "São impressos", "correct": false, "message": "Nada é impresso quando acaba a energia." },
+        { "label": "Vão para ROM", "correct": false, "message": "A ROM é firmware permanente somente leitura; dados da RAM não são salvos lá." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-21",
+      "question": "O que '1 kilobyte' representa aproximadamente em comparação a um byte?",
+      "answers": [
+        { "label": "~10 bytes", "correct": false, "message": "O prefixo quilo- significa mil, não dez." },
+        { "label": "~1.000 bytes", "correct": true, "message": "Certo! Um kilobyte equivale a 1.000 bytes (ou 1.024 bytes em unidades binárias)." },
+        { "label": "Um único bit", "correct": false, "message": "Um único bit é menor do que um byte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-22",
+      "question": "Se você quer encontrar uma palavra rapidamente em um dicionário em ordem alfabética, qual estratégia é mais esperta?",
+      "answers": [
+        { "label": "Abrir no meio", "correct": true, "message": "Sim! Conferir o meio (busca binária) corta o espaço de busca pela metade a cada passo." },
+        { "label": "Página 1", "correct": false, "message": "Ler desde a página 1 leva muito mais tempo do que pular para o meio." },
+        { "label": "Ler de trás", "correct": false, "message": "Ler página por página do fim para o começo ainda é lento para a maioria das palavras." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-23",
+      "question": "Suponha x = 5, e depois x = x + 3. Qual é o novo valor de x?",
+      "answers": [
+        { "label": "5", "correct": false, "message": "x foi atualizado somando 3 ao seu valor antigo." },
+        { "label": "3", "correct": false, "message": "3 foi somado a 5, não substituindo 5 por 3." },
+        { "label": "8", "correct": true, "message": "Correto! O valor antigo 5 mais 3 dá 8, que é guardado de volta em x." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-24",
+      "question": "Por que os SSDs são mais rápidos que os discos rígidos giratórios tradicionais (HDs)?",
+      "answers": [
+        { "label": "Sem partes móveis", "correct": true, "message": "Sim! Unidades de estado sólido (SSDs) usam chips de memória flash em vez de discos giratórios." },
+        { "label": "Discos maiores", "correct": false, "message": "SSDs nem sequer possuem discos giratórios por dentro." },
+        { "label": "Usam papel", "correct": false, "message": "SSDs armazenam dados eletronicamente em chips de memória flash." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-25",
+      "statement": "Um único bit pode guardar oito números diferentes ao mesmo tempo.",
+      "truth": false,
+      "explanation": "Um bit só pode guardar um único valor binário: 0 ou 1."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-26",
+      "statement": "No desenvolvimento web, o HTML fornece a estrutura da página enquanto o CSS controla a aparência visual.",
+      "truth": true,
+      "explanation": "O HTML organiza elementos como títulos e parágrafos, e o CSS estiliza cores, espaçamentos e fontes."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-27",
+      "statement": "Um link de phishing pode parecer quase idêntico ao site real de uma empresa.",
+      "truth": true,
+      "explanation": "Invasores copiam logotipos reais e usam domínios parecidos, então sempre confira a URL exata com atenção."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-28",
+      "statement": "A RAM mantém todos os seus arquivos salvos permanentemente mesmo depois de o computador ser desligado da tomada.",
+      "truth": false,
+      "explanation": "A RAM é memória temporária de trabalho que se apaga sem energia; arquivos de longo prazo ficam em um SSD ou HD."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-29",
+      "question": "Classifique cada item em Linguagem Web ou Componente de Hardware.",
+      "categories": ["Linguagem Web", "Hardware"],
+      "items": [
+        {
+          "id": "cmp-l3-29-1",
+          "label": "CSS",
+          "category": "Linguagem Web",
+          "explanation": "CSS é uma linguagem de folhas de estilo usada para estilizar páginas web."
+        },
+        {
+          "id": "cmp-l3-29-2",
+          "label": "CPU",
+          "category": "Hardware",
+          "explanation": "A CPU é o chip processador físico dentro do computador."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-30",
+      "question": "Classifique cada tipo de memória em Temporária (Volátil) ou Armazenamento de Longo Prazo.",
+      "categories": ["Temporária", "Longo Prazo"],
+      "items": [
+        {
+          "id": "cmp-l3-30-1",
+          "label": "RAM",
+          "category": "Temporária",
+          "explanation": "A RAM guarda dados de programas ativos apenas enquanto o computador está ligado."
+        },
+        {
+          "id": "cmp-l3-30-2",
+          "label": "SSD",
+          "category": "Longo Prazo",
+          "explanation": "Um SSD mantém arquivos salvos mesmo quando o aparelho é desligado."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-01",
+      "question": "Qual estrutura de dados segue o princípio LIFO (Último a Entrar, Primeiro a Sair)?",
+      "answers": [
+        { "label": "Pilha", "correct": true, "message": "Correto! Como uma pilha de pratos, o último item colocado (push) é o primeiro a sair (pop)." },
+        { "label": "Fila", "correct": false, "message": "Uma fila é FIFO (Primeiro a Entrar, Primeiro a Sair), como uma fila de caixa." },
+        { "label": "Tabela hash", "correct": false, "message": "Uma tabela hash armazena pares chave-valor para busca rápida, não em ordem LIFO." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-02",
+      "question": "Qual estrutura de dados é ideal para uma fila de impressão em que o primeiro documento enviado imprime primeiro?",
+      "answers": [
+        { "label": "Pilha", "correct": false, "message": "Uma pilha imprimiria o documento mais recente primeiro (LIFO)." },
+        { "label": "Fila", "correct": true, "message": "Sim! Uma fila usa ordenação FIFO (Primeiro a Entrar, Primeiro a Sair)." },
+        { "label": "Árvore binária", "correct": false, "message": "Uma árvore binária organiza dados hierárquicos, não uma fila FIFO." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-03",
+      "question": "Na maioria das linguagens como Python e JavaScript, qual é o índice do primeiro elemento de um array?",
+      "answers": [
+        { "label": "0", "correct": true, "message": "Certo! Indexação baseada em zero significa que o primeiro item fica no índice 0." },
+        { "label": "1", "correct": false, "message": "O índice 1 na verdade se refere ao segundo elemento em arrays indexados em zero." },
+        { "label": "-1", "correct": false, "message": "O índice -1 é inválido ou se refere ao último elemento (como em Python)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-04",
+      "question": "Para uma porta lógica AND de 2 entradas, quando a saída é 1 (Verdadeiro)?",
+      "answers": [
+        { "label": "Uma for 1", "correct": false, "message": "Isso descreve uma porta OR, não uma porta AND." },
+        { "label": "Ambas forem 1", "correct": true, "message": "Correto! Uma porta AND gera saída 1 somente quando todas as entradas são 1." },
+        { "label": "Ambas forem 0", "correct": false, "message": "Duas entradas 0 produzem 0 em uma porta AND." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-05",
+      "question": "O que uma porta NOT faz com uma entrada booleana igual a 1?",
+      "answers": [
+        { "label": "Gera 0", "correct": true, "message": "Sim! Uma porta NOT (inversora) troca 1 por 0 e 0 por 1." },
+        { "label": "Gera 1", "correct": false, "message": "Uma porta NOT inverte a entrada em vez de mantê-la igual." },
+        { "label": "Gera 2", "correct": false, "message": "A lógica booleana possui apenas dois estados: 0 e 1." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-06",
+      "question": "Avalie a expressão booleana: (1 OR 0) AND (NOT 0).",
+      "answers": [
+        { "label": "0 (Falso)", "correct": false, "message": "1 OR 0 vale 1, e NOT 0 vale 1, então 1 AND 1 é igual a 1." },
+        { "label": "1 (Verdadeiro)", "correct": true, "message": "Muito bem! (1 OR 0) = 1 e (NOT 0) = 1, e 1 AND 1 = 1." },
+        { "label": "Indefinido", "correct": false, "message": "Cada porta booleana aqui tem entradas válidas, dando um resultado claro igual a 1." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-07",
+      "question": "Qual sistema da internet traduz nomes de domínio legíveis por humanos, como example.com, em endereços IP?",
+      "answers": [
+        { "label": "DNS", "correct": true, "message": "Sim! O Sistema de Nomes de Domínio (DNS) funciona como a agenda telefônica da internet." },
+        { "label": "HTML", "correct": false, "message": "HTML constrói conteúdo de páginas web, não faz resolução de endereços." },
+        { "label": "SQL", "correct": false, "message": "SQL consulta bancos de dados relacionais." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-08",
+      "question": "O que o código de status HTTP 404 informa ao navegador?",
+      "answers": [
+        { "label": "Requisição OK", "correct": false, "message": "200 OK significa que a requisição foi bem-sucedida." },
+        { "label": "Não encontrado", "correct": true, "message": "Correto! 404 (Not Found) significa que o servidor não encontrou o recurso solicitado." },
+        { "label": "Falha no servidor", "correct": false, "message": "Códigos da série 500 sinalizam erros do servidor; 404 significa Não Encontrado." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-09",
+      "question": "Qual é a principal diferença entre HTTP e HTTPS?",
+      "answers": [
+        { "label": "HTTPS criptografa", "correct": true, "message": "Sim! O HTTPS usa criptografia TLS para proteger o tráfego entre navegador e servidor." },
+        { "label": "HTTPS usa imagens", "correct": false, "message": "Tanto HTTP quanto HTTPS transferem imagens, texto e vídeo." },
+        { "label": "HTTP mais rápido", "correct": false, "message": "A diferença central é a segurança e criptografia TLS no HTTPS." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-10",
+      "question": "Qual palavra-chave SQL escolhe quais colunas recuperar de uma tabela do banco de dados?",
+      "answers": [
+        { "label": "INSERT", "correct": false, "message": "INSERT adiciona novas linhas a uma tabela." },
+        { "label": "SELECT", "correct": true, "message": "Correto! SELECT especifica as colunas a serem lidas de uma tabela." },
+        { "label": "DELETE", "correct": false, "message": "DELETE remove linhas existentes de uma tabela." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-11",
+      "question": "Em SQL, qual cláusula filtra linhas para que apenas registros correspondentes sejam retornados?",
+      "answers": [
+        { "label": "WHERE", "correct": true, "message": "Sim! WHERE filtra linhas com base em uma condição, como WHERE idade >= 14." },
+        { "label": "ORDER BY", "correct": false, "message": "ORDER BY ordena os resultados em vez de filtrar linhas." },
+        { "label": "CREATE", "correct": false, "message": "CREATE define uma nova tabela ou banco de dados." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-12",
+      "question": "Qual tipo de criptografia usa exatamente a mesma chave secreta tanto para cifrar quanto para decifrar dados?",
+      "answers": [
+        { "label": "Assimétrica", "correct": false, "message": "A criptografia assimétrica usa um par vinculado: uma chave pública e uma chave privada." },
+        { "label": "Simétrica", "correct": true, "message": "Certo! A criptografia simétrica usa uma única chave secreta compartilhada para as duas etapas." },
+        { "label": "Texto simples", "correct": false, "message": "Texto simples (plaintext) são dados legíveis sem criptografia." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-13",
+      "question": "Na criptografia assimétrica, se Alice quer enviar uma mensagem secreta para Bob, qual chave ela usa para cifrá-la?",
+      "answers": [
+        { "label": "Pública de Bob", "correct": true, "message": "Sim! Qualquer pessoa pode cifrar com a chave pública de Bob, e só a chave privada de Bob pode decifrar." },
+        { "label": "Privada de Bob", "correct": false, "message": "Bob nunca compartilha sua chave privada com ninguém." },
+        { "label": "Privada de Alice", "correct": false, "message": "Cifrar com a chave pública de Bob garante que somente Bob possa ler." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-14",
+      "question": "No Git, qual comando registra suas alterações preparadas (staged) no histórico do repositório?",
+      "answers": [
+        { "label": "git clone", "correct": false, "message": "git clone baixa um repositório remoto existente." },
+        { "label": "git commit", "correct": true, "message": "Correto! git commit salva um registro (snapshot) das alterações preparadas com uma mensagem." },
+        { "label": "git status", "correct": false, "message": "git status apenas exibe arquivos modificados e preparados." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-15",
+      "question": "Por que desenvolvedores criam uma nova branch no Git antes de implementar um recurso?",
+      "answers": [
+        { "label": "Isolar alterações", "correct": true, "message": "Sim! Branches permitem construir e testar recursos sem quebrar o código principal." },
+        { "label": "Apagar histórico", "correct": false, "message": "Criar branches preserva o histórico de forma organizada, sem apagá-lo." },
+        { "label": "Compilar rápido", "correct": false, "message": "Branches do Git organizam o histórico do código; não mudam a velocidade do compilador." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-16",
+      "question": "O que acontece quando você executa `git pull` em uma branch rastreada?",
+      "answers": [
+        { "label": "Envia commits", "correct": false, "message": "git push envia commits locais; git pull traz alterações remotas para baixo." },
+        { "label": "Busca e mescla", "correct": true, "message": "Certo! git pull busca atualizações remotas (fetch) e as integra (merge) na sua branch." },
+        { "label": "Apaga branch", "correct": false, "message": "git branch -d apaga uma branch; git pull sincroniza atualizações." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-17",
+      "question": "Qual método HTTP foi projetado para enviar novos dados (como um formulário) para um servidor?",
+      "answers": [
+        { "label": "GET", "correct": false, "message": "GET busca dados sem enviar um corpo de requisição para criar recursos." },
+        { "label": "POST", "correct": true, "message": "Sim! POST envia dados no corpo da requisição para criar ou processar algo." },
+        { "label": "HEAD", "correct": false, "message": "HEAD solicita apenas os cabeçalhos da resposta, sem corpo." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-18",
+      "question": "O que um endereço IP identifica em uma rede?",
+      "answers": [
+        { "label": "Endereço na rede", "correct": true, "message": "Correto! Um endereço IP identifica exclusivamente uma interface de dispositivo na rede para que pacotes cheguem até ela." },
+        { "label": "Clock da CPU", "correct": false, "message": "A frequência de clock é medida em GHz; endereços IP roteiam tráfego de rede." },
+        { "label": "Tamanho da tela", "correct": false, "message": "Endereços IP são identificadores de rede, sem relação com o tamanho do monitor." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-19",
+      "question": "Em um endereço IPv4 como 192.168.1.10, quantos bits há no endereço completo?",
+      "answers": [
+        { "label": "16 bits", "correct": false, "message": "Cada um dos 4 números tem 8 bits, somando mais que 16." },
+        { "label": "32 bits", "correct": true, "message": "Na mosca! Quatro octetos de 8 bits cada equivalem a 32 bits." },
+        { "label": "128 bits", "correct": false, "message": "128 bits é o tamanho de um endereço IPv6, não IPv4." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-20",
+      "question": "Qual recurso do navegador depende diretamente de uma estrutura de dados Pilha (Stack)?",
+      "answers": [
+        { "label": "Botão Voltar", "correct": true, "message": "Sim! Clicar em Voltar retira do topo de uma pilha de histórico a página visitada mais recentemente." },
+        { "label": "Tamanho da fonte", "correct": false, "message": "O tamanho da fonte é controlado por estilização CSS, não por uma pilha." },
+        { "label": "Cache de DNS", "correct": false, "message": "O cache de DNS usa uma tabela/mapa de consulta com tempos de expiração." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-21",
+      "question": "Qual porta lógica gera saída 1 SOMENTE quando suas duas entradas são diferentes (uma 0 e outra 1)?",
+      "answers": [
+        { "label": "AND", "correct": false, "message": "AND gera 1 apenas quando ambas as entradas são 1." },
+        { "label": "XOR", "correct": true, "message": "Correto! OU exclusivo (XOR) é verdadeiro quando exatamente uma entrada é 1." },
+        { "label": "OR", "correct": false, "message": "OR também gera 1 quando ambas as entradas são 1." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-22",
+      "question": "O que `SELECT COUNT(*) FROM students;` retorna?",
+      "answers": [
+        { "label": "Total de linhas", "correct": true, "message": "Sim! COUNT(*) conta o número total de linhas na tabela students." },
+        { "label": "Nomes de colunas", "correct": false, "message": "COUNT(*) retorna um número, não os nomes das colunas do esquema." },
+        { "label": "Primeiro aluno", "correct": false, "message": "Ele calcula uma contagem única em vez de retornar o registro de um aluno." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-23",
+      "question": "Como uma chave primária (primary key) é usada em uma tabela de banco de dados relacional?",
+      "answers": [
+        { "label": "Cifra senhas", "correct": false, "message": "Hashing protege senhas; uma chave primária identifica linhas." },
+        { "label": "Identificador único", "correct": true, "message": "Correto! Cada linha tem uma chave primária única e não nula." },
+        { "label": "Ordena em A-Z", "correct": false, "message": "ORDER BY faz ordenação; chaves primárias identificam registros de forma única." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-24",
+      "question": "Por que arrays são rápidos ao acessar um item pelo índice (ex.: `arr[5]`)?",
+      "answers": [
+        { "label": "Memória contígua", "correct": true, "message": "Sim! Os itens ficam lado a lado na memória, então o endereço é calculado diretamente." },
+        { "label": "Sempre ordenados", "correct": false, "message": "Arrays não precisam estar ordenados para permitir acesso direto por índice." },
+        { "label": "Só guarda texto", "correct": false, "message": "Arrays podem guardar números, objetos ou strings; a organização contígua na memória garante acesso rápido." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-25",
+      "statement": "Em uma Fila (Queue), adicionar um item (enqueue) e remover um item (dequeue) acontecem em extremidades opostas.",
+      "truth": true,
+      "explanation": "Novos itens entram pelo fim (retaguarda) e saem pela frente, preservando a ordem FIFO."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-26",
+      "statement": "Uma porta OR gera saída 0 sempre que pelo menos uma de suas entradas for 1.",
+      "truth": false,
+      "explanation": "Uma porta OR gera saída 1 se pelo menos uma entrada for 1; ela só gera 0 quando todas as entradas são 0."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-27",
+      "statement": "No Git, `git add` prepara (stage) alterações para que sejam incluídas no próximo commit.",
+      "truth": true,
+      "explanation": "Você prepara os arquivos editados com `git add` antes de gravar o registro com `git commit`."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-28",
+      "statement": "Na criptografia assimétrica, a chave pública deve ser mantida totalmente em segredo de todo mundo.",
+      "truth": false,
+      "explanation": "A chave pública foi feita para ser compartilhada abertamente; apenas a chave privada deve permanecer secreta."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-29",
+      "question": "Classifique cada protocolo ou sistema por sua função: Web / Nomes vs Consulta a Banco de Dados.",
+      "categories": ["Web / Nomes", "Banco de Dados"],
+      "items": [
+        {
+          "id": "cmp-l4-29-1",
+          "label": "DNS",
+          "category": "Web / Nomes",
+          "explanation": "O DNS resolve nomes de domínio em endereços IP pela internet."
+        },
+        {
+          "id": "cmp-l4-29-2",
+          "label": "SQL SELECT",
+          "category": "Banco de Dados",
+          "explanation": "SQL SELECT recupera registros de tabelas de bancos de dados relacionais."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-30",
+      "question": "Classifique cada estrutura de dados pela sua ordem de acesso: LIFO vs FIFO.",
+      "categories": ["LIFO", "FIFO"],
+      "items": [
+        {
+          "id": "cmp-l4-30-1",
+          "label": "Pilha",
+          "category": "LIFO",
+          "explanation": "Uma pilha remove primeiro o item inserido mais recentemente (Último a Entrar, Primeiro a Sair)."
+        },
+        {
+          "id": "cmp-l4-30-2",
+          "label": "Fila",
+          "category": "FIFO",
+          "explanation": "Uma fila remove primeiro o item inserido há mais tempo (Primeiro a Entrar, Primeiro a Sair)."
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-01",
+      "question": "Qual é a complexidade de tempo no pior caso da busca binária em um array ordenado de n elementos?",
+      "answers": [
+        { "label": "O(log n)", "correct": true, "message": "Correto! Cada comparação divide o espaço de busca restante pela metade, dando tempo logarítmico." },
+        { "label": "O(n)", "correct": false, "message": "O(n) é a busca linear; a busca binária evita percorrer todos os elementos." },
+        { "label": "O(n^2)", "correct": false, "message": "O(n^2) é típico de laços aninhados como bubble sort, não da busca binária." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-02",
+      "question": "Qual complexidade Big-O representa acesso em tempo constante, como ler um elemento de array pelo índice?",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "O(n) cresce linearmente com o tamanho da entrada." },
+        { "label": "O(1)", "correct": true, "message": "Sim! O(1) significa que a operação leva a mesma quantidade de passos independentemente de n." },
+        { "label": "O(log n)", "correct": false, "message": "O(log n) ainda cresce levemente conforme n aumenta." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-03",
+      "question": "Qual é a complexidade de tempo no caso médio do Merge Sort para n itens?",
+      "answers": [
+        { "label": "O(n log n)", "correct": true, "message": "Na mosca! Dividir leva log n níveis e intercalar cada nível leva trabalho O(n)." },
+        { "label": "O(n)", "correct": false, "message": "Ordenação baseada em comparações exige pelo menos O(n log n) no caso geral." },
+        { "label": "O(2^n)", "correct": false, "message": "O Merge Sort é eficiente e polinomial, não exponencial." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-04",
+      "question": "Qual componente essencial impede que uma função recursiva continue se chamando para sempre até causar estouro de pilha?",
+      "answers": [
+        { "label": "Laço global", "correct": false, "message": "A recursão não depende de um laço global para terminar." },
+        { "label": "Caso base", "correct": true, "message": "Correto! Um caso base retorna um resultado direto sem fazer outra chamada recursiva." },
+        { "label": "Cast de ponteiro", "correct": false, "message": "Conversão de tipos não interrompe recursão infinita." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-05",
+      "question": "Quais duas propriedades indicam que um problema é um forte candidato para Programação Dinâmica?",
+      "answers": [
+        { "label": "Sobreposição e subestr.", "correct": true, "message": "Sim! Subproblemas sobrepostos e subestrutura ótima permitem memoização ou tabulação." },
+        { "label": "Guloso e aleatório", "correct": false, "message": "Aleatoriedade não é requisito para programação dinâmica." },
+        { "label": "Ordenado e linear", "correct": false, "message": "PD se aplica a muitos problemas de grafos, sequências e otimização além de arrays ordenados." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-06",
+      "question": "Como a memoização acelera o Fibonacci recursivo ingênuo de O(2^n) para O(n)?",
+      "answers": [
+        { "label": "Pula caso base", "correct": false, "message": "Os casos base ainda são necessários para começar a preencher o cache." },
+        { "label": "Guarda subresultados", "correct": true, "message": "Certo! Armazenar cada fib(k) já calculado evita recalcular as mesmas subárvores." },
+        { "label": "Usa UDP", "correct": false, "message": "UDP é um protocolo de rede sem relação com cache recursivo." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-07",
+      "question": "Em um sistema operacional, como threads do mesmo processo diferem de processos separados?",
+      "answers": [
+        { "label": "Compartilham memória", "correct": true, "message": "Correto! Threads dentro de um mesmo processo compartilham o mesmo espaço de endereçamento e heap." },
+        { "label": "Não usam CPU", "correct": false, "message": "Threads são escalonadas em núcleos de CPU assim como processos." },
+        { "label": "Discos separados", "correct": false, "message": "Processos e threads são abstrações de execução, não discos separados." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-08",
+      "question": "Qual condição ocorre quando a Thread A segura o Lock 1 esperando pelo Lock 2, enquanto a Thread B segura o Lock 2 esperando pelo Lock 1?",
+      "answers": [
+        { "label": "Starvation", "correct": false, "message": "Starvation ocorre quando uma thread pronta fica sem tempo de CPU; essa espera mútua é deadlock." },
+        { "label": "Deadlock", "correct": true, "message": "Sim! A espera circular em locks mutuamente retidos bloqueia permanentemente ambas as threads em deadlock." },
+        { "label": "Thrashing", "correct": false, "message": "Thrashing é paginação excessiva de memória virtual, não contenção de locks." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-09",
+      "question": "Qual condição de Coffman é quebrada se todas as threads tiverem que adquirir locks em uma ordem numérica global estrita?",
+      "answers": [
+        { "label": "Espera circular", "correct": true, "message": "Exatamente! Ordenar locks elimina ciclos no grafo de alocação de recursos." },
+        { "label": "Exclusão mútua", "correct": false, "message": "Os locks continuam permitindo apenas um detentor por vez." },
+        { "label": "Troca de contexto", "correct": false, "message": "A troca de contexto é escalonamento normal do SO, não uma das quatro condições de Coffman." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-10",
+      "question": "Por que o TCP executa um aperto de mão de três vias (SYN, SYN-ACK, ACK) antes de enviar dados da aplicação?",
+      "answers": [
+        { "label": "Cifra os dados", "correct": false, "message": "O TLS cuida da criptografia depois que o TCP estabelece a conexão." },
+        { "label": "Abre link confiável", "correct": true, "message": "Sim! O handshake sincroniza números de sequência para estabelecer uma conexão confiável." },
+        { "label": "Comprime bytes", "correct": false, "message": "O TCP garante entrega ordenada, não compressão da carga útil." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-11",
+      "question": "Por que o UDP costuma ser preferido ao TCP em jogos multijogador ao vivo ou chamadas de voz?",
+      "answers": [
+        { "label": "Menor latência", "correct": true, "message": "Certo! O UDP evita configuração de conexão e pausas de retransmissão, mantendo a latência baixa." },
+        { "label": "Zero perda", "correct": false, "message": "O UDP não garante entrega nem impede perda de pacotes." },
+        { "label": "SQL embutido", "correct": false, "message": "UDP é um protocolo da camada de transporte sem relação com SQL." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-12",
+      "question": "Na normalização de bancos de dados relacionais, o que a Primeira Forma Normal (1FN) exige?",
+      "answers": [
+        { "label": "Valores atômicos", "correct": true, "message": "Sim! Cada célula de coluna na 1FN deve guardar um único valor indivisível, sem grupos repetidos." },
+        { "label": "Sem chave estrangeira", "correct": false, "message": "Chaves estrangeiras são essenciais para tabelas relacionais normalizadas." },
+        { "label": "Tabela única", "correct": false, "message": "A normalização divide dados em múltiplas tabelas relacionadas." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-13",
+      "question": "Qual forma normal elimina dependências transitivas para que atributos não chave dependam SOMENTE da chave primária?",
+      "answers": [
+        { "label": "1FN", "correct": false, "message": "A 1FN exige apenas valores atômicos e linhas únicas." },
+        { "label": "3FN", "correct": true, "message": "Correto! A Terceira Forma Normal (3FN) elimina dependências transitivas entre colunas não chave." },
+        { "label": "Não normalizada", "correct": false, "message": "Tabelas não normalizadas permitem dados redundantes e aninhados." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-14",
+      "question": "Por que uma função de hash criptográfico como SHA-256 é chamada de 'unidirecional' (resistente à pré-imagem)?",
+      "answers": [
+        { "label": "Não é invertível", "correct": true, "message": "Sim! Dado apenas o resumo (digest) do hash, recuperar a entrada original é computacionalmente inviável." },
+        { "label": "Saídas variam", "correct": false, "message": "Hashes são determinísticos: a mesma entrada sempre gera exatamente o mesmo resumo." },
+        { "label": "Usa chave privada", "correct": false, "message": "Hashing criptográfico simples não usa chave (ao contrário de HMAC ou assinaturas)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-15",
+      "question": "Por que servidores devem adicionar um 'salt' aleatório único à senha de cada usuário antes de aplicar o hash?",
+      "answers": [
+        { "label": "Barra rainbow tables", "correct": true, "message": "Correto! O salt garante que senhas idênticas gerem hashes diferentes, frustrando tabelas pré-computadas." },
+        { "label": "Permite decifrar", "correct": false, "message": "Hashes nunca são decifrados; salts apenas tornam cada hash único." },
+        { "label": "Encurta o hash", "correct": false, "message": "O tamanho da saída SHA-256 permanece 256 bits independentemente do tamanho da entrada." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-16",
+      "question": "Na criptografia de chave pública, como Alice cria uma assinatura digital que qualquer pessoa pode verificar que veio dela?",
+      "answers": [
+        { "label": "Assina com pública", "correct": false, "message": "Qualquer pessoa tem a chave pública de Alice, então assinar com ela não provaria identidade." },
+        { "label": "Assina com privada", "correct": true, "message": "Sim! Alice assina o hash com sua chave privada, e os outros verificam com a chave pública dela." },
+        { "label": "Envia texto puro", "correct": false, "message": "Texto simples pode ser falsificado sem uma assinatura criptográfica." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-17",
+      "question": "Se um algoritmo tem complexidade de tempo O(n^2) e o tamanho n da entrada dobra (2n), como o tempo de execução escala aproximadamente?",
+      "answers": [
+        { "label": "2x mais lento", "correct": false, "message": "Escala de 2x corresponde a algoritmos lineares O(n)." },
+        { "label": "4x mais lento", "correct": true, "message": "Certo! (2n)^2 = 4n^2, então dobrar a entrada quadruplica o trabalho." },
+        { "label": "Mesma velocidade", "correct": false, "message": "Tempo constante ocorre apenas para O(1)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-18",
+      "question": "Qual mecanismo do SO salva os registradores de uma thread e carrega o estado de outra thread em um núcleo da CPU?",
+      "answers": [
+        { "label": "Troca de contexto", "correct": true, "message": "Sim! Uma troca de contexto (context switch) alterna o estado de execução da CPU entre threads ou processos." },
+        { "label": "Coleta de lixo", "correct": false, "message": "Coleta de lixo (garbage collection) libera memória heap inalcançável." },
+        { "label": "Predição de desvio", "correct": false, "message": "Predição de desvios tenta prever saltos condicionais dentro dos pipelines de hardware." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-19",
+      "question": "No TLS (HTTPS), por que a criptografia assimétrica é usada durante o handshake e a criptografia simétrica é usada depois?",
+      "answers": [
+        { "label": "Simétrica é rápida", "correct": true, "message": "Correto! Chaves assimétricas estabelecem com segurança uma chave de sessão compartilhada; depois, o AES simétrico rápido cifra os dados em massa." },
+        { "label": "AES é inseguro", "correct": false, "message": "O AES é altamente seguro e muito mais rápido por byte do que RSA ou ECDHE." },
+        { "label": "TCP proíbe RSA", "correct": false, "message": "O TCP transporta bytes arbitrários; o desempenho é o que motiva o desenho híbrido." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-20",
+      "question": "O que significa uma colisão de hash para uma função hash h(x)?",
+      "answers": [
+        { "label": "h(a) == h(b)", "correct": true, "message": "Sim! Uma colisão ocorre quando duas entradas distintas a e b produzem a mesma saída de hash." },
+        { "label": "Saída zero", "correct": false, "message": "Uma colisão trata de duas entradas compartilharem o mesmo resumo, não de gerar zero." },
+        { "label": "Vazamento de RAM", "correct": false, "message": "Uma colisão é uma propriedade matemática de mapear um grande espaço de entrada para resumos fixos." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-21",
+      "question": "Qual anomalia ocorre em uma tabela não normalizada se apagar o único aluno de uma disciplina apagar também o nome da disciplina?",
+      "answers": [
+        { "label": "Anomalia de exclusão", "correct": true, "message": "Correto! Acoplar entidades não relacionadas em uma mesma tabela causa anomalias de inserção, atualização e exclusão." },
+        { "label": "Condição de corrida", "correct": false, "message": "Condição de corrida é um erro de temporização em concorrência, não uma falha de normalização de esquema." },
+        { "label": "Subfluxo de pilha", "correct": false, "message": "Subfluxo de pilha (stack underflow) é tentar remover de uma pilha vazia." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-22",
+      "question": "Na notação Big-O, a qual expressão se simplifica a complexidade `3n^2 + 50n + 100`?",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "O termo quadrático n^2 domina o termo linear n conforme n cresce." },
+        { "label": "O(n^2)", "correct": true, "message": "Sim! O Big-O descarta coeficientes constantes e termos de menor ordem, restando O(n^2)." },
+        { "label": "O(3n^2)", "correct": false, "message": "Fatores constantes iniciais como 3 são omitidos na notação assintótica Big-O." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-23",
+      "question": "Como a tabulação bottom-up em Programação Dinâmica difere da memoização top-down?",
+      "answers": [
+        { "label": "Tabela iterativa", "correct": true, "message": "Certo! A tabulação preenche uma tabela iterativamente dos menores subproblemas para cima, evitando sobrecarga de recursão." },
+        { "label": "Usa aleatoriedade", "correct": false, "message": "Tanto a memoização quanto a tabulação são determinísticas." },
+        { "label": "Tempo exponencial", "correct": false, "message": "Ambas evitam retrabalho de subproblemas e costumam rodar em tempo polinomial." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-24",
+      "question": "Qual mecanismo do TCP impede que um transmissor rápido sobrecarregue o buffer de um receptor lento?",
+      "answers": [
+        { "label": "Controle de fluxo", "correct": true, "message": "Sim! O receptor anuncia sua janela de recepção (rwnd) para controlar o ritmo do transmissor." },
+        { "label": "Consulta DNS", "correct": false, "message": "O DNS resolve nomes de domínio antes ou fora do controle de fluxo de transporte." },
+        { "label": "Port knocking", "correct": false, "message": "Port knocking é uma técnica de firewall, não controle de buffer TCP." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-25",
+      "statement": "Como threads compartilham o mesmo espaço de endereçamento do processo, uma escrita não sincronizada de duas threads na mesma variável pode causar uma condição de corrida de dados (data race).",
+      "truth": true,
+      "explanation": "Memória compartilhada exige primitivas de sincronização como mutexes ou operações atômicas para evitar corridas de escrita concorrente."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-26",
+      "statement": "O UDP garante que os pacotes sempre cheguem exatamente na ordem em que foram enviados.",
+      "truth": false,
+      "explanation": "O UDP é sem conexão e não confiável; pacotes podem chegar fora de ordem, duplicados ou ser perdidos."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-27",
+      "statement": "Na análise Big-O, um algoritmo de ordenação O(n log n) sempre escala melhor para n muito grande do que um algoritmo O(n^2).",
+      "truth": true,
+      "explanation": "Conforme n cresce bastante, n^2 cresce assintoticamente muito mais rápido do que n log n."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-28",
+      "statement": "A criptografia SHA-256 permite decifrar a mensagem original se você tiver a chave de hash certa.",
+      "truth": false,
+      "explanation": "SHA-256 é uma função de hash criptográfico unidirecional, não criptografia reversível, e não utiliza chave."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-29",
+      "question": "Classifique cada propriedade de transporte em TCP ou UDP.",
+      "categories": ["TCP", "UDP"],
+      "items": [
+        {
+          "id": "cmp-l5-29-1",
+          "label": "Entrega ordenada",
+          "category": "TCP",
+          "explanation": "O TCP usa números de sequência e confirmações para garantir entrega de bytes ordenada e confiável."
+        },
+        {
+          "id": "cmp-l5-29-2",
+          "label": "Sem conexão",
+          "category": "UDP",
+          "explanation": "O UDP envia datagramas sem handshake ou estado de conexão, minimizando a sobrecarga."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-30",
+      "question": "Classifique cada ferramenta criptográfica em Criptografia Reversível ou Hash Unidirecional.",
+      "categories": ["Criptografia", "Hash Unidirecional"],
+      "items": [
+        {
+          "id": "cmp-l5-30-1",
+          "label": "AES-256",
+          "category": "Criptografia",
+          "explanation": "O AES-256 é uma cifra simétrica que cifra e decifra dados com uma chave secreta."
+        },
+        {
+          "id": "cmp-l5-30-2",
+          "label": "SHA-256",
+          "category": "Hash Unidirecional",
+          "explanation": "O SHA-256 mapeia entradas arbitrárias para um resumo fixo de 256 bits e não pode ser revertido."
+        }
+      ]
+    }
+  ]
+}

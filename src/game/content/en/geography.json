@@ -1,0 +1,1452 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-01",
+      "question": "Which one is a huge body of salty water?",
+      "answers": [
+        { "label": "Ocean", "correct": true, "message": "Yes! Oceans cover most of Earth with salty water." },
+        { "label": "Desert", "correct": false, "message": "A desert is very dry land, not water." },
+        { "label": "Forest", "correct": false, "message": "A forest is land covered with many trees." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-02",
+      "question": "What do we call a very tall, rocky landform that rises high above the ground?",
+      "answers": [
+        { "label": "Valley", "correct": false, "message": "A valley is low land between hills or mountains." },
+        { "label": "Mountain", "correct": true, "message": "Great job! A mountain rises high into the sky." },
+        { "label": "Lake", "correct": false, "message": "A lake is water surrounded by land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-03",
+      "question": "Which place gets very little rain and is often sandy or rocky?",
+      "answers": [
+        { "label": "Rainforest", "correct": false, "message": "A rainforest gets lots and lots of rain!" },
+        { "label": "Pond", "correct": false, "message": "A pond is a small body of fresh water." },
+        { "label": "Desert", "correct": true, "message": "Correct! Deserts are very dry places with little rain." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-04",
+      "question": "What is a long stream of fresh water that flows across the land?",
+      "answers": [
+        { "label": "River", "correct": true, "message": "Spot on! Rivers flow across land toward lakes or oceans." },
+        { "label": "Hill", "correct": false, "message": "A hill is raised land, not flowing water." },
+        { "label": "Beach", "correct": false, "message": "A beach is sandy land right next to water." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-05",
+      "question": "Which direction is at the top of most maps?",
+      "answers": [
+        { "label": "South", "correct": false, "message": "South is usually at the bottom of a map." },
+        { "label": "North", "correct": true, "message": "That's right! North points toward the top of most maps." },
+        { "label": "West", "correct": false, "message": "West is usually on the left side of a map." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-06",
+      "question": "Which direction is opposite to North?",
+      "answers": [
+        { "label": "East", "correct": false, "message": "East is to the right when you face North." },
+        { "label": "West", "correct": false, "message": "West is to the left when you face North." },
+        { "label": "South", "correct": true, "message": "Yes! South is directly opposite North." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-07",
+      "question": "Where are polar bears most likely to live?",
+      "answers": [
+        { "label": "Cold Arctic", "correct": true, "message": "Correct! Polar bears live on the icy Arctic sea and snow." },
+        { "label": "Hot desert", "correct": false, "message": "Hot deserts are much too warm for polar bears." },
+        { "label": "Tropical jungle", "correct": false, "message": "Tropical jungles are warm and rainy, not icy." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-08",
+      "question": "What tool helps explorers find North, South, East, and West?",
+      "answers": [
+        { "label": "Thermometer", "correct": false, "message": "A thermometer measures how hot or cold it is." },
+        { "label": "Compass", "correct": true, "message": "Nice! A compass needle always points toward North." },
+        { "label": "Ruler", "correct": false, "message": "A ruler measures how long something is." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-09",
+      "question": "Which word describes land that has water all around it?",
+      "answers": [
+        { "label": "Canyon", "correct": false, "message": "A canyon is a deep valley with steep rocky sides." },
+        { "label": "Plain", "correct": false, "message": "A plain is wide, flat land." },
+        { "label": "Island", "correct": true, "message": "You got it! An island is land surrounded by water." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-10",
+      "question": "On a colorful globe, what does the blue part usually show?",
+      "answers": [
+        { "label": "Water", "correct": true, "message": "Yes! Blue on globes and maps shows oceans, seas, and lakes." },
+        { "label": "Trees", "correct": false, "message": "Trees and forests are usually shown in green." },
+        { "label": "Sand", "correct": false, "message": "Sandy deserts are usually yellow or tan." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-11",
+      "question": "What kind of place has lots of tall trees growing close together?",
+      "answers": [
+        { "label": "Glacier", "correct": false, "message": "A glacier is a huge slow-moving river of ice." },
+        { "label": "Forest", "correct": true, "message": "Awesome! Forests are full of trees and woodland animals." },
+        { "label": "Ocean", "correct": false, "message": "An ocean is salty water, not trees on land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-12",
+      "question": "Which direction does the Sun appear to rise from each morning?",
+      "answers": [
+        { "label": "West", "correct": false, "message": "The Sun sets in the West in the evening." },
+        { "label": "South", "correct": false, "message": "The Sun rises in the East, not the South." },
+        { "label": "East", "correct": true, "message": "Correct! Every morning the Sun rises in the East." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-13",
+      "question": "Which direction does the Sun appear to set in the evening?",
+      "answers": [
+        { "label": "West", "correct": true, "message": "Yes! The Sun sets in the West at the end of the day." },
+        { "label": "East", "correct": false, "message": "The Sun rises in the East, not sets there." },
+        { "label": "North", "correct": false, "message": "The Sun sets toward the West." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-14",
+      "question": "What do we call wide, flat land with very few hills?",
+      "answers": [
+        { "label": "Peak", "correct": false, "message": "A peak is the pointed top of a mountain." },
+        { "label": "Plain", "correct": true, "message": "Right! A plain is big, flat land great for farming." },
+        { "label": "Waterfall", "correct": false, "message": "A waterfall is where a river drops over a cliff." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-15",
+      "question": "What is a round model of our whole planet Earth called?",
+      "answers": [
+        { "label": "Compass", "correct": false, "message": "A compass shows directions like North and South." },
+        { "label": "Poster", "correct": false, "message": "A poster is flat, while Earth is round like a ball." },
+        { "label": "Globe", "correct": true, "message": "Well done! A globe is a round model of Earth." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-16",
+      "question": "Which place is covered in thick snow and ice all year long?",
+      "answers": [
+        { "label": "South Pole", "correct": true, "message": "Yes! Antarctica at the South Pole stays frozen all year." },
+        { "label": "Sunny beach", "correct": false, "message": "A sunny beach is warm with sand, not covered in ice." },
+        { "label": "Dry desert", "correct": false, "message": "Most deserts are hot and dry, not icy all year." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-17",
+      "question": "What do we call a body of water with land all around it?",
+      "answers": [
+        { "label": "Ocean", "correct": false, "message": "Oceans are huge and connect around the continents." },
+        { "label": "Lake", "correct": true, "message": "Great! A lake is water surrounded by land." },
+        { "label": "Mountain", "correct": false, "message": "A mountain is tall rocky land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-18",
+      "question": "Which animal lives in a hot, dry desert?",
+      "answers": [
+        { "label": "Penguin", "correct": false, "message": "Penguins love cold icy places near oceans." },
+        { "label": "Whale", "correct": false, "message": "Whales live deep in ocean water." },
+        { "label": "Camel", "correct": true, "message": "Correct! Camels are built for hot, sandy deserts." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-19",
+      "question": "What is smaller than a mountain and has gentle, rounded sides?",
+      "answers": [
+        { "label": "Hill", "correct": true, "message": "Yes! A hill is raised land, shorter than a mountain." },
+        { "label": "Ocean", "correct": false, "message": "An ocean is giant salty water." },
+        { "label": "River", "correct": false, "message": "A river is flowing fresh water." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-20",
+      "question": "Where would you find seashells and waves washing onto the sand?",
+      "answers": [
+        { "label": "Deep cave", "correct": false, "message": "A cave is a dark hollow space underground." },
+        { "label": "Beach", "correct": true, "message": "Nice! A beach is sandy or pebbly land beside the sea." },
+        { "label": "Mountain top", "correct": false, "message": "Mountain tops are high in the air, away from ocean waves." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-21",
+      "question": "If you face North, which direction is to your right?",
+      "answers": [
+        { "label": "South", "correct": false, "message": "South is directly behind you when you face North." },
+        { "label": "West", "correct": false, "message": "West is to your left when you face North." },
+        { "label": "East", "correct": true, "message": "Correct! Facing North puts East on your right." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-22",
+      "question": "What do we call the low land sitting between two mountains?",
+      "answers": [
+        { "label": "Valley", "correct": true, "message": "You got it! A valley sits low between hills or mountains." },
+        { "label": "Island", "correct": false, "message": "An island is land surrounded by water." },
+        { "label": "Cloud", "correct": false, "message": "A cloud floats in the sky above the land." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-23",
+      "question": "Which kind of forest is very warm, wet, and full of colorful birds?",
+      "answers": [
+        { "label": "Snowy tundra", "correct": false, "message": "The tundra is freezing cold and treeless." },
+        { "label": "Rainforest", "correct": true, "message": "Yes! Rainforests are warm, rainy, and full of wildlife." },
+        { "label": "Ice cap", "correct": false, "message": "An ice cap is solid ice with no trees." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-24",
+      "question": "What happens to water in a pond when the weather stays freezing cold?",
+      "answers": [
+        { "label": "Turns to sand", "correct": false, "message": "Water does not turn into sand when cold." },
+        { "label": "Boils away", "correct": false, "message": "Boiling happens when water gets very hot." },
+        { "label": "Freezes to ice", "correct": true, "message": "Right! Freezing temperatures turn liquid water into solid ice." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-25",
+      "statement": "Earth has more water on its surface than dry land.",
+      "truth": true,
+      "explanation": "True! About 71% of Earth's surface is covered by water, mostly in oceans."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-26",
+      "statement": "Every desert on Earth is covered only in hot, soft sand.",
+      "truth": false,
+      "explanation": "False! Some deserts are rocky, and cold deserts like Antarctica are covered in ice."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-27",
+      "statement": "A river flows downhill from higher land toward lower land.",
+      "truth": true,
+      "explanation": "True! Gravity pulls river water downhill toward lakes, seas, or oceans."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-28",
+      "statement": "East and West are right next to each other on a compass.",
+      "truth": false,
+      "explanation": "False! East and West are on opposite sides of a compass."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-29",
+      "question": "Sort each feature into Land or Water.",
+      "categories": ["Land", "Water"],
+      "items": [
+        { "id": "geo-l1-29-1", "label": "Mountain", "category": "Land", "explanation": "A mountain is tall rocky land." },
+        { "id": "geo-l1-29-2", "label": "Ocean", "category": "Water", "explanation": "An ocean is a huge body of salty water." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-30",
+      "question": "Sort each place into Hot Place or Cold Place.",
+      "categories": ["Hot Place", "Cold Place"],
+      "items": [
+        { "id": "geo-l1-30-1", "label": "Sahara Desert", "category": "Hot Place", "explanation": "The Sahara Desert is sunny and very hot during the day." },
+        { "id": "geo-l1-30-2", "label": "North Pole", "category": "Cold Place", "explanation": "The North Pole is freezing cold and covered with sea ice." }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-01",
+      "question": "How many continents are there on Earth?",
+      "answers": [
+        { "label": "Seven", "correct": true, "message": "Correct! Earth has 7 continents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia." },
+        { "label": "Five", "correct": false, "message": "There are 5 oceans, but 7 continents." },
+        { "label": "Nine", "correct": false, "message": "Count again—Earth has 7 continents." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-02",
+      "question": "Which continent is the largest by both land area and population?",
+      "answers": [
+        { "label": "Europe", "correct": false, "message": "Europe is one of the smaller continents." },
+        { "label": "Asia", "correct": true, "message": "Yes! Asia is the biggest continent and home to over half of all people." },
+        { "label": "Australia", "correct": false, "message": "Australia is the smallest continent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-03",
+      "question": "Which ocean is the largest and deepest on Earth?",
+      "answers": [
+        { "label": "Atlantic Ocean", "correct": false, "message": "The Atlantic is the second-largest ocean." },
+        { "label": "Indian Ocean", "correct": false, "message": "The Indian Ocean is smaller than the Atlantic and Pacific." },
+        { "label": "Pacific Ocean", "correct": true, "message": "Spot on! The Pacific Ocean covers nearly a third of Earth's surface." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-04",
+      "question": "What imaginary line circles the middle of Earth, halfway between the poles?",
+      "answers": [
+        { "label": "Equator", "correct": true, "message": "Correct! The Equator divides Earth into Northern and Southern halves." },
+        { "label": "Border", "correct": false, "message": "A border separates countries, not Earth's halves." },
+        { "label": "Coastline", "correct": false, "message": "A coastline is where land meets the sea." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-05",
+      "question": "On which continent would you visit the Eiffel Tower?",
+      "answers": [
+        { "label": "Africa", "correct": false, "message": "The Eiffel Tower is in France, which is in Europe." },
+        { "label": "Europe", "correct": true, "message": "Right! The Eiffel Tower stands in Paris, France, in Europe." },
+        { "label": "South America", "correct": false, "message": "South America is across the Atlantic Ocean from Paris." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-06",
+      "question": "Which continent is also a single country?",
+      "answers": [
+        { "label": "Asia", "correct": false, "message": "Asia has nearly 50 countries." },
+        { "label": "Africa", "correct": false, "message": "Africa has 54 countries." },
+        { "label": "Australia", "correct": true, "message": "Nice! Australia is both a country and the smallest continent." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-07",
+      "question": "What is a mountain with an opening that can erupt with lava and ash?",
+      "answers": [
+        { "label": "Volcano", "correct": true, "message": "Boom! Volcanoes release melted rock called magma or lava." },
+        { "label": "Plateau", "correct": false, "message": "A plateau is a flat-topped highland without eruptions." },
+        { "label": "Peninsula", "correct": false, "message": "A peninsula is land surrounded by water on three sides." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-08",
+      "question": "What part of a map explains what the symbols and colors mean?",
+      "answers": [
+        { "label": "Title", "correct": false, "message": "The title tells you what the map shows overall." },
+        { "label": "Map key", "correct": true, "message": "Yes! A map key (or legend) unlocks the meaning of every symbol." },
+        { "label": "Grid", "correct": false, "message": "A grid helps you locate squares on a map." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-09",
+      "question": "Which country is home to the Great Wall?",
+      "answers": [
+        { "label": "Brazil", "correct": false, "message": "Brazil is in South America, famous for the Amazon." },
+        { "label": "Egypt", "correct": false, "message": "Egypt is famous for the Great Pyramids." },
+        { "label": "China", "correct": true, "message": "Correct! The Great Wall stretches thousands of miles across China." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-10",
+      "question": "Which ocean is the coldest and lies around the North Pole?",
+      "answers": [
+        { "label": "Arctic Ocean", "correct": true, "message": "Yes! The Arctic Ocean is the smallest and coldest ocean." },
+        { "label": "Indian Ocean", "correct": false, "message": "The Indian Ocean is mostly warm water near Asia and Africa." },
+        { "label": "Atlantic Ocean", "correct": false, "message": "The Atlantic stretches between the Americas, Europe, and Africa." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-11",
+      "question": "In which country do the ancient Great Pyramids of Giza stand?",
+      "answers": [
+        { "label": "Mexico", "correct": false, "message": "Mexico has ancient Mayan and Aztec pyramids, not Giza." },
+        { "label": "Egypt", "correct": true, "message": "Well done! Giza is in Egypt along the Nile River." },
+        { "label": "India", "correct": false, "message": "India is famous for the Taj Mahal." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-12",
+      "question": "What does a map scale help you figure out?",
+      "answers": [
+        { "label": "Weather", "correct": false, "message": "Weather symbols show rain or sunshine, not scale." },
+        { "label": "Population", "correct": false, "message": "Population tells how many people live there." },
+        { "label": "Real distance", "correct": true, "message": "Correct! A map scale converts inches or centimeters into real miles or kilometers." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-13",
+      "question": "Which continent has the largest hot desert (Sahara) and 54 countries?",
+      "answers": [
+        { "label": "Africa", "correct": true, "message": "Spot on! Africa has the most countries and the huge Sahara Desert." },
+        { "label": "Antarctica", "correct": false, "message": "Antarctica has no countries and is a cold icy desert." },
+        { "label": "North America", "correct": false, "message": "North America has 23 countries and no Sahara." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-14",
+      "question": "Which ocean separates North America from Europe?",
+      "answers": [
+        { "label": "Southern Ocean", "correct": false, "message": "The Southern Ocean surrounds Antarctica." },
+        { "label": "Atlantic Ocean", "correct": true, "message": "Yes! Boats and planes cross the Atlantic between North America and Europe." },
+        { "label": "Indian Ocean", "correct": false, "message": "The Indian Ocean lies between Africa, Asia, and Australia." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-15",
+      "question": "What is a group of many islands close together in the sea called?",
+      "answers": [
+        { "label": "Canyon", "correct": false, "message": "A canyon is a deep gorge cut by a river." },
+        { "label": "Oasis", "correct": false, "message": "An oasis is a fertile water spot in a desert." },
+        { "label": "Archipelago", "correct": true, "message": "Awesome word! Japan and Hawaii are examples of archipelagos." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-16",
+      "question": "Which famous landmark stands in New York Harbor in the United States?",
+      "answers": [
+        { "label": "Statue of Liberty", "correct": true, "message": "Correct! The Statue of Liberty is on Liberty Island in New York." },
+        { "label": "Big Ben", "correct": false, "message": "Big Ben's clock tower is in London, England." },
+        { "label": "Colosseum", "correct": false, "message": "The Colosseum is an ancient arena in Rome, Italy." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-17",
+      "question": "Which continent has no permanent cities or countries?",
+      "answers": [
+        { "label": "South America", "correct": false, "message": "South America has 12 countries and huge cities like São Paulo." },
+        { "label": "Antarctica", "correct": true, "message": "Yes! Only scientists stay temporarily at research stations in Antarctica." },
+        { "label": "Europe", "correct": false, "message": "Europe has over 40 countries and many historic cities." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-18",
+      "question": "What do we call the drawing on a map that shows North, South, East, and West?",
+      "answers": [
+        { "label": "Map border", "correct": false, "message": "The border just frames the edge of the map." },
+        { "label": "Index", "correct": false, "message": "An index is an alphabetical list of place names." },
+        { "label": "Compass rose", "correct": true, "message": "Right! A compass rose shows cardinal directions on a map." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-19",
+      "question": "Which large island country lies east of China and is known for Mount Fuji?",
+      "answers": [
+        { "label": "Japan", "correct": true, "message": "Great job! Japan is an island nation home to snowy Mount Fuji." },
+        { "label": "Brazil", "correct": false, "message": "Brazil is a large country in South America, not an island." },
+        { "label": "Canada", "correct": false, "message": "Canada is in North America, not east of China." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-20",
+      "question": "What is land surrounded by water on three sides, like Florida or Italy?",
+      "answers": [
+        { "label": "Island", "correct": false, "message": "An island is surrounded by water on all four sides." },
+        { "label": "Peninsula", "correct": true, "message": "Yes! A peninsula sticks out into water and connects to mainland on one side." },
+        { "label": "Delta", "correct": false, "message": "A delta is soil dropped at the mouth of a river." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-21",
+      "question": "Which ocean surrounds the icy continent of Antarctica?",
+      "answers": [
+        { "label": "Arctic Ocean", "correct": false, "message": "The Arctic Ocean is at the opposite end of Earth around the North Pole." },
+        { "label": "Atlantic Ocean", "correct": false, "message": "The Atlantic meets the Southern Ocean further north." },
+        { "label": "Southern Ocean", "correct": true, "message": "Correct! The Southern Ocean circles all the way around Antarctica." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-22",
+      "question": "On a political map, what do dashed or solid lines between countries usually show?",
+      "answers": [
+        { "label": "Borders", "correct": true, "message": "Yes! Political maps show country and state borders." },
+        { "label": "Rivers", "correct": false, "message": "Rivers are usually drawn as wiggly blue lines." },
+        { "label": "Clouds", "correct": false, "message": "Maps of countries do not draw clouds." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-23",
+      "question": "Which famous white marble monument is located in Agra, India?",
+      "answers": [
+        { "label": "Machu Picchu", "correct": false, "message": "Machu Picchu is an ancient Inca city in Peru." },
+        { "label": "Taj Mahal", "correct": true, "message": "Correct! The Taj Mahal is a world-famous landmark in India." },
+        { "label": "Sydney Opera", "correct": false, "message": "The Sydney Opera House is in Australia." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-24",
+      "question": "Which country in North America has a red-and-white flag with a maple leaf?",
+      "answers": [
+        { "label": "Mexico", "correct": false, "message": "Mexico's flag is green, white, and red with an eagle." },
+        { "label": "United States", "correct": false, "message": "The US flag has stars and stripes." },
+        { "label": "Canada", "correct": true, "message": "Spot on! Canada's flag features a bright red maple leaf." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-25",
+      "statement": "Places near the Equator are generally warm all year round.",
+      "truth": true,
+      "explanation": "True! Sunlight hits the Equator directly all year, keeping temperatures warm."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-26",
+      "statement": "Greenland is one of the seven continents.",
+      "truth": false,
+      "explanation": "False! Greenland is the world's largest island, part of the continent of North America."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-27",
+      "statement": "All volcanoes on Earth are found only on dry land.",
+      "truth": false,
+      "explanation": "False! Thousands of active volcanoes erupt deep underwater on the ocean floor."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-28",
+      "statement": "The Indian Ocean is named after the country of India.",
+      "truth": true,
+      "explanation": "True! India's large triangular peninsula reaches deep into the Indian Ocean."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-29",
+      "question": "Sort each name into Continent or Ocean.",
+      "categories": ["Continent", "Ocean"],
+      "items": [
+        { "id": "geo-l2-29-1", "label": "South America", "category": "Continent", "explanation": "South America is one of the seven continents." },
+        { "id": "geo-l2-29-2", "label": "Atlantic", "category": "Ocean", "explanation": "The Atlantic is Earth's second-largest ocean." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-30",
+      "question": "Sort each landmark into Europe or Asia.",
+      "categories": ["Europe", "Asia"],
+      "items": [
+        { "id": "geo-l2-30-1", "label": "Colosseum", "category": "Europe", "explanation": "The Colosseum is in Rome, Italy, in Europe." },
+        { "id": "geo-l2-30-2", "label": "Great Wall", "category": "Asia", "explanation": "The Great Wall is in China, in Asia." }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-01",
+      "question": "What is the capital city of Japan?",
+      "answers": [
+        { "label": "Tokyo", "correct": true, "message": "Correct! Tokyo is Japan's capital and the world's largest metro area." },
+        { "label": "Kyoto", "correct": false, "message": "Kyoto was Japan's ancient imperial capital, not the current one." },
+        { "label": "Osaka", "correct": false, "message": "Osaka is a major Japanese port city, not the capital." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-02",
+      "question": "Which river carries the largest volume of water of any river on Earth?",
+      "answers": [
+        { "label": "Nile River", "correct": false, "message": "The Nile is the longest river in Africa, though the Amazon carries far more water." },
+        { "label": "Amazon River", "correct": true, "message": "Yes! The Amazon discharges about one-fifth of all river water entering the oceans." },
+        { "label": "Danube River", "correct": false, "message": "The Danube flows through Europe and is much smaller." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-03",
+      "question": "Which mountain range runs along the western edge of South America?",
+      "answers": [
+        { "label": "Alps", "correct": false, "message": "The Alps stretch across south-central Europe." },
+        { "label": "Rockies", "correct": false, "message": "The Rocky Mountains are in western North America." },
+        { "label": "Andes", "correct": true, "message": "Spot on! The Andes form the longest continental mountain range in the world." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-04",
+      "question": "What is the capital city of Australia?",
+      "answers": [
+        { "label": "Canberra", "correct": true, "message": "Great! Canberra was purpose-built as Australia's capital between Sydney and Melbourne." },
+        { "label": "Sydney", "correct": false, "message": "Sydney is Australia's largest city, not its capital." },
+        { "label": "Melbourne", "correct": false, "message": "Melbourne is a major cultural city, not the capital." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-05",
+      "question": "Which line sits at 0° longitude and passes through Greenwich, England?",
+      "answers": [
+        { "label": "Equator", "correct": false, "message": "The Equator sits at 0° latitude, not longitude." },
+        { "label": "Prime Meridian", "correct": true, "message": "Correct! The Prime Meridian separates the Eastern and Western Hemispheres." },
+        { "label": "Tropic of Cancer", "correct": false, "message": "The Tropic of Cancer is a line of latitude at about 23.5° N." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-06",
+      "question": "What is the longest river in Asia?",
+      "answers": [
+        { "label": "Ganges", "correct": false, "message": "The Ganges is major in India, but shorter than the Yangtze." },
+        { "label": "Mekong", "correct": false, "message": "The Mekong flows through Southeast Asia and is shorter." },
+        { "label": "Yangtze", "correct": true, "message": "Yes! Flowing 6,300 km across China, the Yangtze is Asia's longest river." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-07",
+      "question": "Which mountain range contains Mount Everest, Earth's highest peak?",
+      "answers": [
+        { "label": "Himalayas", "correct": true, "message": "Correct! Mount Everest rises 8,849 meters in the Himalayas." },
+        { "label": "Alps", "correct": false, "message": "Mont Blanc is the highest peak in the European Alps." },
+        { "label": "Ural Mountains", "correct": false, "message": "The Urals form a low boundary between Europe and Asia." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-08",
+      "question": "Latitude lines measure distance north or south of which line?",
+      "answers": [
+        { "label": "Date Line", "correct": false, "message": "The International Date Line is near 180° longitude." },
+        { "label": "Equator", "correct": true, "message": "Yes! Latitude goes from 0° at the Equator to 90° at each pole." },
+        { "label": "Prime Meridian", "correct": false, "message": "Longitude is measured east or west of the Prime Meridian." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-09",
+      "question": "What is the capital city of Brazil?",
+      "answers": [
+        { "label": "Rio de Janeiro", "correct": false, "message": "Rio was Brazil's capital until 1960, when it moved inland." },
+        { "label": "São Paulo", "correct": false, "message": "São Paulo is Brazil's biggest city, not its capital." },
+        { "label": "Brasília", "correct": true, "message": "Nice! Brasília became Brazil's planned capital in 1960." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-10",
+      "question": "Which climate zone lies between the Tropic of Cancer and the Tropic of Capricorn?",
+      "answers": [
+        { "label": "Tropical zone", "correct": true, "message": "Correct! The Tropical zone receives direct sunlight and has no winter frost." },
+        { "label": "Polar zone", "correct": false, "message": "Polar zones lie inside the Arctic and Antarctic Circles." },
+        { "label": "Temperate zone", "correct": false, "message": "Temperate zones lie between the tropics and the polar circles." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-11",
+      "question": "Which continent lies in all four hemispheres (North, South, East, and West)?",
+      "answers": [
+        { "label": "Europe", "correct": false, "message": "Europe sits entirely in the Northern Hemisphere." },
+        { "label": "Africa", "correct": true, "message": "Awesome! Both the Equator and the Prime Meridian pass through Africa." },
+        { "label": "North America", "correct": false, "message": "North America is in the Northern and Western Hemispheres." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-12",
+      "question": "Which African river flows northward into the Mediterranean Sea?",
+      "answers": [
+        { "label": "Congo River", "correct": false, "message": "The Congo flows westward into the Atlantic Ocean." },
+        { "label": "Zambezi River", "correct": false, "message": "The Zambezi flows east into the Indian Ocean." },
+        { "label": "Nile River", "correct": true, "message": "Yes! The Nile flows north through Sudan and Egypt to the Mediterranean." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-13",
+      "question": "What is the capital city of Canada?",
+      "answers": [
+        { "label": "Ottawa", "correct": true, "message": "Correct! Ottawa sits along the Ottawa River in Ontario." },
+        { "label": "Toronto", "correct": false, "message": "Toronto is Canada's largest city, not its national capital." },
+        { "label": "Vancouver", "correct": false, "message": "Vancouver is a major Pacific port city, not the capital." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-14",
+      "question": "Which European mountain range stretches from France and Italy across Switzerland and Austria?",
+      "answers": [
+        { "label": "Pyrenees", "correct": false, "message": "The Pyrenees form the border between France and Spain." },
+        { "label": "Alps", "correct": true, "message": "Right! The Alps form a giant crescent across central Europe." },
+        { "label": "Carpathians", "correct": false, "message": "The Carpathians curve through central and eastern Europe." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-15",
+      "question": "In which climate zone do most regions experience four distinct seasons: spring, summer, autumn, and winter?",
+      "answers": [
+        { "label": "Polar zone", "correct": false, "message": "Polar zones stay cold almost all year." },
+        { "label": "Tropical zone", "correct": false, "message": "Tropical zones usually have wet and dry seasons instead of cold winters." },
+        { "label": "Temperate zone", "correct": true, "message": "Yes! Mid-latitude temperate zones have four clear seasons." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-16",
+      "question": "What is the capital city of South Korea?",
+      "answers": [
+        { "label": "Seoul", "correct": true, "message": "Spot on! Seoul is South Korea's capital on the Han River." },
+        { "label": "Busan", "correct": false, "message": "Busan is South Korea's largest port city, not the capital." },
+        { "label": "Pyongyang", "correct": false, "message": "Pyongyang is the capital of North Korea." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-17",
+      "question": "Which coordinate tells you how far east or west a place is from the Prime Meridian?",
+      "answers": [
+        { "label": "Latitude", "correct": false, "message": "Latitude measures north and south from the Equator." },
+        { "label": "Longitude", "correct": true, "message": "Correct! Longitude lines run pole-to-pole and measure east-west." },
+        { "label": "Altitude", "correct": false, "message": "Altitude measures height above sea level." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-18",
+      "question": "Which city is the capital of Egypt?",
+      "answers": [
+        { "label": "Alexandria", "correct": false, "message": "Alexandria is Egypt's famous Mediterranean port, not the capital." },
+        { "label": "Luxor", "correct": false, "message": "Luxor is known for ancient temples in southern Egypt." },
+        { "label": "Cairo", "correct": true, "message": "Yes! Cairo is Egypt's capital near the Nile Delta." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-19",
+      "question": "Which North American river forms much of the border between the United States and Mexico?",
+      "answers": [
+        { "label": "Rio Grande", "correct": true, "message": "Correct! Known in Mexico as Río Bravo, it borders Texas and Mexico." },
+        { "label": "Mississippi", "correct": false, "message": "The Mississippi flows south through the middle of the United States." },
+        { "label": "St. Lawrence", "correct": false, "message": "The St. Lawrence flows along the US-Canada border region." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-20",
+      "question": "When it is summer in the Northern Hemisphere, what season is it in the Southern Hemisphere?",
+      "answers": [
+        { "label": "Summer", "correct": false, "message": "Earth's tilt gives the two hemispheres opposite seasons." },
+        { "label": "Winter", "correct": true, "message": "Right! While the Northern Hemisphere tilts toward the Sun, the Southern tilts away." },
+        { "label": "Spring", "correct": false, "message": "Spring in one hemisphere matches autumn in the other." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-21",
+      "question": "What is the capital city of Kenya?",
+      "answers": [
+        { "label": "Mombasa", "correct": false, "message": "Mombasa is Kenya's main coastal city on the Indian Ocean." },
+        { "label": "Addis Ababa", "correct": false, "message": "Addis Ababa is the capital of neighboring Ethiopia." },
+        { "label": "Nairobi", "correct": true, "message": "Yes! Nairobi is Kenya's capital and largest city." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-22",
+      "question": "Which latitude line marks 23.5° South?",
+      "answers": [
+        { "label": "Capricorn", "correct": true, "message": "Correct! The Tropic of Capricorn sits at roughly 23.5° South." },
+        { "label": "Cancer", "correct": false, "message": "The Tropic of Cancer sits at roughly 23.5° North." },
+        { "label": "Arctic Circle", "correct": false, "message": "The Arctic Circle is far north at 66.5° North." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-23",
+      "question": "Which major European river flows through ten countries, including Austria, Hungary, and Romania?",
+      "answers": [
+        { "label": "Thames", "correct": false, "message": "The Thames flows only through southern England." },
+        { "label": "Danube", "correct": true, "message": "Great! The Danube passes through more countries than any other river on Earth." },
+        { "label": "Seine", "correct": false, "message": "The Seine flows through Paris in France." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-24",
+      "question": "How many degrees of latitude separate the North Pole from the South Pole?",
+      "answers": [
+        { "label": "90 degrees", "correct": false, "message": "90° is only the distance from the Equator to one pole." },
+        { "label": "360 degrees", "correct": false, "message": "360° is a full circle all the way around Earth." },
+        { "label": "180 degrees", "correct": true, "message": "Spot on! From 90° N to 90° S spans 180 degrees of latitude." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-25",
+      "statement": "Lines of latitude run parallel to the Equator and never touch each other.",
+      "truth": true,
+      "explanation": "True! That is why lines of latitude are also called parallels."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-26",
+      "statement": "Istanbul is the capital city of Turkey.",
+      "truth": false,
+      "explanation": "False! Istanbul is Turkey's largest city, but Ankara is its capital."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-27",
+      "statement": "The Himalayas are still slowly growing taller today.",
+      "truth": true,
+      "explanation": "True! The Indian tectonic plate continues pushing northward into Eurasia."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-28",
+      "statement": "Every point in South America lies in the Southern Hemisphere.",
+      "truth": false,
+      "explanation": "False! Northern South America—including Colombia, Venezuela, and northern Brazil—lies north of the Equator."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-29",
+      "question": "Sort each item into Capital City or Mountain Range.",
+      "categories": ["Capital City", "Mountain Range"],
+      "items": [
+        { "id": "geo-l3-29-1", "label": "Ottawa", "category": "Capital City", "explanation": "Ottawa is the capital city of Canada." },
+        { "id": "geo-l3-29-2", "label": "Andes", "category": "Mountain Range", "explanation": "The Andes is the great mountain chain along western South America." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-30",
+      "question": "Sort each coordinate term into Latitude or Longitude.",
+      "categories": ["Latitude", "Longitude"],
+      "items": [
+        { "id": "geo-l3-30-1", "label": "Equator", "category": "Latitude", "explanation": "The Equator is 0° latitude." },
+        { "id": "geo-l3-30-2", "label": "Prime Meridian", "category": "Longitude", "explanation": "The Prime Meridian is 0° longitude." }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-01",
+      "question": "What happens at a convergent plate boundary when dense oceanic crust meets lighter continental crust?",
+      "answers": [
+        { "label": "Subduction", "correct": true, "message": "Correct! The denser oceanic plate sinks beneath the continental plate, forming trenches and volcanoes." },
+        { "label": "Seafloor spreading", "correct": false, "message": "Seafloor spreading occurs at divergent boundaries where plates pull apart." },
+        { "label": "Transform faulting", "correct": false, "message": "Transform faults happen when plates slide horizontally past one another." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-02",
+      "question": "Which biome has permanently frozen subsoil called permafrost and very short summers?",
+      "answers": [
+        { "label": "Savanna", "correct": false, "message": "Savannas are tropical grasslands with warm temperatures year-round." },
+        { "label": "Tundra", "correct": true, "message": "Yes! Arctic and alpine tundra feature treeless plains and permafrost." },
+        { "label": "Chaparral", "correct": false, "message": "Chaparral is a mild, Mediterranean-type shrubland." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-03",
+      "question": "Which warm Atlantic ocean current keeps Western Europe much milder in winter than eastern Canada at the same latitude?",
+      "answers": [
+        { "label": "Humboldt Current", "correct": false, "message": "The Humboldt Current is a cold Pacific current off western South America." },
+        { "label": "Labrador Current", "correct": false, "message": "The Labrador Current brings cold Arctic water south past eastern Canada." },
+        { "label": "Gulf Stream", "correct": true, "message": "Spot on! The Gulf Stream and North Atlantic Drift carry warm tropical water northeastward." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-04",
+      "question": "In the Demographic Transition Model, which stage has high birth rates, rapidly falling death rates, and surging population growth?",
+      "answers": [
+        { "label": "Stage 2", "correct": true, "message": "Correct! Improvements in sanitation, food, and medicine cut death rates sharply in Stage 2." },
+        { "label": "Stage 1", "correct": false, "message": "Stage 1 has both high birth rates and high death rates, keeping growth slow." },
+        { "label": "Stage 4", "correct": false, "message": "Stage 4 has both low birth rates and low death rates." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-05",
+      "question": "What is a watershed (or drainage basin)?",
+      "answers": [
+        { "label": "Water tower", "correct": false, "message": "A water tower is a built storage structure, not a natural basin." },
+        { "label": "Drained land area", "correct": true, "message": "Yes! A watershed is all the land whose rain and snowmelt drain into one common river or bay." },
+        { "label": "Deep ocean trench", "correct": false, "message": "Ocean trenches are underwater subduction valleys." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-06",
+      "question": "Which type of plate boundary creates mid-ocean ridges like the Mid-Atlantic Ridge?",
+      "answers": [
+        { "label": "Convergent", "correct": false, "message": "Convergent boundaries push plates together rather than pulling them apart." },
+        { "label": "Transform", "correct": false, "message": "Transform boundaries slide plates sideways without creating new ocean crust." },
+        { "label": "Divergent", "correct": true, "message": "Right! As plates pull apart at divergent boundaries, rising magma builds new oceanic crust." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-07",
+      "question": "What is the term for a city with a population of 10 million or more?",
+      "answers": [
+        { "label": "Megacity", "correct": true, "message": "Correct! Cities like Tokyo, Delhi, and São Paulo are megacities." },
+        { "label": "Primate city", "correct": false, "message": "A primate city is disproportionately larger than a country's second city, regardless of hitting 10 million." },
+        { "label": "Edge city", "correct": false, "message": "An edge city is a suburban business center outside a traditional downtown." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-08",
+      "question": "Which cold ocean current flows northward along the coast of Peru and Chile, supporting rich fisheries?",
+      "answers": [
+        { "label": "Kuroshio Current", "correct": false, "message": "The Kuroshio is a warm western Pacific current near Japan." },
+        { "label": "Humboldt Current", "correct": true, "message": "Yes! Cold upwelling in the Humboldt (Peru) Current feeds massive anchovy populations." },
+        { "label": "Agulhas Current", "correct": false, "message": "The Agulhas is a warm Indian Ocean current off southeastern Africa." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-09",
+      "question": "Which artificial waterway connects the Mediterranean Sea directly to the Red Sea?",
+      "answers": [
+        { "label": "Panama Canal", "correct": false, "message": "The Panama Canal links the Atlantic and Pacific Oceans." },
+        { "label": "Kiel Canal", "correct": false, "message": "The Kiel Canal connects the North Sea and Baltic Sea in Germany." },
+        { "label": "Suez Canal", "correct": true, "message": "Spot on! Opened in 1869, the Suez Canal lets ships travel between Europe and Asia without rounding Africa." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-10",
+      "question": "What is the largest terrestrial biome by land area, dominated by needle-leaf conifers like spruce and pine?",
+      "answers": [
+        { "label": "Taiga", "correct": true, "message": "Correct! The boreal forest (taiga) stretches across northern Canada, Scandinavia, and Russia." },
+        { "label": "Tropical rainforest", "correct": false, "message": "Tropical rainforests have the highest biodiversity, but cover less area than the taiga." },
+        { "label": "Temperate grassland", "correct": false, "message": "Grasslands are dominated by grasses, not evergreen conifers." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-11",
+      "question": "Which ancient overland trade network linked East Asia with the Mediterranean world?",
+      "answers": [
+        { "label": "Amber Road", "correct": false, "message": "The Amber Road ran mainly between the Baltic Sea and Italy." },
+        { "label": "Silk Road", "correct": true, "message": "Yes! The Silk Road carried silk, spices, paper, and ideas across Eurasia." },
+        { "label": "Oregon Trail", "correct": false, "message": "The Oregon Trail was a 19th-century migration route in the United States." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-12",
+      "question": "What causes a rain shadow desert on the leeward side of a mountain range?",
+      "answers": [
+        { "label": "Ocean tides", "correct": false, "message": "Ocean tides are driven by lunar and solar gravity, not mountains." },
+        { "label": "Hot magma", "correct": false, "message": "Underground magma does not dry out mountain air." },
+        { "label": "Dry sinking air", "correct": true, "message": "Correct! Air cools and drops rain on the windward slope, then descends warm and dry on the leeward side." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-13",
+      "question": "Why are cities often warmer than nearby rural countryside—the Urban Heat Island effect?",
+      "answers": [
+        { "label": "Dark pavement", "correct": true, "message": "Yes! Asphalt, concrete, and waste heat absorb and trap warmth while fewer trees shade the ground." },
+        { "label": "Higher altitude", "correct": false, "message": "Higher altitude actually makes air cooler, not warmer." },
+        { "label": "More rivers", "correct": false, "message": "Water bodies usually moderate temperatures rather than heating cities." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-14",
+      "question": "What feature separates one watershed from a neighboring watershed?",
+      "answers": [
+        { "label": "Floodplain", "correct": false, "message": "A floodplain is flat valley land beside a river channel." },
+        { "label": "Drainage divide", "correct": true, "message": "Right! A ridge or highland divide sends rain down opposite slopes into different basins." },
+        { "label": "Estuary", "correct": false, "message": "An estuary is where a river's mouth meets salty ocean tides." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-15",
+      "question": "Which region of Asia is formed by the triangular Indian subcontinent south of the Himalayas?",
+      "answers": [
+        { "label": "Southeast Asia", "correct": false, "message": "Southeast Asia includes Indochina and the Malay Archipelago." },
+        { "label": "Central Asia", "correct": false, "message": "Central Asia includes Kazakhstan, Uzbekistan, and neighboring steppes." },
+        { "label": "South Asia", "correct": true, "message": "Correct! South Asia includes India, Pakistan, Bangladesh, Nepal, Bhutan, and Sri Lanka." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-16",
+      "question": "California's San Andreas Fault is a famous example of which type of plate boundary?",
+      "answers": [
+        { "label": "Transform", "correct": true, "message": "Yes! The Pacific and North American plates grind sideways past each other there." },
+        { "label": "Divergent", "correct": false, "message": "Divergent plates pull apart from one another." },
+        { "label": "Subduction", "correct": false, "message": "Subduction plunges one plate under another." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-17",
+      "question": "In the Demographic Transition Model, what typically causes birth rates to fall in Stage 3?",
+      "answers": [
+        { "label": "Famine waves", "correct": false, "message": "Stage 3 drops happen alongside economic development, not constant famine." },
+        { "label": "Urbanization", "correct": true, "message": "Correct! Urban living, education, lower infant mortality, and women's opportunities lower family size." },
+        { "label": "Shorter lifespans", "correct": false, "message": "Lifespans continue getting longer during Stage 3." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-18",
+      "question": "Which African biome is a tropical grassland dotted with drought-resistant acacia trees?",
+      "answers": [
+        { "label": "Taiga", "correct": false, "message": "Taiga is a cold northern conifer forest." },
+        { "label": "Tundra", "correct": false, "message": "Tundra is cold and treeless." },
+        { "label": "Savanna", "correct": true, "message": "Spot on! Savannas have distinct wet and dry seasons and large grazing herds." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-19",
+      "question": "Which country in the Horn of Africa sits right along the Bab el-Mandeb entrance to the Red Sea?",
+      "answers": [
+        { "label": "Djibouti", "correct": true, "message": "Yes! Djibouti sits at a strategic chokepoint linking the Red Sea and Gulf of Aden." },
+        { "label": "Morocco", "correct": false, "message": "Morocco is in northwestern Africa near the Strait of Gibraltar." },
+        { "label": "Botswana", "correct": false, "message": "Botswana is landlocked in southern Africa." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-20",
+      "question": "What term describes people moving from rural farms into towns and cities?",
+      "answers": [
+        { "label": "Counter-urbanization", "correct": false, "message": "Counter-urbanization is moving out of cities back to rural areas." },
+        { "label": "Urbanization", "correct": true, "message": "Correct! Urbanization increases the share of a country's people living in cities." },
+        { "label": "Desertification", "correct": false, "message": "Desertification is fertile land degrading into desert." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-21",
+      "question": "What drives deep-ocean thermohaline circulation (the global ocean conveyor belt)?",
+      "answers": [
+        { "label": "Coral reefs", "correct": false, "message": "Coral reefs are shallow ecosystems, not drivers of global deep currents." },
+        { "label": "River deltas", "correct": false, "message": "River deltas only affect local coastal waters." },
+        { "label": "Water density", "correct": true, "message": "Yes! Cold, salty water is denser and sinks in polar seas, driving deep circulation." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-22",
+      "question": "Which South American country is landlocked and shares Lake Titicaca with Peru?",
+      "answers": [
+        { "label": "Bolivia", "correct": true, "message": "Correct! Bolivia and Peru share high-altitude Lake Titicaca in the Andes." },
+        { "label": "Ecuador", "correct": false, "message": "Ecuador borders the Pacific Ocean north of Peru." },
+        { "label": "Uruguay", "correct": false, "message": "Uruguay sits on the Atlantic coast between Brazil and Argentina." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-23",
+      "question": "What happens to a river's speed and sediment load as it enters a flat, wide coastal plain?",
+      "answers": [
+        { "label": "Accelerates sharply", "correct": false, "message": "Flatter slopes reduce gravitational pull, slowing the water." },
+        { "label": "Drops sediment", "correct": true, "message": "Right! Slower water loses energy and deposits silt, building floodplains and deltas." },
+        { "label": "Freezes solid", "correct": false, "message": "River velocity does not automatically freeze water." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-24",
+      "question": "Which region is known as the Ring of Fire because of its frequent earthquakes and volcanoes?",
+      "answers": [
+        { "label": "Arctic Basin", "correct": false, "message": "The Arctic Basin has far fewer subduction volcanoes." },
+        { "label": "Sahara Basin", "correct": false, "message": "The Sahara sits on an old, stable continental shield." },
+        { "label": "Pacific Rim", "correct": true, "message": "Spot on! Subduction zones around the Pacific Rim host about 75% of Earth's volcanoes." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-25",
+      "statement": "Surface ocean currents in the Northern Hemisphere generally circulate clockwise in large gyres.",
+      "truth": true,
+      "explanation": "True! The Coriolis effect deflects moving currents to the right in the Northern Hemisphere, creating clockwise gyres."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-26",
+      "statement": "All deserts are caused solely by being located near the Equator.",
+      "truth": false,
+      "explanation": "False! Most hot deserts sit near 30° N/S under descending dry air, while others form in rain shadows or far inland."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-27",
+      "statement": "A country in Stage 4 of the Demographic Transition Model usually has an aging population and slow or zero natural growth.",
+      "truth": true,
+      "explanation": "True! Low birth rates paired with long life expectancies shift the population pyramid toward older ages."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-28",
+      "statement": "The Panama Canal runs strictly east-to-west from the Atlantic to the Pacific.",
+      "truth": false,
+      "explanation": "False! Because of Panama's S-curve shape, ships traveling from the Atlantic (Caribbean) to the Pacific actually head southeast."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-29",
+      "question": "Sort each feature into Cold Current or Warm Current.",
+      "categories": ["Cold Current", "Warm Current"],
+      "items": [
+        { "id": "geo-l4-29-1", "label": "Humboldt Current", "category": "Cold Current", "explanation": "The Humboldt Current brings chilly Antarctic-sourced water north along Peru." },
+        { "id": "geo-l4-29-2", "label": "Gulf Stream", "category": "Warm Current", "explanation": "The Gulf Stream carries warm tropical Atlantic water northward." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-30",
+      "question": "Sort each plate process into Divergent or Convergent.",
+      "categories": ["Divergent", "Convergent"],
+      "items": [
+        { "id": "geo-l4-30-1", "label": "Mid-ocean ridge", "category": "Divergent", "explanation": "Magma rises to form ridges where plates pull apart." },
+        { "id": "geo-l4-30-2", "label": "Subduction trench", "category": "Convergent", "explanation": "Deep trenches form where one converging plate bends beneath another." }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-01",
+      "question": "In the Köppen climate classification, what does the code 'Csa' describe?",
+      "answers": [
+        { "label": "Mediterranean", "correct": true, "message": "Correct! 'C' is temperate, 's' is dry summer, and 'a' is hot summer—classic Mediterranean climate." },
+        { "label": "Tropical monsoon", "correct": false, "message": "Tropical monsoon is coded 'Am' in the Köppen system." },
+        { "label": "Subarctic", "correct": false, "message": "Subarctic climates belong to the 'D' (continental) group, such as 'Dfc'." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-02",
+      "question": "Which maritime chokepoint connects the Persian Gulf to the Gulf of Oman and Arabian Sea?",
+      "answers": [
+        { "label": "Bosporus", "correct": false, "message": "The Bosporus links the Black Sea to the Sea of Marmara." },
+        { "label": "Strait of Hormuz", "correct": true, "message": "Yes! Roughly one-fifth of global petroleum liquids transit the Strait of Hormuz." },
+        { "label": "Strait of Malacca", "correct": false, "message": "The Strait of Malacca lies between Malaysia and Sumatra." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-03",
+      "question": "During an El Niño event, what happens to the Pacific trade winds and eastern Pacific sea-surface temperatures?",
+      "answers": [
+        { "label": "Winds strengthen", "correct": false, "message": "Strengthening trade winds and colder eastern waters characterize La Niña, not El Niño." },
+        { "label": "Upwelling surges", "correct": false, "message": "Cold nutrient upwelling weakens sharply off Peru during El Niño." },
+        { "label": "Winds weaken", "correct": true, "message": "Spot on! Trade winds weaken or reverse, letting warm water slosh eastward toward South America." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-04",
+      "question": "Karst topography—with sinkholes, caves, and disappearing streams—forms primarily through chemical dissolution of which rock?",
+      "answers": [
+        { "label": "Limestone", "correct": true, "message": "Correct! Slightly acidic groundwater dissolves carbonate rocks like limestone and dolomite." },
+        { "label": "Basalt", "correct": false, "message": "Basalt is an igneous volcanic rock resistant to rapid dissolution." },
+        { "label": "Granite", "correct": false, "message": "Granite weathers mainly into domes or tors rather than karst caverns." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-05",
+      "question": "In Walter Christaller's Central Place Theory, what geometric shape models non-overlapping market areas most efficiently?",
+      "answers": [
+        { "label": "Circle", "correct": false, "message": "Circles leave unserved gaps or overlap when packed together." },
+        { "label": "Hexagon", "correct": true, "message": "Yes! Hexagons tessellate seamlessly while approximating circular minimum travel distance." },
+        { "label": "Triangle", "correct": false, "message": "Equilateral triangles have corners much farther from the center than hexagons." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-06",
+      "question": "Which strait separates Sumatra (Indonesia) from the Malay Peninsula and links the Indian Ocean to the South China Sea?",
+      "answers": [
+        { "label": "Bering Strait", "correct": false, "message": "The Bering Strait separates Siberia and Alaska." },
+        { "label": "Strait of Dover", "correct": false, "message": "The Strait of Dover separates England and France." },
+        { "label": "Strait of Malacca", "correct": true, "message": "Correct! The Strait of Malacca is one of the busiest shipping lanes on Earth." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-07",
+      "question": "In geomorphology, what is an oxbow lake?",
+      "answers": [
+        { "label": "Cut-off meander", "correct": true, "message": "Yes! When a river cuts across a tight meander neck, the abandoned loop becomes an oxbow lake." },
+        { "label": "Glacial cirque lake", "correct": false, "message": "A lake inside a glacial cirque is called a tarn." },
+        { "label": "Volcanic crater lake", "correct": false, "message": "Crater or caldera lakes form in volcanic depressions." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-08",
+      "question": "Which Köppen main letter stands for arid and semi-arid dry climates, defined by potential evaporation exceeding precipitation?",
+      "answers": [
+        { "label": "Group A", "correct": false, "message": "Group A covers humid tropical climates." },
+        { "label": "Group B", "correct": true, "message": "Correct! BWh (hot desert) and BSk (cold steppe) belong to Group B." },
+        { "label": "Group E", "correct": false, "message": "Group E covers polar tundra (ET) and ice cap (EF) climates." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-09",
+      "question": "In Johan von Thünen's agricultural land-use model, why are dairy and market gardens placed in the innermost ring?",
+      "answers": [
+        { "label": "Poor soil", "correct": false, "message": "Von Thünen assumed uniform soil fertility across the plain." },
+        { "label": "Cheap land", "correct": false, "message": "Land closest to the central city has the highest bid-rent." },
+        { "label": "High transport cost", "correct": true, "message": "Spot on! Perishable, bulky goods incur high transport costs and must sit closest to market." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-10",
+      "question": "Which Turkish strait divides European and Asian Istanbul while linking the Black Sea to the Sea of Marmara?",
+      "answers": [
+        { "label": "Bosporus", "correct": true, "message": "Correct! Together with the Dardanelles, the Bosporus forms the Turkish Straits." },
+        { "label": "Gibraltar", "correct": false, "message": "The Strait of Gibraltar connects the Mediterranean to the Atlantic." },
+        { "label": "Bab el-Mandeb", "correct": false, "message": "Bab el-Mandeb links the Red Sea to the Gulf of Aden." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-11",
+      "question": "What glacial landform is an elongated, streamlined hill of till whose steeper end faces the direction the ice came from?",
+      "answers": [
+        { "label": "Esker", "correct": false, "message": "An esker is a winding ridge of gravel deposited by a subglacial meltwater stream." },
+        { "label": "Drumlin", "correct": true, "message": "Yes! Drumlins often appear in 'basket-of-eggs' swarms beneath ice sheets." },
+        { "label": "Moraine", "correct": false, "message": "A moraine is an unsorted ridge pushed along the edge or side of a glacier." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-12",
+      "question": "In Immanuel Wallerstein's World-Systems Theory, how are countries classified in the global economy?",
+      "answers": [
+        { "label": "First/Second/Third", "correct": false, "message": "First/Second/Third World was a Cold War geopolitical framing, not Wallerstein's economic triad." },
+        { "label": "North/South/East", "correct": false, "message": "Wallerstein divided the capitalist world-economy functionally rather than by compass points." },
+        { "label": "Core/Semi/Periphery", "correct": true, "message": "Correct! Core, semi-periphery, and periphery describe unequal roles in global production." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-13",
+      "question": "What is the term for a jagged, steep-walled cone of limestone left standing above a tropical karst plain, as in Guilin, China?",
+      "answers": [
+        { "label": "Tower karst", "correct": true, "message": "Yes! Tower karst (or mogotes) forms after prolonged tropical limestone dissolution." },
+        { "label": "Yardang", "correct": false, "message": "A yardang is a wind-carved ridge in an arid desert." },
+        { "label": "Inselberg", "correct": false, "message": "Inselbergs are usually isolated granitic or gneissic domes, like Uluru." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-14",
+      "question": "Which climate code in Köppen represents a humid continental climate with warm/hot summers and no dry season (e.g., Chicago)?",
+      "answers": [
+        { "label": "Af", "correct": false, "message": "'Af' is tropical rainforest." },
+        { "label": "Dfa", "correct": true, "message": "Right! 'D' is continental, 'f' means precipitation year-round, and 'a' means hot summer." },
+        { "label": "Cfb", "correct": false, "message": "'Cfb' is marine west coast, like London or Seattle." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-15",
+      "question": "According to Halford Mackinder's 1904 geopolitical theory, control of which Eurasian interior region enabled global dominance?",
+      "answers": [
+        { "label": "Rimland", "correct": false, "message": "The Rimland theory was later proposed by Nicholas Spykman as a counter to Mackinder." },
+        { "label": "Maritime Belt", "correct": false, "message": "Naval power theory belonged mainly to Alfred Thayer Mahan." },
+        { "label": "Heartland", "correct": true, "message": "Correct! Mackinder argued the resource-rich Eurasian Heartland was insulated from sea power." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-16",
+      "question": "What coastal landform develops when longshore drift deposits sand across the mouth of a bay, nearly enclosing a lagoon?",
+      "answers": [
+        { "label": "Baymouth bar", "correct": true, "message": "Yes! A spit growing all the way across a bay entrance forms a baymouth bar." },
+        { "label": "Sea stack", "correct": false, "message": "A sea stack is an erosional pillar left after a sea arch collapses." },
+        { "label": "Fjord", "correct": false, "message": "A fjord is a deep U-shaped glacial valley flooded by the sea." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-17",
+      "question": "During El Niño, which atmospheric circulation cell over the equatorial Pacific weakens or splits?",
+      "answers": [
+        { "label": "Polar cell", "correct": false, "message": "Polar cells operate above 60° latitude." },
+        { "label": "Walker circulation", "correct": true, "message": "Spot on! The east-west Walker circulation reverses convection toward the central/eastern Pacific." },
+        { "label": "Ferrel cell", "correct": false, "message": "Ferrel cells operate in the mid-latitudes (30° to 60°)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-18",
+      "question": "What does 'isostatic rebound' describe in geomorphology?",
+      "answers": [
+        { "label": "Basalt eruption", "correct": false, "message": "Basalt eruption is volcanic extrusion, not crustal buoyancy." },
+        { "label": "Sand dune shift", "correct": false, "message": "Dune migration is aeolian transport." },
+        { "label": "Crust rising", "correct": true, "message": "Correct! After heavy Pleistocene ice sheets melt, the depressed lithosphere slowly rebounds upward." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-19",
+      "question": "Which gravity-model insight was formalized in Ernst Ravenstein's Laws of Migration?",
+      "answers": [
+        { "label": "Short distances", "correct": true, "message": "Yes! Ravenstein observed most migrants move short distances, often in step-by-step stages." },
+        { "label": "Polar pull", "correct": false, "message": "Migration flows toward economic opportunity, not polar latitudes." },
+        { "label": "Zero return", "correct": false, "message": "Ravenstein specifically noted every migration stream produces a counter-stream." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-20",
+      "question": "Which landform is a broad, fan-shaped deposit of gravel and sand dropped where a steep mountain stream meets a flat valley?",
+      "answers": [
+        { "label": "Levee", "correct": false, "message": "Natural levees are raised banks along mature floodplain channels." },
+        { "label": "Alluvial fan", "correct": true, "message": "Correct! Sudden slope loss causes braided mountain streams to drop coarse sediment in a fan." },
+        { "label": "Kame", "correct": false, "message": "A kame is a mound of stratified drift left by melting glacier ice." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-21",
+      "question": "In Central Place Theory, what is the 'range' of a good or service?",
+      "answers": [
+        { "label": "Minimum population", "correct": false, "message": "Minimum population needed to sustain a business is the 'threshold'." },
+        { "label": "Profit margin", "correct": false, "message": "Profit margin is an accounting metric, not Christaller's spatial variable." },
+        { "label": "Max travel distance", "correct": true, "message": "Spot on! Range is the maximum distance consumers are willing to travel to buy a good." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-22",
+      "question": "Which major strait separates Sicily from the Italian mainland?",
+      "answers": [
+        { "label": "Strait of Messina", "correct": true, "message": "Yes! The narrow Strait of Messina separates Sicily and Calabria." },
+        { "label": "Strait of Otranto", "correct": false, "message": "The Strait of Otranto separates southeastern Italy from Albania." },
+        { "label": "Strait of Bonifacio", "correct": false, "message": "The Strait of Bonifacio separates Corsica and Sardinia." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-23",
+      "question": "What type of rock mass movement happens when a coherent block slides downward along a curved, spoon-shaped failure plane?",
+      "answers": [
+        { "label": "Soil creep", "correct": false, "message": "Soil creep is imperceptibly slow downslope tilting of surface regolith." },
+        { "label": "Slump", "correct": true, "message": "Correct! Rotational slumps leave crescent-shaped scarps and tilted blocks." },
+        { "label": "Rockfall", "correct": false, "message": "Rockfall involves free-falling fragments detaching from steep cliffs." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-24",
+      "question": "Which Köppen climate code characterizes London, Vancouver, and Wellington (mild, wet year-round, cool summers)?",
+      "answers": [
+        { "label": "BWh", "correct": false, "message": "'BWh' is a hot subtropical desert like Cairo or Phoenix." },
+        { "label": "Aw", "correct": false, "message": "'Aw' is tropical savanna with a dry winter." },
+        { "label": "Cfb", "correct": true, "message": "Yes! 'Cfb' denotes oceanic / marine west coast climates with cool summers." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-25",
+      "statement": "Under the Rank-Size Rule, the third-largest city in an urban system has roughly one-third the population of the largest city.",
+      "truth": true,
+      "explanation": "True! Zipf's Rank-Size Rule states that the nth-largest city has roughly 1/n the population of the top city."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-26",
+      "statement": "El Niño consistently causes severe drought in coastal Peru and heavy monsoon flooding across Australia.",
+      "truth": false,
+      "explanation": "False! El Niño typically brings heavy rains and flooding to coastal Peru/Ecuador and drought to eastern Australia and Indonesia."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-27",
+      "statement": "Stalactites hang downward from cave ceilings, while stalagmites grow upward from the cave floor.",
+      "truth": true,
+      "explanation": "True! Both are speleothems formed when calcium carbonate precipitates from dripping cave water."
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-28",
+      "statement": "In Alfred Weber's Least Cost Theory, weight-gaining industries (like soft-drink bottling) tend to locate near raw materials rather than markets.",
+      "truth": false,
+      "explanation": "False! Weight-gaining (bulk-gaining) industries locate near markets to avoid hauling heavy added water/volume long distances."
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-29",
+      "question": "Sort each landform into Glacial or Karst.",
+      "categories": ["Glacial", "Karst"],
+      "items": [
+        { "id": "geo-l5-29-1", "label": "Drumlin", "category": "Glacial", "explanation": "A drumlin is streamlined till shaped beneath a moving ice sheet." },
+        { "id": "geo-l5-29-2", "label": "Sinkhole", "category": "Karst", "explanation": "A sinkhole (doline) forms where soluble bedrock dissolves and collapses." }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-30",
+      "question": "Sort each strategic strait into Europe/Middle East or Asia-Pacific.",
+      "categories": ["Europe/Middle East", "Asia-Pacific"],
+      "items": [
+        { "id": "geo-l5-30-1", "label": "Strait of Hormuz", "category": "Europe/Middle East", "explanation": "Hormuz sits between Iran and Oman/UAE in the Middle East." },
+        { "id": "geo-l5-30-2", "label": "Strait of Malacca", "category": "Asia-Pacific", "explanation": "Malacca links the Indian Ocean and South China Sea in Southeast Asia." }
+      ]
+    }
+  ]
+}

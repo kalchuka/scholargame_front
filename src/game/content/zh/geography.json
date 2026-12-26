@@ -1,0 +1,1452 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-01",
+      "question": "哪一个是巨大的咸水水体？",
+      "answers": [
+        { "label": "海洋", "correct": true, "message": "没错！海洋用咸水覆盖了地球的大部分表面。" },
+        { "label": "沙漠", "correct": false, "message": "沙漠是非常干燥的陆地，不是水体。" },
+        { "label": "森林", "correct": false, "message": "森林是长满许多树木的陆地。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-02",
+      "question": "高耸在地面之上、布满岩石的高大地貌叫什么？",
+      "answers": [
+        { "label": "山谷", "correct": false, "message": "山谷是山丘或高山之间低洼的土地。" },
+        { "label": "高山", "correct": true, "message": "真棒！高山高高地耸立在天际。" },
+        { "label": "湖泊", "correct": false, "message": "湖泊是被陆地包围的水体。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-03",
+      "question": "哪种地方降雨极少，常常布满沙子或岩石？",
+      "answers": [
+        { "label": "雨林", "correct": false, "message": "雨林会下非常多的雨！" },
+        { "label": "池塘", "correct": false, "message": "池塘是小小的淡水水体。" },
+        { "label": "沙漠", "correct": true, "message": "答对了！沙漠是非常干燥、少雨的地方。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-04",
+      "question": "在陆地上流淌的狭长淡水水道叫什么？",
+      "answers": [
+        { "label": "河流", "correct": true, "message": "真准！河流流过陆地，汇入湖泊或海洋。" },
+        { "label": "小山", "correct": false, "message": "小山是隆起的陆地，不是流动的水。" },
+        { "label": "海滩", "correct": false, "message": "海滩是紧挨着水的沙地。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-05",
+      "question": "大多数地图的正上方是哪个方向？",
+      "answers": [
+        { "label": "南", "correct": false, "message": "南通常在地图的下方。" },
+        { "label": "北", "correct": true, "message": "对啦！大多数地图的上方指向北。" },
+        { "label": "西", "correct": false, "message": "西通常在地图的左侧。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-06",
+      "question": "与“北”相反的是哪个方向？",
+      "answers": [
+        { "label": "东", "correct": false, "message": "当你面朝北时，东在你的右边。" },
+        { "label": "西", "correct": false, "message": "当你面朝北时，西在你的左边。" },
+        { "label": "南", "correct": true, "message": "是的！南与北正好相对。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-07",
+      "question": "北极熊最有可能生活在哪里？",
+      "answers": [
+        { "label": "寒冷北极", "correct": true, "message": "答对了！北极熊生活在冰冷的北极海冰与雪地上。" },
+        { "label": "炎热沙漠", "correct": false, "message": "炎热的沙漠对北极熊来说太热了。" },
+        { "label": "热带丛林", "correct": false, "message": "热带丛林既温暖又多雨，并不冰冷。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-08",
+      "question": "哪种工具能帮探险家辨别东、南、西、北？",
+      "answers": [
+        { "label": "温度计", "correct": false, "message": "温度计用来测量有多冷或多热。" },
+        { "label": "指南针", "correct": true, "message": "太棒了！指南针的磁针总是指向南北方向。" },
+        { "label": "尺子", "correct": false, "message": "尺子用来测量物体的长度。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-09",
+      "question": "哪个词形容四周都被水环绕的陆地？",
+      "answers": [
+        { "label": "峡谷", "correct": false, "message": "峡谷是两侧陡峭多岩的深谷。" },
+        { "label": "平原", "correct": false, "message": "平原是宽阔平坦的陆地。" },
+        { "label": "岛屿", "correct": true, "message": "答对了！岛屿就是四面环水的陆地。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-10",
+      "question": "在彩色的地球仪上，蓝色部分通常表示什么？",
+      "answers": [
+        { "label": "水", "correct": true, "message": "是的！地球仪和地图上的蓝色表示海洋和湖泊。" },
+        { "label": "树木", "correct": false, "message": "树木和森林通常用绿色表示。" },
+        { "label": "沙子", "correct": false, "message": "沙质沙漠通常用黄色或浅棕色表示。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-11",
+      "question": "哪种地方长着许多紧挨在一起的高大树木？",
+      "answers": [
+        { "label": "冰川", "correct": false, "message": "冰川是缓慢移动的巨大冰河。" },
+        { "label": "森林", "correct": true, "message": "真棒！森林里长满了树木，还住着林间动物。" },
+        { "label": "海洋", "correct": false, "message": "海洋是咸水，不是陆地上的树木。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-12",
+      "question": "每天早晨太阳看起来从哪个方向升起？",
+      "answers": [
+        { "label": "西", "correct": false, "message": "太阳在傍晚从西方落下。" },
+        { "label": "南", "correct": false, "message": "太阳从东方升起，而不是南方。" },
+        { "label": "东", "correct": true, "message": "答对了！每天早晨太阳都从东方升起。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-13",
+      "question": "傍晚时太阳看起来从哪个方向落下？",
+      "answers": [
+        { "label": "西", "correct": true, "message": "没错！一天结束时太阳从西方落下。" },
+        { "label": "东", "correct": false, "message": "太阳从东方升起，不是从东方落下。" },
+        { "label": "北", "correct": false, "message": "太阳朝西方落下。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-14",
+      "question": "宽阔平坦、几乎没有山丘的陆地叫什么？",
+      "answers": [
+        { "label": "山峰", "correct": false, "message": "山峰是高山尖尖的顶部。" },
+        { "label": "平原", "correct": true, "message": "对啦！平原大片且平坦，非常适合耕种。" },
+        { "label": "瀑布", "correct": false, "message": "瀑布是河流从悬崖倾泻而下的地方。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-15",
+      "question": "我们整个地球的圆形模型叫什么？",
+      "answers": [
+        { "label": "指南针", "correct": false, "message": "指南针用来指示南北等方向。" },
+        { "label": "海报", "correct": false, "message": "海报是平面的，而地球像球一样是圆的。" },
+        { "label": "地球仪", "correct": true, "message": "做得好！地球仪是地球的球形模型。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-16",
+      "question": "哪个地方一年四季都被厚厚的冰雪覆盖？",
+      "answers": [
+        { "label": "南极", "correct": true, "message": "是的！南极地区全年都处于冰封状态。" },
+        { "label": "阳光海滩", "correct": false, "message": "阳光海滩温暖多沙，没有冰雪覆盖。" },
+        { "label": "干旱沙漠", "correct": false, "message": "大多数沙漠炎热干燥，不会全年结冰。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-17",
+      "question": "四周都被陆地包围的水体叫什么？",
+      "answers": [
+        { "label": "海洋", "correct": false, "message": "海洋面积巨大，环绕并连接着各大洲。" },
+        { "label": "湖泊", "correct": true, "message": "太棒了！湖泊是被陆地环绕的水体。" },
+        { "label": "高山", "correct": false, "message": "高山是高耸的岩石陆地。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-18",
+      "question": "哪种动物生活在炎热干燥的沙漠里？",
+      "answers": [
+        { "label": "企鹅", "correct": false, "message": "企鹅喜欢海洋附近寒冷结冰的地方。" },
+        { "label": "鲸鱼", "correct": false, "message": "鲸鱼生活在深海之中。" },
+        { "label": "骆驼", "correct": true, "message": "答对了！骆驼天生适应炎热的沙地沙漠。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-19",
+      "question": "比高山矮小、坡度平缓且顶部较圆的高地叫什么？",
+      "answers": [
+        { "label": "丘陵", "correct": true, "message": "是的！丘陵是比高山低矮的隆起陆地。" },
+        { "label": "海洋", "correct": false, "message": "海洋是巨大的咸水水体。" },
+        { "label": "河流", "correct": false, "message": "河流是流动的淡水。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-20",
+      "question": "你在哪里能看到贝壳和拍打在沙地上的海浪？",
+      "answers": [
+        { "label": "深洞穴", "correct": false, "message": "洞穴是地下黑暗的中空空间。" },
+        { "label": "海滩", "correct": true, "message": "真棒！海滩是海边布满沙子或鹅卵石的陆地。" },
+        { "label": "山顶", "correct": false, "message": "山顶高高在空中，远离海浪。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-21",
+      "question": "如果你面朝北站立，你的右手边是哪个方向？",
+      "answers": [
+        { "label": "南", "correct": false, "message": "面朝北时，南就在你的正后方。" },
+        { "label": "西", "correct": false, "message": "面朝北时，西在你的左手边。" },
+        { "label": "东", "correct": true, "message": "答对了！面朝北时，东在你的右手边。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-22",
+      "question": "两座高山之间低洼的土地叫什么？",
+      "answers": [
+        { "label": "山谷", "correct": true, "message": "答对了！山谷坐落在山丘或高山之间的低处。" },
+        { "label": "岛屿", "correct": false, "message": "岛屿是四面环水的陆地。" },
+        { "label": "云朵", "correct": false, "message": "云朵飘浮在陆地上方的天空中。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-23",
+      "question": "哪种森林既温暖又潮湿，还生活着许多色彩缤纷的鸟类？",
+      "answers": [
+        { "label": "雪地苔原", "correct": false, "message": "苔原非常寒冷，几乎没有树木。" },
+        { "label": "雨林", "correct": true, "message": "是的！雨林气候温暖多雨，充满各种野生动物。" },
+        { "label": "冰盖", "correct": false, "message": "冰盖是坚硬的冰层，没有树木。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l1-24",
+      "question": "天气一直非常寒冷结冰时，池塘里的水会发生什么变化？",
+      "answers": [
+        { "label": "变成沙子", "correct": false, "message": "水变冷时不会变成沙子。" },
+        { "label": "沸腾蒸发", "correct": false, "message": "水变得很烫时才会沸腾。" },
+        { "label": "结成冰", "correct": true, "message": "对啦！冰冷的温度会把液态水变成固态的冰。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-25",
+      "statement": "地球表面的水比干燥的陆地更多。",
+      "truth": true,
+      "explanation": "正确！地球表面约 71% 被水覆盖，其中绝大部分是海洋。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-26",
+      "statement": "地球上的每一片沙漠都只覆盖着炎热松软的沙子。",
+      "truth": false,
+      "explanation": "错误！有些沙漠布满岩石，而南极这样的寒冷荒漠则覆盖着冰雪。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-27",
+      "statement": "河流会受重力影响从地势高的地方流向地势低的地方。",
+      "truth": true,
+      "explanation": "正确！重力把河水拉向低处，流向湖泊或海洋。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l1-28",
+      "statement": "在指南针上，东和西紧挨在一起。",
+      "truth": false,
+      "explanation": "错误！东和西分别位于指南针相对的两侧。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-29",
+      "question": "请将每一项分类为陆地或水域。",
+      "categories": ["陆地", "水域"],
+      "items": [
+        { "id": "geo-l1-29-1", "label": "高山", "category": "陆地", "explanation": "高山是高耸的岩石陆地。" },
+        { "id": "geo-l1-29-2", "label": "海洋", "category": "水域", "explanation": "海洋是巨大的咸水水体。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l1-30",
+      "question": "请将每个地点分类为炎热之地或寒冷之地。",
+      "categories": ["炎热之地", "寒冷之地"],
+      "items": [
+        { "id": "geo-l1-30-1", "label": "撒哈拉", "category": "炎热之地", "explanation": "撒哈拉沙漠阳光强烈，白天非常炎热。" },
+        { "id": "geo-l1-30-2", "label": "北极", "category": "寒冷之地", "explanation": "北极极其寒冷，表面覆盖着海冰。" }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-01",
+      "question": "地球上一共有多少个大洲？",
+      "answers": [
+        { "label": "七个", "correct": true, "message": "答对了！地球有 7 个大洲：亚洲、非洲、北美洲、南美洲、南极洲、欧洲和大洋洲（澳大利亚）。" },
+        { "label": "五个", "correct": false, "message": "地球有 5 个大洋，但有 7 个大洲。" },
+        { "label": "九个", "correct": false, "message": "再数一次——地球有 7 个大洲。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-02",
+      "question": "陆地面积最大且人口最多的是哪个大洲？",
+      "answers": [
+        { "label": "欧洲", "correct": false, "message": "欧洲是面积较小的大洲之一。" },
+        { "label": "亚洲", "correct": true, "message": "是的！亚洲是最大的大洲，居住着全球超过一半的人口。" },
+        { "label": "澳大利亚", "correct": false, "message": "澳大利亚是面积最小的大洲。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-03",
+      "question": "地球上面积最大、深度最深的大洋是哪一个？",
+      "answers": [
+        { "label": "大西洋", "correct": false, "message": "大西洋是地球第二大洋。" },
+        { "label": "印度洋", "correct": false, "message": "印度洋比大西洋和太平洋都要小。" },
+        { "label": "太平洋", "correct": true, "message": "真准！太平洋覆盖了地球表面近三分之一的面积。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-04",
+      "question": "环绕地球正中间、距离南北两极一样远的假想线叫什么？",
+      "answers": [
+        { "label": "赤道", "correct": true, "message": "答对了！赤道把地球分成南北两个半球。" },
+        { "label": "边界", "correct": false, "message": "边界分隔不同的国家，而不是地球的南北半球。" },
+        { "label": "海岸线", "correct": false, "message": "海岸线是陆地与海洋交接的地方。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-05",
+      "question": "你想去参观埃菲尔铁塔，应该前往哪个大洲？",
+      "answers": [
+        { "label": "非洲", "correct": false, "message": "埃菲尔铁塔在法国，法国位于欧洲。" },
+        { "label": "欧洲", "correct": true, "message": "对啦！埃菲尔铁塔矗立在欧洲法国巴黎。" },
+        { "label": "南美洲", "correct": false, "message": "南美洲在巴黎大西洋的另一边。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-06",
+      "question": "哪块大陆同时本身也是一个单独的国家？",
+      "answers": [
+        { "label": "亚洲", "correct": false, "message": "亚洲有将近 50 个国家。" },
+        { "label": "非洲", "correct": false, "message": "非洲有 54 个国家。" },
+        { "label": "澳大利亚", "correct": true, "message": "太棒了！澳大利亚既是一个国家，也是最小的大陆。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-07",
+      "question": "顶部有开口、能够喷出熔岩和火山灰的山叫什么？",
+      "answers": [
+        { "label": "火山", "correct": true, "message": "轰隆！火山会喷出被称为岩浆或熔岩的炽热熔融岩石。" },
+        { "label": "高原", "correct": false, "message": "高原是顶部平坦的高地，不会喷发熔岩。" },
+        { "label": "半岛", "correct": false, "message": "半岛是三面环水的陆地。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-08",
+      "question": "地图上用来解释各种符号和颜色代表什么的部分叫什么？",
+      "answers": [
+        { "label": "标题", "correct": false, "message": "标题告诉你整张地图展示的是什么主题。" },
+        { "label": "图例", "correct": true, "message": "是的！图例能帮你读懂地图上每个符号的含义。" },
+        { "label": "网格", "correct": false, "message": "网格帮你在地图上定位方格。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-09",
+      "question": "万里长城位于哪个国家？",
+      "answers": [
+        { "label": "巴西", "correct": false, "message": "巴西位于南美洲，以亚马孙雨林闻名。" },
+        { "label": "埃及", "correct": false, "message": "埃及以大金字塔闻名。" },
+        { "label": "中国", "correct": true, "message": "答对了！万里长城绵延数千公里横贯中国北方。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-10",
+      "question": "哪个大洋最寒冷，环绕在北极周围？",
+      "answers": [
+        { "label": "北冰洋", "correct": true, "message": "是的！北冰洋是面积最小且最寒冷的大洋。" },
+        { "label": "印度洋", "correct": false, "message": "印度洋主要是位于亚洲和非洲附近的温暖海域。" },
+        { "label": "大西洋", "correct": false, "message": "大西洋位于美洲、欧洲和非洲之间。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-11",
+      "question": "古老的吉萨大金字塔矗立在哪个国家？",
+      "answers": [
+        { "label": "墨西哥", "correct": false, "message": "墨西哥有古老的玛雅和阿兹特克金字塔，不是吉萨。" },
+        { "label": "埃及", "correct": true, "message": "做得好！吉萨位于埃及的尼罗河畔。" },
+        { "label": "印度", "correct": false, "message": "印度以泰姬陵闻名。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-12",
+      "question": "地图上的比例尺能帮你算出什么？",
+      "answers": [
+        { "label": "天气", "correct": false, "message": "天气符号才表示晴天或下雨，不是比例尺。" },
+        { "label": "人口", "correct": false, "message": "人口数量说明那里住了多少人。" },
+        { "label": "实际距离", "correct": true, "message": "答对了！比例尺能把图上的厘米换算成真实的公里数。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-13",
+      "question": "哪个大洲拥有世界最大的热沙漠（撒哈拉）以及 54 个国家？",
+      "answers": [
+        { "label": "非洲", "correct": true, "message": "真准！非洲拥有最多国家以及广阔的撒哈拉沙漠。" },
+        { "label": "南极洲", "correct": false, "message": "南极洲没有国家，而且是一片冰冷的雪原荒漠。" },
+        { "label": "北美洲", "correct": false, "message": "北美洲有 23 个国家，没有撒哈拉沙漠。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-14",
+      "question": "哪片大洋将北美洲与欧洲分隔开来？",
+      "answers": [
+        { "label": "南大洋", "correct": false, "message": "南大洋环绕在南极洲周围。" },
+        { "label": "大西洋", "correct": true, "message": "是的！轮船和飞机跨越大西洋往返于北美洲和欧洲之间。" },
+        { "label": "印度洋", "correct": false, "message": "印度洋位于非洲、亚洲和澳大利亚之间。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-15",
+      "question": "海面上许多紧挨在一起的岛屿合称为什么？",
+      "answers": [
+        { "label": "峡谷", "correct": false, "message": "峡谷是河流切割出的深谷。" },
+        { "label": "绿洲", "correct": false, "message": "绿洲是沙漠中有水且肥沃的地方。" },
+        { "label": "群岛", "correct": true, "message": "真棒！日本和夏威夷都是群岛的例子。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-16",
+      "question": "美国纽约港矗立着哪座著名的地标？",
+      "answers": [
+        { "label": "自由女神像", "correct": true, "message": "答对了！自由女神像位于纽约的自由岛上。" },
+        { "label": "大本钟", "correct": false, "message": "大本钟的钟楼位于英国伦敦。" },
+        { "label": "斗兽场", "correct": false, "message": "斗兽场是位于意大利罗马的古竞技场。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-17",
+      "question": "哪个大洲没有永久城市，也没有国家？",
+      "answers": [
+        { "label": "南美洲", "correct": false, "message": "南美洲有 12 个国家以及圣保罗等大城市。" },
+        { "label": "南极洲", "correct": true, "message": "是的！只有科学家会在南极洲的科考站短期驻留。" },
+        { "label": "欧洲", "correct": false, "message": "欧洲有 40 多个国家和许多历史名城。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-18",
+      "question": "地图上用来指示东、南、西、北方向的标志叫什么？",
+      "answers": [
+        { "label": "地图边框", "correct": false, "message": "边框只是围住地图的边缘。" },
+        { "label": "索引", "correct": false, "message": "索引是按顺序排列的地名列表。" },
+        { "label": "指向标", "correct": true, "message": "对啦！指向标（方向标）在地图上标出基本方向。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-19",
+      "question": "哪个大型岛国位于中国以东，并以富士山而闻名？",
+      "answers": [
+        { "label": "日本", "correct": true, "message": "做得好！日本是一个岛国，白雪覆盖的富士山就在这里。" },
+        { "label": "巴西", "correct": false, "message": "巴西是南美洲的大国，不是岛国。" },
+        { "label": "加拿大", "correct": false, "message": "加拿大位于北美洲，不在中国以东。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-20",
+      "question": "像佛罗里达或意大利那样三面环水的陆地叫什么？",
+      "answers": [
+        { "label": "岛屿", "correct": false, "message": "岛屿是四面完全被水包围的陆地。" },
+        { "label": "半岛", "correct": true, "message": "是的！半岛伸入水中，只有一面与大陆相连。" },
+        { "label": "三角洲", "correct": false, "message": "三角洲是河流入海口沉积泥沙形成的。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-21",
+      "question": "哪片大洋环绕着冰雪覆盖的南极洲？",
+      "answers": [
+        { "label": "北冰洋", "correct": false, "message": "北冰洋在地球的另一端，环绕北极。" },
+        { "label": "大西洋", "correct": false, "message": "大西洋在更北方与南大洋相接。" },
+        { "label": "南大洋", "correct": true, "message": "答对了！南大洋（南冰洋）整圈环绕着南极洲。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-22",
+      "question": "在政区地图上，国家之间的虚线或实线通常表示什么？",
+      "answers": [
+        { "label": "国界线", "correct": true, "message": "是的！政区地图会标出国家和地区的边界线。" },
+        { "label": "河流", "correct": false, "message": "河流通常画成弯弯曲曲的蓝色线条。" },
+        { "label": "云朵", "correct": false, "message": "国家政区地图不会画云朵。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-23",
+      "question": "位于印度阿格拉的著名白色大理石建筑奇迹是什么？",
+      "answers": [
+        { "label": "马丘比丘", "correct": false, "message": "马丘比丘是秘鲁的古印加城市。" },
+        { "label": "泰姬陵", "correct": true, "message": "答对了！泰姬陵是印度举世闻名的地标。" },
+        { "label": "悉尼歌剧院", "correct": false, "message": "悉尼歌剧院位于澳大利亚。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l2-24",
+      "question": "北美洲哪个国家的红白国旗上印着一片枫叶？",
+      "answers": [
+        { "label": "墨西哥", "correct": false, "message": "墨西哥国旗是绿白红三色，中间有一只老鹰。" },
+        { "label": "美国", "correct": false, "message": "美国国旗上有星星和条纹。" },
+        { "label": "加拿大", "correct": true, "message": "真准！加拿大国旗中央是一片鲜红的枫叶。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-25",
+      "statement": "靠近赤道的地方通常全年都很温暖。",
+      "truth": true,
+      "explanation": "正确！太阳光全年几乎直射赤道，使那里保持温暖。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-26",
+      "statement": "格陵兰岛是世界七大洲之一。",
+      "truth": false,
+      "explanation": "错误！格陵兰岛是世界上最大的岛屿，属于北美洲。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-27",
+      "statement": "地球上所有的火山都只分布在干燥的陆地上。",
+      "truth": false,
+      "explanation": "错误！海底深处有数千座活跃的海底火山会喷发。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l2-28",
+      "statement": "印度洋是以印度这个国家命名的。",
+      "truth": true,
+      "explanation": "正确！印度巨大的三角形半岛深深伸入印度洋中。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-29",
+      "question": "请将每个名称分类为大洲或大洋。",
+      "categories": ["大洲", "大洋"],
+      "items": [
+        { "id": "geo-l2-29-1", "label": "南美洲", "category": "大洲", "explanation": "南美洲是世界七大洲之一。" },
+        { "id": "geo-l2-29-2", "label": "大西洋", "category": "大洋", "explanation": "大西洋是地球第二大洋。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l2-30",
+      "question": "请将每座地标分类为欧洲或亚洲。",
+      "categories": ["欧洲", "亚洲"],
+      "items": [
+        { "id": "geo-l2-30-1", "label": "斗兽场", "category": "欧洲", "explanation": "斗兽场位于欧洲的意大利罗马。" },
+        { "id": "geo-l2-30-2", "label": "长城", "category": "亚洲", "explanation": "万里长城位于亚洲的中国。" }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-01",
+      "question": "日本的首都是哪座城市？",
+      "answers": [
+        { "label": "东京", "correct": true, "message": "答对了！东京是日本的首都，也是世界上规模最大的都会区。" },
+        { "label": "京都", "correct": false, "message": "京都是日本古代的皇都，不是现在的首都。" },
+        { "label": "大阪", "correct": false, "message": "大阪是日本重要的港口城市，不是首都。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-02",
+      "question": "地球上水量（径流量）最大的河流是哪一条？",
+      "answers": [
+        { "label": "尼罗河", "correct": false, "message": "尼罗河是非洲最长的河流，但亚马孙河的水量大得多。" },
+        { "label": "亚马孙河", "correct": true, "message": "是的！亚马孙河贡献了全球注入海洋河水总量的约五分之一。" },
+        { "label": "多瑙河", "correct": false, "message": "多瑙河流经欧洲，规模小得多。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-03",
+      "question": "哪条山脉沿着南美洲西部边缘绵延分布？",
+      "answers": [
+        { "label": "阿尔卑斯山", "correct": false, "message": "阿尔卑斯山脉横跨欧洲中南部。" },
+        { "label": "落基山脉", "correct": false, "message": "落基山脉位于北美洲西部。" },
+        { "label": "安第斯山脉", "correct": true, "message": "真准！安第斯山脉是世界上最长的陆地山脉。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-04",
+      "question": "澳大利亚的首都是哪座城市？",
+      "answers": [
+        { "label": "堪培拉", "correct": true, "message": "太棒了！堪培拉是专门建在悉尼和墨尔本之间的澳大利亚首都。" },
+        { "label": "悉尼", "correct": false, "message": "悉尼是澳大利亚最大的城市，但不是首都。" },
+        { "label": "墨尔本", "correct": false, "message": "墨尔本是一座重要的文化名城，不是首都。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-05",
+      "question": "位于经度 0°、穿过英国格林尼治的经线叫什么？",
+      "answers": [
+        { "label": "赤道", "correct": false, "message": "赤道位于纬度 0°，不是经度。" },
+        { "label": "本初子午线", "correct": true, "message": "答对了！本初子午线是划分东西经的基准线。" },
+        { "label": "北回归线", "correct": false, "message": "北回归线是大约位于北纬 23.5° 的纬线。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-06",
+      "question": "亚洲最长的河流是哪一条？",
+      "answers": [
+        { "label": "恒河", "correct": false, "message": "恒河是印度重要河流，但长度短于长江。" },
+        { "label": "湄公河", "correct": false, "message": "湄公河流经东南亚，长度也短于长江。" },
+        { "label": "长江", "correct": true, "message": "是的！长江全长约 6300 公里横贯中国，是亚洲第一长河。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-07",
+      "question": "地球最高峰珠穆朗玛峰位于哪条山脉中？",
+      "answers": [
+        { "label": "喜马拉雅山", "correct": true, "message": "答对了！珠穆朗玛峰海拔约 8849 米，位于喜马拉雅山脉。" },
+        { "label": "阿尔卑斯山", "correct": false, "message": "勃朗峰才是欧洲阿尔卑斯山脉的最高峰。" },
+        { "label": "乌拉尔山脉", "correct": false, "message": "乌拉尔山脉是欧洲与亚洲之间较低缓的分界线。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-08",
+      "question": "纬线用来测量某地位于哪条线以北或以南的距离？",
+      "answers": [
+        { "label": "日界线", "correct": false, "message": "国际日期变更线位于 180° 经线附近。" },
+        { "label": "赤道", "correct": true, "message": "是的！纬度从赤道的 0° 起算，到两极达到 90°。" },
+        { "label": "本初子午线", "correct": false, "message": "经度才是从本初子午线向东或向西测量的。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-09",
+      "question": "巴西的首都是哪座城市？",
+      "answers": [
+        { "label": "里约热内卢", "correct": false, "message": "里约直到 1960 年前都是巴西首都，后来首都迁往内陆。" },
+        { "label": "圣保罗", "correct": false, "message": "圣保罗是巴西最大的城市，但不是首都。" },
+        { "label": "巴西利亚", "correct": true, "message": "真棒！巴西利亚于 1960 年成为巴西规划建设的新首都。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-10",
+      "question": "位于北回归线与南回归线之间的是哪个气候带？",
+      "answers": [
+        { "label": "热带", "correct": true, "message": "答对了！热带接受阳光直射，没有寒冷的冬季。" },
+        { "label": "寒带", "correct": false, "message": "寒带位于北极圈和南极圈以内。" },
+        { "label": "温带", "correct": false, "message": "温带位于回归线和极圈之间。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-11",
+      "question": "哪个大洲同时跨越东、西、南、北四个半球？",
+      "answers": [
+        { "label": "欧洲", "correct": false, "message": "欧洲完全位于北半球。" },
+        { "label": "非洲", "correct": true, "message": "太棒了！赤道和本初子午线都穿过非洲。" },
+        { "label": "北美洲", "correct": false, "message": "北美洲位于北半球和西半球。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-12",
+      "question": "哪条非洲河流向北注入地中海？",
+      "answers": [
+        { "label": "刚果河", "correct": false, "message": "刚果河向西流入大西洋。" },
+        { "label": "赞比西河", "correct": false, "message": "赞比西河向东流入印度洋。" },
+        { "label": "尼罗河", "correct": true, "message": "是的！尼罗河向北流经苏丹和埃及注入地中海。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-13",
+      "question": "加拿大的首都是哪座城市？",
+      "answers": [
+        { "label": "渥太华", "correct": true, "message": "答对了！渥太华坐落在安大略省的渥太华河畔。" },
+        { "label": "多伦多", "correct": false, "message": "多伦多是加拿大最大的城市，但不是国家首都。" },
+        { "label": "温哥华", "correct": false, "message": "温哥华是太平洋沿岸的重要港口城市，不是首都。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-14",
+      "question": "从法国和意大利延伸至瑞士和奥地利的欧洲山脉是哪一条？",
+      "answers": [
+        { "label": "比利牛斯山", "correct": false, "message": "比利牛斯山脉位于法国与西班牙边境。" },
+        { "label": "阿尔卑斯山", "correct": true, "message": "对啦！阿尔卑斯山脉在欧洲中部形成巨大的弧形山带。" },
+        { "label": "喀尔巴阡山", "correct": false, "message": "喀尔巴阡山脉弧形穿过中东欧地区。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-15",
+      "question": "在哪个气候带，大多数地区拥有春、夏、秋、冬四季分明的气候？",
+      "answers": [
+        { "label": "寒带", "correct": false, "message": "寒带几乎全年都很寒冷。" },
+        { "label": "热带", "correct": false, "message": "热带通常只有旱季和雨季，没有寒冷的冬季。" },
+        { "label": "温带", "correct": true, "message": "是的！中纬度温带地区四季变化最明显。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-16",
+      "question": "韩国的首都是哪座城市？",
+      "answers": [
+        { "label": "首尔", "correct": true, "message": "真准！首尔是韩国首都，坐落在汉江之畔。" },
+        { "label": "釜山", "correct": false, "message": "釜山是韩国最大的港口城市，不是首都。" },
+        { "label": "平壤", "correct": false, "message": "平壤是朝鲜的首都。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-17",
+      "question": "哪个地理坐标表示某地位于本初子午线以东或以西的度数？",
+      "answers": [
+        { "label": "纬度", "correct": false, "message": "纬度是从赤道向南或向北测量的。" },
+        { "label": "经度", "correct": true, "message": "答对了！经线连接南北两极，用来测量东西经度。" },
+        { "label": "海拔", "correct": false, "message": "海拔测量高出海平面的垂直高度。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-18",
+      "question": "哪座城市是埃及的首都？",
+      "answers": [
+        { "label": "亚历山大", "correct": false, "message": "亚历山大是埃及著名的地中海港口城市，不是首都。" },
+        { "label": "卢克索", "correct": false, "message": "卢克索以埃及南部的古代神庙闻名。" },
+        { "label": "开罗", "correct": true, "message": "是的！开罗是埃及首都，位于尼罗河三角洲附近。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-19",
+      "question": "哪条北美洲河流构成了美国和墨西哥之间大部分的国界？",
+      "answers": [
+        { "label": "格兰德河", "correct": true, "message": "答对了！它在墨西哥被称为布拉沃河，流经德克萨斯州与墨西哥边界。" },
+        { "label": "密西西比河", "correct": false, "message": "密西西比河向南流经美国中部。" },
+        { "label": "圣劳伦斯河", "correct": false, "message": "圣劳伦斯河流经美国与加拿大边境地区。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-20",
+      "question": "当北半球是夏季时，南半球是什么季节？",
+      "answers": [
+        { "label": "夏季", "correct": false, "message": "地轴倾斜使南北半球的季节正好相反。" },
+        { "label": "冬季", "correct": true, "message": "对啦！当北半球朝向太阳倾斜时，南半球正背离太阳。" },
+        { "label": "春季", "correct": false, "message": "一个半球的春季对应另一个半球的秋季。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-21",
+      "question": "肯尼亚的首都是哪座城市？",
+      "answers": [
+        { "label": "蒙巴萨", "correct": false, "message": "蒙巴萨是肯尼亚在印度洋沿岸的主要港口城市。" },
+        { "label": "亚的斯", "correct": false, "message": "亚的斯亚贝巴是邻国埃塞俄比亚的首都。" },
+        { "label": "内罗毕", "correct": true, "message": "是的！内罗毕是肯尼亚的首都和最大城市。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-22",
+      "question": "位于南纬约 23.5° 的纬线叫什么？",
+      "answers": [
+        { "label": "南回归线", "correct": true, "message": "答对了！南回归线位于南纬约 23.5°。" },
+        { "label": "北回归线", "correct": false, "message": "北回归线位于北纬约 23.5°。" },
+        { "label": "北极圈", "correct": false, "message": "北极圈位于遥远的北纬 66.5°。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-23",
+      "question": "流经奥地利、匈牙利和罗马尼亚等十个国家的欧洲大河是哪一条？",
+      "answers": [
+        { "label": "泰晤士河", "correct": false, "message": "泰晤士河仅流经英格兰南部。" },
+        { "label": "多瑙河", "correct": true, "message": "太棒了！多瑙河是地球上流经国家最多的河流。" },
+        { "label": "塞纳河", "correct": false, "message": "塞纳河流经法国巴黎。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l3-24",
+      "question": "北极点和南极点之间跨越了多少度纬度？",
+      "answers": [
+        { "label": "90度", "correct": false, "message": "90° 只是从赤道到其中一个极点的距离。" },
+        { "label": "360度", "correct": false, "message": "360° 是绕地球一整圈的角度。" },
+        { "label": "180度", "correct": true, "message": "真准！从北纬 90° 到南纬 90° 共跨越 180 度纬度。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-25",
+      "statement": "纬线彼此平行于赤道，永远不会相交。",
+      "truth": true,
+      "explanation": "正确！所有纬线相互平行，只有赤道和各纬线圈呈同心平行排列。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-26",
+      "statement": "伊斯坦布尔是土耳其的首都。",
+      "truth": false,
+      "explanation": "错误！伊斯坦布尔是土耳其最大的城市，但安卡拉才是土耳其的首都。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-27",
+      "statement": "喜马拉雅山脉今天仍在缓慢地继续长高。",
+      "truth": true,
+      "explanation": "正确！印度板块仍在持续向北俯冲挤压欧亚板块。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l3-28",
+      "statement": "南美洲上的每一个地点都位于南半球。",
+      "truth": false,
+      "explanation": "错误！南美洲北部——包括哥伦比亚、委内瑞拉和巴西北部——位于赤道以北。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-29",
+      "question": "请将每一项分类为首都或山脉。",
+      "categories": ["首都", "山脉"],
+      "items": [
+        { "id": "geo-l3-29-1", "label": "渥太华", "category": "首都", "explanation": "渥太华是加拿大的首都城市。" },
+        { "id": "geo-l3-29-2", "label": "安第斯", "category": "山脉", "explanation": "安第斯山脉是南美洲西部绵延的大山脉。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l3-30",
+      "question": "请将每个坐标基准线分类为纬度或经度。",
+      "categories": ["纬度", "经度"],
+      "items": [
+        { "id": "geo-l3-30-1", "label": "赤道", "category": "纬度", "explanation": "赤道是 0° 纬线。" },
+        { "id": "geo-l3-30-2", "label": "本初子午线", "category": "经度", "explanation": "本初子午线是 0° 经线。" }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-01",
+      "question": "在汇聚型板块边界，密度较大的大洋地壳遇到较轻的大陆地壳时会发生什么？",
+      "answers": [
+        { "label": "俯冲作用", "correct": true, "message": "答对了！密度较大的大洋板块潜入大陆板块下方，形成海沟和火山。" },
+        { "label": "海底扩张", "correct": false, "message": "海底扩张发生在板块彼此分离的离散边界。" },
+        { "label": "转换断层", "correct": false, "message": "转换断层发生在板块水平错动擦肩而过时。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-02",
+      "question": "哪种生物群系拥有永久冻土层且夏季极其短暂？",
+      "answers": [
+        { "label": "热带草原", "correct": false, "message": "热带草原全年气温较高。" },
+        { "label": "苔原", "correct": true, "message": "是的！北极苔原和高山苔原具有无树平原和永冻土特征。" },
+        { "label": "硬叶灌丛", "correct": false, "message": "硬叶灌丛属于温和的地中海气候植被。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-03",
+      "question": "哪股温暖的大西洋洋流让西欧的冬季比同纬度的加拿大东部温和得多？",
+      "answers": [
+        { "label": "秘鲁寒流", "correct": false, "message": "秘鲁寒流（洪堡寒流）是南美洲西海岸的太平洋寒流。" },
+        { "label": "拉布拉多流", "correct": false, "message": "拉布拉多寒流将冰冷的北极海水南带至加拿大东部沿岸。" },
+        { "label": "墨西哥湾流", "correct": true, "message": "真准！墨西哥湾暖流及其延伸的北大西洋暖流把温暖的热带海水输向东北。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-04",
+      "question": "在人口转变模型中，哪一阶段表现为高出生率、死亡率迅速下降以及人口激增？",
+      "answers": [
+        { "label": "第二阶段", "correct": true, "message": "答对了！卫生条件、粮食和医疗的改善使第二阶段的死亡率大幅下降。" },
+        { "label": "第一阶段", "correct": false, "message": "第一阶段出生率和死亡率都很高，人口增长缓慢。" },
+        { "label": "第四阶段", "correct": false, "message": "第四阶段出生率和死亡率都很低。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-05",
+      "question": "什么是流域（或集水区）？",
+      "answers": [
+        { "label": "水塔", "correct": false, "message": "水塔是人工建造的蓄水设施，不是自然盆地。" },
+        { "label": "汇水区域", "correct": true, "message": "是的！流域是指雨水与融雪全部汇入同一条河流或海湾的陆地范围。" },
+        { "label": "深海海沟", "correct": false, "message": "海沟是水下板块俯冲形成的深谷。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-06",
+      "question": "大西洋中脊等大洋中脊是由哪种类型的板块边界形成的？",
+      "answers": [
+        { "label": "汇聚边界", "correct": false, "message": "汇聚边界把板块推挤在一起，而不是拉扯分离。" },
+        { "label": "转换边界", "correct": false, "message": "转换边界使板块侧向滑移，不会生成新的大洋地壳。" },
+        { "label": "离散边界", "correct": true, "message": "对啦！板块在离散边界彼此分离时，上涌岩浆会形成新的大洋地壳。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-07",
+      "question": "人口达到 1000 万及以上的城市通常称为什么？",
+      "answers": [
+        { "label": "超大城市", "correct": true, "message": "答对了！东京、德里和圣保罗等都是超大城市（Megacity）。" },
+        { "label": "首位城市", "correct": false, "message": "首位城市是指远大于该国第二大城市的城市，不一定达到千万人口。" },
+        { "label": "边缘城市", "correct": false, "message": "边缘城市是传统市中心之外的郊区商业中心。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-08",
+      "question": "哪股寒流沿秘鲁和智利海岸向北流动，并造就了丰饶的渔场？",
+      "answers": [
+        { "label": "黑潮", "correct": false, "message": "黑潮是日本附近西太平洋的一股暖流。" },
+        { "label": "秘鲁寒流", "correct": true, "message": "是的！秘鲁寒流（洪堡寒流）的冷水上升流养活了庞大的鳀鱼群。" },
+        { "label": "厄加勒斯流", "correct": false, "message": "厄加勒斯暖流是非洲东南岸印度洋的一股暖流。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-09",
+      "question": "哪条人工运河将地中海与红海直接连接起来？",
+      "answers": [
+        { "label": "巴拿马运河", "correct": false, "message": "巴拿马运河连接大西洋与太平洋。" },
+        { "label": "基尔运河", "correct": false, "message": "基尔运河位于德国，连接北海和波罗的海。" },
+        { "label": "苏伊士运河", "correct": true, "message": "真准！1869 年开通的苏伊士运河让船只往返欧亚无需绕行非洲。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-10",
+      "question": "以云杉、松树等针叶树为主，按面积计算地球上最大的陆地生物群系是什么？",
+      "answers": [
+        { "label": "泰加林", "correct": true, "message": "答对了！北方针叶林（泰加林）横跨加拿大北部、北欧和俄罗斯。" },
+        { "label": "热带雨林", "correct": false, "message": "热带雨林生物多样性最高，但覆盖面积小于泰加林。" },
+        { "label": "温带草原", "correct": false, "message": "温带草原以草本植物为主，而不是常绿针叶林。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-11",
+      "question": "哪条古代陆上贸易网络将东亚与地中海世界连接在一起？",
+      "answers": [
+        { "label": "琥珀之路", "correct": false, "message": "琥珀之路主要连接波罗的海与意大利。" },
+        { "label": "丝绸之路", "correct": true, "message": "是的！丝绸之路将丝绸、香料、造纸术与文化思想传遍欧亚大陆。" },
+        { "label": "俄勒冈路", "correct": false, "message": "俄勒冈小道是 19 世纪美国的一条移民路线。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-12",
+      "question": "山脉背风坡形成“雨影沙漠”的原因是什么？",
+      "answers": [
+        { "label": "海洋潮汐", "correct": false, "message": "海潮受月球和太阳引力驱动，与山脉无关。" },
+        { "label": "炽热岩浆", "correct": false, "message": "地下的岩浆不会让山地空气变干。" },
+        { "label": "干燥下沉气", "correct": true, "message": "答对了！空气在迎风坡冷却降雨后，越过山顶在背风坡下沉增温变干。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-13",
+      "question": "为什么城市往往比周边乡村更暖和（即城市热岛效应）？",
+      "answers": [
+        { "label": "深色路面", "correct": true, "message": "是的！沥青、混凝土和废热吸收并蓄积热量，同时遮阴的树木更少。" },
+        { "label": "海拔更高", "correct": false, "message": "海拔越高反而会让空气更冷，而不是更热。" },
+        { "label": "河流更多", "correct": false, "message": "水体通常会调节并缓和气温，而不是加热城市。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-14",
+      "question": "将一条流域与相邻流域分隔开的地形特征是什么？",
+      "answers": [
+        { "label": "河漫滩", "correct": false, "message": "河漫滩是河道旁平坦的谷地。" },
+        { "label": "分水岭", "correct": true, "message": "对啦！山脊或高地分水岭将雨水引向两侧斜坡流入不同的流域。" },
+        { "label": "河口湾", "correct": false, "message": "河口湾是河流入海口与咸水潮汐交汇的地方。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-15",
+      "question": "喜马拉雅山脉以南由三角形印度次大陆构成的亚洲地理区域是哪一个？",
+      "answers": [
+        { "label": "东南亚", "correct": false, "message": "东南亚包括中南半岛和马来群岛。" },
+        { "label": "中亚", "correct": false, "message": "中亚包括哈萨克斯坦、乌兹别克斯坦及邻近草原地区。" },
+        { "label": "南亚", "correct": true, "message": "答对了！南亚包括印度、巴基斯坦、孟加拉国、尼泊尔、不丹和斯里兰卡。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-16",
+      "question": "美国加利福尼亚州的圣安德烈亚斯断层是哪种板块边界的著名例子？",
+      "answers": [
+        { "label": "转换边界", "correct": true, "message": "是的！太平洋板块与北美板块在这里彼此侧向错动摩擦。" },
+        { "label": "离散边界", "correct": false, "message": "离散板块是相互背离拉开的。" },
+        { "label": "俯冲边界", "correct": false, "message": "俯冲是一个板块潜入另一个板块下方。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-17",
+      "question": "在人口转变模型中，通常是什么导致第三阶段的出生率下降？",
+      "answers": [
+        { "label": "饥荒浪潮", "correct": false, "message": "第三阶段的下降伴随着经济发展，而不是持续饥荒。" },
+        { "label": "城市化", "correct": true, "message": "答对了！城市生活、教育普及、婴儿死亡率降低和女性就业机会减少了对大家庭的需求。" },
+        { "label": "寿命缩短", "correct": false, "message": "在第三阶段，人们的预期寿命继续延长。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-18",
+      "question": "点缀着耐旱金合欢树的非洲热带草原生物群系叫什么？",
+      "answers": [
+        { "label": "泰加林", "correct": false, "message": "泰加林是寒冷的北方针叶林。" },
+        { "label": "苔原", "correct": false, "message": "苔原寒冷且没有树木。" },
+        { "label": "热带草原", "correct": true, "message": "真准！热带稀树草原有明显的干湿两季和成群的食草动物。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-19",
+      "question": "非洲之角的哪个国家恰好坐落在通往红海的曼德海峡咽喉位置？",
+      "answers": [
+        { "label": "吉布提", "correct": true, "message": "是的！吉布提位于连接红海和亚丁湾的战略咽喉地带。" },
+        { "label": "摩洛哥", "correct": false, "message": "摩洛哥位于非洲西北部，靠近直布罗陀海峡。" },
+        { "label": "博茨瓦纳", "correct": false, "message": "博茨瓦纳是位于非洲南部的内陆国家。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-20",
+      "question": "人们从农村农场迁往城镇和城市的过程叫什么？",
+      "answers": [
+        { "label": "逆城市化", "correct": false, "message": "逆城市化是指人口从城市迁回乡村地区。" },
+        { "label": "城市化", "correct": true, "message": "答对了！城市化提高了国家总人口中居住在城市的人口比例。" },
+        { "label": "荒漠化", "correct": false, "message": "荒漠化是指肥沃的土地退化为沙漠。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-21",
+      "question": "是什么驱动着深海温盐环流（全球大洋传送带）的运转？",
+      "answers": [
+        { "label": "珊瑚礁", "correct": false, "message": "珊瑚礁是浅海生态系统，不是全球深海环流的动力。" },
+        { "label": "三角洲", "correct": false, "message": "河口三角洲只影响局部沿岸水域。" },
+        { "label": "海水密度", "correct": true, "message": "是的！寒冷高盐的海水密度更大，在极地海域下沉，从而驱动深海环流。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-22",
+      "question": "哪个南美洲内陆国家与秘鲁共享的的喀喀湖？",
+      "answers": [
+        { "label": "玻利维亚", "correct": true, "message": "答对了！玻利维亚和秘鲁共享安第斯山脉高海拔的的喀喀湖。" },
+        { "label": "厄瓜多尔", "correct": false, "message": "厄瓜多尔位于秘鲁以北，濒临太平洋。" },
+        { "label": "乌拉圭", "correct": false, "message": "乌拉圭位于巴西和阿根廷之间的大西洋沿岸。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-23",
+      "question": "当河流进入平坦宽阔的沿海平原时，其流速和挟带的泥沙会发生什么变化？",
+      "answers": [
+        { "label": "急剧加速", "correct": false, "message": "较平缓的坡度会减弱重力牵引，使水流变慢。" },
+        { "label": "沉积泥沙", "correct": true, "message": "对啦！水流变慢会失去搬运能量并沉积淤泥，形成河漫滩和三角洲。" },
+        { "label": "彻底结冰", "correct": false, "message": "河流流速变化不会直接让水结冰。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l4-24",
+      "question": "哪个地区因频繁发生地震和火山活动而被称为“火环带”（Ring of Fire）？",
+      "answers": [
+        { "label": "北极盆地", "correct": false, "message": "北极盆地的俯冲带火山少得多。" },
+        { "label": "撒哈拉盆地", "correct": false, "message": "撒哈拉位于古老稳定的大陆地盾之上。" },
+        { "label": "环太平洋带", "correct": true, "message": "真准！环太平洋沿岸的俯冲带集中了地球约 75% 的火山。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-25",
+      "statement": "北半球的大洋表层环流（大洋环流）通常呈顺时针方向流动。",
+      "truth": true,
+      "explanation": "正确！地转偏向力（科里奥利力）使北半球运动的海水向右偏转，形成顺时针环流。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-26",
+      "statement": "所有沙漠的形成都仅仅是因为位于赤道附近。",
+      "truth": false,
+      "explanation": "错误！大多数热沙漠位于南北纬 30° 附近的副热带下沉干燥气流带，另一些则形成于雨影区或深居内陆。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-27",
+      "statement": "处于人口转变模型第四阶段的国家通常面临人口老龄化和极低或零自然增长。",
+      "truth": true,
+      "explanation": "正确！低出生率加上较长的预期寿命会使人口年龄金字塔向高龄段倾斜。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l4-28",
+      "statement": "巴拿马运河严格呈自东向西方向从大西洋通往太平洋。",
+      "truth": false,
+      "explanation": "错误！由于巴拿马地峡呈 S 形弯曲，船只从大西洋（加勒比海）驶往太平洋时实际是向东南方向行驶。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-29",
+      "question": "请将每股洋流分类为寒流或暖流。",
+      "categories": ["寒流", "暖流"],
+      "items": [
+        { "id": "geo-l4-29-1", "label": "秘鲁寒流", "category": "寒流", "explanation": "秘鲁寒流将南极来源的寒冷海水向北带到秘鲁沿岸。" },
+        { "id": "geo-l4-29-2", "label": "墨西哥湾流", "category": "暖流", "explanation": "墨西哥湾暖流把温暖的热带大西洋海水向北输送。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l4-30",
+      "question": "请将每种板块构造过程分类为离散型或汇聚型。",
+      "categories": ["离散型", "汇聚型"],
+      "items": [
+        { "id": "geo-l4-30-1", "label": "大洋中脊", "category": "离散型", "explanation": "板块彼此拉开的离散边界上涌岩浆形成大洋中脊。" },
+        { "id": "geo-l4-30-2", "label": "俯冲海沟", "category": "汇聚型", "explanation": "一个汇聚板块弯折潜入另一个板块下方时形成深海沟。" }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-01",
+      "question": "在柯本气候分类法中，代码“Csa”描述的是哪种气候？",
+      "answers": [
+        { "label": "地中海气候", "correct": true, "message": "答对了！“C”表示温和气候，“s”表示夏季干燥，“a”表示夏季炎热——即典型的地中海气候。" },
+        { "label": "热带季风", "correct": false, "message": "热带季风气候在柯本系统中的代码为“Am”。" },
+        { "label": "亚寒带气候", "correct": false, "message": "亚寒带气候属于“D”组（大陆性气候），例如“Dfc”。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-02",
+      "question": "哪处海上咽喉水道连接波斯湾与阿曼湾及阿拉伯海？",
+      "answers": [
+        { "label": "博斯普鲁斯", "correct": false, "message": "博斯普鲁斯海峡连接黑海与马尔马拉海。" },
+        { "label": "霍尔木兹", "correct": true, "message": "是的！全球约五分之一的石油液体贸易都要经过霍尔木兹海峡。" },
+        { "label": "马六甲海峡", "correct": false, "message": "马六甲海峡位于马来西亚与苏门答腊岛之间。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-03",
+      "question": "在厄尔尼诺事件期间，太平洋信风和东太平洋海表温度会发生什么变化？",
+      "answers": [
+        { "label": "信风增强", "correct": false, "message": "信风增强且东太平洋海水偏冷是拉尼娜的特征，而不是厄尔尼诺。" },
+        { "label": "上升流增强", "correct": false, "message": "厄尔尼诺期间秘鲁沿岸的冷水营养上升流会急剧减弱。" },
+        { "label": "信风减弱", "correct": true, "message": "真准！信风减弱甚至反转，使温暖海水向东涌向南美洲沿岸。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-04",
+      "question": "具有落水洞、溶洞和伏流的喀斯特地貌主要由哪种岩石的化学溶蚀形成？",
+      "answers": [
+        { "label": "石灰岩", "correct": true, "message": "答对了！微酸性地下水会溶解石灰岩和白云岩等碳酸盐岩。" },
+        { "label": "玄武岩", "correct": false, "message": "玄武岩是火成火山岩，不易发生快速溶蚀。" },
+        { "label": "花岗岩", "correct": false, "message": "花岗岩主要风化形成穹丘或石蛋地貌，而不是喀斯特溶洞。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-05",
+      "question": "在克里斯塔勒的中心地理论中，哪种几何形状能最有效地模拟互不重叠的市场服务区？",
+      "answers": [
+        { "label": "圆形", "correct": false, "message": "圆形紧密排列时会留下空白服务盲区或产生重叠。" },
+        { "label": "六边形", "correct": true, "message": "是的！六边形能够无缝密铺平面，同时最接近圆形的最小出行距离。" },
+        { "label": "三角形", "correct": false, "message": "等边三角形的顶点离中心太远，不如六边形高效。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-06",
+      "question": "哪条海峡分隔苏门答腊岛（印尼）与马来半岛，并连接印度洋与南海？",
+      "answers": [
+        { "label": "白令海峡", "correct": false, "message": "白令海峡分隔西伯利亚与阿拉斯加。" },
+        { "label": "多佛尔海峡", "correct": false, "message": "多佛尔海峡分隔英格兰与法国。" },
+        { "label": "马六甲海峡", "correct": true, "message": "答对了！马六甲海峡是地球上最繁忙的海上航道之一。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-07",
+      "question": "在地貌学中，什么是牛轭湖（oxbow lake）？",
+      "answers": [
+        { "label": "废弃河曲", "correct": true, "message": "是的！当河流在狭窄的曲流颈截弯取直后，被遗弃的弯道就会形成牛轭湖。" },
+        { "label": "冰斗湖", "correct": false, "message": "位于冰川冰斗洼地内的湖泊被称为冰斗湖（tarn）。" },
+        { "label": "火山口湖", "correct": false, "message": "火山口湖或破火山口湖形成于火山塌陷洼地。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-08",
+      "question": "柯本分类中的哪个主字母代表潜在蒸发量大于降水量的干旱和半干旱气候？",
+      "answers": [
+        { "label": "A类气候", "correct": false, "message": "A 类涵盖湿润的热带气候。" },
+        { "label": "B类气候", "correct": true, "message": "答对了！BWh（热带沙漠）和 BSk（温带草原）都属于 B 类气候。" },
+        { "label": "E类气候", "correct": false, "message": "E 类涵盖极地苔原（ET）和冰原（EF）气候。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-09",
+      "question": "在杜能（von Thünen）的农业区位模型中，为什么乳制品和蔬菜园艺位于最内圈？",
+      "answers": [
+        { "label": "土壤贫瘠", "correct": false, "message": "杜能模型假设整个平原的土壤肥力是均匀一致的。" },
+        { "label": "地价低廉", "correct": false, "message": "最靠近中心城市的土地竞租地价最高。" },
+        { "label": "运输成本高", "correct": true, "message": "真准！易腐且笨重的农产品运输成本高昂，必须紧邻市场布局。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-10",
+      "question": "哪条土耳其海峡把伊斯坦布尔分为欧洲和亚洲两部分，并连接黑海与马尔马拉海？",
+      "answers": [
+        { "label": "博斯普鲁斯", "correct": true, "message": "答对了！博斯普鲁斯海峡与达达尼尔海峡共同构成土耳其海峡。" },
+        { "label": "直布罗陀", "correct": false, "message": "直布罗陀海峡连接地中海与大西洋。" },
+        { "label": "曼德海峡", "correct": false, "message": "曼德海峡连接红海与亚丁湾。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-11",
+      "question": "哪种冰川沉积地貌是呈流线型长条状的冰碛丘，且较陡的一端朝向冰川来向？",
+      "answers": [
+        { "label": "蛇形丘", "correct": false, "message": "蛇形丘是冰下融水河道沉积形成的蜿蜒砂砾脊。" },
+        { "label": "鼓丘", "correct": true, "message": "是的！鼓丘常在冰盖下方成群出现，形似“蛋篮”地形。" },
+        { "label": "冰碛", "correct": false, "message": "终碛或侧碛是冰川边缘推进堆积的无分选碎屑垄。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-12",
+      "question": "在伊曼纽尔·沃勒斯坦的世界体系理论中，各国在全球经济中如何分类？",
+      "answers": [
+        { "label": "一二三世界", "correct": false, "message": "第一/第二/第三世界是冷战时期的地缘政治划分，而非沃勒斯坦的经济体系。" },
+        { "label": "北南东", "correct": false, "message": "沃勒斯坦是按世界经济体中的功能分工划分，而非按指南针方向。" },
+        { "label": "核心半边外", "correct": true, "message": "答对了！核心、半边缘和边缘地区描述了全球生产中不平等的分工地位。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-13",
+      "question": "像中国桂林那样在热带喀斯特平原上拔地而起的陡峭锥状石灰岩孤峰群称为什么？",
+      "answers": [
+        { "label": "峰林", "correct": true, "message": "是的！塔状喀斯特（峰林/峰丛）是热带石灰岩长期溶蚀后留下的地貌。" },
+        { "label": "雅丹地貌", "correct": false, "message": "雅丹是干旱沙漠中由风力侵蚀雕琢出的土墩长脊。" },
+        { "label": "岛山", "correct": false, "message": "岛山通常是花岗岩或片麻岩构成的孤立岩穹，如乌鲁鲁。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-14",
+      "question": "柯本分类中哪个代码代表无明显干季、夏季温暖或炎热的湿润大陆性气候（如芝加哥）？",
+      "answers": [
+        { "label": "Af", "correct": false, "message": "“Af”表示热带雨林气候。" },
+        { "label": "Dfa", "correct": true, "message": "对啦！“D”为大陆性气候，“f”表示全年有降水，“a”表示夏季炎热。" },
+        { "label": "Cfb", "correct": false, "message": "“Cfb”表示温带海洋性气候，如伦敦或西雅图。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-15",
+      "question": "根据麦金德（Halford Mackinder）1904 年的地缘政治理论，控制哪个欧亚内陆区域就能主导全球？",
+      "answers": [
+        { "label": "边缘地带", "correct": false, "message": "边缘地带理论是后来尼古拉斯·斯皮克曼针对麦金德提出的。" },
+        { "label": "海洋带", "correct": false, "message": "海权理论主要属于阿尔弗雷德·赛耶·马汉。" },
+        { "label": "心脏地带", "correct": true, "message": "答对了！麦金德认为资源丰富的欧亚“心脏地带”不易受制于海上强权。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-16",
+      "question": "沿岸流搬运泥沙跨越海湾口沉积并几乎封闭出潟湖时，形成的海岸地貌叫什么？",
+      "answers": [
+        { "label": "湾口沙坝", "correct": true, "message": "是的！沙嘴一路延伸横跨海湾入口即形成湾口沙坝。" },
+        { "label": "海蚀柱", "correct": false, "message": "海蚀柱是海蚀拱桥坍塌后残余的孤立岩柱。" },
+        { "label": "峡湾", "correct": false, "message": "峡湾是被海水淹没的深切 U 形冰川谷。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-17",
+      "question": "在厄尔尼诺期间，赤道太平洋上空的哪一个大气环流圈会减弱或分裂？",
+      "answers": [
+        { "label": "极地环流", "correct": false, "message": "极地环流圈主要位于南北纬 60° 以上。" },
+        { "label": "沃克环流", "correct": true, "message": "真准！东西向的沃克环流会将对流中心反转并移向中东太平洋。" },
+        { "label": "费雷尔环流", "correct": false, "message": "费雷尔环流位于中纬度地区（30° 至 60°）。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-18",
+      "question": "地貌学中的“均衡回弹”（isostatic rebound）描述的是什么过程？",
+      "answers": [
+        { "label": "玄武岩喷发", "correct": false, "message": "玄武岩喷发属于火山喷出作用，而非地壳浮力回弹。" },
+        { "label": "沙丘移动", "correct": false, "message": "沙丘迁移属于风沙搬运作用。" },
+        { "label": "地壳回弹", "correct": true, "message": "答对了！沉重的更新世冰盖融化后，被压低的地壳岩石圈缓慢向上回弹抬升。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-19",
+      "question": "恩斯特·拉文斯坦（Ravenstein）的《人口迁移法则》总结了哪条类似重力模型的规律？",
+      "answers": [
+        { "label": "短距离迁移", "correct": true, "message": "是的！拉文斯坦发现大多数移民只做短距离迁移，且常呈阶梯式推进。" },
+        { "label": "极地拉力", "correct": false, "message": "人口迁移通常流向经济机会多的地区，而非高纬度极地。" },
+        { "label": "零回流", "correct": false, "message": "拉文斯坦特别指出每一股迁出流都会产生对应的回流。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-20",
+      "question": "陡峭山溪流出山口进入平坦谷地时，堆积形成的宽阔扇形砂砾堆积体叫什么？",
+      "answers": [
+        { "label": "天然堤", "correct": false, "message": "天然堤是成熟河漫滩河道两侧抬高的堤岸。" },
+        { "label": "冲积扇", "correct": true, "message": "答对了！坡度骤降使辫状山溪在山口卸下粗粒泥沙，形成扇形堆积。" },
+        { "label": "冰砾阜", "correct": false, "message": "冰砾阜是融化冰川留下的分层冰水堆积丘。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-21",
+      "question": "在中心地理论中，某种商品或服务的“服务范围”（range）指的是什么？",
+      "answers": [
+        { "label": "最小人口", "correct": false, "message": "维持商家生存所需的最小人口数量称为“门槛人口”（threshold）。" },
+        { "label": "利润率", "correct": false, "message": "利润率是会计指标，而非克里斯塔勒的空间变量。" },
+        { "label": "最大出行距", "correct": true, "message": "真准！服务范围是指消费者愿意为购买某种商品而前往的最大出行距离。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-22",
+      "question": "哪条主要海峡将西西里岛与意大利本土分隔开来？",
+      "answers": [
+        { "label": "墨西拿海峡", "correct": true, "message": "是的！狭窄的墨西拿海峡分隔了西西里岛与卡拉布里亚。" },
+        { "label": "奥特朗托", "correct": false, "message": "奥特朗托海峡分隔意大利东南部与阿尔巴尼亚。" },
+        { "label": "博尼法乔", "correct": false, "message": "博尼法乔海峡分隔科西嘉岛与撒丁岛。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-23",
+      "question": "当一块完整的岩土块体沿着弧形勺状滑动面向下滑动时，这种块体运动叫什么？",
+      "answers": [
+        { "label": "土壤蠕动", "correct": false, "message": "土壤蠕动是表层风化壳极其缓慢的顺坡下移。" },
+        { "label": "弧形滑塌", "correct": true, "message": "答对了！旋转滑塌（slump）会留下新月形陡坎和后倾的滑塌块体。" },
+        { "label": "岩崩", "correct": false, "message": "岩崩是岩块从陡崖脱离后自由坠落。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "geo-l5-24",
+      "question": "哪个柯本气候代码代表伦敦、温哥华和惠灵顿的气候（温和、全年湿润、夏季凉爽）？",
+      "answers": [
+        { "label": "BWh", "correct": false, "message": "“BWh”是如开罗或菲尼克斯那样的热带亚热带沙漠气候。" },
+        { "label": "Aw", "correct": false, "message": "“Aw”是冬季干燥的热带稀树草原气候。" },
+        { "label": "Cfb", "correct": true, "message": "是的！“Cfb”代表夏季凉爽的温带海洋性气候。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-25",
+      "statement": "根据位序-规模法则（Rank-Size Rule），城市体系中第三大城市的人口大约是最大城市人口的三分之一。",
+      "truth": true,
+      "explanation": "正确！齐夫的位序-规模法则指出，第 n 大城市的人口大约为首位城市人口的 1/n。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-26",
+      "statement": "厄尔尼诺通常会在秘鲁沿海引起严重干旱，并在澳大利亚全境引发强季风洪涝。",
+      "truth": false,
+      "explanation": "错误！厄尔尼诺通常会给秘鲁和厄瓜多尔沿海带来暴雨洪涝，却给澳大利亚东部和印度尼西亚带来干旱。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-27",
+      "statement": "钟乳石从洞穴顶部向下悬垂生长，而石笋从洞穴地面向上生长。",
+      "truth": true,
+      "explanation": "正确！两者都是滴落洞水中的碳酸钙沉淀形成的洞穴次生化学沉积物。"
+    },
+    {
+      "type": "true-false",
+      "id": "geo-l5-28",
+      "statement": "在阿尔弗雷德·韦伯的最小成本工业区位论中，增重型工业（如软饮料装瓶厂）倾向于布局在原料产地而不是消费市场附近。",
+      "truth": false,
+      "explanation": "错误！增重型（体积增大型）工业布局在市场附近，以避免长途运输大量额外加入的水和包装重量。"
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-29",
+      "question": "请将每种地貌分类为冰川地貌或喀斯特地貌。",
+      "categories": ["冰川地貌", "喀斯特"],
+      "items": [
+        { "id": "geo-l5-29-1", "label": "鼓丘", "category": "冰川地貌", "explanation": "鼓丘是移动冰盖下方塑造出的流线型冰碛丘。" },
+        { "id": "geo-l5-29-2", "label": "落水洞", "category": "喀斯特", "explanation": "落水洞（溶蚀漏斗）形成于可溶性基岩溶解并塌陷之处。" }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "geo-l5-30",
+      "question": "请将每条战略海峡分类为欧洲与中东或亚太地区。",
+      "categories": ["欧洲与中东", "亚太地区"],
+      "items": [
+        { "id": "geo-l5-30-1", "label": "霍尔木兹", "category": "欧洲与中东", "explanation": "霍尔木兹海峡位于中东的伊朗与阿曼、阿联酋之间。" },
+        { "id": "geo-l5-30-2", "label": "马六甲", "category": "亚太地区", "explanation": "马六甲海峡在东南亚连接印度洋与南海。" }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 import Phaser from 'phaser';
 import { INK, style } from '../ui/style';
+import { t } from '../i18n';
 import type { ChoiceQuestion } from '../systems/questionPlan';
 import type { WorldScene } from '../scenes/WorldScene';
 
 export function createPlatforms(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(question.question, index, 'Climb the sliding steps and stand on the correct answer.');
+  const msg = this.questionHeader(question.question, index, t('hintPlatforms'));
   if (!this.textures.exists('answer-platform')) {
     const g = this.add.graphics();
     g.fillStyle(0x346b79).fillRoundedRect(0, 0, 140, 32, 8).lineStyle(4, INK).strokeRoundedRect(2, 2, 136, 28, 8);

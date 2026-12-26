@@ -1,0 +1,3022 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-01",
+      "question": "Which bright star lights up our daytime sky and keeps Earth warm?",
+      "answers": [
+        {
+          "label": "The Sun",
+          "correct": true,
+          "message": "Yes! The Sun is a star that gives Earth light and warmth every day."
+        },
+        {
+          "label": "The Moon",
+          "correct": false,
+          "message": "The Moon reflects sunlight at night and does not make its own heat."
+        },
+        {
+          "label": "A cloud",
+          "correct": false,
+          "message": "Clouds are made of tiny water drops and can actually block sunlight."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-02",
+      "question": "Which part of a plant grows underground and drinks up water?",
+      "answers": [
+        {
+          "label": "Leaves",
+          "correct": false,
+          "message": "Leaves catch sunlight above the ground to help make food."
+        },
+        {
+          "label": "Roots",
+          "correct": true,
+          "message": "Correct! Roots hold the plant in the soil and absorb water."
+        },
+        {
+          "label": "Petals",
+          "correct": false,
+          "message": "Petals are the colorful parts of a flower above the ground."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-03",
+      "question": "Which sense organ do you use to hear a bird singing?",
+      "answers": [
+        {
+          "label": "Eyes",
+          "correct": false,
+          "message": "Eyes are for seeing shapes and colors, not hearing sounds."
+        },
+        {
+          "label": "Nose",
+          "correct": false,
+          "message": "Your nose is for smelling scents in the air."
+        },
+        {
+          "label": "Ears",
+          "correct": true,
+          "message": "Right! Ears catch sound waves so you can hear."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-04",
+      "question": "What happens to an ice cube when it gets warm?",
+      "answers": [
+        {
+          "label": "It melts",
+          "correct": true,
+          "message": "Yes! Heat turns solid ice into liquid water."
+        },
+        {
+          "label": "It freezes",
+          "correct": false,
+          "message": "Freezing happens when liquid water gets very cold, not warm."
+        },
+        {
+          "label": "It sprouts",
+          "correct": false,
+          "message": "Seeds sprout into plants, while ice is frozen water."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-05",
+      "question": "Which animal breathes underwater using gills?",
+      "answers": [
+        {
+          "label": "Rabbit",
+          "correct": false,
+          "message": "Rabbits live on land and breathe air with lungs."
+        },
+        {
+          "label": "Goldfish",
+          "correct": true,
+          "message": "Spot on! Goldfish use gills to take oxygen from water."
+        },
+        {
+          "label": "Sparrow",
+          "correct": false,
+          "message": "Sparrows are birds that breathe air using lungs."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-06",
+      "question": "Which type of weather brings frozen white flakes falling from clouds?",
+      "answers": [
+        {
+          "label": "Snow",
+          "correct": true,
+          "message": "Correct! Snow falls as tiny ice crystals when the air is freezing."
+        },
+        {
+          "label": "Wind",
+          "correct": false,
+          "message": "Wind is moving air, not falling ice crystals."
+        },
+        {
+          "label": "Rain",
+          "correct": false,
+          "message": "Rain is liquid water drops falling when the air is warmer."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-07",
+      "question": "Which sense lets you tell if a rock feels rough or smooth?",
+      "answers": [
+        {
+          "label": "Taste",
+          "correct": false,
+          "message": "Taste tells you flavors like sweet or sour on your tongue."
+        },
+        {
+          "label": "Touch",
+          "correct": true,
+          "message": "Yes! Your skin uses the sense of touch to feel textures."
+        },
+        {
+          "label": "Smell",
+          "correct": false,
+          "message": "Smell detects odors through your nose."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-08",
+      "question": "Which of these is a liquid you can pour into a cup?",
+      "answers": [
+        {
+          "label": "Wooden block",
+          "correct": false,
+          "message": "A wooden block is a solid that keeps its own shape."
+        },
+        {
+          "label": "Pebble",
+          "correct": false,
+          "message": "A pebble is a hard solid rock."
+        },
+        {
+          "label": "Milk",
+          "correct": true,
+          "message": "Correct! Milk is a liquid that flows and takes the shape of its cup."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-09",
+      "question": "What do green leaves need from the sky to help a plant grow?",
+      "answers": [
+        {
+          "label": "Sunlight",
+          "correct": true,
+          "message": "Yes! Plants use sunlight to make the food they need to grow."
+        },
+        {
+          "label": "Moonlight",
+          "correct": false,
+          "message": "Moonlight is too faint for plants to make their food."
+        },
+        {
+          "label": "Snowflakes",
+          "correct": false,
+          "message": "Snowflakes are frozen water and do not power leaf food-making."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-10",
+      "question": "Which animal hatches from an egg and has feathers?",
+      "answers": [
+        {
+          "label": "Puppy",
+          "correct": false,
+          "message": "Puppies are mammals born live and covered in fur."
+        },
+        {
+          "label": "Duckling",
+          "correct": true,
+          "message": "Right! Ducklings are birds that hatch from eggs with soft feathers."
+        },
+        {
+          "label": "Kitten",
+          "correct": false,
+          "message": "Kittens are furry mammals that do not hatch from eggs."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-11",
+      "question": "What causes daytime and nighttime on Earth?",
+      "answers": [
+        {
+          "label": "Clouds moving",
+          "correct": false,
+          "message": "Clouds can shade the sky, but they do not create day and night."
+        },
+        {
+          "label": "Wind blowing",
+          "correct": false,
+          "message": "Wind moves air around, not the Sun's light on Earth."
+        },
+        {
+          "label": "Earth spinning",
+          "correct": true,
+          "message": "Correct! As Earth spins, one side faces the Sun for day and the other faces away for night."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-12",
+      "question": "Which drink would feel coldest on your tongue?",
+      "answers": [
+        {
+          "label": "Hot cocoa",
+          "correct": false,
+          "message": "Hot cocoa is warmed up, not cold."
+        },
+        {
+          "label": "Iced water",
+          "correct": true,
+          "message": "Yes! Ice cools the water down to a very low temperature."
+        },
+        {
+          "label": "Warm soup",
+          "correct": false,
+          "message": "Soup is usually served warm or hot."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-13",
+      "question": "Which part of a plant holds up the leaves and flowers?",
+      "answers": [
+        {
+          "label": "Stem",
+          "correct": true,
+          "message": "Great job! The stem supports the plant and carries water upward."
+        },
+        {
+          "label": "Seed",
+          "correct": false,
+          "message": "A seed grows into a new plant, rather than holding up the leaves."
+        },
+        {
+          "label": "Soil",
+          "correct": false,
+          "message": "Soil is the dirt the plant grows in, not a part of the plant."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-14",
+      "question": "Which sense helps you notice the sweet scent of a flower?",
+      "answers": [
+        {
+          "label": "Hearing",
+          "correct": false,
+          "message": "Hearing is for sounds, not scents."
+        },
+        {
+          "label": "Smell",
+          "correct": true,
+          "message": "Yes! Your nose senses smells floating in the air."
+        },
+        {
+          "label": "Sight",
+          "correct": false,
+          "message": "Sight lets you see a flower's colors, not smell its scent."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-15",
+      "question": "Which of these is a solid object that keeps its own shape?",
+      "answers": [
+        {
+          "label": "Apple juice",
+          "correct": false,
+          "message": "Apple juice is a liquid that splashes and flows."
+        },
+        {
+          "label": "Rainwater",
+          "correct": false,
+          "message": "Rainwater is a liquid."
+        },
+        {
+          "label": "Spoon",
+          "correct": true,
+          "message": "Correct! A spoon is a solid because it holds its shape."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-16",
+      "question": "Which animal moves by hopping on strong back legs?",
+      "answers": [
+        {
+          "label": "Frog",
+          "correct": true,
+          "message": "Yes! Frogs use powerful hind legs to leap."
+        },
+        {
+          "label": "Snail",
+          "correct": false,
+          "message": "Snails glide slowly on one muscular foot."
+        },
+        {
+          "label": "Worm",
+          "correct": false,
+          "message": "Earthworms wiggle and crawl through soil."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-17",
+      "question": "What do you see in the sky after rain when sunlight shines through water drops?",
+      "answers": [
+        {
+          "label": "Blizzard",
+          "correct": false,
+          "message": "A blizzard is a heavy, windy snowstorm."
+        },
+        {
+          "label": "Rainbow",
+          "correct": true,
+          "message": "Right! Raindrops bend sunlight into a colorful rainbow."
+        },
+        {
+          "label": "Fog",
+          "correct": false,
+          "message": "Fog is a low cloud near the ground, not an arch of colors."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-18",
+      "question": "What is inside an apple that can grow into a new apple tree?",
+      "answers": [
+        {
+          "label": "Juice",
+          "correct": false,
+          "message": "Juice is the sweet liquid inside the fruit, not the starter for a tree."
+        },
+        {
+          "label": "Skin",
+          "correct": false,
+          "message": "The skin protects the outside of the apple."
+        },
+        {
+          "label": "Seeds",
+          "correct": true,
+          "message": "Yes! Seeds can sprout and grow into new trees."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-19",
+      "question": "Which season is usually the hottest time of the year?",
+      "answers": [
+        {
+          "label": "Summer",
+          "correct": true,
+          "message": "Correct! Summer brings the warmest days and longest sunlight."
+        },
+        {
+          "label": "Winter",
+          "correct": false,
+          "message": "Winter is the coldest season."
+        },
+        {
+          "label": "Autumn",
+          "correct": false,
+          "message": "Autumn is when the weather cools down after summer."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-20",
+      "question": "Which sense organ helps you see the color of a ladybug?",
+      "answers": [
+        {
+          "label": "Tongue",
+          "correct": false,
+          "message": "Your tongue is for tasting food."
+        },
+        {
+          "label": "Eyes",
+          "correct": true,
+          "message": "Yes! Eyes take in light so you can see colors and shapes."
+        },
+        {
+          "label": "Hands",
+          "correct": false,
+          "message": "Hands feel texture and temperature, not color."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-21",
+      "question": "Which animal is awake mostly at night?",
+      "answers": [
+        {
+          "label": "Butterfly",
+          "correct": false,
+          "message": "Most butterflies fly and visit flowers during the warm daytime."
+        },
+        {
+          "label": "Robin",
+          "correct": false,
+          "message": "Robins look for worms and sing during the day."
+        },
+        {
+          "label": "Owl",
+          "correct": true,
+          "message": "Spot on! Owls have big eyes and sharp hearing for hunting at night."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-22",
+      "question": "What happens when you put liquid water into a freezer?",
+      "answers": [
+        {
+          "label": "It turns solid",
+          "correct": true,
+          "message": "Yes! Freezing cools water until it becomes solid ice."
+        },
+        {
+          "label": "It boils",
+          "correct": false,
+          "message": "Boiling happens when water gets very hot, not freezing cold."
+        },
+        {
+          "label": "It turns green",
+          "correct": false,
+          "message": "Freezing changes water's state, not its color."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-23",
+      "question": "Which living thing needs food and water to stay alive?",
+      "answers": [
+        {
+          "label": "Toy truck",
+          "correct": false,
+          "message": "A toy truck is nonliving and does not eat or drink."
+        },
+        {
+          "label": "Dog",
+          "correct": true,
+          "message": "Correct! Dogs are living animals that need food and water."
+        },
+        {
+          "label": "Rock",
+          "correct": false,
+          "message": "Rocks are nonliving and never grow or eat."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-24",
+      "question": "Which of these gives off heat to warm up a room?",
+      "answers": [
+        {
+          "label": "Snowball",
+          "correct": false,
+          "message": "A snowball is very cold and melts in a warm room."
+        },
+        {
+          "label": "Ice pop",
+          "correct": false,
+          "message": "An ice pop is frozen and feels cold."
+        },
+        {
+          "label": "Campfire",
+          "correct": true,
+          "message": "Yes! Burning wood in a campfire gives off light and heat."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-25",
+      "statement": "Plants are living things that can grow taller over time.",
+      "truth": true,
+      "explanation": "Plants are alive: they take in water, sunlight, and air to grow and make seeds."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-26",
+      "statement": "A solid brick flows and changes shape like water when poured.",
+      "truth": false,
+      "explanation": "Solids keep their own shape, whereas liquids flow to fit their container."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-27",
+      "statement": "You use your tongue to taste whether a lemon is sour.",
+      "truth": true,
+      "explanation": "Taste buds on your tongue detect flavors such as sour, sweet, salty, and bitter."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-28",
+      "statement": "The Sun disappears forever every night.",
+      "truth": false,
+      "explanation": "The Sun keeps shining, but your side of Earth spins away from it at night."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-29",
+      "question": "Sort each item as a solid or a liquid.",
+      "categories": [
+        "Solid",
+        "Liquid"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-29-a",
+          "label": "Pencil",
+          "category": "Solid",
+          "explanation": "A pencil is a solid because it holds its own shape."
+        },
+        {
+          "id": "sci-l1-29-b",
+          "label": "Orange juice",
+          "category": "Liquid",
+          "explanation": "Orange juice is a liquid because it can be poured and flows."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-30",
+      "question": "Sort each item as living or nonliving.",
+      "categories": [
+        "Living",
+        "Nonliving"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-30-a",
+          "label": "Oak tree",
+          "category": "Living",
+          "explanation": "An oak tree grows, uses sunlight and water, and makes acorns."
+        },
+        {
+          "id": "sci-l1-30-b",
+          "label": "Glass marble",
+          "category": "Nonliving",
+          "explanation": "A glass marble does not breathe, grow, or need food."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-01",
+      "question": "Which planet in our solar system is closest to the Sun?",
+      "answers": [
+        {
+          "label": "Mercury",
+          "correct": true,
+          "message": "Correct! Mercury is the innermost planet orbiting closest to the Sun."
+        },
+        {
+          "label": "Mars",
+          "correct": false,
+          "message": "Mars is the fourth planet from the Sun, farther out than Earth."
+        },
+        {
+          "label": "Saturn",
+          "correct": false,
+          "message": "Saturn is a distant gas giant with bright rings."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-02",
+      "question": "In a food chain, what do we call a living thing that makes its own food using sunlight?",
+      "answers": [
+        {
+          "label": "Predator",
+          "correct": false,
+          "message": "A predator hunts and eats other animals."
+        },
+        {
+          "label": "Producer",
+          "correct": true,
+          "message": "Yes! Plants are producers because they produce food from sunlight."
+        },
+        {
+          "label": "Scavenger",
+          "correct": false,
+          "message": "Scavengers feed on animals that have already died."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-03",
+      "question": "Which state of matter spreads out to fill the entire container it is in?",
+      "answers": [
+        {
+          "label": "Solid",
+          "correct": false,
+          "message": "A solid keeps a fixed shape and volume."
+        },
+        {
+          "label": "Liquid",
+          "correct": false,
+          "message": "A liquid takes the shape of the bottom of a container, keeping its volume."
+        },
+        {
+          "label": "Gas",
+          "correct": true,
+          "message": "Right! Gas particles move freely and expand to fill the whole space."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-04",
+      "question": "What happens when the north pole of one magnet meets the south pole of another?",
+      "answers": [
+        {
+          "label": "They attract",
+          "correct": true,
+          "message": "Correct! Opposite magnetic poles pull toward each other."
+        },
+        {
+          "label": "They repel",
+          "correct": false,
+          "message": "Only like poles, such as north and north, push each other away."
+        },
+        {
+          "label": "They melt",
+          "correct": false,
+          "message": "Magnets pull or push without melting."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-05",
+      "question": "Which human body organ pumps blood all through your blood vessels?",
+      "answers": [
+        {
+          "label": "Stomach",
+          "correct": false,
+          "message": "The stomach breaks down food during digestion."
+        },
+        {
+          "label": "Heart",
+          "correct": true,
+          "message": "Yes! Your heart is a strong muscle that pumps blood around your body."
+        },
+        {
+          "label": "Lung",
+          "correct": false,
+          "message": "Your lungs bring oxygen into the body when you breathe."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-06",
+      "question": "In a butterfly's life cycle, what comes right after the caterpillar stage?",
+      "answers": [
+        {
+          "label": "Egg",
+          "correct": false,
+          "message": "The egg is the first stage before the caterpillar hatches."
+        },
+        {
+          "label": "Adult moth",
+          "correct": false,
+          "message": "A butterfly caterpillar becomes an adult butterfly, not a moth."
+        },
+        {
+          "label": "Chrysalis",
+          "correct": true,
+          "message": "Correct! Inside the chrysalis (pupa), the caterpillar transforms into a butterfly."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-07",
+      "question": "Which habitat is very dry, gets little rain, and has plants like cacti?",
+      "answers": [
+        {
+          "label": "Desert",
+          "correct": true,
+          "message": "Yes! Deserts receive very little rainfall, and cacti store water inside their stems."
+        },
+        {
+          "label": "Rainforest",
+          "correct": false,
+          "message": "Rainforests are warm and very wet, with heavy rainfall."
+        },
+        {
+          "label": "Coral reef",
+          "correct": false,
+          "message": "Coral reefs are underwater ocean habitats."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-08",
+      "question": "Which metal is strongly pulled by a magnet?",
+      "answers": [
+        {
+          "label": "Aluminum",
+          "correct": false,
+          "message": "Aluminum is a metal, but ordinary magnets do not stick to it."
+        },
+        {
+          "label": "Iron",
+          "correct": true,
+          "message": "Right! Iron, steel, nickel, and cobalt are magnetic metals."
+        },
+        {
+          "label": "Copper",
+          "correct": false,
+          "message": "Copper pennies and wires are not pulled by a bar magnet."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-09",
+      "question": "What do we call an animal that eats only plants?",
+      "answers": [
+        {
+          "label": "Carnivore",
+          "correct": false,
+          "message": "Carnivores eat other animals."
+        },
+        {
+          "label": "Omnivore",
+          "correct": false,
+          "message": "Omnivores eat both plants and animals."
+        },
+        {
+          "label": "Herbivore",
+          "correct": true,
+          "message": "Correct! Herbivores like deer and rabbits eat only plants."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-10",
+      "question": "What is it called when liquid water warms up and turns into water vapor?",
+      "answers": [
+        {
+          "label": "Evaporation",
+          "correct": true,
+          "message": "Yes! Evaporation changes liquid water into an invisible gas called water vapor."
+        },
+        {
+          "label": "Condensation",
+          "correct": false,
+          "message": "Condensation is when water vapor cools back into liquid droplets."
+        },
+        {
+          "label": "Freezing",
+          "correct": false,
+          "message": "Freezing turns liquid water into solid ice."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-11",
+      "question": "Which planet is famous for its wide, bright rings made of ice and rock?",
+      "answers": [
+        {
+          "label": "Venus",
+          "correct": false,
+          "message": "Venus is a rocky planet wrapped in thick clouds, with no rings."
+        },
+        {
+          "label": "Saturn",
+          "correct": true,
+          "message": "Spot on! Saturn has the largest and brightest ring system in our solar system."
+        },
+        {
+          "label": "Mars",
+          "correct": false,
+          "message": "Mars is the red planet and does not have rings."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-12",
+      "question": "Which organs inside your chest take in oxygen when you inhale?",
+      "answers": [
+        {
+          "label": "Kidneys",
+          "correct": false,
+          "message": "Kidneys filter waste from your blood."
+        },
+        {
+          "label": "Bones",
+          "correct": false,
+          "message": "Bones support your body and protect organs, like the ribcage around your chest."
+        },
+        {
+          "label": "Lungs",
+          "correct": true,
+          "message": "Correct! Your lungs bring oxygen from the air into your blood."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-13",
+      "question": "What do mushrooms and earthworms do in a forest food chain?",
+      "answers": [
+        {
+          "label": "Decompose waste",
+          "correct": true,
+          "message": "Yes! Decomposers break down dead leaves and wood into rich soil."
+        },
+        {
+          "label": "Make sunlight",
+          "correct": false,
+          "message": "Only stars like the Sun produce sunlight."
+        },
+        {
+          "label": "Freeze water",
+          "correct": false,
+          "message": "Decomposers recycle nutrients rather than freezing water."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-14",
+      "question": "What is a young frog called when it hatches in water with a tail and gills?",
+      "answers": [
+        {
+          "label": "Larva",
+          "correct": false,
+          "message": "Insect babies like caterpillars are called larvae, while young frogs have a special name."
+        },
+        {
+          "label": "Tadpole",
+          "correct": true,
+          "message": "Right! A tadpole swims with a tail before growing legs and lungs."
+        },
+        {
+          "label": "Pup",
+          "correct": false,
+          "message": "Pups are young dogs, seals, or bats."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-15",
+      "question": "How long does it take Earth to make one full trip around the Sun?",
+      "answers": [
+        {
+          "label": "One day",
+          "correct": false,
+          "message": "One day is how long Earth takes to spin once on its axis."
+        },
+        {
+          "label": "One month",
+          "correct": false,
+          "message": "About one month is the time it takes the Moon to orbit Earth."
+        },
+        {
+          "label": "One year",
+          "correct": true,
+          "message": "Correct! Earth takes about 365 days, or one year, to orbit the Sun."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-16",
+      "question": "Which body system supports your body and protects soft organs like your brain?",
+      "answers": [
+        {
+          "label": "Skeletal system",
+          "correct": true,
+          "message": "Yes! Your bones form the skeleton that holds you up and shields organs."
+        },
+        {
+          "label": "Digestive system",
+          "correct": false,
+          "message": "The digestive system breaks down food for energy."
+        },
+        {
+          "label": "Respiratory system",
+          "correct": false,
+          "message": "The respiratory system handles breathing air in and out."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-17",
+      "question": "Why does a polar bear have thick white fur and a layer of fat?",
+      "answers": [
+        {
+          "label": "Desert heat",
+          "correct": false,
+          "message": "Thick fur and fat would make an animal overheat in a hot desert."
+        },
+        {
+          "label": "Arctic cold",
+          "correct": true,
+          "message": "Spot on! Thick fur and blubber trap body heat in freezing Arctic habitats."
+        },
+        {
+          "label": "Deep caves",
+          "correct": false,
+          "message": "Polar bears live on Arctic sea ice, not inside deep caves."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-18",
+      "question": "What forms on the outside of a cold glass of water on a humid day?",
+      "answers": [
+        {
+          "label": "Frost crystals",
+          "correct": false,
+          "message": "Frost only forms when temperatures drop below freezing."
+        },
+        {
+          "label": "Steam bubbles",
+          "correct": false,
+          "message": "Steam bubbles form when water boils from heat."
+        },
+        {
+          "label": "Condensation",
+          "correct": true,
+          "message": "Correct! Warm water vapor in the air cools on the glass and turns into liquid drops."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-19",
+      "question": "Which planet is the largest in our solar system?",
+      "answers": [
+        {
+          "label": "Jupiter",
+          "correct": true,
+          "message": "Yes! Jupiter is a giant planet bigger than all the other planets combined."
+        },
+        {
+          "label": "Earth",
+          "correct": false,
+          "message": "Earth is a medium-sized rocky planet, much smaller than the gas giants."
+        },
+        {
+          "label": "Neptune",
+          "correct": false,
+          "message": "Neptune is large, but Jupiter is much bigger."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-20",
+      "question": "In a compass, why does the needle point toward the north?",
+      "answers": [
+        {
+          "label": "Sunlight",
+          "correct": false,
+          "message": "Sunlight does not steer a compass needle."
+        },
+        {
+          "label": "Earth's magnetism",
+          "correct": true,
+          "message": "Right! Earth acts like a giant magnet that aligns the magnetized needle."
+        },
+        {
+          "label": "Ocean waves",
+          "correct": false,
+          "message": "A compass works on land far from any ocean."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-21",
+      "question": "Which part of the human body sends messages along nerves to control movement and thinking?",
+      "answers": [
+        {
+          "label": "Liver",
+          "correct": false,
+          "message": "The liver cleans blood and helps with digestion."
+        },
+        {
+          "label": "Ribs",
+          "correct": false,
+          "message": "Ribs are bones protecting your heart and lungs."
+        },
+        {
+          "label": "Brain",
+          "correct": true,
+          "message": "Correct! The brain is the control center of the nervous system."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-22",
+      "question": "In the food chain Grass → Rabbit → Fox, which animal is the predator of the rabbit?",
+      "answers": [
+        {
+          "label": "Fox",
+          "correct": true,
+          "message": "Yes! The fox hunts and eats the rabbit."
+        },
+        {
+          "label": "Grass",
+          "correct": false,
+          "message": "Grass is a plant producer eaten by the rabbit."
+        },
+        {
+          "label": "Rabbit",
+          "correct": false,
+          "message": "The rabbit is the prey of the fox in this food chain."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-23",
+      "question": "How do oak trees make new oak trees?",
+      "answers": [
+        {
+          "label": "Laying eggs",
+          "correct": false,
+          "message": "Animals like birds and reptiles lay eggs, not trees."
+        },
+        {
+          "label": "Planting acorns",
+          "correct": true,
+          "message": "Right! An acorn is a seed that can germinate into a seedling."
+        },
+        {
+          "label": "Spinning cocoons",
+          "correct": false,
+          "message": "Insects like moth caterpillars spin cocoons."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-24",
+      "question": "Which habitat has salty water and covers most of Earth's surface?",
+      "answers": [
+        {
+          "label": "Pond",
+          "correct": false,
+          "message": "A pond is a small body of freshwater."
+        },
+        {
+          "label": "Tundra",
+          "correct": false,
+          "message": "Tundra is cold, treeless land near the poles."
+        },
+        {
+          "label": "Ocean",
+          "correct": true,
+          "message": "Correct! Oceans hold saltwater and cover over two-thirds of Earth."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-25",
+      "statement": "Two north poles of magnets will push away from each other.",
+      "truth": true,
+      "explanation": "Like magnetic poles (north-north or south-south) repel each other."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-26",
+      "statement": "The Moon gives off its own light just like the Sun.",
+      "truth": false,
+      "explanation": "The Moon does not shine on its own; we see it because sunlight bounces off its surface."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-27",
+      "statement": "Water can exist on Earth as a solid, a liquid, and a gas.",
+      "truth": true,
+      "explanation": "Ice is solid water, drinking water is liquid, and water vapor is a gas."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-28",
+      "statement": "Muscles pull on bones to help your body move.",
+      "truth": true,
+      "explanation": "Skeletal muscles contract and pull on bones across joints to create movement."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-29",
+      "question": "Sort each material by whether a magnet attracts it.",
+      "categories": [
+        "Magnetic",
+        "Nonmagnetic"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-29-a",
+          "label": "Steel paperclip",
+          "category": "Magnetic",
+          "explanation": "Steel contains iron, so a magnet attracts a steel paperclip."
+        },
+        {
+          "id": "sci-l2-29-b",
+          "label": "Plastic ruler",
+          "category": "Nonmagnetic",
+          "explanation": "Plastic does not contain magnetic metals and is not pulled by magnets."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-30",
+      "question": "Sort each living thing by its role in a food chain.",
+      "categories": [
+        "Producer",
+        "Consumer"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-30-a",
+          "label": "Sunflowers",
+          "category": "Producer",
+          "explanation": "Sunflowers use sunlight to make their own food, so they are producers."
+        },
+        {
+          "id": "sci-l2-30-b",
+          "label": "Grasshopper",
+          "category": "Consumer",
+          "explanation": "Grasshoppers eat plants instead of making their own food, so they are consumers."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-01",
+      "question": "Which subatomic particle carries a negative electric charge?",
+      "answers": [
+        {
+          "label": "Electron",
+          "correct": true,
+          "message": "Correct! Electrons are negatively charged particles moving around the nucleus."
+        },
+        {
+          "label": "Proton",
+          "correct": false,
+          "message": "Protons carry a positive charge inside the nucleus."
+        },
+        {
+          "label": "Neutron",
+          "correct": false,
+          "message": "Neutrons have no electric charge (they are neutral)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-02",
+      "question": "On the pH scale, what number represents pure neutral water at 25 °C?",
+      "answers": [
+        {
+          "label": "pH 1",
+          "correct": false,
+          "message": "A pH of 1 indicates a very strong acid."
+        },
+        {
+          "label": "pH 7",
+          "correct": true,
+          "message": "Yes! pH 7 is neutral—neither acidic nor basic."
+        },
+        {
+          "label": "pH 14",
+          "correct": false,
+          "message": "A pH of 14 indicates a very strong base."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-03",
+      "question": "Which green pigment inside chloroplasts captures light energy for photosynthesis?",
+      "answers": [
+        {
+          "label": "Hemoglobin",
+          "correct": false,
+          "message": "Hemoglobin carries oxygen in red blood cells."
+        },
+        {
+          "label": "Keratin",
+          "correct": false,
+          "message": "Keratin is a structural protein found in hair and nails."
+        },
+        {
+          "label": "Chlorophyll",
+          "correct": true,
+          "message": "Spot on! Chlorophyll absorbs sunlight to power photosynthesis."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-04",
+      "question": "Which cell part controls what enters and leaves the cell?",
+      "answers": [
+        {
+          "label": "Cell membrane",
+          "correct": true,
+          "message": "Correct! The cell membrane acts as a selective barrier around the cell."
+        },
+        {
+          "label": "Mitochondrion",
+          "correct": false,
+          "message": "Mitochondria release energy from food molecules."
+        },
+        {
+          "label": "Ribosome",
+          "correct": false,
+          "message": "Ribosomes build proteins inside the cell."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-05",
+      "question": "Which force pulls objects with mass toward the center of the Earth?",
+      "answers": [
+        {
+          "label": "Friction",
+          "correct": false,
+          "message": "Friction opposes sliding motion between touching surfaces."
+        },
+        {
+          "label": "Gravity",
+          "correct": true,
+          "message": "Yes! Gravity is the attractive force between objects with mass."
+        },
+        {
+          "label": "Buoyancy",
+          "correct": false,
+          "message": "Buoyancy is the upward force exerted by a fluid."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-06",
+      "question": "In an electric circuit, what kind of material lets electric current flow easily?",
+      "answers": [
+        {
+          "label": "Insulator",
+          "correct": false,
+          "message": "Insulators like rubber and plastic resist the flow of electric current."
+        },
+        {
+          "label": "Resistor",
+          "correct": false,
+          "message": "A resistor slows down current rather than letting it flow freely."
+        },
+        {
+          "label": "Conductor",
+          "correct": true,
+          "message": "Right! Conductors like copper allow electrons to move easily."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-07",
+      "question": "What determines which chemical element an atom belongs to?",
+      "answers": [
+        {
+          "label": "Proton count",
+          "correct": true,
+          "message": "Correct! The atomic number equals the number of protons and defines the element."
+        },
+        {
+          "label": "Atom size",
+          "correct": false,
+          "message": "Atomic size changes with electron shells and charge, not element identity."
+        },
+        {
+          "label": "Temperature",
+          "correct": false,
+          "message": "Temperature measures particle motion, not the type of element."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-08",
+      "question": "Which gas do plants take in from the air to build sugar during photosynthesis?",
+      "answers": [
+        {
+          "label": "Nitrogen",
+          "correct": false,
+          "message": "Nitrogen makes up most of the air, but plants cannot use it directly in photosynthesis."
+        },
+        {
+          "label": "Carbon dioxide",
+          "correct": true,
+          "message": "Yes! Plants combine carbon dioxide and water using light energy to make glucose."
+        },
+        {
+          "label": "Argon",
+          "correct": false,
+          "message": "Argon is an unreactive gas that plants do not use."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-09",
+      "question": "Which organelle contains a plant or animal cell's DNA and directs cell activities?",
+      "answers": [
+        {
+          "label": "Vacuole",
+          "correct": false,
+          "message": "Vacuoles store water, nutrients, or waste."
+        },
+        {
+          "label": "Cytoplasm",
+          "correct": false,
+          "message": "Cytoplasm is the jelly-like fluid filling the cell."
+        },
+        {
+          "label": "Nucleus",
+          "correct": true,
+          "message": "Correct! In eukaryotic cells, the nucleus holds genetic material and coordinates cell functions."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-10",
+      "question": "Lemon juice has a pH around 2. What kind of substance is lemon juice?",
+      "answers": [
+        {
+          "label": "An acid",
+          "correct": true,
+          "message": "Yes! Substances with a pH below 7 are acidic."
+        },
+        {
+          "label": "A base",
+          "correct": false,
+          "message": "Bases have a pH greater than 7."
+        },
+        {
+          "label": "A metal",
+          "correct": false,
+          "message": "Metals are solid elements like iron or copper, not pH 2 solutions."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-11",
+      "question": "What happens in a series circuit with two bulbs if one bulb is unscrewed?",
+      "answers": [
+        {
+          "label": "Both stay lit",
+          "correct": false,
+          "message": "In a series circuit, there is only one path for current."
+        },
+        {
+          "label": "Both go out",
+          "correct": true,
+          "message": "Right! Removing one bulb breaks the single path, stopping current to both."
+        },
+        {
+          "label": "One gets brighter",
+          "correct": false,
+          "message": "An open circuit stops current completely instead of making a bulb brighter."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-12",
+      "question": "In an ecosystem, which of these is an abiotic (nonliving) factor?",
+      "answers": [
+        {
+          "label": "Oak tree",
+          "correct": false,
+          "message": "An oak tree is a living biotic factor."
+        },
+        {
+          "label": "Bacteria",
+          "correct": false,
+          "message": "Bacteria are living microorganisms, so they are biotic."
+        },
+        {
+          "label": "Sunlight",
+          "correct": true,
+          "message": "Correct! Sunlight, water, rocks, and temperature are abiotic factors."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-13",
+      "question": "Which structure is found in plant cells for rigid support, but NOT in animal cells?",
+      "answers": [
+        {
+          "label": "Cell wall",
+          "correct": true,
+          "message": "Yes! Plant cells have a rigid cell wall made of cellulose outside the cell membrane."
+        },
+        {
+          "label": "Cell membrane",
+          "correct": false,
+          "message": "Both plant and animal cells have a cell membrane."
+        },
+        {
+          "label": "Nucleus",
+          "correct": false,
+          "message": "Both plant and animal cells have a nucleus."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-14",
+      "question": "What is the standard SI unit used to measure force?",
+      "answers": [
+        {
+          "label": "Watt",
+          "correct": false,
+          "message": "The watt measures power, or energy used per second."
+        },
+        {
+          "label": "Newton",
+          "correct": true,
+          "message": "Spot on! Force is measured in newtons (N)."
+        },
+        {
+          "label": "Volt",
+          "correct": false,
+          "message": "The volt measures electric potential difference."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-15",
+      "question": "Which element has the chemical symbol O and is needed for human breathing?",
+      "answers": [
+        {
+          "label": "Gold",
+          "correct": false,
+          "message": "Gold has the symbol Au."
+        },
+        {
+          "label": "Osmium",
+          "correct": false,
+          "message": "Osmium is a dense metal with the symbol Os."
+        },
+        {
+          "label": "Oxygen",
+          "correct": true,
+          "message": "Correct! Oxygen has the symbol O and makes up about 21% of Earth's air."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-16",
+      "question": "What happens when a book rests motionless on a table?",
+      "answers": [
+        {
+          "label": "Forces are balanced",
+          "correct": true,
+          "message": "Yes! Gravity pulls down while the table pushes up with equal force."
+        },
+        {
+          "label": "Gravity turns off",
+          "correct": false,
+          "message": "Gravity still pulls the book downward; the table just supports it."
+        },
+        {
+          "label": "Mass disappears",
+          "correct": false,
+          "message": "The book's mass stays the same."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-17",
+      "question": "What gas is released into the air as a byproduct of photosynthesis?",
+      "answers": [
+        {
+          "label": "Helium",
+          "correct": false,
+          "message": "Plants do not produce helium."
+        },
+        {
+          "label": "Oxygen",
+          "correct": true,
+          "message": "Right! Plants release oxygen gas when splitting water during photosynthesis."
+        },
+        {
+          "label": "Methane",
+          "correct": false,
+          "message": "Methane is not released by photosynthesis."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-18",
+      "question": "What is the tight central core of an atom containing protons and neutrons called?",
+      "answers": [
+        {
+          "label": "Orbital",
+          "correct": false,
+          "message": "Orbitals are regions around the core where electrons are likely found."
+        },
+        {
+          "label": "Molecule",
+          "correct": false,
+          "message": "A molecule is two or more atoms bonded together."
+        },
+        {
+          "label": "Nucleus",
+          "correct": true,
+          "message": "Correct! Nearly all of an atom's mass is packed in the nucleus."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-19",
+      "question": "If blue litmus paper turns red when dipped in a liquid, what does it show?",
+      "answers": [
+        {
+          "label": "An acid",
+          "correct": true,
+          "message": "Yes! Acids turn blue litmus paper red."
+        },
+        {
+          "label": "A base",
+          "correct": false,
+          "message": "Bases turn red litmus paper blue."
+        },
+        {
+          "label": "Pure salt",
+          "correct": false,
+          "message": "Neutral table salt water does not turn blue litmus red."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-20",
+      "question": "Which term describes all the interacting living organisms and nonliving parts in an area?",
+      "answers": [
+        {
+          "label": "Population",
+          "correct": false,
+          "message": "A population includes only members of one species in an area."
+        },
+        {
+          "label": "Ecosystem",
+          "correct": true,
+          "message": "Right! An ecosystem includes the living community plus abiotic factors like soil and water."
+        },
+        {
+          "label": "Organism",
+          "correct": false,
+          "message": "An organism is a single individual living thing."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-21",
+      "question": "Which friction-reducing material helps bicycle chains turn smoothly?",
+      "answers": [
+        {
+          "label": "Sandpaper",
+          "correct": false,
+          "message": "Sandpaper is rough and greatly increases friction."
+        },
+        {
+          "label": "Gravel",
+          "correct": false,
+          "message": "Gravel would jam and wear down moving metal parts."
+        },
+        {
+          "label": "Oil",
+          "correct": true,
+          "message": "Correct! Oil acts as a lubricant that lowers friction between metal surfaces."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-22",
+      "question": "Which relationship benefits BOTH species, such as bees pollinating flowers for nectar?",
+      "answers": [
+        {
+          "label": "Mutualism",
+          "correct": true,
+          "message": "Yes! In mutualism, both partners gain a benefit."
+        },
+        {
+          "label": "Parasitism",
+          "correct": false,
+          "message": "In parasitism, one organism benefits while harming the host."
+        },
+        {
+          "label": "Competition",
+          "correct": false,
+          "message": "Competition happens when organisms struggle for the same limited resource."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-23",
+      "question": "What instrument measures the electric current flowing through a wire?",
+      "answers": [
+        {
+          "label": "Barometer",
+          "correct": false,
+          "message": "A barometer measures air pressure."
+        },
+        {
+          "label": "Ammeter",
+          "correct": true,
+          "message": "Spot on! An ammeter measures electric current in amperes."
+        },
+        {
+          "label": "Thermometer",
+          "correct": false,
+          "message": "A thermometer measures temperature."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-24",
+      "question": "If you mix baking soda (a base) with vinegar (an acid), what is formed along with salt and water?",
+      "answers": [
+        {
+          "label": "Liquid iron",
+          "correct": false,
+          "message": "Neither vinegar nor baking soda contains iron."
+        },
+        {
+          "label": "Oxygen ice",
+          "correct": false,
+          "message": "The reaction produces gas bubbles at room temperature, not frozen oxygen."
+        },
+        {
+          "label": "Carbon dioxide",
+          "correct": true,
+          "message": "Correct! The fizzing bubbles are carbon dioxide gas."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-25",
+      "statement": "Every compound is made of two or more different elements chemically bonded together.",
+      "truth": true,
+      "explanation": "Compounds like water (H2O) form when atoms of different elements bond chemically."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-26",
+      "statement": "Animal cells have chloroplasts so animals can perform photosynthesis.",
+      "truth": false,
+      "explanation": "Animal cells lack chloroplasts; only plants, algae, and some bacteria photosynthesize."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-27",
+      "statement": "On the Moon, your weight is smaller than on Earth, even though your mass stays the same.",
+      "truth": true,
+      "explanation": "Mass is the amount of matter in you, while weight depends on gravity, which is weaker on the Moon."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-28",
+      "statement": "A basic solution like soap water has a pH lower than 7.",
+      "truth": false,
+      "explanation": "Bases have a pH greater than 7; solutions below 7 are acidic."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-29",
+      "question": "Sort each substance as an acid or a base.",
+      "categories": [
+        "Acid",
+        "Base"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-29-a",
+          "label": "Vinegar",
+          "category": "Acid",
+          "explanation": "Vinegar contains acetic acid and has a pH around 2–3."
+        },
+        {
+          "id": "sci-l3-29-b",
+          "label": "Baking soda",
+          "category": "Base",
+          "explanation": "Dissolved baking soda is mildly basic with a pH around 8–9."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-30",
+      "question": "Sort each material as an electrical conductor or insulator.",
+      "categories": [
+        "Conductor",
+        "Insulator"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-30-a",
+          "label": "Copper wire",
+          "category": "Conductor",
+          "explanation": "Copper has free-moving electrons that conduct electricity easily."
+        },
+        {
+          "id": "sci-l3-30-b",
+          "label": "Rubber glove",
+          "category": "Insulator",
+          "explanation": "Rubber holds onto its electrons tightly, blocking electric current."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-01",
+      "question": "What type of chemical bond forms when two nonmetal atoms share pairs of electrons?",
+      "answers": [
+        {
+          "label": "Covalent bond",
+          "correct": true,
+          "message": "Correct! Covalent bonds form when atoms share valence electrons."
+        },
+        {
+          "label": "Ionic bond",
+          "correct": false,
+          "message": "Ionic bonds form by transferring electrons to create oppositely charged ions."
+        },
+        {
+          "label": "Metallic bond",
+          "correct": false,
+          "message": "Metallic bonds involve a delocalized sea of electrons among metal cations."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-02",
+      "question": "In DNA, which nitrogenous base always pairs with adenine (A)?",
+      "answers": [
+        {
+          "label": "Cytosine",
+          "correct": false,
+          "message": "Cytosine pairs with guanine (G), not adenine."
+        },
+        {
+          "label": "Thymine",
+          "correct": true,
+          "message": "Yes! In DNA double helices, A pairs with T and C pairs with G."
+        },
+        {
+          "label": "Guanine",
+          "correct": false,
+          "message": "Guanine pairs with cytosine (C)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-03",
+      "question": "According to Newton's second law (F = ma), what acceleration does a 10 N net force give a 2 kg mass?",
+      "answers": [
+        {
+          "label": "20 m/s²",
+          "correct": false,
+          "message": "Divide force by mass (10 / 2), rather than multiplying."
+        },
+        {
+          "label": "0.2 m/s²",
+          "correct": false,
+          "message": "That is mass divided by force (2 / 10) instead of F / m."
+        },
+        {
+          "label": "5 m/s²",
+          "correct": true,
+          "message": "Right! a = F / m = 10 N / 2 kg = 5 m/s²."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-04",
+      "question": "In the balanced equation 2H₂ + O₂ → 2H₂O, how many moles of H₂O form from 1 mole of O₂?",
+      "answers": [
+        {
+          "label": "2 moles",
+          "correct": true,
+          "message": "Correct! The mole ratio of O₂ to H₂O is 1:2."
+        },
+        {
+          "label": "1 mole",
+          "correct": false,
+          "message": "Each mole of O₂ supplies two oxygen atoms, enough for two moles of water."
+        },
+        {
+          "label": "4 moles",
+          "correct": false,
+          "message": "Four moles of water would require 2 moles of O₂."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-05",
+      "question": "As you move from left to right across a period in the periodic table, how does atomic radius generally change?",
+      "answers": [
+        {
+          "label": "It doubles",
+          "correct": false,
+          "message": "Adding protons actually pulls the electron cloud tighter, not wider."
+        },
+        {
+          "label": "It decreases",
+          "correct": true,
+          "message": "Yes! Greater nuclear charge pulls electrons in the same shell closer to the nucleus."
+        },
+        {
+          "label": "It stays fixed",
+          "correct": false,
+          "message": "Effective nuclear charge increases across a period, shrinking the radius."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-06",
+      "question": "Which stage of aerobic cellular respiration produces the most ATP per glucose molecule?",
+      "answers": [
+        {
+          "label": "Glycolysis",
+          "correct": false,
+          "message": "Glycolysis yields a net gain of only 2 ATP."
+        },
+        {
+          "label": "Fermentation",
+          "correct": false,
+          "message": "Fermentation is anaerobic and yields only 2 ATP from glycolysis."
+        },
+        {
+          "label": "Oxidative phosphorylation",
+          "correct": true,
+          "message": "Spot on! The electron transport chain and chemiosmosis generate most of the cell's ATP."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-07",
+      "question": "A wave has a frequency of 5 Hz and a wavelength of 4 m. What is its wave speed?",
+      "answers": [
+        {
+          "label": "20 m/s",
+          "correct": true,
+          "message": "Correct! Wave speed v = fλ = 5 Hz × 4 m = 20 m/s."
+        },
+        {
+          "label": "9 m/s",
+          "correct": false,
+          "message": "Wave speed is frequency times wavelength, not their sum."
+        },
+        {
+          "label": "1.25 m/s",
+          "correct": false,
+          "message": "Multiply frequency by wavelength instead of dividing."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-08",
+      "question": "In Mendelian genetics, if two heterozygous parents (Aa × Aa) cross, what fraction of offspring are homozygous recessive (aa)?",
+      "answers": [
+        {
+          "label": "50%",
+          "correct": false,
+          "message": "50% of the offspring are heterozygous (Aa), not homozygous recessive."
+        },
+        {
+          "label": "25%",
+          "correct": true,
+          "message": "Yes! A Punnett square gives 1 AA : 2 Aa : 1 aa, so 1/4 (25%) are aa."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75% show the dominant phenotype (AA or Aa)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-09",
+      "question": "What happens to light rays when they bend upon entering glass from air at an angle?",
+      "answers": [
+        {
+          "label": "Diffraction",
+          "correct": false,
+          "message": "Diffraction is the spreading of waves around an edge or through a narrow slit."
+        },
+        {
+          "label": "Polarization",
+          "correct": false,
+          "message": "Polarization restricts the orientation of transverse wave oscillations."
+        },
+        {
+          "label": "Refraction",
+          "correct": true,
+          "message": "Correct! Refraction occurs because light changes speed when entering a new medium."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-10",
+      "question": "In sodium chloride (NaCl), how are the Na⁺ and Cl⁻ ions held together?",
+      "answers": [
+        {
+          "label": "Electrostatic attraction",
+          "correct": true,
+          "message": "Yes! Opposite charges attract strongly in an ionic crystal lattice."
+        },
+        {
+          "label": "Electron sharing",
+          "correct": false,
+          "message": "Sodium transfers a valence electron to chlorine rather than sharing equally."
+        },
+        {
+          "label": "Nuclear fusion",
+          "correct": false,
+          "message": "Chemical bonding involves outer electrons, not atomic nuclei fusing."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-11",
+      "question": "What is the molar mass of carbon dioxide (CO₂), using C = 12 g/mol and O = 16 g/mol?",
+      "answers": [
+        {
+          "label": "28 g/mol",
+          "correct": false,
+          "message": "28 g/mol is the molar mass of CO (one oxygen), not CO₂."
+        },
+        {
+          "label": "44 g/mol",
+          "correct": true,
+          "message": "Right! 12 + 2(16) = 44 g/mol."
+        },
+        {
+          "label": "40 g/mol",
+          "correct": false,
+          "message": "Check the sum: 12 + 32 equals 44."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-12",
+      "question": "Which Newton's law explains why a passenger lurches forward when a car brakes suddenly?",
+      "answers": [
+        {
+          "label": "Second law",
+          "correct": false,
+          "message": "The second law relates net force, mass, and acceleration (F = ma)."
+        },
+        {
+          "label": "Third law",
+          "correct": false,
+          "message": "The third law describes equal and opposite action-reaction force pairs."
+        },
+        {
+          "label": "First law",
+          "correct": true,
+          "message": "Correct! By inertia (Newton's first law), your body tends to keep moving forward."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-13",
+      "question": "Which cellular process breaks down glucose into pyruvate in the cytoplasm without requiring oxygen?",
+      "answers": [
+        {
+          "label": "Glycolysis",
+          "correct": true,
+          "message": "Yes! Glycolysis splits one 6-carbon glucose into two 3-carbon pyruvate molecules."
+        },
+        {
+          "label": "Krebs cycle",
+          "correct": false,
+          "message": "The Krebs (citric acid) cycle takes place inside the mitochondrial matrix."
+        },
+        {
+          "label": "Calvin cycle",
+          "correct": false,
+          "message": "The Calvin cycle builds sugars during photosynthesis in chloroplasts."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-14",
+      "question": "Which property of an element measures how strongly its atom attracts shared bonding electrons?",
+      "answers": [
+        {
+          "label": "Molarity",
+          "correct": false,
+          "message": "Molarity measures solution concentration in moles per liter."
+        },
+        {
+          "label": "Electronegativity",
+          "correct": true,
+          "message": "Spot on! Fluorine is the most electronegative element on the periodic table."
+        },
+        {
+          "label": "Ductility",
+          "correct": false,
+          "message": "Ductility is a metal's ability to be drawn into wires."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-15",
+      "question": "Which type of lens is thicker in the middle and converges parallel light rays to a focal point?",
+      "answers": [
+        {
+          "label": "Concave lens",
+          "correct": false,
+          "message": "A concave (diverging) lens is thinner in the middle and spreads light out."
+        },
+        {
+          "label": "Flat mirror",
+          "correct": false,
+          "message": "A flat mirror reflects light without converging it to a real focal point."
+        },
+        {
+          "label": "Convex lens",
+          "correct": true,
+          "message": "Correct! A convex (converging) lens bends parallel rays inward to meet at a focus."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-16",
+      "question": "During which process is an RNA copy (mRNA) synthesized from a DNA template?",
+      "answers": [
+        {
+          "label": "Transcription",
+          "correct": true,
+          "message": "Yes! RNA polymerase transcribes DNA into messenger RNA."
+        },
+        {
+          "label": "Translation",
+          "correct": false,
+          "message": "Translation decodes mRNA at a ribosome to build a polypeptide chain."
+        },
+        {
+          "label": "Replication",
+          "correct": false,
+          "message": "Replication copies DNA into two identical DNA molecules."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-17",
+      "question": "When a swimmer pushes water backward with her hands, the water pushes her forward. Which law is this?",
+      "answers": [
+        {
+          "label": "Ohm's law",
+          "correct": false,
+          "message": "Ohm's law relates voltage, current, and resistance in circuits."
+        },
+        {
+          "label": "Newton's third law",
+          "correct": true,
+          "message": "Right! Every action force has an equal and opposite reaction force on the other object."
+        },
+        {
+          "label": "Snell's law",
+          "correct": false,
+          "message": "Snell's law describes angles of refraction for light waves."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-18",
+      "question": "Why are Group 18 noble gases like neon and argon so chemically unreactive?",
+      "answers": [
+        {
+          "label": "Zero protons",
+          "correct": false,
+          "message": "All elements have protons in their nuclei."
+        },
+        {
+          "label": "Liquid state",
+          "correct": false,
+          "message": "Noble gases are gases at room temperature, and state does not explain stability."
+        },
+        {
+          "label": "Full valence shell",
+          "correct": true,
+          "message": "Correct! A filled outer electron shell makes them energetically stable."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-19",
+      "question": "In the reaction N₂ + 3H₂ → 2NH₃, what is the limiting reactant if 1 mol N₂ reacts with 2 mol H₂?",
+      "answers": [
+        {
+          "label": "H₂",
+          "correct": true,
+          "message": "Yes! 1 mol N₂ needs 3 mol H₂, so having only 2 mol H₂ runs out first."
+        },
+        {
+          "label": "N₂",
+          "correct": false,
+          "message": "Only 2/3 mol of N₂ is needed for 2 mol H₂, leaving N₂ in excess."
+        },
+        {
+          "label": "NH₃",
+          "correct": false,
+          "message": "NH₃ is the product, not a reactant."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-20",
+      "question": "Which electromagnetic waves have a shorter wavelength and higher frequency than visible violet light?",
+      "answers": [
+        {
+          "label": "Radio waves",
+          "correct": false,
+          "message": "Radio waves have the longest wavelengths and lowest frequencies."
+        },
+        {
+          "label": "Ultraviolet rays",
+          "correct": true,
+          "message": "Spot on! Ultraviolet light lies just beyond violet with higher energy and shorter wavelength."
+        },
+        {
+          "label": "Infrared rays",
+          "correct": false,
+          "message": "Infrared rays have longer wavelengths and lower frequencies than red light."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-21",
+      "question": "What happens to the polarity of a bond between two identical atoms, such as Cl₂?",
+      "answers": [
+        {
+          "label": "Strongly ionic",
+          "correct": false,
+          "message": "Ionic bonds require a large electronegativity difference."
+        },
+        {
+          "label": "Polar covalent",
+          "correct": false,
+          "message": "Polar covalent bonds require unequal sharing between different elements."
+        },
+        {
+          "label": "Nonpolar covalent",
+          "correct": true,
+          "message": "Correct! Identical atoms have equal electronegativity and share electrons evenly."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-22",
+      "question": "Which organelle serves as the final electron acceptor at the end of the mitochondrial electron transport chain?",
+      "answers": [
+        {
+          "label": "Oxygen",
+          "correct": true,
+          "message": "Yes! Oxygen accepts electrons and combines with H⁺ to form water."
+        },
+        {
+          "label": "Glucose",
+          "correct": false,
+          "message": "Glucose is the starting fuel broken down during glycolysis."
+        },
+        {
+          "label": "Lactic acid",
+          "correct": false,
+          "message": "Lactic acid forms during anaerobic fermentation in muscle cells."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-23",
+      "question": "Which type of cell division produces four genetically distinct haploid gametes?",
+      "answers": [
+        {
+          "label": "Mitosis",
+          "correct": false,
+          "message": "Mitosis produces two genetically identical diploid daughter cells."
+        },
+        {
+          "label": "Meiosis",
+          "correct": true,
+          "message": "Right! Meiosis halves the chromosome number and shuffles alleles via crossing over."
+        },
+        {
+          "label": "Binary fission",
+          "correct": false,
+          "message": "Binary fission is asexual reproduction in prokaryotes like bacteria."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-24",
+      "question": "Why does first ionization energy generally increase as you move up a group on the periodic table?",
+      "answers": [
+        {
+          "label": "More electron shells",
+          "correct": false,
+          "message": "Elements higher in a group have fewer electron shells, not more."
+        },
+        {
+          "label": "Larger atomic radius",
+          "correct": false,
+          "message": "Atomic radius gets smaller going up a group."
+        },
+        {
+          "label": "Closer valence electrons",
+          "correct": true,
+          "message": "Correct! With fewer inner shells, valence electrons sit closer to the nucleus and are harder to remove."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-25",
+      "statement": "In a closed chemical reaction, total mass of the products equals total mass of the reactants.",
+      "truth": true,
+      "explanation": "By conservation of mass, atoms are rearranged in chemical reactions but neither created nor destroyed."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-26",
+      "statement": "Sound waves are electromagnetic waves that can travel through empty outer space.",
+      "truth": false,
+      "explanation": "Sound is a mechanical wave that requires a medium like air, water, or solid rock to travel."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-27",
+      "statement": "DNA strands run antiparallel to each other in a double helix.",
+      "truth": true,
+      "explanation": "One strand runs 5' to 3' while its complementary strand runs 3' to 5'."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-28",
+      "statement": "An object moving at constant velocity in a straight line must have a nonzero net force acting on it.",
+      "truth": false,
+      "explanation": "Constant velocity means zero acceleration, so by F = ma the net force is zero."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-29",
+      "question": "Sort each compound by its primary bonding type.",
+      "categories": [
+        "Ionic",
+        "Covalent"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-29-a",
+          "label": "Magnesium oxide",
+          "category": "Ionic",
+          "explanation": "MgO forms between a metal (Mg) and a nonmetal (O) via electron transfer."
+        },
+        {
+          "id": "sci-l4-29-b",
+          "label": "Methane",
+          "category": "Covalent",
+          "explanation": "CH₄ consists of nonmetals (C and H) sharing electrons covalently."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-30",
+      "question": "Sort each wave as transverse or longitudinal.",
+      "categories": [
+        "Transverse",
+        "Longitudinal"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-30-a",
+          "label": "Visible light",
+          "category": "Transverse",
+          "explanation": "Light waves oscillate electric and magnetic fields perpendicular to wave travel."
+        },
+        {
+          "id": "sci-l4-30-b",
+          "label": "Sound in air",
+          "category": "Longitudinal",
+          "explanation": "Sound travels as compressions and rarefactions parallel to the wave direction."
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-01",
+      "question": "Under constant temperature and pressure, when is a chemical process thermodynamically spontaneous?",
+      "answers": [
+        {
+          "label": "ΔG < 0",
+          "correct": true,
+          "message": "Correct! A negative Gibbs free energy change (ΔG = ΔH − TΔS < 0) indicates spontaneity."
+        },
+        {
+          "label": "ΔG > 0",
+          "correct": false,
+          "message": "Positive ΔG means the forward process is nonspontaneous under those conditions."
+        },
+        {
+          "label": "ΔS = 0",
+          "correct": false,
+          "message": "Zero entropy change alone does not determine spontaneity."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-02",
+      "question": "Which functional group contains a carbon double-bonded to oxygen and bonded to a hydroxyl group (–COOH)?",
+      "answers": [
+        {
+          "label": "Aldehyde",
+          "correct": false,
+          "message": "An aldehyde has a terminal carbonyl group (–CHO) without the –OH group."
+        },
+        {
+          "label": "Carboxylic acid",
+          "correct": true,
+          "message": "Yes! The –COOH group characterizes carboxylic acids such as acetic acid."
+        },
+        {
+          "label": "Ketone",
+          "correct": false,
+          "message": "A ketone has an internal carbonyl carbon bonded to two other carbon groups."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-03",
+      "question": "In quantum mechanics, how many degenerate orbitals exist in a 3d subshell?",
+      "answers": [
+        {
+          "label": "3 orbitals",
+          "correct": false,
+          "message": "Three orbitals belong to a p subshell (ml = −1, 0, +1)."
+        },
+        {
+          "label": "7 orbitals",
+          "correct": false,
+          "message": "Seven orbitals belong to an f subshell (l = 3)."
+        },
+        {
+          "label": "5 orbitals",
+          "correct": true,
+          "message": "Spot on! For l = 2, ml takes 5 values (−2, −1, 0, +1, +2), giving five 3d orbitals."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-04",
+      "question": "During eukaryotic mRNA processing, which segments are spliced out before translation?",
+      "answers": [
+        {
+          "label": "Introns",
+          "correct": true,
+          "message": "Correct! Spliceosomes remove noncoding introns and join exons together."
+        },
+        {
+          "label": "Exons",
+          "correct": false,
+          "message": "Exons are the retained coding sequences joined in mature mRNA."
+        },
+        {
+          "label": "Codons",
+          "correct": false,
+          "message": "Codons are three-nucleotide triplets read by tRNA during translation."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-05",
+      "question": "Which law states that an induced electromotive force opposes the change in magnetic flux that produced it?",
+      "answers": [
+        {
+          "label": "Gauss's law",
+          "correct": false,
+          "message": "Gauss's law relates electric flux through a closed surface to enclosed charge."
+        },
+        {
+          "label": "Lenz's law",
+          "correct": true,
+          "message": "Yes! Lenz's law provides the minus sign in Faraday's law, conserving energy."
+        },
+        {
+          "label": "Coulomb's law",
+          "correct": false,
+          "message": "Coulomb's law gives the electrostatic force between stationary point charges."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-06",
+      "question": "For the exothermic equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what increases the equilibrium yield of NH₃?",
+      "answers": [
+        {
+          "label": "Higher temperature",
+          "correct": false,
+          "message": "Adding heat to an exothermic reaction shifts equilibrium toward reactants."
+        },
+        {
+          "label": "Adding a catalyst",
+          "correct": false,
+          "message": "A catalyst speeds up reaching equilibrium without shifting the equilibrium position."
+        },
+        {
+          "label": "Higher pressure",
+          "correct": true,
+          "message": "Right! Increasing pressure shifts equilibrium from 4 gas moles toward 2 gas moles."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-07",
+      "question": "In the first law of thermodynamics (ΔU = Q − W), what does Q represent?",
+      "answers": [
+        {
+          "label": "Heat added",
+          "correct": true,
+          "message": "Correct! Internal energy increases with heat transferred into the system and decreases with work done by it."
+        },
+        {
+          "label": "Entropy change",
+          "correct": false,
+          "message": "Entropy change is denoted by ΔS."
+        },
+        {
+          "label": "Enthalpy",
+          "correct": false,
+          "message": "Enthalpy is denoted by H = U + PV."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-08",
+      "question": "What is the hybridization of each carbon atom in ethene (H₂C=CH₂)?",
+      "answers": [
+        {
+          "label": "sp³",
+          "correct": false,
+          "message": "sp³ hybridization corresponds to tetrahedral single-bonded carbons like in ethane."
+        },
+        {
+          "label": "sp²",
+          "correct": true,
+          "message": "Yes! Each alkene carbon forms three sigma bonds in a trigonal planar geometry plus one pi bond."
+        },
+        {
+          "label": "sp",
+          "correct": false,
+          "message": "sp hybridization is seen in linear triple-bonded carbons like ethyne."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-09",
+      "question": "Which principle forbids two electrons in the same atom from sharing all four quantum numbers?",
+      "answers": [
+        {
+          "label": "Hund's rule",
+          "correct": false,
+          "message": "Hund's rule states electrons occupy degenerate orbitals singly with parallel spins first."
+        },
+        {
+          "label": "Aufbau principle",
+          "correct": false,
+          "message": "The Aufbau principle describes filling lower-energy orbitals before higher ones."
+        },
+        {
+          "label": "Pauli exclusion",
+          "correct": true,
+          "message": "Correct! Because of the Pauli exclusion principle, an orbital holds at most two opposite-spin electrons."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-10",
+      "question": "Which enzyme synthesizes the new DNA strand in the 5'→3' direction during replication?",
+      "answers": [
+        {
+          "label": "DNA polymerase",
+          "correct": true,
+          "message": "Yes! DNA polymerase adds dNTPs onto the free 3'-OH end of the growing strand."
+        },
+        {
+          "label": "Helicase",
+          "correct": false,
+          "message": "Helicase unwinds the double helix at the replication fork."
+        },
+        {
+          "label": "Topoisomerase",
+          "correct": false,
+          "message": "Topoisomerase relieves torsional strain ahead of the replication fork."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-11",
+      "question": "What is the maximum theoretical efficiency of a Carnot engine operating between 600 K and 300 K?",
+      "answers": [
+        {
+          "label": "25%",
+          "correct": false,
+          "message": "Check the ratio: 1 − (300 / 600) = 0.50."
+        },
+        {
+          "label": "50%",
+          "correct": true,
+          "message": "Spot on! η = 1 − Tc/Th = 1 − 300/600 = 0.50 (50%)."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75% would require Tc/Th = 0.25, such as 150 K and 600 K."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-12",
+      "question": "According to the Biot-Savart and Ampère laws, what creates a curling magnetic field around a straight wire?",
+      "answers": [
+        {
+          "label": "Static charge",
+          "correct": false,
+          "message": "Stationary electric charges produce only an electric field, not a magnetic field."
+        },
+        {
+          "label": "Gravity",
+          "correct": false,
+          "message": "Gravitational fields do not generate magnetic fields around wires."
+        },
+        {
+          "label": "Steady current",
+          "correct": true,
+          "message": "Correct! Moving electric charges (current) generate concentric magnetic field lines."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-13",
+      "question": "When the reaction quotient Q is greater than the equilibrium constant K (Q > K), which way does the reaction proceed?",
+      "answers": [
+        {
+          "label": "Toward reactants",
+          "correct": true,
+          "message": "Yes! Too many products are present relative to K, so the reverse reaction dominates."
+        },
+        {
+          "label": "Toward products",
+          "correct": false,
+          "message": "The forward reaction dominates when Q < K."
+        },
+        {
+          "label": "No net shift",
+          "correct": false,
+          "message": "Zero net shift occurs only at equilibrium when Q = K."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-14",
+      "question": "Which functional group consists of an oxygen atom bridging two alkyl or aryl carbon groups (R–O–R')?",
+      "answers": [
+        {
+          "label": "Ester",
+          "correct": false,
+          "message": "An ester has a carbonyl group adjacent to the bridging oxygen (R–COO–R')."
+        },
+        {
+          "label": "Ether",
+          "correct": true,
+          "message": "Right! Ethers have an R–O–R' linkage without an adjacent carbonyl."
+        },
+        {
+          "label": "Amide",
+          "correct": false,
+          "message": "An amide links a carbonyl carbon to a nitrogen atom."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-15",
+      "question": "For a principal quantum number n = 3, which orbital angular momentum quantum numbers (l) are allowed?",
+      "answers": [
+        {
+          "label": "1, 2, 3",
+          "correct": false,
+          "message": "l starts at 0 and goes only up to n − 1."
+        },
+        {
+          "label": "0, 1 only",
+          "correct": false,
+          "message": "n = 3 also allows l = 2 (the 3d subshell)."
+        },
+        {
+          "label": "0, 1, 2",
+          "correct": true,
+          "message": "Correct! Since 0 ≤ l ≤ n − 1, n = 3 permits s (0), p (1), and d (2) subshells."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-16",
+      "question": "In the lac operon of E. coli, what binds to the operator sequence to block transcription when lactose is absent?",
+      "answers": [
+        {
+          "label": "Lac repressor",
+          "correct": true,
+          "message": "Yes! Without allolactose inducer, the lac repressor stays bound to the operator."
+        },
+        {
+          "label": "RNA helicase",
+          "correct": false,
+          "message": "RNA helicase unwinds RNA duplexes rather than acting as the lac operator switch."
+        },
+        {
+          "label": "Sigma factor",
+          "correct": false,
+          "message": "Sigma factor helps RNA polymerase recognize promoters to initiate transcription."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-17",
+      "question": "Which Maxwell equation implies that isolated magnetic monopoles do not exist?",
+      "answers": [
+        {
+          "label": "Faraday's law",
+          "correct": false,
+          "message": "Faraday's law links changing magnetic flux to curling electric fields."
+        },
+        {
+          "label": "Gauss's magnetic law",
+          "correct": true,
+          "message": "Spot on! ∇·B = 0 means net magnetic flux through any closed surface is zero."
+        },
+        {
+          "label": "Ampère-Maxwell law",
+          "correct": false,
+          "message": "The Ampère-Maxwell law relates magnetic curl to current and displacement current."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-18",
+      "question": "For a buffer solution of weak acid HA and conjugate base A⁻, when does pH equal pKa?",
+      "answers": [
+        {
+          "label": "[HA] = 0",
+          "correct": false,
+          "message": "Without weak acid HA, the solution is no longer a conjugate buffer."
+        },
+        {
+          "label": "[A⁻] = 2[HA]",
+          "correct": false,
+          "message": "By Henderson-Hasselbalch, that makes pH = pKa + log(2)."
+        },
+        {
+          "label": "[A⁻] = [HA]",
+          "correct": true,
+          "message": "Correct! Since log([A⁻]/[HA]) = log(1) = 0, pH equals pKa."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-19",
+      "question": "What happens to the entropy of an ideal gas undergoing a reversible isothermal expansion?",
+      "answers": [
+        {
+          "label": "It increases",
+          "correct": true,
+          "message": "Yes! ΔS = nR ln(V₂/V₁) > 0 because more volume microstates become accessible."
+        },
+        {
+          "label": "It decreases",
+          "correct": false,
+          "message": "Gas entropy decreases during isothermal compression, not expansion."
+        },
+        {
+          "label": "It stays zero",
+          "correct": false,
+          "message": "Absolute entropy is positive and changes with volume."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-20",
+      "question": "Which class of organic reaction joins a carboxylic acid and an alcohol while eliminating water?",
+      "answers": [
+        {
+          "label": "Hydrogenation",
+          "correct": false,
+          "message": "Hydrogenation adds H₂ across multiple bonds."
+        },
+        {
+          "label": "Esterification",
+          "correct": true,
+          "message": "Right! Fischer esterification forms an ester plus water from an acid and alcohol."
+        },
+        {
+          "label": "Ozonolysis",
+          "correct": false,
+          "message": "Ozonolysis cleaves alkenes or alkynes using ozone."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-21",
+      "question": "What is the de Broglie wavelength λ of a particle with momentum p?",
+      "answers": [
+        {
+          "label": "λ = h·p",
+          "correct": false,
+          "message": "Higher momentum produces a shorter wavelength, not a longer one."
+        },
+        {
+          "label": "λ = p/h",
+          "correct": false,
+          "message": "That expression has inverted units and scales inversely with h."
+        },
+        {
+          "label": "λ = h/p",
+          "correct": true,
+          "message": "Correct! Planck's constant divided by momentum gives the matter wavelength."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-22",
+      "question": "In CRISPR-Cas9 genome editing, what guides the Cas9 endonuclease to a specific DNA target?",
+      "answers": [
+        {
+          "label": "Guide RNA",
+          "correct": true,
+          "message": "Yes! A complementary guide RNA pairs with the target DNA sequence beside a PAM site."
+        },
+        {
+          "label": "DNA ligase",
+          "correct": false,
+          "message": "DNA ligase seals nicks in the sugar-phosphate backbone."
+        },
+        {
+          "label": "Chaperonin",
+          "correct": false,
+          "message": "Chaperonins assist protein folding, not sequence-specific DNA targeting."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-23",
+      "question": "A positive point charge +q moves with velocity v perpendicular to a uniform magnetic field B. How much work does B do on the charge?",
+      "answers": [
+        {
+          "label": "qvB",
+          "correct": false,
+          "message": "qvB is the magnitude of the magnetic force, not the work done."
+        },
+        {
+          "label": "Zero work",
+          "correct": true,
+          "message": "Spot on! The magnetic Lorentz force q(v × B) is always perpendicular to velocity, so it does zero work."
+        },
+        {
+          "label": "½mv²",
+          "correct": false,
+          "message": "½mv² is kinetic energy, which remains constant in a pure magnetic field."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-24",
+      "question": "If the equilibrium constant K for a reaction at 298 K is 10⁻⁸, which statement holds at equilibrium?",
+      "answers": [
+        {
+          "label": "Products dominate",
+          "correct": false,
+          "message": "Products dominate when K >> 1."
+        },
+        {
+          "label": "ΔG° is negative",
+          "correct": false,
+          "message": "Because ΔG° = −RT ln K and K < 1, ΔG° is positive."
+        },
+        {
+          "label": "Reactants dominate",
+          "correct": true,
+          "message": "Correct! Very small K (<< 1) means reactants strongly predominate at equilibrium."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-25",
+      "statement": "According to the second law of thermodynamics, the total entropy of an isolated system never decreases in a spontaneous process.",
+      "truth": true,
+      "explanation": "Spontaneous processes in an isolated system increase total entropy (ΔS_total > 0), reaching zero change only in the reversible limit."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-26",
+      "statement": "An s atomic orbital has a planar node passing through the nucleus.",
+      "truth": false,
+      "explanation": "An s orbital (l = 0) is spherically symmetric and has zero angular nodes; p orbitals have one nodal plane through the nucleus."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-27",
+      "statement": "Increasing the temperature of an endothermic reaction increases its equilibrium constant K.",
+      "truth": true,
+      "explanation": "By the van 't Hoff equation, raising temperature favors the endothermic direction and increases K."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-28",
+      "statement": "In a pure inductor connected to an AC source, current leads voltage by 90 degrees.",
+      "truth": false,
+      "explanation": "In a pure inductor, voltage leads current by 90 degrees (current lags voltage); current leads voltage in a capacitor."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-29",
+      "question": "Sort each organic molecule by its defining functional group.",
+      "categories": [
+        "Ketone",
+        "Amine"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-29-a",
+          "label": "Propanone",
+          "category": "Ketone",
+          "explanation": "Propanone (acetone) has an internal carbonyl carbon bonded to two methyl groups."
+        },
+        {
+          "id": "sci-l5-29-b",
+          "label": "Methylamine",
+          "category": "Amine",
+          "explanation": "Methylamine (CH₃NH₂) contains a basic nitrogen atom bonded to a carbon group."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-30",
+      "question": "Sort each thermodynamic function as a state function or a path function.",
+      "categories": [
+        "State function",
+        "Path function"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-30-a",
+          "label": "Enthalpy",
+          "category": "State function",
+          "explanation": "Enthalpy (H) depends only on the current state of the system, not the path taken."
+        },
+        {
+          "id": "sci-l5-30-b",
+          "label": "Work",
+          "category": "Path function",
+          "explanation": "Mechanical work depends on the specific thermodynamic path between states."
+        }
+      ]
+    }
+  ]
+}

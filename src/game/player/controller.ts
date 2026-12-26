@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
+import { t } from '../i18n';
 import { SHIELD_KNOCKBACK_SPEED } from '../activities/shield';
 import type { WorldScene } from '../scenes/WorldScene';
 
@@ -53,8 +54,8 @@ export function updatePlayer(this: WorldScene, dt: number) {
     if (this.lastPickHintFoodId !== nearbyFood.id) {
       this.lastPickHintFoodId = nearbyFood.id;
       const promptText = this.sys.game.device.input.touch
-        ? 'Press PICK to pick up'
-        : 'Press F to pick up';
+        ? t('pressPickHint')
+        : t('pressFHint');
       const floatingHint = this.add.text(nearbyFood.x, C.floorY - 78, promptText, {
         fontFamily: 'system-ui, -apple-system, sans-serif',
         fontSize: '15px',
@@ -78,7 +79,7 @@ export function updatePlayer(this: WorldScene, dt: number) {
   const canPick = !!nearbyFood;
   if (this.dropButton) {
     this.dropButton.setVisible(!!this.carriedFood || canPick);
-    this.dropButtonLabel?.setText(this.carriedFood ? 'DROP' : 'PICK');
+    this.dropButtonLabel?.setText(this.carriedFood ? t('btnDrop') : t('btnPick'));
   }
   const keyLeft = k.LEFT.isDown || k.A.isDown, keyRight = k.RIGHT.isDown || k.D.isDown;
   const moveX = keyLeft !== keyRight ? (keyLeft ? -1 : 1) : stickX;

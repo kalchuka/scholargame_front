@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../../config';
 import { style } from '../../ui/style';
+import { t } from '../../i18n';
 import type { WorldScene } from '../../scenes/WorldScene';
 
 const LOG_HITS = 5;
@@ -134,7 +135,7 @@ function vineQuestions(scene: WorldScene): VineQuestion[] {
 export function createVines(this: WorldScene) {
   const index = this.activityPlan.length;
   const offset = index * 960;
-  const msg = this.questionHeader('Jungle vines', index, 'Second chance! Cut the vine with the right answer to open the path.');
+  const msg = this.questionHeader(t('vinesTitle'), index, t('hintVines'));
 
   // The leafy wall itself.
   const wallX = offset + 880;
@@ -159,11 +160,11 @@ export function createVines(this: WorldScene) {
     const pool = vineQuestions(this);
     const missed = pool.filter(q => this.mistakes.has(q.id));
     const choices = missed.length ? missed : pool;
-    if (!choices.length) { msg.setQuestion('Jungle vines'); msg.setHint('The vines part for you.'); open(); return; }
+    if (!choices.length) { msg.setQuestion(t('vinesTitle')); msg.setHint(t('hintVinesEmpty')); open(); return; }
     const q = Phaser.Utils.Array.GetRandom(choices);
     const fromMistake = missed.length > 0;
     msg.setQuestion(q.question);
-    if (fromMistake) msg.setHint('You missed this one earlier. Cut the vine with the right answer!');
+    if (fromMistake) msg.setHint(t('hintVinesMissed'));
     let firstTry = true, solved = false;
     const xs = q.answers.length === 2 ? [360, 600] : [300, 480, 660];
     q.answers.forEach((answer, i) => {
@@ -177,7 +178,7 @@ export function createVines(this: WorldScene) {
             : `Correct! ${q.explanation}`).setVisible(true);
         } else {
           firstTry = false; this.tone(180, 0);
-          msg.setText('Not that vine. Try another!').setVisible(true);
+          msg.setText(t('wrongVine')).setVisible(true);
         }
       }, 'vine');
     });

@@ -1,0 +1,1552 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-01",
+      "question": "Which part of a computer has letter and number keys for typing?",
+      "answers": [
+        { "label": "Keyboard", "correct": true, "message": "Yes! You press keys on a keyboard to type letters and numbers." },
+        { "label": "Mouse", "correct": false, "message": "A mouse moves the pointer on the screen rather than typing letters." },
+        { "label": "Speaker", "correct": false, "message": "A speaker plays sound, while a keyboard lets you type." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-02",
+      "question": "What do you move with your hand to point and click on a computer screen?",
+      "answers": [
+        { "label": "Printer", "correct": false, "message": "A printer puts pictures and words onto paper." },
+        { "label": "Mouse", "correct": true, "message": "Correct! Moving the mouse moves the little arrow on the screen." },
+        { "label": "Webcam", "correct": false, "message": "A webcam takes video, while a mouse moves the pointer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-03",
+      "question": "Where do pictures, games, and words show up so you can see them?",
+      "answers": [
+        { "label": "Screen", "correct": true, "message": "Great job! The screen shows you everything the computer is displaying." },
+        { "label": "Keyboard", "correct": false, "message": "You type on a keyboard, but you look at the screen." },
+        { "label": "Microphone", "correct": false, "message": "A microphone listens to your voice instead of showing pictures." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-04",
+      "question": "What kind of flat computer do you control by tapping the screen with your finger?",
+      "answers": [
+        { "label": "Mousepad", "correct": false, "message": "A mousepad is a soft mat for a mouse to slide on." },
+        { "label": "Keyboard", "correct": false, "message": "A keyboard uses buttons rather than finger taps on glass." },
+        { "label": "Tablet", "correct": true, "message": "Yes! A tablet has a touch screen you tap and swipe." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-05",
+      "question": "What happens when you tap an app icon on a tablet?",
+      "answers": [
+        { "label": "It opens", "correct": true, "message": "Right! Tapping an icon opens that app or game." },
+        { "label": "It prints", "correct": false, "message": "Tapping an app icon opens it on the screen rather than printing." },
+        { "label": "It charges", "correct": false, "message": "Plugging in a cable charges the battery; tapping opens the app." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-06",
+      "question": "If a stranger sends you a message online, who should you tell right away?",
+      "answers": [
+        { "label": "Nobody", "correct": false, "message": "Never keep scary or strange online messages a secret." },
+        { "label": "Trusted adult", "correct": true, "message": "Smart choice! Always tell a parent, teacher, or trusted adult." },
+        { "label": "The stranger", "correct": false, "message": "Do not reply to strangers online; ask a trusted adult for help." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-07",
+      "question": "What should you do to keep your drawing safe before closing the app?",
+      "answers": [
+        { "label": "Save it", "correct": true, "message": "Yes! Saving keeps your work so you can open it again later." },
+        { "label": "Unplug it", "correct": false, "message": "Unplugging the computer could make you lose your drawing." },
+        { "label": "Hide it", "correct": false, "message": "You need to save your work so the computer remembers it." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-08",
+      "question": "What does a robot need in order to know what to do?",
+      "answers": [
+        { "label": "Clear steps", "correct": true, "message": "Exactly! Robots follow clear, step-by-step instructions." },
+        { "label": "Good luck", "correct": false, "message": "Robots cannot guess; they need exact steps from a person." },
+        { "label": "Magic wand", "correct": false, "message": "Robots do not use magic; they follow step-by-step instructions." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-09",
+      "question": "Which part lets a computer play music and game sounds?",
+      "answers": [
+        { "label": "Scanner", "correct": false, "message": "A scanner copies paper pictures into the computer." },
+        { "label": "Speaker", "correct": true, "message": "Yes! Speakers play music, voices, and sound effects." },
+        { "label": "Mouse", "correct": false, "message": "A mouse moves the pointer; speakers make sound." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-10",
+      "question": "Which key on the keyboard makes a space between two words?",
+      "answers": [
+        { "label": "Spacebar", "correct": true, "message": "Well done! The long spacebar key adds a space between words." },
+        { "label": "Escape key", "correct": false, "message": "The Escape key usually closes a menu or game screen." },
+        { "label": "Number one", "correct": false, "message": "Pressing 1 types the number 1, not a blank space." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-11",
+      "question": "What happens when you press the Backspace key while typing?",
+      "answers": [
+        { "label": "Adds color", "correct": false, "message": "Backspace does not change color; it erases letters." },
+        { "label": "Erases letter", "correct": true, "message": "Yes! Backspace deletes the letter right behind the cursor." },
+        { "label": "Turns off", "correct": false, "message": "Only the power button turns the computer off." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-12",
+      "question": "Which information should you NEVER share with strangers online?",
+      "answers": [
+        { "label": "Home address", "correct": true, "message": "Correct! Keep personal details like your home address private." },
+        { "label": "Favorite color", "correct": false, "message": "Your home address is private and much more important to protect." },
+        { "label": "Sunny weather", "correct": false, "message": "Saying it is sunny does not give away where you live." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-13",
+      "question": "How should you carry a tablet or laptop from one table to another?",
+      "answers": [
+        { "label": "One finger", "correct": false, "message": "Holding a device with one finger makes it easy to drop." },
+        { "label": "By cord", "correct": false, "message": "Carrying by a cord can snap the wire or drop the device." },
+        { "label": "Two hands", "correct": true, "message": "Great! Always hold a tablet or laptop safely with two hands." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-14",
+      "question": "A toy robot needs to reach a star two steps ahead. Which steps work?",
+      "answers": [
+        { "label": "Forward, Forward", "correct": true, "message": "Nice! Moving forward twice takes the robot two steps ahead." },
+        { "label": "Jump, Spin", "correct": false, "message": "Jumping and spinning in place will not move it two steps ahead." },
+        { "label": "Back, Back", "correct": false, "message": "Going backward twice moves the robot away from the star." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-15",
+      "question": "Which button on a mouse do you usually press once to select something?",
+      "answers": [
+        { "label": "Scroll wheel", "correct": false, "message": "The scroll wheel rolls the page up and down." },
+        { "label": "Left button", "correct": true, "message": "Yes! A single left click selects buttons and items." },
+        { "label": "Bottom pad", "correct": false, "message": "The bottom of the mouse slides on the desk." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-16",
+      "question": "What does clicking the Save icon (often a little disk) do?",
+      "answers": [
+        { "label": "Deletes file", "correct": false, "message": "A trash can icon deletes things, while Save keeps them." },
+        { "label": "Keeps work", "correct": true, "message": "That is right! Saving stores your project safely." },
+        { "label": "Plays music", "correct": false, "message": "Saving stores your work rather than playing music." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-17",
+      "question": "Why is it smart to keep food and drinks away from a keyboard?",
+      "answers": [
+        { "label": "Spills break", "correct": true, "message": "Yes! Crumbs and spilled drinks can damage the keyboard." },
+        { "label": "Keys eat", "correct": false, "message": "Keyboards do not eat, though spills definitely break them." },
+        { "label": "Gets heavier", "correct": false, "message": "The real danger is liquid and crumbs damaging the electronics." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-18",
+      "question": "If a pop-up says you won a free prize online, what should you do?",
+      "answers": [
+        { "label": "Click fast", "correct": false, "message": "Surprise prize pop-ups are often tricks and should not be clicked." },
+        { "label": "Type name", "correct": false, "message": "Never type your name into a strange pop-up window." },
+        { "label": "Ask adult", "correct": true, "message": "Good thinking! Ask a parent or teacher before clicking pop-ups." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-19",
+      "question": "Which little symbol on the screen shows where your mouse is pointing?",
+      "answers": [
+        { "label": "Pointer", "correct": true, "message": "Yes! The arrow or hand pointer follows your mouse." },
+        { "label": "Battery", "correct": false, "message": "The battery icon shows how much power is left." },
+        { "label": "Clock", "correct": false, "message": "The clock tells the time rather than where your mouse points." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-20",
+      "question": "What does a laptop have that lets you carry it around without plugging into a wall?",
+      "answers": [
+        { "label": "Wheels", "correct": false, "message": "Laptops do not roll on wheels; they run on a battery." },
+        { "label": "Battery", "correct": true, "message": "Correct! A rechargeable battery powers a laptop on the go." },
+        { "label": "Gas tank", "correct": false, "message": "Computers use electricity from a battery, not gas." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-21",
+      "question": "To brush your teeth like a robot, which step must come FIRST?",
+      "answers": [
+        { "label": "Rinse mouth", "correct": false, "message": "Rinsing comes at the end after brushing." },
+        { "label": "Grab toothbrush", "correct": true, "message": "Right! You have to pick up the toothbrush before putting paste on it." },
+        { "label": "Put away", "correct": false, "message": "Putting the toothbrush away is the last step." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-22",
+      "question": "What should you use if you want to hear a video quietly without bothering others?",
+      "answers": [
+        { "label": "Headphones", "correct": true, "message": "Yes! Headphones send the sound just to your ears." },
+        { "label": "Microphone", "correct": false, "message": "A microphone records your voice; headphones play sound to you." },
+        { "label": "Keyboard", "correct": false, "message": "A keyboard is for typing, not listening." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-23",
+      "question": "On a tablet, how do you move a page up or down with your finger?",
+      "answers": [
+        { "label": "Shake hard", "correct": false, "message": "Shaking the tablet could make you drop it." },
+        { "label": "Swipe screen", "correct": true, "message": "Yes! Sliding or swiping your finger scrolls the screen." },
+        { "label": "Blow air", "correct": false, "message": "Touch screens respond to your finger swiping, not blowing air." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-24",
+      "question": "When you finish using a shared school computer, what is a good habit?",
+      "answers": [
+        { "label": "Save, close", "correct": true, "message": "Awesome! Save your work and close your apps for the next person." },
+        { "label": "Unplug monitor", "correct": false, "message": "Leave the cords plugged in; just save and close properly." },
+        { "label": "Press random", "correct": false, "message": "Pressing random keys might change someone else's settings." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-25",
+      "statement": "A robot can figure out what you mean even if you give the steps in the wrong order.",
+      "truth": false,
+      "explanation": "Robots follow instructions in the exact order given, so step order matters."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-26",
+      "statement": "Saving your work lets you open your picture or story again tomorrow.",
+      "truth": true,
+      "explanation": "When you save a file, the computer stores it so it does not disappear when you close the app."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-27",
+      "statement": "It is safe to tell anyone in an online game your real full name and school.",
+      "truth": false,
+      "explanation": "Never share private facts like your full name, school, or address with strangers online."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-28",
+      "statement": "Tapping with your finger on a tablet screen works like clicking a mouse on a desktop computer.",
+      "truth": true,
+      "explanation": "On a touchscreen tablet, your finger tap chooses buttons and opens apps just like a mouse click."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-29",
+      "question": "Sort each item into Computer Part or Online Safety Rule.",
+      "categories": ["Computer Part", "Safety Rule"],
+      "items": [
+        {
+          "id": "cmp-l1-29-1",
+          "label": "Keyboard",
+          "category": "Computer Part",
+          "explanation": "A keyboard is a physical part of a computer used for typing."
+        },
+        {
+          "id": "cmp-l1-29-2",
+          "label": "Ask adult",
+          "category": "Safety Rule",
+          "explanation": "Asking a trusted adult before clicking strange links keeps you safe online."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-30",
+      "question": "Sort each action into Helps Save Work or Could Lose Work.",
+      "categories": ["Saves Work", "Loses Work"],
+      "items": [
+        {
+          "id": "cmp-l1-30-1",
+          "label": "Click Save",
+          "category": "Saves Work",
+          "explanation": "Clicking Save stores your drawing or writing safely on the device."
+        },
+        {
+          "id": "cmp-l1-30-2",
+          "label": "Pull plug",
+          "category": "Loses Work",
+          "explanation": "Pulling the power plug before saving can make unsaved work disappear."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-01",
+      "question": "Which term describes the physical parts of a computer that you can touch?",
+      "answers": [
+        { "label": "Hardware", "correct": true, "message": "Correct! Hardware includes parts you can touch, like monitors and keyboards." },
+        { "label": "Software", "correct": false, "message": "Software is the code and apps inside the computer, not physical parts." },
+        { "label": "Browser", "correct": false, "message": "A browser is a software program used to visit websites." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-02",
+      "question": "Which of these is an example of software?",
+      "answers": [
+        { "label": "Drawing app", "correct": true, "message": "Yes! Apps and programs are software that run on the hardware." },
+        { "label": "USB cable", "correct": false, "message": "A USB cable is physical hardware you can hold." },
+        { "label": "Computer mouse", "correct": false, "message": "A mouse is a hardware input device." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-03",
+      "question": "Which device sends information INTO a computer?",
+      "answers": [
+        { "label": "Printer", "correct": false, "message": "A printer is an output device because it sends pages out." },
+        { "label": "Microphone", "correct": true, "message": "Nice! A microphone takes your voice in as input." },
+        { "label": "Speaker", "correct": false, "message": "A speaker sends sound out, so it is an output device." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-04",
+      "question": "Which device gives information OUT from the computer to you?",
+      "answers": [
+        { "label": "Monitor", "correct": true, "message": "Right! A monitor displays images out to your eyes." },
+        { "label": "Keyboard", "correct": false, "message": "A keyboard is an input device because you type data into it." },
+        { "label": "Webcam", "correct": false, "message": "A webcam captures video as input into the computer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-05",
+      "question": "What program do you open to view websites on the internet?",
+      "answers": [
+        { "label": "Calculator", "correct": false, "message": "A calculator solves math problems, not web pages." },
+        { "label": "Web browser", "correct": true, "message": "Yes! Browsers like Chrome, Safari, or Firefox open websites." },
+        { "label": "Notepad", "correct": false, "message": "Notepad edits plain text files rather than browsing the web." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-06",
+      "question": "Which password is the strongest and hardest for others to guess?",
+      "answers": [
+        { "label": "123456", "correct": false, "message": "Simple number lists are the first passwords hackers try." },
+        { "label": "password", "correct": false, "message": "Common words like 'password' are very easy to guess." },
+        { "label": "Blue!Frog92", "correct": true, "message": "Great pick! Mixing letters, numbers, and symbols makes a strong password." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-07",
+      "question": "In coding, what do we call a command that repeats the same steps multiple times?",
+      "answers": [
+        { "label": "A loop", "correct": true, "message": "Exactly! A loop repeats instructions without writing them over and over." },
+        { "label": "A folder", "correct": false, "message": "A folder organizes files; a loop repeats code." },
+        { "label": "A pixel", "correct": false, "message": "A pixel is a tiny dot on a screen." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-08",
+      "question": "How can you keep many school essays and photos neat and easy to find?",
+      "answers": [
+        { "label": "Delete them", "correct": false, "message": "Deleting removes your files instead of organizing them." },
+        { "label": "Use folders", "correct": true, "message": "Yes! Folders group related files together neatly." },
+        { "label": "Rename all", "correct": false, "message": "Naming is helpful, but folders keep groups of files organized." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-09",
+      "question": "What does a padlock icon next to a website address in a browser mean?",
+      "answers": [
+        { "label": "Site broken", "correct": false, "message": "The padlock does not mean broken; it shows a secure connection." },
+        { "label": "Secure link", "correct": true, "message": "Yes! The padlock means data sent to that site is protected." },
+        { "label": "No internet", "correct": false, "message": "A padlock appears when you are safely connected to a site." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-10",
+      "question": "If a loop says 'Repeat 4 times: Jump', how many times does the character jump?",
+      "answers": [
+        { "label": "4 times", "correct": true, "message": "Spot on! The loop runs the Jump step 4 times." },
+        { "label": "1 time", "correct": false, "message": "The repeat number 4 makes it happen four times, not once." },
+        { "label": "8 times", "correct": false, "message": "There is only one Jump inside a repeat-4 loop, so it runs 4 times." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-11",
+      "question": "What is a single stored document, picture, or song on a computer called?",
+      "answers": [
+        { "label": "A wire", "correct": false, "message": "A wire connects hardware; saved data is stored as a file." },
+        { "label": "A file", "correct": true, "message": "Correct! Each saved document, photo, or song is a file." },
+        { "label": "A cursor", "correct": false, "message": "A cursor shows where your mouse or typing position is." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-12",
+      "question": "What is a 'sequence' in programming?",
+      "answers": [
+        { "label": "Ordered steps", "correct": true, "message": "Yes! A sequence is a set of steps carried out in order." },
+        { "label": "Broken screen", "correct": false, "message": "A sequence is the step-by-step order of instructions." },
+        { "label": "Secret code", "correct": false, "message": "A sequence simply means instructions happening one after another." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-13",
+      "question": "Which website address looks most like a real, safe search engine URL?",
+      "answers": [
+        { "label": "kiddle.co", "correct": true, "message": "Yes! Short, spelled-correctly web addresses like kiddle.co look real." },
+        { "label": "free-win-xyz.ru", "correct": false, "message": "Strange free-prize addresses are often unsafe." },
+        { "label": "g00gle-prize.biz", "correct": false, "message": "Using zeros instead of 'o' is a common trick in fake links." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-14",
+      "question": "What happens when you copy a file and paste it into another folder?",
+      "answers": [
+        { "label": "Original gone", "correct": false, "message": "That happens when you cut or move; copy keeps both." },
+        { "label": "Makes duplicate", "correct": true, "message": "Correct! Copy and paste puts a second copy in the new folder." },
+        { "label": "Prints paper", "correct": false, "message": "Copying and pasting happens inside your folders, not on a printer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-15",
+      "question": "What is a mistake in a computer program called?",
+      "answers": [
+        { "label": "A bug", "correct": true, "message": "Yes! Programmers call a coding mistake a bug." },
+        { "label": "A leaf", "correct": false, "message": "Coding errors are called bugs, not leaves." },
+        { "label": "A click", "correct": false, "message": "A click is pressing a mouse button, while an error is a bug." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-16",
+      "question": "What does 'debugging' mean when you write code?",
+      "answers": [
+        { "label": "Deleting computer", "correct": false, "message": "Debugging fixes code without erasing everything." },
+        { "label": "Fixing mistakes", "correct": true, "message": "Nice! Debugging means finding and fixing bugs in your program." },
+        { "label": "Buying software", "correct": false, "message": "Debugging is the process of finding and repairing errors in code." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-17",
+      "question": "Where do files usually go first when you delete them on a desktop computer?",
+      "answers": [
+        { "label": "Trash / Bin", "correct": true, "message": "Right! Deleted files sit in the Trash or Recycle Bin until emptied." },
+        { "label": "The internet", "correct": false, "message": "Deleting a file does not upload it to the internet." },
+        { "label": "The printer", "correct": false, "message": "Deleted files go to the Trash or Recycle Bin, not the printer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-18",
+      "question": "Should you use the exact same password for every game and school account?",
+      "answers": [
+        { "label": "Yes, easier", "correct": false, "message": "If one site leaks that password, every account would be at risk." },
+        { "label": "No, risky", "correct": true, "message": "Smart! Different passwords keep your other accounts safe if one leaks." },
+        { "label": "Only numbers", "correct": false, "message": "Number-only passwords are weak, and reusing passwords is unsafe." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-19",
+      "question": "Which hardware device can act as BOTH input and output?",
+      "answers": [
+        { "label": "Touchscreen", "correct": true, "message": "Yes! A touchscreen shows images out and takes finger taps in." },
+        { "label": "Mouse", "correct": false, "message": "A standard mouse only sends clicks and movement in." },
+        { "label": "Speaker", "correct": false, "message": "A speaker only sends audio out." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-20",
+      "question": "What do you type into a search engine to find information online?",
+      "answers": [
+        { "label": "Passcode", "correct": false, "message": "Never type private passcodes into a search bar." },
+        { "label": "Keywords", "correct": true, "message": "Correct! Typing clear keywords helps the search engine find answers." },
+        { "label": "Blank space", "correct": false, "message": "A search engine needs keywords to know what to look for." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-21",
+      "question": "What connects millions of computers around the world so they can share data?",
+      "answers": [
+        { "label": "The internet", "correct": true, "message": "Yes! The internet is a giant network linking computers worldwide." },
+        { "label": "A keyboard", "correct": false, "message": "A keyboard connects to one computer, not the whole world." },
+        { "label": "A folder", "correct": false, "message": "A folder stores files on one device rather than linking computers." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-22",
+      "question": "In a browser, what does the Back arrow button do?",
+      "answers": [
+        { "label": "Closes app", "correct": false, "message": "The X button closes the window; the Back arrow goes to the last page." },
+        { "label": "Previous page", "correct": true, "message": "Right! Clicking Back returns you to the page you just visited." },
+        { "label": "Saves image", "correct": false, "message": "The Back button changes pages rather than saving images." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-23",
+      "question": "Which file name is easiest to understand later?",
+      "answers": [
+        { "label": "SpaceReport.pdf", "correct": true, "message": "Yes! Clear file names tell you what is inside without opening them." },
+        { "label": "asdfgh123.pdf", "correct": false, "message": "Random letters make it hard to know what the file is about." },
+        { "label": "NewDoc(9).pdf", "correct": false, "message": "Generic names like NewDoc(9) get confusing very quickly." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-24",
+      "question": "A character draws a square using: Repeat 4 times (Forward 10, Turn 90). Why is a loop helpful here?",
+      "answers": [
+        { "label": "Shorter code", "correct": true, "message": "Exactly! Loops make code shorter and cleaner than repeating lines." },
+        { "label": "Adds sound", "correct": false, "message": "Loops repeat actions; they do not add sound on their own." },
+        { "label": "Charges battery", "correct": false, "message": "Loops organize code rather than charging the battery." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-25",
+      "statement": "Software can be touched with your hands just like a keyboard or monitor.",
+      "truth": false,
+      "explanation": "Hardware is physical and touchable, while software consists of programs and code."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-26",
+      "statement": "A printer is an output device because it sends text and pictures out from the computer onto paper.",
+      "truth": true,
+      "explanation": "Data flows from the computer out to the paper, making a printer an output device."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-27",
+      "statement": "Sharing your password with your best friend is completely safe.",
+      "truth": false,
+      "explanation": "Even good friends should not know your passwords; keep passwords private (except with parents/guardians)."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-28",
+      "statement": "Putting folders inside other folders helps organize big projects.",
+      "truth": true,
+      "explanation": "Nested folders (subfolders) let you group files by subject, date, or project."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-29",
+      "question": "Sort each item into Hardware or Software.",
+      "categories": ["Hardware", "Software"],
+      "items": [
+        {
+          "id": "cmp-l2-29-1",
+          "label": "Monitor",
+          "category": "Hardware",
+          "explanation": "A monitor is a physical screen you can touch, so it is hardware."
+        },
+        {
+          "id": "cmp-l2-29-2",
+          "label": "Web browser",
+          "category": "Software",
+          "explanation": "A web browser is a computer program, so it is software."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-30",
+      "question": "Sort each device into Input Device or Output Device.",
+      "categories": ["Input Device", "Output Device"],
+      "items": [
+        {
+          "id": "cmp-l2-30-1",
+          "label": "Keyboard",
+          "category": "Input Device",
+          "explanation": "A keyboard sends keystrokes into the computer as input."
+        },
+        {
+          "id": "cmp-l2-30-2",
+          "label": "Speakers",
+          "category": "Output Device",
+          "explanation": "Speakers send audio out from the computer to your ears."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-01",
+      "question": "Which two digits does the binary number system use?",
+      "answers": [
+        { "label": "0 and 1", "correct": true, "message": "Correct! Computers represent all data in binary using 0s and 1s." },
+        { "label": "1 and 2", "correct": false, "message": "Binary starts at 0 and uses only 0 and 1." },
+        { "label": "0 to 9", "correct": false, "message": "0 to 9 is the decimal (base-10) system, not binary." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-02",
+      "question": "How many bits make up one byte?",
+      "answers": [
+        { "label": "4 bits", "correct": false, "message": "4 bits is a nibble; a full byte has 8 bits." },
+        { "label": "8 bits", "correct": true, "message": "Yes! One byte is equal to 8 bits." },
+        { "label": "16 bits", "correct": false, "message": "16 bits equals two bytes." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-03",
+      "question": "What is the decimal (base-10) value of the binary number 0101?",
+      "answers": [
+        { "label": "3", "correct": false, "message": "3 in binary is 0011 (2 + 1)." },
+        { "label": "5", "correct": true, "message": "Nice math! In 0101, the 4s place and 1s place are on: 4 + 1 = 5." },
+        { "label": "10", "correct": false, "message": "10 in binary is 1010 (8 + 2)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-04",
+      "question": "Which computer part acts like the 'brain' that fetches and executes instructions?",
+      "answers": [
+        { "label": "CPU", "correct": true, "message": "Right! The Central Processing Unit (CPU) carries out program instructions." },
+        { "label": "SSD", "correct": false, "message": "An SSD stores files long term, while the CPU processes instructions." },
+        { "label": "Router", "correct": false, "message": "A router directs network traffic rather than running local CPU instructions." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-05",
+      "question": "What is RAM used for in a computer?",
+      "answers": [
+        { "label": "Cooling fans", "correct": false, "message": "Fans cool the hardware; RAM is fast temporary memory." },
+        { "label": "Active memory", "correct": true, "message": "Yes! RAM holds currently running apps and data while power is on." },
+        { "label": "Printing ink", "correct": false, "message": "RAM stands for Random Access Memory inside the computer." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-06",
+      "question": "Which language defines the structure and headings of a web page?",
+      "answers": [
+        { "label": "HTML", "correct": true, "message": "Correct! HTML uses tags like <h1> and <p> to structure web content." },
+        { "label": "SQL", "correct": false, "message": "SQL queries databases rather than structuring web pages." },
+        { "label": "PNG", "correct": false, "message": "PNG is an image file format, not a web page markup language." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-07",
+      "question": "Which language controls colors, fonts, and layout on a web page?",
+      "answers": [
+        { "label": "HTML", "correct": false, "message": "HTML builds the structure, while CSS adds visual styling." },
+        { "label": "CSS", "correct": true, "message": "Spot on! Cascading Style Sheets (CSS) style how HTML looks." },
+        { "label": "BIOS", "correct": false, "message": "BIOS starts up hardware when turning on a PC." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-08",
+      "question": "In HTML, which tag creates the largest main heading?",
+      "answers": [
+        { "label": "<h1>", "correct": true, "message": "Yes! <h1> is the top-level, largest standard heading tag." },
+        { "label": "<h6>", "correct": false, "message": "<h6> is the smallest heading level, not the largest." },
+        { "label": "<p>", "correct": false, "message": "<p> creates a regular paragraph of text." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-09",
+      "question": "In coding, what is a named container that stores a value that can change?",
+      "answers": [
+        { "label": "Constant", "correct": false, "message": "A constant stays fixed, whereas a variable can change." },
+        { "label": "Variable", "correct": true, "message": "Right! A variable stores data like score or lives that updates as a program runs." },
+        { "label": "Comment", "correct": false, "message": "A comment is a note for humans that the computer ignores." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-10",
+      "question": "What does an 'if / else' conditional statement let a program do?",
+      "answers": [
+        { "label": "Make decisions", "correct": true, "message": "Yes! Conditionals choose different actions depending on whether a condition is true." },
+        { "label": "Charge faster", "correct": false, "message": "Code conditionals control logic, not battery charging." },
+        { "label": "Draw borders", "correct": false, "message": "CSS draws borders; if/else chooses between code paths." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-11",
+      "question": "If score = 12, what happens in: if score >= 10 then print('Win') else print('Try again')?",
+      "answers": [
+        { "label": "Prints Try again", "correct": false, "message": "Since 12 is greater than or equal to 10, the 'if' branch runs." },
+        { "label": "Prints Win", "correct": true, "message": "Correct! 12 >= 10 is true, so the program prints 'Win'." },
+        { "label": "Prints both", "correct": false, "message": "Only one branch of an if/else runs each time." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-12",
+      "question": "What is a step-by-step set of rules designed to solve a problem?",
+      "answers": [
+        { "label": "Algorithm", "correct": true, "message": "Yes! An algorithm is a clear procedure for solving a task." },
+        { "label": "Browser", "correct": false, "message": "A browser is software for viewing websites, not a general problem-solving recipe." },
+        { "label": "Phishing", "correct": false, "message": "Phishing is an online scam, not a problem-solving method." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-13",
+      "question": "What is 'phishing' in cybersecurity?",
+      "answers": [
+        { "label": "Speed test", "correct": false, "message": "Phishing is a scam, not an internet speed test." },
+        { "label": "Fake scam", "correct": true, "message": "Correct! Phishing uses fake emails or messages to trick you into giving passwords." },
+        { "label": "Hard drive", "correct": false, "message": "A hard drive stores data; phishing tries to steal it." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-14",
+      "question": "Which clue often signals a phishing email?",
+      "answers": [
+        { "label": "Urgent threat", "correct": true, "message": "Yes! Scammers create fake urgency like 'Act in 10 minutes or lose your account!'" },
+        { "label": "Known teacher", "correct": false, "message": "A real message from your teacher's verified school address is normal." },
+        { "label": "No links", "correct": false, "message": "Phishing emails usually push you to click a suspicious link." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-15",
+      "question": "Which storage type keeps your photos and apps even after you shut down the computer?",
+      "answers": [
+        { "label": "RAM", "correct": false, "message": "RAM clears when the power turns off." },
+        { "label": "SSD drive", "correct": true, "message": "Right! Secondary storage like an SSD keeps files saved without power." },
+        { "label": "CPU cache", "correct": false, "message": "CPU cache is tiny temporary memory inside the processor." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-16",
+      "question": "In CSS, what does the rule 'color: blue;' change?",
+      "answers": [
+        { "label": "Text color", "correct": true, "message": "Yes! The CSS 'color' property sets the foreground text color." },
+        { "label": "Font size", "correct": false, "message": "Font size is set by 'font-size', not 'color'." },
+        { "label": "Page title", "correct": false, "message": "The <title> HTML tag sets the browser tab title." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-17",
+      "question": "What is the binary representation of the decimal number 8?",
+      "answers": [
+        { "label": "0100", "correct": false, "message": "0100 is 4 in decimal." },
+        { "label": "1000", "correct": true, "message": "Correct! In 4-bit binary, the leftmost bit is the 8s place: 1000." },
+        { "label": "1010", "correct": false, "message": "1010 equals 8 + 2 = 10." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-18",
+      "question": "Why does turning on Two-Factor Authentication (2FA) protect your account?",
+      "answers": [
+        { "label": "Adds second check", "correct": true, "message": "Yes! Even with your password, a thief cannot log in without the second code." },
+        { "label": "Deletes history", "correct": false, "message": "2FA verifies your identity; it does not delete browser history." },
+        { "label": "Boosts Wi-Fi", "correct": false, "message": "2FA is a login security step, not a Wi-Fi booster." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-19",
+      "question": "Which HTML tag creates a clickable hyperlink to another web page?",
+      "answers": [
+        { "label": "<img>", "correct": false, "message": "<img> embeds an image on the page." },
+        { "label": "<a>", "correct": true, "message": "Yes! The anchor tag <a> with an href attribute creates links." },
+        { "label": "<br>", "correct": false, "message": "<br> inserts a single line break." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-20",
+      "question": "What happens to data stored only in RAM if the power goes out suddenly?",
+      "answers": [
+        { "label": "It is lost", "correct": true, "message": "Correct! RAM is volatile memory, so unsaved data disappears without power." },
+        { "label": "It prints", "correct": false, "message": "Nothing prints when power cuts out." },
+        { "label": "Moves to ROM", "correct": false, "message": "ROM is read-only permanent firmware; RAM data is not saved there." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-21",
+      "question": "What does '1 kilobyte' roughly represent compared to a byte?",
+      "answers": [
+        { "label": "About 10 bytes", "correct": false, "message": "The prefix kilo- means a thousand, not ten." },
+        { "label": "About 1,000 bytes", "correct": true, "message": "Right! A kilobyte is 1,000 bytes (or 1,024 bytes in binary units)." },
+        { "label": "One single bit", "correct": false, "message": "A single bit is smaller than one byte." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-22",
+      "question": "If you want to find a word in a sorted dictionary quickly, which strategy is smarter?",
+      "answers": [
+        { "label": "Open middle", "correct": true, "message": "Yes! Checking the middle (binary search) cuts the search space in half each step." },
+        { "label": "Start page 1", "correct": false, "message": "Reading from page 1 takes much longer than jumping to the middle." },
+        { "label": "Read backwards", "correct": false, "message": "Reading page by page from the end is still slow for most words." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-23",
+      "question": "Suppose x = 5, then x = x + 3. What is the new value of x?",
+      "answers": [
+        { "label": "5", "correct": false, "message": "x was updated by adding 3 to its old value." },
+        { "label": "3", "correct": false, "message": "3 was added to 5, not replacing 5 with 3." },
+        { "label": "8", "correct": true, "message": "Correct! The old value 5 plus 3 gives 8, which is stored back in x." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-24",
+      "question": "Why are SSDs faster than traditional spinning hard drives (HDDs)?",
+      "answers": [
+        { "label": "No moving parts", "correct": true, "message": "Yes! Solid-state drives use flash memory chips instead of spinning disks." },
+        { "label": "Larger disks", "correct": false, "message": "SSDs do not have spinning disks inside at all." },
+        { "label": "Uses paper", "correct": false, "message": "SSDs store data electronically in flash memory chips." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-25",
+      "statement": "One single bit can hold eight different numbers at the same time.",
+      "truth": false,
+      "explanation": "One bit can only hold a single binary value: either 0 or 1."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-26",
+      "statement": "In web development, HTML provides page structure while CSS controls visual appearance.",
+      "truth": true,
+      "explanation": "HTML organizes elements like headings and paragraphs, and CSS styles colors, spacing, and fonts."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-27",
+      "statement": "A phishing link can look almost identical to a real company website.",
+      "truth": true,
+      "explanation": "Attackers copy real logos and use look-alike domains, so always inspect the exact URL carefully."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-28",
+      "statement": "RAM keeps all of your files permanently stored even after the computer is unplugged.",
+      "truth": false,
+      "explanation": "RAM is temporary working memory that clears when powered off; long-term files live on an SSD or hard drive."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-29",
+      "question": "Sort each item into Web Page Language or Hardware Component.",
+      "categories": ["Web Language", "Hardware"],
+      "items": [
+        {
+          "id": "cmp-l3-29-1",
+          "label": "CSS",
+          "category": "Web Language",
+          "explanation": "CSS is a stylesheet language used to style web pages."
+        },
+        {
+          "id": "cmp-l3-29-2",
+          "label": "CPU",
+          "category": "Hardware",
+          "explanation": "The CPU is the physical processor chip inside the computer."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-30",
+      "question": "Sort each memory type into Temporary (Volatile) or Long-Term Storage.",
+      "categories": ["Temporary", "Long-Term"],
+      "items": [
+        {
+          "id": "cmp-l3-30-1",
+          "label": "RAM",
+          "category": "Temporary",
+          "explanation": "RAM holds active program data only while the computer has power."
+        },
+        {
+          "id": "cmp-l3-30-2",
+          "label": "SSD",
+          "category": "Long-Term",
+          "explanation": "An SSD keeps files saved even when the device is turned off."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-01",
+      "question": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+      "answers": [
+        { "label": "Stack", "correct": true, "message": "Correct! Like a stack of plates, the last item pushed on is the first popped off." },
+        { "label": "Queue", "correct": false, "message": "A queue is First-In, First-Out (FIFO), like a checkout line." },
+        { "label": "Hash map", "correct": false, "message": "A hash map stores key-value pairs for fast lookup rather than LIFO order." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-02",
+      "question": "Which data structure is ideal for a print job line where the first document sent prints first?",
+      "answers": [
+        { "label": "Stack", "correct": false, "message": "A stack would print the newest document first (LIFO)." },
+        { "label": "Queue", "correct": true, "message": "Yes! A queue uses First-In, First-Out (FIFO) ordering." },
+        { "label": "Binary tree", "correct": false, "message": "A binary tree organizes hierarchical data, not a FIFO line." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-03",
+      "question": "In most languages like Python and JavaScript, what is the index of the first element in an array?",
+      "answers": [
+        { "label": "0", "correct": true, "message": "Right! Zero-based indexing means the first item is at index 0." },
+        { "label": "1", "correct": false, "message": "Index 1 actually refers to the second element in zero-indexed arrays." },
+        { "label": "-1", "correct": false, "message": "Index -1 is either invalid or refers to the last element (as in Python)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-04",
+      "question": "For a 2-input AND logic gate, when is the output 1 (True)?",
+      "answers": [
+        { "label": "One is 1", "correct": false, "message": "That describes an OR gate, not an AND gate." },
+        { "label": "Both are 1", "correct": true, "message": "Correct! An AND gate outputs 1 only when all inputs are 1." },
+        { "label": "Both are 0", "correct": false, "message": "Both 0 inputs produce 0 in an AND gate." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-05",
+      "question": "What does a NOT gate do to a Boolean input of 1?",
+      "answers": [
+        { "label": "Outputs 0", "correct": true, "message": "Yes! A NOT gate (inverter) flips 1 to 0 and 0 to 1." },
+        { "label": "Outputs 1", "correct": false, "message": "A NOT gate inverts its input rather than keeping it the same." },
+        { "label": "Outputs 2", "correct": false, "message": "Boolean logic only has two states: 0 and 1." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-06",
+      "question": "Evaluate the Boolean expression: (1 OR 0) AND (NOT 0).",
+      "answers": [
+        { "label": "0 (False)", "correct": false, "message": "1 OR 0 is 1, and NOT 0 is 1, so 1 AND 1 equals 1." },
+        { "label": "1 (True)", "correct": true, "message": "Well done! (1 OR 0) = 1 and (NOT 0) = 1, and 1 AND 1 = 1." },
+        { "label": "Undefined", "correct": false, "message": "Every Boolean gate here has valid inputs, giving a clear result of 1." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-07",
+      "question": "Which internet system translates human-readable domain names like example.com into IP addresses?",
+      "answers": [
+        { "label": "DNS", "correct": true, "message": "Yes! The Domain Name System (DNS) acts like the internet's phonebook." },
+        { "label": "HTML", "correct": false, "message": "HTML builds web page content, not address lookups." },
+        { "label": "SQL", "correct": false, "message": "SQL queries relational databases." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-08",
+      "question": "What does an HTTP status code of 404 tell a browser?",
+      "answers": [
+        { "label": "Request OK", "correct": false, "message": "200 OK means the request succeeded." },
+        { "label": "Not Found", "correct": true, "message": "Correct! 404 means the server could not find the requested resource." },
+        { "label": "Server crash", "correct": false, "message": "500-series codes signal server errors; 404 means Not Found." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-09",
+      "question": "What is the main difference between HTTP and HTTPS?",
+      "answers": [
+        { "label": "HTTPS encrypts", "correct": true, "message": "Yes! HTTPS uses TLS encryption to protect traffic between browser and server." },
+        { "label": "HTTPS uses images", "correct": false, "message": "Both HTTP and HTTPS transfer images, text, and video." },
+        { "label": "HTTP is faster", "correct": false, "message": "The key difference is TLS security and encryption in HTTPS." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-10",
+      "question": "Which SQL keyword chooses which columns to retrieve from a database table?",
+      "answers": [
+        { "label": "INSERT", "correct": false, "message": "INSERT adds new rows to a table." },
+        { "label": "SELECT", "correct": true, "message": "Correct! SELECT specifies the columns to read from a table." },
+        { "label": "DELETE", "correct": false, "message": "DELETE removes existing rows from a table." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-11",
+      "question": "In SQL, which clause filters rows so only matching records are returned?",
+      "answers": [
+        { "label": "WHERE", "correct": true, "message": "Yes! WHERE filters rows based on a condition like WHERE age >= 14." },
+        { "label": "ORDER BY", "correct": false, "message": "ORDER BY sorts the results rather than filtering rows out." },
+        { "label": "CREATE", "correct": false, "message": "CREATE defines a new table or database." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-12",
+      "question": "Which type of encryption uses the exact same secret key to both encrypt and decrypt data?",
+      "answers": [
+        { "label": "Asymmetric", "correct": false, "message": "Asymmetric encryption uses a linked pair: a public key and a private key." },
+        { "label": "Symmetric", "correct": true, "message": "Right! Symmetric encryption uses one shared secret key for both steps." },
+        { "label": "Plaintext", "correct": false, "message": "Plaintext is unencrypted readable data." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-13",
+      "question": "In asymmetric encryption, if Alice wants to send Bob a secret message, which key does she use to encrypt it?",
+      "answers": [
+        { "label": "Bob's public key", "correct": true, "message": "Yes! Anyone can encrypt with Bob's public key, and only Bob's private key can decrypt it." },
+        { "label": "Bob's private key", "correct": false, "message": "Bob never shares his private key with anyone else." },
+        { "label": "Alice's private key", "correct": false, "message": "Encrypting with Bob's public key ensures only Bob can read it." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-14",
+      "question": "In Git, which command records your staged changes into the repository history?",
+      "answers": [
+        { "label": "git clone", "correct": false, "message": "git clone downloads an existing remote repository." },
+        { "label": "git commit", "correct": true, "message": "Correct! git commit saves a snapshot of your staged changes with a message." },
+        { "label": "git status", "correct": false, "message": "git status only inspects modified and staged files." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-15",
+      "question": "Why do developers create a new branch in Git before building a feature?",
+      "answers": [
+        { "label": "Isolate changes", "correct": true, "message": "Yes! Branches let you build and test features without breaking the main code." },
+        { "label": "Delete history", "correct": false, "message": "Branching preserves history cleanly rather than deleting it." },
+        { "label": "Compile faster", "correct": false, "message": "Git branches organize code history; they do not change compiler speed." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-16",
+      "question": "What happens when you run `git pull` on a tracked branch?",
+      "answers": [
+        { "label": "Uploads commits", "correct": false, "message": "git push uploads local commits; git pull brings remote changes down." },
+        { "label": "Fetches & merges", "correct": true, "message": "Right! git pull fetches remote updates and integrates them into your branch." },
+        { "label": "Deletes branch", "correct": false, "message": "git branch -d deletes a branch; git pull syncs updates." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-17",
+      "question": "Which HTTP method is designed to submit new data (such as a form) to a server?",
+      "answers": [
+        { "label": "GET", "correct": false, "message": "GET retrieves data without sending a request body to create resources." },
+        { "label": "POST", "correct": true, "message": "Yes! POST sends data in the request body to create or process something." },
+        { "label": "HEAD", "correct": false, "message": "HEAD requests only the response headers without a body." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-18",
+      "question": "What does an IP address identify on a network?",
+      "answers": [
+        { "label": "Device location", "correct": true, "message": "Correct! An IP address uniquely identifies a device interface on a network so packets reach it." },
+        { "label": "CPU clock speed", "correct": false, "message": "Clock speed is measured in GHz; IP addresses route network traffic." },
+        { "label": "Screen size", "correct": false, "message": "IP addresses are network identifiers, unrelated to display size." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-19",
+      "question": "In an IPv4 address like 192.168.1.10, how many bits are in the full address?",
+      "answers": [
+        { "label": "16 bits", "correct": false, "message": "Each of the 4 numbers is 8 bits, totaling more than 16." },
+        { "label": "32 bits", "correct": true, "message": "Spot on! Four octets of 8 bits each equal 32 bits." },
+        { "label": "128 bits", "correct": false, "message": "128 bits is the size of an IPv6 address, not IPv4." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-20",
+      "question": "Which browser feature relies directly on a Stack data structure?",
+      "answers": [
+        { "label": "Back button", "correct": true, "message": "Yes! Clicking Back pops the most recently visited page off a history stack." },
+        { "label": "Font sizing", "correct": false, "message": "Font sizing is controlled by CSS styling, not a stack." },
+        { "label": "DNS caching", "correct": false, "message": "DNS caching uses a lookup table/map with expiration times." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-21",
+      "question": "Which logic gate outputs 1 ONLY when its two inputs are different (one 0 and one 1)?",
+      "answers": [
+        { "label": "AND", "correct": false, "message": "AND outputs 1 only when both inputs are 1." },
+        { "label": "XOR", "correct": true, "message": "Correct! Exclusive-OR (XOR) is true when exactly one input is 1." },
+        { "label": "OR", "correct": false, "message": "OR also outputs 1 when both inputs are 1." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-22",
+      "question": "What does `SELECT COUNT(*) FROM students;` return?",
+      "answers": [
+        { "label": "Total rows", "correct": true, "message": "Yes! COUNT(*) counts the total number of rows in the students table." },
+        { "label": "Column names", "correct": false, "message": "COUNT(*) returns a number, not schema column names." },
+        { "label": "First student", "correct": false, "message": "It computes a single count rather than returning a student record." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-23",
+      "question": "How is a primary key used in a relational database table?",
+      "answers": [
+        { "label": "Encrypts passwords", "correct": false, "message": "Hashing protects passwords; a primary key identifies rows." },
+        { "label": "Unique row ID", "correct": true, "message": "Correct! Every row has a unique, non-null primary key." },
+        { "label": "Sorts alphabetically", "correct": false, "message": "ORDER BY handles sorting; primary keys uniquely identify records." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-24",
+      "question": "Why are arrays fast when accessing an item by its index (e.g., `arr[5]`)?",
+      "answers": [
+        { "label": "Contiguous memory", "correct": true, "message": "Yes! Items sit next to each other in memory, so the address is calculated directly." },
+        { "label": "Sorted always", "correct": false, "message": "Arrays do not have to be sorted to allow direct index lookup." },
+        { "label": "Stores only text", "correct": false, "message": "Arrays can store numbers, objects, or strings; memory layout gives fast indexing." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-25",
+      "statement": "In a Queue, adding an item (enqueue) and removing an item (dequeue) happen at opposite ends.",
+      "truth": true,
+      "explanation": "New items enter at the back (rear) and leave from the front, preserving FIFO order."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-26",
+      "statement": "An OR gate outputs 0 whenever at least one of its inputs is 1.",
+      "truth": false,
+      "explanation": "An OR gate outputs 1 if at least one input is 1; it outputs 0 only when all inputs are 0."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-27",
+      "statement": "In Git, `git add` stages changes so they will be included in the next commit.",
+      "truth": true,
+      "explanation": "You stage edited files with `git add` before recording the snapshot with `git commit`."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-28",
+      "statement": "In asymmetric encryption, the public key must be kept completely secret from everyone.",
+      "truth": false,
+      "explanation": "The public key is meant to be shared openly; only the private key must stay secret."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-29",
+      "question": "Sort each protocol or system by its role: Web / Naming vs Database Query.",
+      "categories": ["Web / Naming", "Database"],
+      "items": [
+        {
+          "id": "cmp-l4-29-1",
+          "label": "DNS",
+          "category": "Web / Naming",
+          "explanation": "DNS resolves domain names into IP addresses across the internet."
+        },
+        {
+          "id": "cmp-l4-29-2",
+          "label": "SQL SELECT",
+          "category": "Database",
+          "explanation": "SQL SELECT retrieves records from relational database tables."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-30",
+      "question": "Sort each data structure by its access order: LIFO vs FIFO.",
+      "categories": ["LIFO", "FIFO"],
+      "items": [
+        {
+          "id": "cmp-l4-30-1",
+          "label": "Stack",
+          "category": "LIFO",
+          "explanation": "A stack pops the most recently pushed item first (Last-In, First-Out)."
+        },
+        {
+          "id": "cmp-l4-30-2",
+          "label": "Queue",
+          "category": "FIFO",
+          "explanation": "A queue removes the oldest enqueued item first (First-In, First-Out)."
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-01",
+      "question": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+      "answers": [
+        { "label": "O(log n)", "correct": true, "message": "Correct! Each comparison halves the remaining search space, giving logarithmic time." },
+        { "label": "O(n)", "correct": false, "message": "O(n) is linear search; binary search avoids scanning every element." },
+        { "label": "O(n^2)", "correct": false, "message": "O(n^2) is typical of nested loops like bubble sort, not binary search." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-02",
+      "question": "Which Big-O complexity represents constant-time access, such as reading an array element by index?",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "O(n) scales linearly with input size." },
+        { "label": "O(1)", "correct": true, "message": "Yes! O(1) means the operation takes the same number of steps regardless of n." },
+        { "label": "O(log n)", "correct": false, "message": "O(log n) still grows slightly as n increases." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-03",
+      "question": "What is the average-case time complexity of Merge Sort on n items?",
+      "answers": [
+        { "label": "O(n log n)", "correct": true, "message": "Spot on! Splitting takes log n levels and merging each level takes O(n) work." },
+        { "label": "O(n)", "correct": false, "message": "Comparison-based sorting requires at least O(n log n) in the general case." },
+        { "label": "O(2^n)", "correct": false, "message": "Merge sort is efficient and polynomial, not exponential." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-04",
+      "question": "What essential component prevents a recursive function from recursing forever into a stack overflow?",
+      "answers": [
+        { "label": "Global loop", "correct": false, "message": "Recursion does not rely on a global loop to terminate." },
+        { "label": "Base case", "correct": true, "message": "Correct! A base case returns a direct result without making another recursive call." },
+        { "label": "Pointer cast", "correct": false, "message": "Type casting does not stop infinite recursion." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-05",
+      "question": "Which two properties indicate that a problem is a strong fit for Dynamic Programming?",
+      "answers": [
+        { "label": "Overlap & substruct", "correct": true, "message": "Yes! Overlapping subproblems and optimal substructure allow memoization or tabulation." },
+        { "label": "Greedy & random", "correct": false, "message": "Randomness is not a requirement for dynamic programming." },
+        { "label": "Sorted & linear", "correct": false, "message": "DP applies to many graph, sequence, and optimization problems beyond sorted arrays." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-06",
+      "question": "How does memoization speed up naive recursive Fibonacci from O(2^n) to O(n)?",
+      "answers": [
+        { "label": "Skips base case", "correct": false, "message": "Base cases are still needed to start filling the cache." },
+        { "label": "Caches subresults", "correct": true, "message": "Right! Storing each computed fib(k) avoids recomputing the same subtrees." },
+        { "label": "Uses UDP", "correct": false, "message": "UDP is a network protocol unrelated to recursive caching." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-07",
+      "question": "In an operating system, how do threads of the same process differ from separate processes?",
+      "answers": [
+        { "label": "Share memory", "correct": true, "message": "Correct! Threads within one process share the same address space and heap." },
+        { "label": "No CPU time", "correct": false, "message": "Threads are scheduled on CPU cores just like processes." },
+        { "label": "Separate disks", "correct": false, "message": "Processes and threads are execution abstractions, not separate disks." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-08",
+      "question": "What condition occurs when Thread A holds Lock 1 waiting for Lock 2, while Thread B holds Lock 2 waiting for Lock 1?",
+      "answers": [
+        { "label": "Starvation", "correct": false, "message": "Starvation happens when a runnable thread is denied CPU time; this mutual wait is deadlock." },
+        { "label": "Deadlock", "correct": true, "message": "Yes! Circular wait on mutually held locks permanently blocks both threads in deadlock." },
+        { "label": "Thrashing", "correct": false, "message": "Thrashing is excessive virtual-memory paging rather than lock contention." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-09",
+      "question": "Which Coffman condition is broken if all threads must acquire locks in a strict global numerical order?",
+      "answers": [
+        { "label": "Circular wait", "correct": true, "message": "Exactly! Ordering locks eliminates cycles in the resource-allocation graph." },
+        { "label": "Mutual exclusion", "correct": false, "message": "Locks still allow only one holder at a time." },
+        { "label": "Context switch", "correct": false, "message": "Context switching is normal OS scheduling, not one of the four Coffman conditions." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-10",
+      "question": "Why does TCP perform a three-way handshake (SYN, SYN-ACK, ACK) before sending application data?",
+      "answers": [
+        { "label": "Encrypts payload", "correct": false, "message": "TLS handles encryption after TCP establishes the connection." },
+        { "label": "Opens reliable link", "correct": true, "message": "Yes! The handshake synchronizes sequence numbers to establish a reliable connection." },
+        { "label": "Compresses bytes", "correct": false, "message": "TCP guarantees ordered delivery rather than payload compression." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-11",
+      "question": "Why is UDP often preferred over TCP for live multiplayer games or voice calls?",
+      "answers": [
+        { "label": "Lower latency", "correct": true, "message": "Right! UDP skips connection setup and retransmission stalls, keeping latency low." },
+        { "label": "Zero packet loss", "correct": false, "message": "UDP does not guarantee delivery or prevent packet loss." },
+        { "label": "Built-in SQL", "correct": false, "message": "UDP is a transport-layer protocol with no relation to SQL." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-12",
+      "question": "In relational database normalization, what does First Normal Form (1NF) require?",
+      "answers": [
+        { "label": "Atomic values", "correct": true, "message": "Yes! Every column cell in 1NF must hold a single indivisible value, with no repeating groups." },
+        { "label": "No foreign keys", "correct": false, "message": "Foreign keys are essential to normalized relational tables." },
+        { "label": "Single table", "correct": false, "message": "Normalization splits data across multiple related tables." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-13",
+      "question": "Which normal form removes transitive dependencies so non-key attributes depend ONLY on the primary key?",
+      "answers": [
+        { "label": "1NF", "correct": false, "message": "1NF only enforces atomic values and unique rows." },
+        { "label": "3NF", "correct": true, "message": "Correct! Third Normal Form (3NF) eliminates transitive dependencies between non-key columns." },
+        { "label": "Unnormalized", "correct": false, "message": "Unnormalized tables allow redundant and nested data." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-14",
+      "question": "Why is a cryptographic hash function like SHA-256 called 'one-way' (preimage resistant)?",
+      "answers": [
+        { "label": "Cannot invert", "correct": true, "message": "Yes! Given only the hash digest, recovering the original input is computationally infeasible." },
+        { "label": "Outputs vary", "correct": false, "message": "Hashes are deterministic: the same input always yields the exact same digest." },
+        { "label": "Uses private key", "correct": false, "message": "Plain cryptographic hashing is unkeyed (unlike HMAC or signatures)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-15",
+      "question": "Why should servers add a unique random 'salt' to each user's password before hashing it?",
+      "answers": [
+        { "label": "Stops rainbow tables", "correct": true, "message": "Correct! Salting ensures identical passwords produce different hashes, defeating precomputed tables." },
+        { "label": "Allows decryption", "correct": false, "message": "Hashes are never decrypted; salts make each hash unique." },
+        { "label": "Shortens hash", "correct": false, "message": "SHA-256 output length stays 256 bits regardless of input length." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-16",
+      "question": "In public-key cryptography, how does Alice create a digital signature that anyone can verify came from her?",
+      "answers": [
+        { "label": "Signs with public", "correct": false, "message": "Anyone has Alice's public key, so signing with it would not prove identity." },
+        { "label": "Signs with private", "correct": true, "message": "Yes! Alice signs the hash with her private key, and others verify it with her public key." },
+        { "label": "Sends plaintext", "correct": false, "message": "Plaintext can be forged without a cryptographic signature." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-17",
+      "question": "If an algorithm has time complexity O(n^2) and input size n doubles (2n), how does runtime roughly scale?",
+      "answers": [
+        { "label": "2x slower", "correct": false, "message": "2x scaling corresponds to linear O(n) algorithms." },
+        { "label": "4x slower", "correct": true, "message": "Right! (2n)^2 = 4n^2, so doubling input quadruples the work." },
+        { "label": "Same speed", "correct": false, "message": "Constant runtime happens only for O(1)." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-18",
+      "question": "Which OS mechanism saves a thread's registers and loads another thread's state onto a CPU core?",
+      "answers": [
+        { "label": "Context switch", "correct": true, "message": "Yes! A context switch swaps CPU execution state between threads or processes." },
+        { "label": "Garbage collect", "correct": false, "message": "Garbage collection frees unreachable heap memory." },
+        { "label": "Branch predict", "correct": false, "message": "Branch prediction guesses conditional jumps inside hardware pipelines." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-19",
+      "question": "In TLS (HTTPS), why is asymmetric cryptography used during the handshake and symmetric encryption used afterward?",
+      "answers": [
+        { "label": "Symmetric is faster", "correct": true, "message": "Correct! Asymmetric keys safely establish a shared session key, then fast symmetric AES encrypts bulk data." },
+        { "label": "AES is insecure", "correct": false, "message": "AES is highly secure and far faster per byte than RSA or ECDHE." },
+        { "label": "TCP forbids RSA", "correct": false, "message": "TCP carries arbitrary bytes; performance drives the hybrid design." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-20",
+      "question": "What does a hash collision mean for a hash function h(x)?",
+      "answers": [
+        { "label": "h(a) == h(b)", "correct": true, "message": "Yes! A collision occurs when two distinct inputs a and b produce the same hash output." },
+        { "label": "Zero output", "correct": false, "message": "A collision is about two inputs sharing one digest, not outputting zero." },
+        { "label": "Memory leak", "correct": false, "message": "A collision is a mathematical property of mapping large input space to fixed digests." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-21",
+      "question": "What anomaly happens in an unnormalized table if deleting the only student in a course erases the course title too?",
+      "answers": [
+        { "label": "Deletion anomaly", "correct": true, "message": "Correct! Coupling unrelated entities in one table causes insertion, update, and deletion anomalies." },
+        { "label": "Race condition", "correct": false, "message": "A race condition is a concurrency timing bug, not a schema normalization flaw." },
+        { "label": "Stack underflow", "correct": false, "message": "Stack underflow is popping from an empty stack." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-22",
+      "question": "In Big-O notation, what does the simplified complexity of `3n^2 + 50n + 100` reduce to?",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "The quadratic n^2 term dominates linear n as n grows large." },
+        { "label": "O(n^2)", "correct": true, "message": "Yes! Big-O drops constant coefficients and lower-order terms, leaving O(n^2)." },
+        { "label": "O(3n^2)", "correct": false, "message": "Leading constant factors like 3 are omitted in asymptotic Big-O notation." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-23",
+      "question": "How does bottom-up tabulation in Dynamic Programming differ from top-down memoization?",
+      "answers": [
+        { "label": "Iterative table", "correct": true, "message": "Right! Tabulation fills a table iteratively from smallest subproblems up, avoiding recursion overhead." },
+        { "label": "Uses randomness", "correct": false, "message": "Both memoization and tabulation are deterministic." },
+        { "label": "Exponential time", "correct": false, "message": "Both avoid redundant subproblem work and typically run in polynomial time." }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-24",
+      "question": "Which TCP mechanism prevents a fast sender from overwhelming a slow receiver's buffer?",
+      "answers": [
+        { "label": "Flow control", "correct": true, "message": "Yes! The receiver advertises its receive window (rwnd) to pace the sender." },
+        { "label": "DNS lookup", "correct": false, "message": "DNS resolves domain names before or outside transport pacing." },
+        { "label": "Port knocking", "correct": false, "message": "Port knocking is a firewall technique, not TCP buffer pacing." }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-25",
+      "statement": "Because threads share the same process address space, an unsynchronized write by two threads to the same variable can cause a data race.",
+      "truth": true,
+      "explanation": "Shared memory requires synchronization primitives like mutexes or atomics to prevent concurrent write races."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-26",
+      "statement": "UDP guarantees that packets always arrive in the exact order they were sent.",
+      "truth": false,
+      "explanation": "UDP is connectionless and unreliable; packets can arrive out of order, duplicated, or be dropped."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-27",
+      "statement": "In Big-O analysis, an O(n log n) sorting algorithm always scales better for very large n than an O(n^2) algorithm.",
+      "truth": true,
+      "explanation": "As n grows large, n^2 grows asymptotically much faster than n log n."
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-28",
+      "statement": "SHA-256 encryption allows the original message to be decrypted if you have the right hash key.",
+      "truth": false,
+      "explanation": "SHA-256 is a one-way cryptographic hash function, not reversible encryption, and uses no key."
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-29",
+      "question": "Sort each transport property into TCP or UDP.",
+      "categories": ["TCP", "UDP"],
+      "items": [
+        {
+          "id": "cmp-l5-29-1",
+          "label": "Ordered delivery",
+          "category": "TCP",
+          "explanation": "TCP uses sequence numbers and acknowledgments to guarantee ordered, reliable byte delivery."
+        },
+        {
+          "id": "cmp-l5-29-2",
+          "label": "Connectionless",
+          "category": "UDP",
+          "explanation": "UDP sends datagrams without a handshake or connection state, minimizing overhead."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-30",
+      "question": "Sort each cryptographic tool by whether it is Reversible Encryption or a One-Way Hash.",
+      "categories": ["Encryption", "One-Way Hash"],
+      "items": [
+        {
+          "id": "cmp-l5-30-1",
+          "label": "AES-256",
+          "category": "Encryption",
+          "explanation": "AES-256 is a symmetric cipher that encrypts and decrypts data with a secret key."
+        },
+        {
+          "id": "cmp-l5-30-2",
+          "label": "SHA-256",
+          "category": "One-Way Hash",
+          "explanation": "SHA-256 maps arbitrary inputs to a fixed 256-bit digest and cannot be reversed."
+        }
+      ]
+    }
+  ]
+}

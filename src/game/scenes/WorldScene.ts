@@ -1,7 +1,11 @@
 import Phaser from 'phaser';
 import { CONFIG as C } from '../../config';
-import { knight } from '../player/characters/knight/character';
-import { jungleAssets, questions, BUG_SPEED } from '../worlds/jungle/world';
+import { getCharacter } from '../player/characters/registry';
+import type { CharacterDef } from '../player/characters/registry';
+import { getWorld } from '../worlds/registry';
+import type { WorldDef } from '../worlds/registry';
+import { BUG_SPEED } from '../worlds/jungle/world';
+import { t } from '../i18n';
 import { INK, style } from '../ui/style';
 import { createFinalBoard } from '../ui/finalBoard';
 import type { FinalBoardController } from '../ui/finalBoard';
@@ -22,8 +26,9 @@ import type { SlashTarget } from '../systems/slashTargets';
 import { recordMistake, reward, flyCoinToHud, completeActivity, updateResult } from '../systems/scoring';
 import { parseQuestionBank, createQuestionPlan, countQuestions } from '../systems/questionPlan';
 import { bugBurrowPosition, BURROW_DEPTH } from '../systems/bugBurrows';
-import type { Activity } from '../systems/questionPlan';
-import { createAudioControls, updateSoundButton, toggleSound, tone, playFootstep, playSwordSwish, playWoodBreak, playGateCreak, playSkid } from '../systems/audio';
+import type { Activity, Question } from '../systems/questionPlan';
+import type { DifficultyLevel, SubjectId } from '../content/registry';
+import { createAudioControls, updateSoundButton, toggleSound, tone, playFootstep, playSwordSwish, playWoodBreak, playGateCreak, playSkid, playJackpot } from '../systems/audio';
 import { updatePlayer } from '../player/controller';
 
 export class WorldScene extends Phaser.Scene {
@@ -34,11 +39,26 @@ export class WorldScene extends Phaser.Scene {
   playerAura!: Phaser.GameObjects.Image;
   playerShadow!: Phaser.GameObjects.Image;
   isMobile = false;
+  selectedWorld: WorldDef = getWorld();
+  selectedCharacter: CharacterDef = getCharacter();
+  selectedSubject: SubjectId = 'science';
+  selectedLevel: DifficultyLevel = 1;
+  selectedQuestions?: Question[];
+  selectedPoolSize = 30;
+  onExitToMenu?: () => void;
+  onRestartRun?: () => void;
+  menuButton?: Phaser.GameObjects.Text;
   soundButton!: Phaser.GameObjects.Text;
+  scorePlaque!: Phaser.GameObjects.Image;
+  scorePointsText!: Phaser.GameObjects.Text;
   scoreText!: Phaser.GameObjects.Text;
   scoreHud!: Phaser.GameObjects.Container;
   scoreCoin!: Phaser.GameObjects.Image;
   scoreGlow!: Phaser.GameObjects.Image;
+  runStartTime = 0;
+  runElapsedMs = 0;
+  runTimerStopped = false;
+  lastTimerSec = -1;
   questionHud!: Phaser.GameObjects.Container;
   questionPlaque!: Phaser.GameObjects.Image;
   questionHudTitle!: Phaser.GameObjects.Text;
@@ -126,52 +146,83 @@ export class WorldScene extends Phaser.Scene {
   playWoodBreak = playWoodBreak;
   playGateCreak = playGateCreak;
   playSkid = playSkid;
+  playJackpot = playJackpot;
   updatePlayer = updatePlayer;
+  init(data?: {
+    worldId?: string;
+    characterId?: string;
+    subjectId?: SubjectId;
+    level?: DifficultyLevel;
+    questions?: Question[];
+    poolSize?: number;
+    onExitToMenu?: () => void;
+    onRestartRun?: () => void;
+  }) {
+    this.selectedWorld = getWorld(data?.worldId);
+    this.selectedCharacter = getCharacter(data?.characterId);
+    this.selectedSubject = data?.subjectId ?? 'science';
+    this.selectedLevel = data?.level ?? 1;
+    this.selectedQuestions = data?.questions;
+    this.selectedPoolSize = data?.poolSize ?? 30;
+    if (data?.onExitToMenu) this.onExitToMenu = data.onExitToMenu;
+    if (data?.onRestartRun) this.onRestartRun = data.onRestartRun;
+  }
+  exitToMenu() {
+    this.onExitToMenu?.();
+  }
+  restartRun() {
+    if (this.onRestartRun) this.onRestartRun();
+    else this.scene.restart();
+  }
   preload() {
-    this.load.image('bg', jungleAssets.forest);
-    this.load.audio('forest-music', jungleAssets.forestMusic);
-    this.load.audio('forest-ambience', jungleAssets.forestAmbience);
-    this.load.spritesheet('character', knight.run, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-idle', knight.idle, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-attack', knight.attack, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-carry', knight.carry, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-carry-idle', knight.carryIdle, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-carry-attack', knight.carryAttack, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-carry-shield', knight.carryShield, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.spritesheet('character-shield', knight.shield, { frameWidth: knight.frameWidth, frameHeight: knight.frameHeight });
-    this.load.image('carry-sack', jungleAssets.carrySack);
-    this.load.image('fallen-log', jungleAssets.fallenLog);
-    this.load.image('log-step', jungleAssets.logStep);
-    this.load.spritesheet('dragon-forward', jungleAssets.dragonForward, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('dragon-backward', jungleAssets.dragonBackward, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('dragon-idle', jungleAssets.dragonIdle, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('dragon-fire', jungleAssets.dragonFire, { frameWidth: 512, frameHeight: 512 });
-    this.load.spritesheet('sorting-chest', jungleAssets.sortingChest, { frameWidth: 704, frameHeight: 704 });
-    this.load.spritesheet('answer-bricks', jungleAssets.answerBricks, { frameWidth: 520, frameHeight: 520 });
-    this.load.spritesheet('answer-bug-moving', jungleAssets.answerBugMoving, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('answer-bug-correct', jungleAssets.answerBugCorrect, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('answer-bug-other', jungleAssets.answerBugOther, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('bug-burrow', jungleAssets.bugBurrow, { frameWidth: 280, frameHeight: 100 });
-    this.load.image('hud-score-panel', jungleAssets.hudScorePanel);
-    this.load.image('hud-square-board', jungleAssets.hudSquareBoard);
-    this.load.image('gold-coin', jungleAssets.goldCoin);
-    this.load.image('answer-rope', jungleAssets.answerRope);
-    this.load.image('rope-tie', jungleAssets.ropeTie);
-    this.load.image('answer-vine', jungleAssets.answerVine);
-    this.load.image('answer-sign', jungleAssets.answerSign);
-    this.load.image('jungle-stream', jungleAssets.jungleStream);
-    this.load.image('lily-pad', jungleAssets.lilyPad);
-    this.load.image('stepping-stone', jungleAssets.steppingStone);
-    this.load.image('jungle-pit', jungleAssets.junglePit);
-    this.load.image('jungle-pit-front', jungleAssets.junglePitFront);
-    this.load.image('plain-rope', jungleAssets.plainRope);
-    this.load.image('bamboo-pulley', jungleAssets.bambooPulley);
-    this.load.image('bamboo-beam-pulley', jungleAssets.bambooBeamPulley);
-    this.load.image('bamboo-tray', jungleAssets.bambooTray);
-    this.load.image('bamboo-bridge', jungleAssets.bambooBridge);
+    const worldAssets = this.selectedWorld.assets;
+    const charSprites = this.selectedCharacter.sprites;
+    this.load.image('bg', worldAssets.forest);
+    this.load.audio('forest-music', worldAssets.forestMusic);
+    this.load.audio('forest-ambience', worldAssets.forestAmbience);
+    this.load.spritesheet('character', charSprites.run, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-idle', charSprites.idle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-attack', charSprites.attack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-carry', charSprites.carry, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-carry-idle', charSprites.carryIdle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-carry-attack', charSprites.carryAttack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-carry-shield', charSprites.carryShield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-shield', charSprites.shield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.image('carry-sack', worldAssets.carrySack);
+    this.load.image('fallen-log', worldAssets.fallenLog);
+    this.load.image('log-step', worldAssets.logStep);
+    this.load.spritesheet('dragon-forward', worldAssets.dragonForward, { frameWidth: 352, frameHeight: 352 });
+    this.load.spritesheet('dragon-backward', worldAssets.dragonBackward, { frameWidth: 352, frameHeight: 352 });
+    this.load.spritesheet('dragon-idle', worldAssets.dragonIdle, { frameWidth: 352, frameHeight: 352 });
+    this.load.spritesheet('dragon-fire', worldAssets.dragonFire, { frameWidth: 512, frameHeight: 512 });
+    this.load.spritesheet('sorting-chest', worldAssets.sortingChest, { frameWidth: 704, frameHeight: 704 });
+    this.load.spritesheet('answer-bricks', worldAssets.answerBricks, { frameWidth: 520, frameHeight: 520 });
+    this.load.spritesheet('answer-bug-moving', worldAssets.answerBugMoving, { frameWidth: 352, frameHeight: 352 });
+    this.load.spritesheet('answer-bug-correct', worldAssets.answerBugCorrect, { frameWidth: 352, frameHeight: 352 });
+    this.load.spritesheet('answer-bug-other', worldAssets.answerBugOther, { frameWidth: 352, frameHeight: 352 });
+    this.load.spritesheet('bug-burrow', worldAssets.bugBurrow, { frameWidth: 280, frameHeight: 100 });
+    this.load.image('hud-score-panel', worldAssets.hudScorePanel);
+    this.load.image('hud-square-board', worldAssets.hudSquareBoard);
+    this.load.image('gold-coin', worldAssets.goldCoin);
+    this.load.image('answer-rope', worldAssets.answerRope);
+    this.load.image('rope-tie', worldAssets.ropeTie);
+    this.load.image('answer-vine', worldAssets.answerVine);
+    this.load.image('answer-sign', worldAssets.answerSign);
+    this.load.image('jungle-stream', worldAssets.jungleStream);
+    this.load.image('lily-pad', worldAssets.lilyPad);
+    this.load.image('stepping-stone', worldAssets.steppingStone);
+    this.load.image('jungle-pit', worldAssets.junglePit);
+    this.load.image('jungle-pit-front', worldAssets.junglePitFront);
+    this.load.image('plain-rope', worldAssets.plainRope);
+    this.load.image('bamboo-pulley', worldAssets.bambooPulley);
+    this.load.image('bamboo-beam-pulley', worldAssets.bambooBeamPulley);
+    this.load.image('bamboo-tray', worldAssets.bambooTray);
+    this.load.image('bamboo-bridge', worldAssets.bambooBridge);
   }
   create() {
-    const bank = parseQuestionBank(questions);
+    const bank = this.selectedQuestions?.length
+      ? this.selectedQuestions
+      : parseQuestionBank(this.selectedWorld.questions);
     this.activityPlan = createQuestionPlan(bank);
     // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) for easy testing.
     const streamIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
@@ -194,6 +245,10 @@ export class WorldScene extends Phaser.Scene {
     this.activityAnswers.clear(); this.mistakes.clear();
     this.sectionHeaders.clear(); this.activeSection = -1;
     this.streak = this.bestStreak = this.coins = 0;
+    this.runStartTime = this.time.now;
+    this.runElapsedMs = 0;
+    this.runTimerStopped = false;
+    this.lastTimerSec = -1;
     this.vineCurtain = undefined; this.logs = []; this.foods = []; this.chests = []; this.carriedFood = undefined; this.lastPickHintFoodId = undefined; this.dropButton = undefined; this.dropButtonLabel = undefined; this.stick = undefined;
     this.platformSteps = []; this.shields = []; this.bridges = [];
     this.shieldKnockbackUntil = 0;
@@ -358,11 +413,12 @@ export class WorldScene extends Phaser.Scene {
     });
     this.createVines();
     this.scoreGlow = this.add.image(0, 0, 'reward-glow')
-      .setDisplaySize(340, 110).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
-    const scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(316, 62);
-    this.scoreCoin = this.add.image(-122, 0, 'gold-coin').setDisplaySize(28, 28);
-    this.scoreText = this.add.text(-102, 0, '', { ...style(15, '#3b2412') }).setOrigin(0, 0.5);
-    this.scoreHud = this.add.container(790, 32, [this.scoreGlow, scorePlaque, this.scoreCoin, this.scoreText])
+      .setDisplaySize(400, 110).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
+    this.scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(380, 62);
+    this.scorePointsText = this.add.text(0, 0, '', { ...style(14, '#3b2412') }).setOrigin(0, 0.5);
+    this.scoreCoin = this.add.image(0, 0, 'gold-coin').setDisplaySize(22, 22);
+    this.scoreText = this.add.text(0, 0, '', { ...style(14, '#3b2412') }).setOrigin(0, 0.5);
+    this.scoreHud = this.add.container(760, 32, [this.scoreGlow, this.scorePlaque, this.scorePointsText, this.scoreCoin, this.scoreText])
       .setScrollFactor(0).setDepth(3.5);
     // Fixed top-left Question HUD matching the carved wooden points plaque; auto-sizes for generous bottom padding.
     this.questionPlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(590, 108);
@@ -384,6 +440,10 @@ export class WorldScene extends Phaser.Scene {
     this.keys = this.input.keyboard!.addKeys('LEFT,RIGHT,UP,SPACE,A,D,J,K,E,F');
     this.keys.M = this.input.keyboard!.addKey(Phaser.Input.Keyboard.KeyCodes.M);
     this.createAudioControls();
+    this.menuButton = this.add.text(this.scale.width - 16, 106, `☰ ${t('mainMenu')}`, {
+      ...style(13, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 }
+    }).setOrigin(1, 0.5).setScrollFactor(0).setDepth(5)
+      .setInteractive({ useHandCursor: true }).on('pointerup', () => this.exitToMenu());
     if (this.input.manager.pointers.length < 4) this.input.addPointer(4 - this.input.manager.pointers.length);
     const rightPadOffsets: Record<(typeof this.pads)[number]['k'], number> = { drop: 172, s: 258, a: 172, j: 82 };
     const padViews: { pad: (typeof this.pads)[number]; rightOffset: number; objects: Phaser.GameObjects.Components.Transform[] }[] = [];
@@ -401,24 +461,25 @@ export class WorldScene extends Phaser.Scene {
         const rightOffset = rightPadOffsets[b.k];
         if (b.k === 'drop') {
           const circle = this.add.circle(0, 0, 36, 0xfff4d6, 0.78).setStrokeStyle(4, INK);
-          const text = this.add.text(0, 0, 'PICK', style(16)).setOrigin(0.5);
+          const text = this.add.text(0, 0, t('btnPick'), style(15)).setOrigin(0.5);
           this.dropButtonLabel = text;
           this.dropButton = this.add.container(b.x, b.y, [circle, text]).setScrollFactor(0).setDepth(3).setVisible(false);
           padViews.push({ pad: b, rightOffset, objects: [this.dropButton] });
           return;
         }
         const circle = this.add.circle(b.x, b.y, 40, 0xfff4d6, 0.78).setStrokeStyle(4, INK).setScrollFactor(0).setDepth(3);
-        const label = this.add.text(b.x, b.y, { j: '▲', a: 'ATQ', s: 'DEF' }[b.k], style(b.k === 'j' ? 30 : 19))
+        const label = this.add.text(b.x, b.y, { j: '▲', a: t('btnAttack'), s: t('btnDefend') }[b.k], style(b.k === 'j' ? 30 : 17))
           .setOrigin(0.5).setScrollFactor(0).setDepth(3);
         padViews.push({ pad: b, rightOffset, objects: [circle, label] });
       });
     } else {
-      controlsHint = this.add.text(940, 520, 'J: atacar  |  K: defender  |  F: pegar/soltar', style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
+      controlsHint = this.add.text(940, 520, t('controlsDesktop'), style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
     }
     const layoutHud = (width: number) => {
       vignette.setPosition(width / 2, 270).setDisplaySize(width, 540);
-      this.scoreHud.setX(width - 170);
+      this.updateResult();
       this.soundButton?.setPosition(width - 16, 76);
+      this.menuButton?.setPosition(width - 16, 106);
       controlsHint?.setX(width - 20);
       for (const entry of padViews) {
         const x = width - entry.rightOffset;
@@ -470,6 +531,14 @@ export class WorldScene extends Phaser.Scene {
   }
   update(_: number, dt: number) {
     if (Phaser.Input.Keyboard.JustDown(this.keys.M)) this.toggleSound();
+    if (!this.runTimerStopped) {
+      this.runElapsedMs = this.time.now - this.runStartTime;
+      const sec = Math.floor(this.runElapsedMs / 1000);
+      if (sec !== this.lastTimerSec) {
+        this.lastTimerSec = sec;
+        this.updateResult();
+      }
+    }
     this.syncQuestionHud();
     this.finalBoard?.sync(this.p.x);
     if (this.rewardGlow.visible) this.rewardGlow.setPosition(this.p.x, this.p.y);

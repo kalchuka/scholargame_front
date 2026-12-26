@@ -1,0 +1,3022 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-01",
+      "question": "¿Qué estrella brillante ilumina nuestro cielo de día y mantiene cálida la Tierra?",
+      "answers": [
+        {
+          "label": "El Sol",
+          "correct": true,
+          "message": "¡Sí! El Sol es una estrella que da luz y calor a la Tierra todos los días."
+        },
+        {
+          "label": "La Luna",
+          "correct": false,
+          "message": "La Luna refleja la luz solar por la noche y no produce su propio calor."
+        },
+        {
+          "label": "Una nube",
+          "correct": false,
+          "message": "Las nubes están hechas de diminutas gotas de agua y de hecho pueden bloquear la luz solar."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-02",
+      "question": "¿Qué parte de una planta crece bajo tierra y absorbe agua?",
+      "answers": [
+        {
+          "label": "Hojas",
+          "correct": false,
+          "message": "Las hojas captan la luz solar sobre el suelo para ayudar a fabricar alimento."
+        },
+        {
+          "label": "Raíces",
+          "correct": true,
+          "message": "¡Correcto! Las raíces sujetan la planta al suelo y absorben agua."
+        },
+        {
+          "label": "Pétalos",
+          "correct": false,
+          "message": "Los pétalos son las partes coloridas de una flor sobre el suelo."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-03",
+      "question": "¿Qué órgano de los sentidos usas para escuchar cantar a un pájaro?",
+      "answers": [
+        {
+          "label": "Ojos",
+          "correct": false,
+          "message": "Los ojos sirven para ver formas y colores, no para escuchar sonidos."
+        },
+        {
+          "label": "Nariz",
+          "correct": false,
+          "message": "Tu nariz sirve para oler aromas en el aire."
+        },
+        {
+          "label": "Oídos",
+          "correct": true,
+          "message": "¡Exacto! Los oídos captan las ondas sonoras para que puedas escuchar."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-04",
+      "question": "¿Qué le ocurre a un cubo de hielo cuando se calienta?",
+      "answers": [
+        {
+          "label": "Se derrite",
+          "correct": true,
+          "message": "¡Sí! El calor convierte el hielo sólido en agua líquida."
+        },
+        {
+          "label": "Se congela",
+          "correct": false,
+          "message": "La congelación ocurre cuando el agua líquida se enfría mucho, no cuando se calienta."
+        },
+        {
+          "label": "Brota",
+          "correct": false,
+          "message": "Las semillas brotan para formar plantas, mientras que el hielo es agua congelada."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-05",
+      "question": "¿Qué animal respira bajo el agua usando branquias?",
+      "answers": [
+        {
+          "label": "Conejo",
+          "correct": false,
+          "message": "Los conejos viven en tierra y respiran aire con pulmones."
+        },
+        {
+          "label": "Pez dorado",
+          "correct": true,
+          "message": "¡Justo en el blanco! Los peces dorados usan branquias para tomar oxígeno del agua."
+        },
+        {
+          "label": "Gorrión",
+          "correct": false,
+          "message": "Los gorriones son aves que respiran aire usando pulmones."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-06",
+      "question": "¿Qué tipo de clima trae copos blancos congelados que caen de las nubes?",
+      "answers": [
+        {
+          "label": "Nieve",
+          "correct": true,
+          "message": "¡Correcto! La nieve cae como diminutos cristales de hielo cuando el aire está helado."
+        },
+        {
+          "label": "Viento",
+          "correct": false,
+          "message": "El viento es aire en movimiento, no cristales de hielo que caen."
+        },
+        {
+          "label": "Lluvia",
+          "correct": false,
+          "message": "La lluvia son gotas de agua líquida que caen cuando el aire es más cálido."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-07",
+      "question": "¿Qué sentido te permite saber si una piedra se siente áspera o lisa?",
+      "answers": [
+        {
+          "label": "Gusto",
+          "correct": false,
+          "message": "El gusto te indica sabores como dulce o ácido en la lengua."
+        },
+        {
+          "label": "Tacto",
+          "correct": true,
+          "message": "¡Sí! Tu piel usa el sentido del tacto para sentir texturas."
+        },
+        {
+          "label": "Olfato",
+          "correct": false,
+          "message": "El olfato detecta olores a través de la nariz."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-08",
+      "question": "¿Cuál de estos es un líquido que puedes servir en un vaso?",
+      "answers": [
+        {
+          "label": "Bloque de madera",
+          "correct": false,
+          "message": "Un bloque de madera es un sólido que mantiene su propia forma."
+        },
+        {
+          "label": "Guijarro",
+          "correct": false,
+          "message": "Un guijarro es una piedra sólida y dura."
+        },
+        {
+          "label": "Leche",
+          "correct": true,
+          "message": "¡Correcto! La leche es un líquido que fluye y toma la forma del vaso."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-09",
+      "question": "¿Qué necesitan las hojas verdes del cielo para ayudar a crecer a una planta?",
+      "answers": [
+        {
+          "label": "Luz solar",
+          "correct": true,
+          "message": "¡Sí! Las plantas usan la luz solar para fabricar el alimento que necesitan para crecer."
+        },
+        {
+          "label": "Luz lunar",
+          "correct": false,
+          "message": "La luz de la luna es demasiado débil para que las plantas fabriquen su alimento."
+        },
+        {
+          "label": "Copos de nieve",
+          "correct": false,
+          "message": "Los copos de nieve son agua congelada y no dan energía para fabricar alimento en las hojas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-10",
+      "question": "¿Qué animal nace de un huevo y tiene plumas?",
+      "answers": [
+        {
+          "label": "Cachorro",
+          "correct": false,
+          "message": "Los cachorros son mamíferos que nacen vivos y están cubiertos de pelo."
+        },
+        {
+          "label": "Patito",
+          "correct": true,
+          "message": "¡Exacto! Los patitos son aves que salen de huevos con plumas suaves."
+        },
+        {
+          "label": "Gatito",
+          "correct": false,
+          "message": "Los gatitos son mamíferos peludos que no nacen de huevos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-11",
+      "question": "¿Qué causa el día y la noche en la Tierra?",
+      "answers": [
+        {
+          "label": "Nubes moviéndose",
+          "correct": false,
+          "message": "Las nubes pueden dar sombra al cielo, pero no crean el día y la noche."
+        },
+        {
+          "label": "Viento soplando",
+          "correct": false,
+          "message": "El viento mueve el aire, no la luz del Sol sobre la Tierra."
+        },
+        {
+          "label": "Tierra girando",
+          "correct": true,
+          "message": "¡Correcto! Al girar la Tierra, un lado mira al Sol de día y el otro queda de espaldas de noche."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-12",
+      "question": "¿Qué bebida se sentiría más fría en tu lengua?",
+      "answers": [
+        {
+          "label": "Cacao caliente",
+          "correct": false,
+          "message": "El cacao caliente está tibio o caliente, no frío."
+        },
+        {
+          "label": "Agua helada",
+          "correct": true,
+          "message": "¡Sí! El hielo enfría el agua hasta una temperatura muy baja."
+        },
+        {
+          "label": "Sopa tibia",
+          "correct": false,
+          "message": "La sopa suele servirse tibia o caliente."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-13",
+      "question": "¿Qué parte de una planta sostiene las hojas y las flores?",
+      "answers": [
+        {
+          "label": "Tallo",
+          "correct": true,
+          "message": "¡Buen trabajo! El tallo sostiene la planta y lleva agua hacia arriba."
+        },
+        {
+          "label": "Semilla",
+          "correct": false,
+          "message": "Una semilla crece hasta formar una planta nueva, en lugar de sostener las hojas."
+        },
+        {
+          "label": "Suelo",
+          "correct": false,
+          "message": "El suelo es la tierra donde crece la planta, no una parte de la planta."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-14",
+      "question": "¿Qué sentido te ayuda a notar el dulce aroma de una flor?",
+      "answers": [
+        {
+          "label": "Oído",
+          "correct": false,
+          "message": "El oído es para los sonidos, no para los aromas."
+        },
+        {
+          "label": "Olfato",
+          "correct": true,
+          "message": "¡Sí! Tu nariz percibe los olores que flotan en el aire."
+        },
+        {
+          "label": "Vista",
+          "correct": false,
+          "message": "La vista te deja ver los colores de una flor, no oler su aroma."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-15",
+      "question": "¿Cuál de estos es un objeto sólido que conserva su propia forma?",
+      "answers": [
+        {
+          "label": "Jugo de manzana",
+          "correct": false,
+          "message": "El jugo de manzana es un líquido que salpica y fluye."
+        },
+        {
+          "label": "Agua de lluvia",
+          "correct": false,
+          "message": "El agua de lluvia es un líquido."
+        },
+        {
+          "label": "Cuchara",
+          "correct": true,
+          "message": "¡Correcto! Una cuchara es un sólido porque mantiene su forma."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-16",
+      "question": "¿Qué animal se mueve saltando con sus fuertes patas traseras?",
+      "answers": [
+        {
+          "label": "Rana",
+          "correct": true,
+          "message": "¡Sí! Las ranas usan potentes patas traseras para dar grandes saltos."
+        },
+        {
+          "label": "Caracol",
+          "correct": false,
+          "message": "Los caracoles se deslizan despacio sobre un pie muscular."
+        },
+        {
+          "label": "Lombriz",
+          "correct": false,
+          "message": "Las lombrices de tierra se retuercen y reptan por el suelo."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-17",
+      "question": "¿Qué ves en el cielo después de la lluvia cuando la luz del sol atraviesa las gotas de agua?",
+      "answers": [
+        {
+          "label": "Ventisca",
+          "correct": false,
+          "message": "Una ventisca es una tormenta de nieve fuerte y con mucho viento."
+        },
+        {
+          "label": "Arcoíris",
+          "correct": true,
+          "message": "¡Exacto! Las gotas de lluvia curvan la luz solar formando un colorido arcoíris."
+        },
+        {
+          "label": "Niebla",
+          "correct": false,
+          "message": "La niebla es una nube baja cerca del suelo, no un arco de colores."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-18",
+      "question": "¿Qué hay dentro de una manzana que puede crecer hasta formar un nuevo manzano?",
+      "answers": [
+        {
+          "label": "Jugo",
+          "correct": false,
+          "message": "El jugo es el líquido dulce dentro de la fruta, no el inicio de un árbol."
+        },
+        {
+          "label": "Cáscara",
+          "correct": false,
+          "message": "La cáscara protege el exterior de la manzana."
+        },
+        {
+          "label": "Semillas",
+          "correct": true,
+          "message": "¡Sí! Las semillas pueden germinar y crecer hasta formar nuevos árboles."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-19",
+      "question": "¿Qué estación suele ser la época más calurosa del año?",
+      "answers": [
+        {
+          "label": "Verano",
+          "correct": true,
+          "message": "¡Correcto! El verano trae los días más cálidos y más horas de sol."
+        },
+        {
+          "label": "Invierno",
+          "correct": false,
+          "message": "El invierno es la estación más fría."
+        },
+        {
+          "label": "Otoño",
+          "correct": false,
+          "message": "El otoño es cuando el clima se refresca después del verano."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-20",
+      "question": "¿Qué órgano de los sentidos te ayuda a ver el color de una mariquita?",
+      "answers": [
+        {
+          "label": "Lengua",
+          "correct": false,
+          "message": "Tu lengua sirve para saborear la comida."
+        },
+        {
+          "label": "Ojos",
+          "correct": true,
+          "message": "¡Sí! Los ojos reciben la luz para que puedas ver colores y formas."
+        },
+        {
+          "label": "Manos",
+          "correct": false,
+          "message": "Las manos sienten la textura y la temperatura, no el color."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-21",
+      "question": "¿Qué animal está despierto sobre todo por la noche?",
+      "answers": [
+        {
+          "label": "Mariposa",
+          "correct": false,
+          "message": "La mayoría de las mariposas vuelan y visitan flores durante el día cálido."
+        },
+        {
+          "label": "Petirrojo",
+          "correct": false,
+          "message": "Los petirrojos buscan lombrices y cantan durante el día."
+        },
+        {
+          "label": "Búho",
+          "correct": true,
+          "message": "¡Justo en el blanco! Los búhos tienen ojos grandes y oído agudo para cazar de noche."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-22",
+      "question": "¿Qué pasa cuando metes agua líquida en un congelador?",
+      "answers": [
+        {
+          "label": "Se vuelve sólida",
+          "correct": true,
+          "message": "¡Sí! La congelación enfría el agua hasta que se convierte en hielo sólido."
+        },
+        {
+          "label": "Hierve",
+          "correct": false,
+          "message": "El agua hierve cuando se calienta mucho, no cuando se congela."
+        },
+        {
+          "label": "Se vuelve verde",
+          "correct": false,
+          "message": "Congelar cambia el estado del agua, no su color."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-23",
+      "question": "¿Qué ser vivo necesita alimento y agua para seguir con vida?",
+      "answers": [
+        {
+          "label": "Camión de juguete",
+          "correct": false,
+          "message": "Un camión de juguete es algo no vivo y no come ni bebe."
+        },
+        {
+          "label": "Perro",
+          "correct": true,
+          "message": "¡Correcto! Los perros son animales vivos que necesitan comida y agua."
+        },
+        {
+          "label": "Roca",
+          "correct": false,
+          "message": "Las rocas no tienen vida y nunca crecen ni comen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l1-24",
+      "question": "¿Cuál de estos desprende calor para entibiar una habitación?",
+      "answers": [
+        {
+          "label": "Bola de nieve",
+          "correct": false,
+          "message": "Una bola de nieve está muy fría y se derrite en un cuarto tibio."
+        },
+        {
+          "label": "Paleta helada",
+          "correct": false,
+          "message": "Una paleta helada está congelada y se siente fría."
+        },
+        {
+          "label": "Fogata",
+          "correct": true,
+          "message": "¡Sí! La madera ardiendo en una fogata desprende luz y calor."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-25",
+      "statement": "Las plantas son seres vivos que pueden crecer más altas con el tiempo.",
+      "truth": true,
+      "explanation": "Las plantas están vivas: toman agua, luz solar y aire para crecer y producir semillas."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-26",
+      "statement": "Un ladrillo sólido fluye y cambia de forma como el agua cuando se vierte.",
+      "truth": false,
+      "explanation": "Los sólidos conservan su propia forma, mientras que los líquidos fluyen para adaptarse a su recipiente."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-27",
+      "statement": "Usas la lengua para saborear si un limón es ácido.",
+      "truth": true,
+      "explanation": "Las papilas gustativas de tu lengua detectan sabores como ácido, dulce, salado y amargo."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l1-28",
+      "statement": "El Sol desaparece para siempre cada noche.",
+      "truth": false,
+      "explanation": "El Sol sigue brillando, pero tu lado de la Tierra gira alejándose de él por la noche."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-29",
+      "question": "Clasifica cada elemento como sólido o líquido.",
+      "categories": [
+        "Sólido",
+        "Líquido"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-29-a",
+          "label": "Lápiz",
+          "category": "Sólido",
+          "explanation": "Un lápiz es un sólido porque mantiene su propia forma."
+        },
+        {
+          "id": "sci-l1-29-b",
+          "label": "Jugo de naranja",
+          "category": "Líquido",
+          "explanation": "El jugo de naranja es un líquido porque se puede verter y fluye."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l1-30",
+      "question": "Clasifica cada elemento como vivo o no vivo.",
+      "categories": [
+        "Vivo",
+        "No vivo"
+      ],
+      "items": [
+        {
+          "id": "sci-l1-30-a",
+          "label": "Roble",
+          "category": "Vivo",
+          "explanation": "Un roble crece, usa luz solar y agua, y produce bellotas."
+        },
+        {
+          "id": "sci-l1-30-b",
+          "label": "Canica de vidrio",
+          "category": "No vivo",
+          "explanation": "Una canica de vidrio no respira, no crece ni necesita alimento."
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-01",
+      "question": "¿Qué planeta de nuestro sistema solar está más cerca del Sol?",
+      "answers": [
+        {
+          "label": "Mercurio",
+          "correct": true,
+          "message": "¡Correcto! Mercurio es el planeta más interior y orbita más cerca del Sol."
+        },
+        {
+          "label": "Marte",
+          "correct": false,
+          "message": "Marte es el cuarto planeta desde el Sol, más lejos que la Tierra."
+        },
+        {
+          "label": "Saturno",
+          "correct": false,
+          "message": "Saturno es un gigante gaseoso lejano con anillos brillantes."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-02",
+      "question": "En una cadena alimentaria, ¿cómo llamamos a un ser vivo que fabrica su propio alimento usando la luz solar?",
+      "answers": [
+        {
+          "label": "Depredador",
+          "correct": false,
+          "message": "Un depredador caza y se alimenta de otros animales."
+        },
+        {
+          "label": "Productor",
+          "correct": true,
+          "message": "¡Sí! Las plantas son productoras porque producen alimento a partir de la luz solar."
+        },
+        {
+          "label": "Carroñero",
+          "correct": false,
+          "message": "Los carroñeros se alimentan de animales que ya murieron."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-03",
+      "question": "¿Qué estado de la materia se expande para llenar todo el recipiente en el que está?",
+      "answers": [
+        {
+          "label": "Sólido",
+          "correct": false,
+          "message": "Un sólido mantiene una forma y un volumen fijos."
+        },
+        {
+          "label": "Líquido",
+          "correct": false,
+          "message": "Un líquido toma la forma del fondo del recipiente, conservando su volumen."
+        },
+        {
+          "label": "Gas",
+          "correct": true,
+          "message": "¡Exacto! Las partículas de gas se mueven libremente y se expanden para llenar todo el espacio."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-04",
+      "question": "¿Qué ocurre cuando el polo norte de un imán se encuentra con el polo sur de otro?",
+      "answers": [
+        {
+          "label": "Se atraen",
+          "correct": true,
+          "message": "¡Correcto! Los polos magnéticos opuestos tiran uno hacia el otro."
+        },
+        {
+          "label": "Se repelen",
+          "correct": false,
+          "message": "Solo los polos iguales, como norte y norte, se empujan entre sí."
+        },
+        {
+          "label": "Se derriten",
+          "correct": false,
+          "message": "Los imanes atraen o repelen sin derretirse."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-05",
+      "question": "¿Qué órgano del cuerpo humano bombea sangre por todos tus vasos sanguíneos?",
+      "answers": [
+        {
+          "label": "Estómago",
+          "correct": false,
+          "message": "El estómago descompone los alimentos durante la digestión."
+        },
+        {
+          "label": "Corazón",
+          "correct": true,
+          "message": "¡Sí! Tu corazón es un músculo fuerte que bombea sangre por todo el cuerpo."
+        },
+        {
+          "label": "Pulmón",
+          "correct": false,
+          "message": "Tus pulmones llevan oxígeno al cuerpo cuando respiras."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-06",
+      "question": "En el ciclo de vida de una mariposa, ¿qué viene justo después de la etapa de oruga?",
+      "answers": [
+        {
+          "label": "Huevo",
+          "correct": false,
+          "message": "El huevo es la primera etapa antes de que nazca la oruga."
+        },
+        {
+          "label": "Polilla adulta",
+          "correct": false,
+          "message": "Una oruga de mariposa se convierte en mariposa adulta, no en polilla."
+        },
+        {
+          "label": "Crisálida",
+          "correct": true,
+          "message": "¡Correcto! Dentro de la crisálida (pupa), la oruga se transforma en mariposa."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-07",
+      "question": "¿Qué hábitat es muy seco, recibe poca lluvia y tiene plantas como los cactus?",
+      "answers": [
+        {
+          "label": "Desierto",
+          "correct": true,
+          "message": "¡Sí! Los desiertos reciben muy poca lluvia y los cactus almacenan agua dentro de sus tallos."
+        },
+        {
+          "label": "Selva tropical",
+          "correct": false,
+          "message": "Las selvas tropicales son cálidas y muy húmedas, con lluvias abundantes."
+        },
+        {
+          "label": "Arrecife de coral",
+          "correct": false,
+          "message": "Los arrecifes de coral son hábitats oceánicos submarinos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-08",
+      "question": "¿Qué metal es fuertemente atraído por un imán?",
+      "answers": [
+        {
+          "label": "Aluminio",
+          "correct": false,
+          "message": "El aluminio es un metal, pero los imanes comunes no se pegan a él."
+        },
+        {
+          "label": "Hierro",
+          "correct": true,
+          "message": "¡Exacto! El hierro, el acero, el níquel y el cobalto son metales magnéticos."
+        },
+        {
+          "label": "Cobre",
+          "correct": false,
+          "message": "Las monedas y los cables de cobre no son atraídos por un imán de barra."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-09",
+      "question": "¿Cómo llamamos a un animal que come solo plantas?",
+      "answers": [
+        {
+          "label": "Carnívoro",
+          "correct": false,
+          "message": "Los carnívoros comen otros animales."
+        },
+        {
+          "label": "Omnívoro",
+          "correct": false,
+          "message": "Los omnívoros comen tanto plantas como animales."
+        },
+        {
+          "label": "Herbívoro",
+          "correct": true,
+          "message": "¡Correcto! Los herbívoros como ciervos y conejos comen solo plantas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-10",
+      "question": "¿Cómo se llama cuando el agua líquida se calienta y se convierte en vapor de agua?",
+      "answers": [
+        {
+          "label": "Evaporación",
+          "correct": true,
+          "message": "¡Sí! La evaporación cambia el agua líquida a un gas invisible llamado vapor de agua."
+        },
+        {
+          "label": "Condensación",
+          "correct": false,
+          "message": "La condensación ocurre cuando el vapor de agua se enfría y vuelve a ser gotitas líquidas."
+        },
+        {
+          "label": "Congelación",
+          "correct": false,
+          "message": "La congelación convierte el agua líquida en hielo sólido."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-11",
+      "question": "¿Qué planeta es famoso por sus anchos y brillantes anillos hechos de hielo y roca?",
+      "answers": [
+        {
+          "label": "Venus",
+          "correct": false,
+          "message": "Venus es un planeta rocoso envuelto en nubes espesas, sin anillos."
+        },
+        {
+          "label": "Saturno",
+          "correct": true,
+          "message": "¡Justo en el blanco! Saturno tiene el sistema de anillos más grande y brillante de nuestro sistema solar."
+        },
+        {
+          "label": "Marte",
+          "correct": false,
+          "message": "Marte es el planeta rojo y no tiene anillos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-12",
+      "question": "¿Qué órganos dentro de tu pecho toman oxígeno cuando inhalas?",
+      "answers": [
+        {
+          "label": "Riñones",
+          "correct": false,
+          "message": "Los riñones filtran los desechos de la sangre."
+        },
+        {
+          "label": "Huesos",
+          "correct": false,
+          "message": "Los huesos sostienen el cuerpo y protegen órganos, como la caja torácica."
+        },
+        {
+          "label": "Pulmones",
+          "correct": true,
+          "message": "¡Correcto! Tus pulmones llevan el oxígeno del aire a la sangre."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-13",
+      "question": "¿Qué hacen los hongos y las lombrices de tierra en una cadena alimentaria del bosque?",
+      "answers": [
+        {
+          "label": "Descomponen restos",
+          "correct": true,
+          "message": "¡Sí! Los descomponedores transforman hojas muertas y madera en suelo fértil."
+        },
+        {
+          "label": "Crean luz solar",
+          "correct": false,
+          "message": "Solo estrellas como el Sol producen luz solar."
+        },
+        {
+          "label": "Congelan agua",
+          "correct": false,
+          "message": "Los descomponedores reciclan nutrientes en lugar de congelar agua."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-14",
+      "question": "¿Cómo se llama una rana joven cuando nace en el agua con cola y branquias?",
+      "answers": [
+        {
+          "label": "Larva",
+          "correct": false,
+          "message": "Las crías de insectos como las orugas se llaman larvas, mientras que las ranas jóvenes tienen un nombre propio."
+        },
+        {
+          "label": "Renacuajo",
+          "correct": true,
+          "message": "¡Exacto! Un renacuajo nada con su cola antes de desarrollar patas y pulmones."
+        },
+        {
+          "label": "Cría",
+          "correct": false,
+          "message": "Un renacuajo es el nombre específico de la cría acuática de la rana."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-15",
+      "question": "¿Cuánto tarda la Tierra en dar una vuelta completa alrededor del Sol?",
+      "answers": [
+        {
+          "label": "Un día",
+          "correct": false,
+          "message": "Un día es lo que tarda la Tierra en girar una vez sobre su eje."
+        },
+        {
+          "label": "Un mes",
+          "correct": false,
+          "message": "Alrededor de un mes es lo que tarda la Luna en orbitar la Tierra."
+        },
+        {
+          "label": "Un año",
+          "correct": true,
+          "message": "¡Correcto! La Tierra tarda unos 365 días, o un año, en orbitar el Sol."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-16",
+      "question": "¿Qué sistema del cuerpo te sostiene y protege órganos blandos como el cerebro?",
+      "answers": [
+        {
+          "label": "Sistema óseo",
+          "correct": true,
+          "message": "¡Sí! Tus huesos forman el esqueleto que te sostiene y protege los órganos."
+        },
+        {
+          "label": "Sistema digestivo",
+          "correct": false,
+          "message": "El sistema digestivo descompone los alimentos para obtener energía."
+        },
+        {
+          "label": "Sistema respiratorio",
+          "correct": false,
+          "message": "El sistema respiratorio se encarga de inhalar y exhalar aire."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-17",
+      "question": "¿Por qué un oso polar tiene pelaje blanco grueso y una capa de grasa?",
+      "answers": [
+        {
+          "label": "Calor desértico",
+          "correct": false,
+          "message": "Un pelaje grueso y grasa harían que un animal se sobrecaliente en un desierto caluroso."
+        },
+        {
+          "label": "Frío ártico",
+          "correct": true,
+          "message": "¡Justo en el blanco! El pelaje grueso y la grasa retienen el calor corporal en hábitats árticos helados."
+        },
+        {
+          "label": "Cuevas profundas",
+          "correct": false,
+          "message": "Los osos polares viven en el hielo marino del Ártico, no dentro de cuevas profundas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-18",
+      "question": "¿Qué se forma por fuera de un vaso de agua fría en un día húmedo?",
+      "answers": [
+        {
+          "label": "Escarcha",
+          "correct": false,
+          "message": "La escarcha solo se forma cuando las temperaturas bajan del punto de congelación."
+        },
+        {
+          "label": "Burbujas de vapor",
+          "correct": false,
+          "message": "Las burbujas de vapor se forman cuando el agua hierve por el calor."
+        },
+        {
+          "label": "Condensación",
+          "correct": true,
+          "message": "¡Correcto! El vapor de agua tibio del aire se enfría sobre el vaso y se convierte en gotitas líquidas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-19",
+      "question": "¿Qué planeta es el más grande de nuestro sistema solar?",
+      "answers": [
+        {
+          "label": "Júpiter",
+          "correct": true,
+          "message": "¡Sí! Júpiter es un planeta gigante más grande que todos los demás planetas juntos."
+        },
+        {
+          "label": "Tierra",
+          "correct": false,
+          "message": "La Tierra es un planeta rocoso mediano, mucho más pequeño que los gigantes gaseosos."
+        },
+        {
+          "label": "Neptuno",
+          "correct": false,
+          "message": "Neptuno es grande, pero Júpiter es mucho más grande."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-20",
+      "question": "En una brújula, ¿por qué la aguja apunta hacia el norte?",
+      "answers": [
+        {
+          "label": "Luz solar",
+          "correct": false,
+          "message": "La luz solar no dirige la aguja de una brújula."
+        },
+        {
+          "label": "Magnetismo terrestre",
+          "correct": true,
+          "message": "¡Exacto! La Tierra actúa como un imán gigante que alinea la aguja magnetizada."
+        },
+        {
+          "label": "Olas marinas",
+          "correct": false,
+          "message": "Una brújula funciona en tierra firme lejos de cualquier océano."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-21",
+      "question": "¿Qué parte del cuerpo humano envía mensajes por los nervios para controlar el movimiento y el pensamiento?",
+      "answers": [
+        {
+          "label": "Hígado",
+          "correct": false,
+          "message": "El hígado limpia la sangre y ayuda en la digestión."
+        },
+        {
+          "label": "Costillas",
+          "correct": false,
+          "message": "Las costillas son huesos que protegen tu corazón y pulmones."
+        },
+        {
+          "label": "Cerebro",
+          "correct": true,
+          "message": "¡Correcto! El cerebro es el centro de control del sistema nervioso."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-22",
+      "question": "En la cadena alimentaria Pasto → Conejo → Zorro, ¿qué animal es el depredador del conejo?",
+      "answers": [
+        {
+          "label": "Zorro",
+          "correct": true,
+          "message": "¡Sí! El zorro caza y se come al conejo."
+        },
+        {
+          "label": "Pasto",
+          "correct": false,
+          "message": "El pasto es una planta productora que come el conejo."
+        },
+        {
+          "label": "Conejo",
+          "correct": false,
+          "message": "El conejo es la presa del zorro en esta cadena alimentaria."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-23",
+      "question": "¿Cómo producen los robles nuevos robles?",
+      "answers": [
+        {
+          "label": "Poniendo huevos",
+          "correct": false,
+          "message": "Animales como aves y reptiles ponen huevos, no los árboles."
+        },
+        {
+          "label": "Con bellotas",
+          "correct": true,
+          "message": "¡Exacto! Una bellota es una semilla que puede germinar en una plántula."
+        },
+        {
+          "label": "Tejiendo capullos",
+          "correct": false,
+          "message": "Insectos como las orugas de polilla tejen capullos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l2-24",
+      "question": "¿Qué hábitat tiene agua salada y cubre la mayor parte de la superficie terrestre?",
+      "answers": [
+        {
+          "label": "Estanque",
+          "correct": false,
+          "message": "Un estanque es un pequeño cuerpo de agua dulce."
+        },
+        {
+          "label": "Tundra",
+          "correct": false,
+          "message": "La tundra es tierra fría y sin árboles cerca de los polos."
+        },
+        {
+          "label": "Océano",
+          "correct": true,
+          "message": "¡Correcto! Los océanos contienen agua salada y cubren más de dos tercios de la Tierra."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-25",
+      "statement": "Dos polos norte de imanes se empujarán alejándose entre sí.",
+      "truth": true,
+      "explanation": "Los polos magnéticos iguales (norte-norte o sur-sur) se repelen entre sí."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-26",
+      "statement": "La Luna emite su propia luz igual que el Sol.",
+      "truth": false,
+      "explanation": "La Luna no brilla por sí misma; la vemos porque la luz del Sol rebota en su superficie."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-27",
+      "statement": "El agua puede existir en la Tierra como sólido, líquido y gas.",
+      "truth": true,
+      "explanation": "El hielo es agua sólida, el agua potable es líquida y el vapor de agua es un gas."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l2-28",
+      "statement": "Los músculos tiran de los huesos para ayudar a que tu cuerpo se mueva.",
+      "truth": true,
+      "explanation": "Los músculos esqueléticos se contraen y tiran de los huesos a través de las articulaciones para producir movimiento."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-29",
+      "question": "Clasifica cada material según si un imán lo atrae o no.",
+      "categories": [
+        "Magnético",
+        "No magnético"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-29-a",
+          "label": "Clip de acero",
+          "category": "Magnético",
+          "explanation": "El acero contiene hierro, por eso un imán atrae un clip de acero."
+        },
+        {
+          "id": "sci-l2-29-b",
+          "label": "Regla de plástico",
+          "category": "No magnético",
+          "explanation": "El plástico no contiene metales magnéticos y no es atraído por imanes."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l2-30",
+      "question": "Clasifica cada ser vivo según su función en una cadena alimentaria.",
+      "categories": [
+        "Productor",
+        "Consumidor"
+      ],
+      "items": [
+        {
+          "id": "sci-l2-30-a",
+          "label": "Girasoles",
+          "category": "Productor",
+          "explanation": "Los girasoles usan luz solar para fabricar su propio alimento, por eso son productores."
+        },
+        {
+          "id": "sci-l2-30-b",
+          "label": "Saltamontes",
+          "category": "Consumidor",
+          "explanation": "Los saltamontes comen plantas en lugar de fabricar su alimento, por eso son consumidores."
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-01",
+      "question": "¿Qué partícula subatómica lleva una carga eléctrica negativa?",
+      "answers": [
+        {
+          "label": "Electrón",
+          "correct": true,
+          "message": "¡Correcto! Los electrones son partículas con carga negativa que se mueven alrededor del núcleo."
+        },
+        {
+          "label": "Protón",
+          "correct": false,
+          "message": "Los protones llevan carga positiva dentro del núcleo."
+        },
+        {
+          "label": "Neutrón",
+          "correct": false,
+          "message": "Los neutrones no tienen carga eléctrica (son neutros)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-02",
+      "question": "En la escala de pH, ¿qué valor representa al agua pura neutra a 25 °C?",
+      "answers": [
+        {
+          "label": "pH 1",
+          "correct": false,
+          "message": "Un pH de 1 indica un ácido muy fuerte."
+        },
+        {
+          "label": "pH 7",
+          "correct": true,
+          "message": "¡Sí! El pH 7 es neutro: ni ácido ni básico."
+        },
+        {
+          "label": "pH 14",
+          "correct": false,
+          "message": "Un pH de 14 indica una base muy fuerte."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-03",
+      "question": "¿Qué pigmento verde dentro de los cloroplastos capta la energía luminosa para la fotosíntesis?",
+      "answers": [
+        {
+          "label": "Hemoglobina",
+          "correct": false,
+          "message": "La hemoglobina transporta oxígeno en los glóbulos rojos."
+        },
+        {
+          "label": "Queratina",
+          "correct": false,
+          "message": "La queratina es una proteína estructural presente en el pelo y las uñas."
+        },
+        {
+          "label": "Clorofila",
+          "correct": true,
+          "message": "¡Justo en el blanco! La clorofila absorbe luz solar para impulsar la fotosíntesis."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-04",
+      "question": "¿Qué parte de la célula controla lo que entra y sale de ella?",
+      "answers": [
+        {
+          "label": "Membrana celular",
+          "correct": true,
+          "message": "¡Correcto! La membrana celular actúa como una barrera selectiva alrededor de la célula."
+        },
+        {
+          "label": "Mitocondria",
+          "correct": false,
+          "message": "Las mitocondrias liberan energía de las moléculas de alimento."
+        },
+        {
+          "label": "Ribosoma",
+          "correct": false,
+          "message": "Los ribosomas construyen proteínas dentro de la célula."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-05",
+      "question": "¿Qué fuerza atrae los objetos con masa hacia el centro de la Tierra?",
+      "answers": [
+        {
+          "label": "Fricción",
+          "correct": false,
+          "message": "La fricción se opone al movimiento de deslizamiento entre superficies en contacto."
+        },
+        {
+          "label": "Gravedad",
+          "correct": true,
+          "message": "¡Sí! La gravedad es la fuerza de atracción entre objetos con masa."
+        },
+        {
+          "label": "Flotabilidad",
+          "correct": false,
+          "message": "La flotabilidad es la fuerza hacia arriba ejercida por un fluido."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-06",
+      "question": "En un circuito eléctrico, ¿qué tipo de material deja fluir fácilmente la corriente eléctrica?",
+      "answers": [
+        {
+          "label": "Aislante",
+          "correct": false,
+          "message": "Los aislantes como la goma y el plástico resisten el flujo de corriente eléctrica."
+        },
+        {
+          "label": "Resistor",
+          "correct": false,
+          "message": "Un resistor frena la corriente en lugar de dejarla fluir libremente."
+        },
+        {
+          "label": "Conductor",
+          "correct": true,
+          "message": "¡Exacto! Los conductores como el cobre permiten que los electrones se muevan con facilidad."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-07",
+      "question": "¿Qué determina a qué elemento químico pertenece un átomo?",
+      "answers": [
+        {
+          "label": "Número de protones",
+          "correct": true,
+          "message": "¡Correcto! El número atómico equivale a la cantidad de protones y define al elemento."
+        },
+        {
+          "label": "Tamaño atómico",
+          "correct": false,
+          "message": "El tamaño atómico cambia con las capas electrónicas y la carga, no la identidad del elemento."
+        },
+        {
+          "label": "Temperatura",
+          "correct": false,
+          "message": "La temperatura mide el movimiento de las partículas, no el tipo de elemento."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-08",
+      "question": "¿Qué gas toman las plantas del aire para fabricar azúcar durante la fotosíntesis?",
+      "answers": [
+        {
+          "label": "Nitrógeno",
+          "correct": false,
+          "message": "El nitrógeno forma la mayor parte del aire, pero las plantas no pueden usarlo directamente en la fotosíntesis."
+        },
+        {
+          "label": "Dióxido de carbono",
+          "correct": true,
+          "message": "¡Sí! Las plantas combinan dióxido de carbono y agua usando energía luminosa para crear glucosa."
+        },
+        {
+          "label": "Argón",
+          "correct": false,
+          "message": "El argón es un gas poco reactivo que las plantas no utilizan."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-09",
+      "question": "¿Qué orgánulo contiene el ADN de una célula vegetal o animal y dirige sus actividades?",
+      "answers": [
+        {
+          "label": "Vacuola",
+          "correct": false,
+          "message": "Las vacuolas almacenan agua, nutrientes o desechos."
+        },
+        {
+          "label": "Citoplasma",
+          "correct": false,
+          "message": "El citoplasma es el fluido gelatinoso que llena la célula."
+        },
+        {
+          "label": "Núcleo",
+          "correct": true,
+          "message": "¡Correcto! En células eucariotas, el núcleo guarda el material genético y coordina las funciones celulares."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-10",
+      "question": "El jugo de limón tiene un pH cercano a 2. ¿Qué tipo de sustancia es?",
+      "answers": [
+        {
+          "label": "Un ácido",
+          "correct": true,
+          "message": "¡Sí! Las sustancias con un pH menor que 7 son ácidas."
+        },
+        {
+          "label": "Una base",
+          "correct": false,
+          "message": "Las bases tienen un pH mayor que 7."
+        },
+        {
+          "label": "Un metal",
+          "correct": false,
+          "message": "Los metales son elementos sólidos como el hierro o el cobre, no soluciones de pH 2."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-11",
+      "question": "¿Qué ocurre en un circuito en serie con dos bombillas si se desenrosca una?",
+      "answers": [
+        {
+          "label": "Siguen encendidas",
+          "correct": false,
+          "message": "En un circuito en serie hay un solo camino para la corriente."
+        },
+        {
+          "label": "Ambas se apagan",
+          "correct": true,
+          "message": "¡Exacto! Quitar una bombilla rompe el único camino y detiene la corriente hacia ambas."
+        },
+        {
+          "label": "Brilla más una",
+          "correct": false,
+          "message": "Un circuito abierto detiene la corriente por completo en vez de hacer brillar más una bombilla."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-12",
+      "question": "En un ecosistema, ¿cuál de estos es un factor abiótico (sin vida)?",
+      "answers": [
+        {
+          "label": "Roble",
+          "correct": false,
+          "message": "Un roble es un factor biótico vivo."
+        },
+        {
+          "label": "Bacterias",
+          "correct": false,
+          "message": "Las bacterias son microorganismos vivos, así que son bióticas."
+        },
+        {
+          "label": "Luz solar",
+          "correct": true,
+          "message": "¡Correcto! La luz solar, el agua, las rocas y la temperatura son factores abióticos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-13",
+      "question": "¿Qué estructura se encuentra en las células vegetales para dar soporte rígido, pero NO en las células animales?",
+      "answers": [
+        {
+          "label": "Pared celular",
+          "correct": true,
+          "message": "¡Sí! Las células vegetales tienen una pared celular rígida de celulosa por fuera de la membrana."
+        },
+        {
+          "label": "Membrana celular",
+          "correct": false,
+          "message": "Tanto las células vegetales como las animales tienen membrana celular."
+        },
+        {
+          "label": "Núcleo",
+          "correct": false,
+          "message": "Tanto las células vegetales como las animales tienen núcleo."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-14",
+      "question": "¿Cuál es la unidad estándar del SI para medir la fuerza?",
+      "answers": [
+        {
+          "label": "Vatio",
+          "correct": false,
+          "message": "El vatio mide la potencia, es decir, la energía usada por segundo."
+        },
+        {
+          "label": "Newton",
+          "correct": true,
+          "message": "¡Justo en el blanco! La fuerza se mide en newtons (N)."
+        },
+        {
+          "label": "Voltio",
+          "correct": false,
+          "message": "El voltio mide la diferencia de potencial eléctrico."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-15",
+      "question": "¿Qué elemento tiene el símbolo químico O y es necesario para la respiración humana?",
+      "answers": [
+        {
+          "label": "Oro",
+          "correct": false,
+          "message": "El oro tiene el símbolo Au."
+        },
+        {
+          "label": "Osmio",
+          "correct": false,
+          "message": "El osmio es un metal denso con el símbolo Os."
+        },
+        {
+          "label": "Oxígeno",
+          "correct": true,
+          "message": "¡Correcto! El oxígeno tiene el símbolo O y forma alrededor del 21% del aire terrestre."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-16",
+      "question": "¿Qué sucede cuando un libro reposa inmóvil sobre una mesa?",
+      "answers": [
+        {
+          "label": "Fuerzas equilibradas",
+          "correct": true,
+          "message": "¡Sí! La gravedad tira hacia abajo mientras la mesa empuja hacia arriba con igual fuerza."
+        },
+        {
+          "label": "Sin gravedad",
+          "correct": false,
+          "message": "La gravedad sigue tirando del libro hacia abajo; la mesa simplemente lo sostiene."
+        },
+        {
+          "label": "Desaparece la masa",
+          "correct": false,
+          "message": "La masa del libro permanece igual."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-17",
+      "question": "¿Qué gas se libera al aire como subproducto de la fotosíntesis?",
+      "answers": [
+        {
+          "label": "Helio",
+          "correct": false,
+          "message": "Las plantas no producen helio."
+        },
+        {
+          "label": "Oxígeno",
+          "correct": true,
+          "message": "¡Exacto! Las plantas liberan gas oxígeno al dividir moléculas de agua durante la fotosíntesis."
+        },
+        {
+          "label": "Metano",
+          "correct": false,
+          "message": "El metano no se libera mediante la fotosíntesis."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-18",
+      "question": "¿Cómo se llama el centro compacto de un átomo que contiene protones y neutrones?",
+      "answers": [
+        {
+          "label": "Orbital",
+          "correct": false,
+          "message": "Los orbitales son regiones alrededor del núcleo donde es probable hallar electrones."
+        },
+        {
+          "label": "Molécula",
+          "correct": false,
+          "message": "Una molécula son dos o más átomos unidos químicamente."
+        },
+        {
+          "label": "Núcleo",
+          "correct": true,
+          "message": "¡Correcto! Casi toda la masa de un átomo se concentra en el núcleo."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-19",
+      "question": "Si el papel tornasol azul se vuelve rojo al mojarlo en un líquido, ¿qué indica?",
+      "answers": [
+        {
+          "label": "Un ácido",
+          "correct": true,
+          "message": "¡Sí! Los ácidos vuelven rojo el papel tornasol azul."
+        },
+        {
+          "label": "Una base",
+          "correct": false,
+          "message": "Las bases vuelven azul el papel tornasol rojo."
+        },
+        {
+          "label": "Sal pura",
+          "correct": false,
+          "message": "El agua neutra con sal común no vuelve rojo el tornasol azul."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-20",
+      "question": "¿Qué término describe a todos los seres vivos y componentes no vivos que interactúan en un área?",
+      "answers": [
+        {
+          "label": "Población",
+          "correct": false,
+          "message": "Una población incluye solo a miembros de una misma especie en un área."
+        },
+        {
+          "label": "Ecosistema",
+          "correct": true,
+          "message": "¡Exacto! Un ecosistema abarca la comunidad viva más factores abióticos como suelo y agua."
+        },
+        {
+          "label": "Organismo",
+          "correct": false,
+          "message": "Un organismo es un único ser vivo individual."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-21",
+      "question": "¿Qué material que reduce la fricción ayuda a que las cadenas de bicicleta giren suavemente?",
+      "answers": [
+        {
+          "label": "Papel de lija",
+          "correct": false,
+          "message": "El papel de lija es áspero y aumenta mucho la fricción."
+        },
+        {
+          "label": "Grava",
+          "correct": false,
+          "message": "La grava trabaría y desgastaría las piezas metálicas móviles."
+        },
+        {
+          "label": "Aceite",
+          "correct": true,
+          "message": "¡Correcto! El aceite actúa como lubricante y reduce la fricción entre superficies metálicas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-22",
+      "question": "¿Qué relación beneficia a AMBAS especies, como cuando las abejas polinizan flores buscando néctar?",
+      "answers": [
+        {
+          "label": "Mutualismo",
+          "correct": true,
+          "message": "¡Sí! En el mutualismo, ambos participantes obtienen un beneficio."
+        },
+        {
+          "label": "Parasitismo",
+          "correct": false,
+          "message": "En el parasitismo, un organismo se beneficia mientras daña al huésped."
+        },
+        {
+          "label": "Competencia",
+          "correct": false,
+          "message": "La competencia ocurre cuando los organismos luchan por el mismo recurso limitado."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-23",
+      "question": "¿Qué instrumento mide la corriente eléctrica que fluye por un cable?",
+      "answers": [
+        {
+          "label": "Barómetro",
+          "correct": false,
+          "message": "Un barómetro mide la presión del aire."
+        },
+        {
+          "label": "Amperímetro",
+          "correct": true,
+          "message": "¡Justo en el blanco! Un amperímetro mide la corriente eléctrica en amperios."
+        },
+        {
+          "label": "Termómetro",
+          "correct": false,
+          "message": "Un termómetro mide la temperatura."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l3-24",
+      "question": "Si mezclas bicarbonato de sodio (una base) con vinagre (un ácido), ¿qué se forma junto con sal y agua?",
+      "answers": [
+        {
+          "label": "Hierro líquido",
+          "correct": false,
+          "message": "Ni el vinagre ni el bicarbonato contienen hierro."
+        },
+        {
+          "label": "Hielo de oxígeno",
+          "correct": false,
+          "message": "La reacción produce burbujas de gas a temperatura ambiente, no oxígeno congelado."
+        },
+        {
+          "label": "Dióxido de carbono",
+          "correct": true,
+          "message": "¡Correcto! Las burbujas efervescentes son gas de dióxido de carbono."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-25",
+      "statement": "Todo compuesto está formado por dos o más elementos distintos unidos químicamente.",
+      "truth": true,
+      "explanation": "Los compuestos como el agua (H2O) se forman cuando átomos de elementos diferentes se enlazan químicamente."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-26",
+      "statement": "Las células animales tienen cloroplastos para poder realizar la fotosíntesis.",
+      "truth": false,
+      "explanation": "Las células animales carecen de cloroplastos; solo las plantas, algas y algunas bacterias hacen fotosíntesis."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-27",
+      "statement": "En la Luna, tu peso es menor que en la Tierra, aunque tu masa sigue siendo la misma.",
+      "truth": true,
+      "explanation": "La masa es la cantidad de materia que tienes, mientras que el peso depende de la gravedad, que es menor en la Luna."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l3-28",
+      "statement": "Una solución básica como el agua jabonosa tiene un pH menor que 7.",
+      "truth": false,
+      "explanation": "Las bases tienen un pH mayor que 7; las soluciones por debajo de 7 son ácidas."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-29",
+      "question": "Clasifica cada sustancia como ácido o base.",
+      "categories": [
+        "Ácido",
+        "Base"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-29-a",
+          "label": "Vinagre",
+          "category": "Ácido",
+          "explanation": "El vinagre contiene ácido acético y tiene un pH cercano a 2–3."
+        },
+        {
+          "id": "sci-l3-29-b",
+          "label": "Bicarbonato",
+          "category": "Base",
+          "explanation": "El bicarbonato disuelto es suavemente básico con un pH cercano a 8–9."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l3-30",
+      "question": "Clasifica cada material como conductor o aislante eléctrico.",
+      "categories": [
+        "Conductor",
+        "Aislante"
+      ],
+      "items": [
+        {
+          "id": "sci-l3-30-a",
+          "label": "Cable de cobre",
+          "category": "Conductor",
+          "explanation": "El cobre tiene electrones libres que conducen la electricidad fácilmente."
+        },
+        {
+          "id": "sci-l3-30-b",
+          "label": "Guante de goma",
+          "category": "Aislante",
+          "explanation": "La goma retiene sus electrones con fuerza y bloquea la corriente eléctrica."
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-01",
+      "question": "¿Qué tipo de enlace químico se forma cuando dos átomos no metálicos comparten pares de electrones?",
+      "answers": [
+        {
+          "label": "Enlace covalente",
+          "correct": true,
+          "message": "¡Correcto! Los enlaces covalentes se forman cuando los átomos comparten electrones de valencia."
+        },
+        {
+          "label": "Enlace iónico",
+          "correct": false,
+          "message": "Los enlaces iónicos se forman transfiriendo electrones para crear iones de cargas opuestas."
+        },
+        {
+          "label": "Enlace metálico",
+          "correct": false,
+          "message": "Los enlaces metálicos implican una nube deslocalizada de electrones entre cationes metálicos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-02",
+      "question": "En el ADN, ¿qué base nitrogenada se empareja siempre con la adenina (A)?",
+      "answers": [
+        {
+          "label": "Citosina",
+          "correct": false,
+          "message": "La citosina se empareja con la guanina (G), no con la adenina."
+        },
+        {
+          "label": "Timina",
+          "correct": true,
+          "message": "¡Sí! En la doble hélice del ADN, A se empareja con T y C se empareja con G."
+        },
+        {
+          "label": "Guanina",
+          "correct": false,
+          "message": "La guanina se empareja con la citosina (C)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-03",
+      "question": "Según la segunda ley de Newton (F = ma), ¿qué aceleración produce una fuerza neta de 10 N sobre una masa de 2 kg?",
+      "answers": [
+        {
+          "label": "20 m/s²",
+          "correct": false,
+          "message": "Divide la fuerza entre la masa (10 / 2), en lugar de multiplicar."
+        },
+        {
+          "label": "0.2 m/s²",
+          "correct": false,
+          "message": "Eso es masa dividida entre fuerza (2 / 10) en vez de F / m."
+        },
+        {
+          "label": "5 m/s²",
+          "correct": true,
+          "message": "¡Exacto! a = F / m = 10 N / 2 kg = 5 m/s²."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-04",
+      "question": "En la ecuación balanceada 2H₂ + O₂ → 2H₂O, ¿cuántos moles de H₂O se forman a partir de 1 mol de O₂?",
+      "answers": [
+        {
+          "label": "2 moles",
+          "correct": true,
+          "message": "¡Correcto! La proporción molar de O₂ a H₂O es 1:2."
+        },
+        {
+          "label": "1 mol",
+          "correct": false,
+          "message": "Cada mol de O₂ aporta dos átomos de oxígeno, suficientes para dos moles de agua."
+        },
+        {
+          "label": "4 moles",
+          "correct": false,
+          "message": "Cuatro moles de agua requerirían 2 moles de O₂."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-05",
+      "question": "Al avanzar de izquierda a derecha en un periodo de la tabla periódica, ¿cómo cambia en general el radio atómico?",
+      "answers": [
+        {
+          "label": "Se duplica",
+          "correct": false,
+          "message": "Agregar protones en realidad atrae más la nube de electrones, no la ensancha."
+        },
+        {
+          "label": "Disminuye",
+          "correct": true,
+          "message": "¡Sí! Una mayor carga nuclear atrae los electrones de la misma capa más cerca del núcleo."
+        },
+        {
+          "label": "Sigue igual",
+          "correct": false,
+          "message": "La carga nuclear efectiva aumenta a lo largo de un periodo, reduciendo el radio."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-06",
+      "question": "¿Qué etapa de la respiración celular aeróbica produce la mayor cantidad de ATP por molécula de glucosa?",
+      "answers": [
+        {
+          "label": "Glucólisis",
+          "correct": false,
+          "message": "La glucólisis produce una ganancia neta de solo 2 ATP."
+        },
+        {
+          "label": "Fermentación",
+          "correct": false,
+          "message": "La fermentación es anaeróbica y solo rinde 2 ATP de la glucólisis."
+        },
+        {
+          "label": "Fosforilación oxidativa",
+          "correct": true,
+          "message": "¡Justo en el blanco! La cadena de transporte de electrones y la quimiósmosis generan la mayor parte del ATP celular."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-07",
+      "question": "Una onda tiene una frecuencia de 5 Hz y una longitud de onda de 4 m. ¿Cuál es su rapidez de propagación?",
+      "answers": [
+        {
+          "label": "20 m/s",
+          "correct": true,
+          "message": "¡Correcto! La rapidez de onda v = fλ = 5 Hz × 4 m = 20 m/s."
+        },
+        {
+          "label": "9 m/s",
+          "correct": false,
+          "message": "La rapidez de onda es frecuencia por longitud de onda, no su suma."
+        },
+        {
+          "label": "1.25 m/s",
+          "correct": false,
+          "message": "Multiplica la frecuencia por la longitud de onda en vez de dividir."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-08",
+      "question": "En genética mendeliana, si se cruzan dos progenitores heterocigotos (Aa × Aa), ¿qué fracción de la descendencia es homocigota recesiva (aa)?",
+      "answers": [
+        {
+          "label": "50%",
+          "correct": false,
+          "message": "El 50% de la descendencia es heterocigota (Aa), no homocigota recesiva."
+        },
+        {
+          "label": "25%",
+          "correct": true,
+          "message": "¡Sí! Un cuadro de Punnett da 1 AA : 2 Aa : 1 aa, así que 1/4 (25%) son aa."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "El 75% muestra el fenotipo dominante (AA o Aa)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-09",
+      "question": "¿Qué les ocurre a los rayos de luz cuando se desvían al entrar del aire al vidrio en ángulo?",
+      "answers": [
+        {
+          "label": "Difracción",
+          "correct": false,
+          "message": "La difracción es la dispersión de ondas alrededor de un borde o por una rendija estrecha."
+        },
+        {
+          "label": "Polarización",
+          "correct": false,
+          "message": "La polarización restringe la orientación de las oscilaciones de ondas transversales."
+        },
+        {
+          "label": "Refracción",
+          "correct": true,
+          "message": "¡Correcto! La refracción ocurre porque la luz cambia de velocidad al entrar en un nuevo medio."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-10",
+      "question": "En el cloruro de sodio (NaCl), ¿cómo se mantienen unidos los iones Na⁺ y Cl⁻?",
+      "answers": [
+        {
+          "label": "Atracción electrostática",
+          "correct": true,
+          "message": "¡Sí! Las cargas opuestas se atraen con fuerza en una red cristalina iónica."
+        },
+        {
+          "label": "Compartición electrónica",
+          "correct": false,
+          "message": "El sodio transfiere un electrón de valencia al cloro en lugar de compartirlo por igual."
+        },
+        {
+          "label": "Fusión nuclear",
+          "correct": false,
+          "message": "El enlace químico involucra electrones externos, no núcleos atómicos fusionándose."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-11",
+      "question": "¿Cuál es la masa molar del dióxido de carbono (CO₂), usando C = 12 g/mol y O = 16 g/mol?",
+      "answers": [
+        {
+          "label": "28 g/mol",
+          "correct": false,
+          "message": "28 g/mol es la masa molar del CO (un oxígeno), no del CO₂."
+        },
+        {
+          "label": "44 g/mol",
+          "correct": true,
+          "message": "¡Exacto! 12 + 2(16) = 44 g/mol."
+        },
+        {
+          "label": "40 g/mol",
+          "correct": false,
+          "message": "Revisa la suma: 12 + 32 es igual a 44."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-12",
+      "question": "¿Qué ley de Newton explica por qué un pasajero se inclina hacia adelante cuando un auto frena de golpe?",
+      "answers": [
+        {
+          "label": "Segunda ley",
+          "correct": false,
+          "message": "La segunda ley relaciona fuerza neta, masa y aceleración (F = ma)."
+        },
+        {
+          "label": "Tercera ley",
+          "correct": false,
+          "message": "La tercera ley describe pares de fuerzas de acción y reacción iguales y opuestas."
+        },
+        {
+          "label": "Primera ley",
+          "correct": true,
+          "message": "¡Correcto! Por inercia (primera ley de Newton), tu cuerpo tiende a seguir moviéndose hacia adelante."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-13",
+      "question": "¿Qué proceso celular descompone la glucosa en piruvato en el citoplasma sin requerir oxígeno?",
+      "answers": [
+        {
+          "label": "Glucólisis",
+          "correct": true,
+          "message": "¡Sí! La glucólisis divide una glucosa de 6 carbonos en dos moléculas de piruvato de 3 carbonos."
+        },
+        {
+          "label": "Ciclo de Krebs",
+          "correct": false,
+          "message": "El ciclo de Krebs (ácido cítrico) ocurre dentro de la matriz mitocondrial."
+        },
+        {
+          "label": "Ciclo de Calvin",
+          "correct": false,
+          "message": "El ciclo de Calvin construye azúcares durante la fotosíntesis en los cloroplastos."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-14",
+      "question": "¿Qué propiedad de un elemento mide con cuánta fuerza atrae su átomo a los electrones compartidos en un enlace?",
+      "answers": [
+        {
+          "label": "Molaridad",
+          "correct": false,
+          "message": "La molaridad mide la concentración de una solución en moles por litro."
+        },
+        {
+          "label": "Electronegatividad",
+          "correct": true,
+          "message": "¡Justo en el blanco! El flúor es el elemento más electronegativo de la tabla periódica."
+        },
+        {
+          "label": "Ductilidad",
+          "correct": false,
+          "message": "La ductilidad es la capacidad de un metal para estirarse en alambres."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-15",
+      "question": "¿Qué tipo de lente es más gruesa en el centro y hace converger rayos paralelos de luz en un punto focal?",
+      "answers": [
+        {
+          "label": "Lente cóncava",
+          "correct": false,
+          "message": "Una lente cóncava (divergente) es más delgada en el centro y dispersa la luz."
+        },
+        {
+          "label": "Espejo plano",
+          "correct": false,
+          "message": "Un espejo plano refleja la luz sin hacerla converger en un foco real."
+        },
+        {
+          "label": "Lente convexa",
+          "correct": true,
+          "message": "¡Correcto! Una lente convexa (convergente) curva los rayos paralelos hacia adentro hasta reunirlos en un foco."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-16",
+      "question": "¿Durante qué proceso se sintetiza una copia de ARN (ARNm) a partir de una plantilla de ADN?",
+      "answers": [
+        {
+          "label": "Transcripción",
+          "correct": true,
+          "message": "¡Sí! La ARN polimerasa transcribe el ADN en ARN mensajero."
+        },
+        {
+          "label": "Traducción",
+          "correct": false,
+          "message": "La traducción decodifica el ARNm en un ribosoma para construir una cadena polipeptídica."
+        },
+        {
+          "label": "Replicación",
+          "correct": false,
+          "message": "La replicación copia el ADN en dos moléculas de ADN idénticas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-17",
+      "question": "Cuando una nadadora empuja el agua hacia atrás con las manos, el agua la impulsa hacia adelante. ¿Qué ley es esta?",
+      "answers": [
+        {
+          "label": "Ley de Ohm",
+          "correct": false,
+          "message": "La ley de Ohm relaciona voltaje, corriente y resistencia en circuitos."
+        },
+        {
+          "label": "Tercera de Newton",
+          "correct": true,
+          "message": "¡Exacto! Toda fuerza de acción tiene una fuerza de reacción igual y opuesta sobre el otro objeto."
+        },
+        {
+          "label": "Ley de Snell",
+          "correct": false,
+          "message": "La ley de Snell describe los ángulos de refracción de las ondas luminosas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-18",
+      "question": "¿Por qué los gases nobles del grupo 18 como el neón y el argón son tan poco reactivos químicamente?",
+      "answers": [
+        {
+          "label": "Cero protones",
+          "correct": false,
+          "message": "Todos los elementos tienen protones en sus núcleos."
+        },
+        {
+          "label": "Estado líquido",
+          "correct": false,
+          "message": "Los gases nobles son gases a temperatura ambiente, y el estado no explica su estabilidad."
+        },
+        {
+          "label": "Valencia completa",
+          "correct": true,
+          "message": "¡Correcto! Una capa externa de electrones llena los hace energéticamente estables."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-19",
+      "question": "En la reacción N₂ + 3H₂ → 2NH₃, ¿cuál es el reactivo limitante si 1 mol de N₂ reacciona con 2 mol de H₂?",
+      "answers": [
+        {
+          "label": "H₂",
+          "correct": true,
+          "message": "¡Sí! 1 mol de N₂ necesita 3 mol de H₂, así que al tener solo 2 mol de H₂ este se agota primero."
+        },
+        {
+          "label": "N₂",
+          "correct": false,
+          "message": "Solo se necesitan 2/3 mol de N₂ para 2 mol de H₂, dejando N₂ en exceso."
+        },
+        {
+          "label": "NH₃",
+          "correct": false,
+          "message": "NH₃ es el producto, no un reactivo."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-20",
+      "question": "¿Qué ondas electromagnéticas tienen una longitud de onda más corta y mayor frecuencia que la luz violeta visible?",
+      "answers": [
+        {
+          "label": "Ondas de radio",
+          "correct": false,
+          "message": "Las ondas de radio tienen las longitudes de onda más largas y las frecuencias más bajas."
+        },
+        {
+          "label": "Rayos ultravioleta",
+          "correct": true,
+          "message": "¡Justo en el blanco! La luz ultravioleta está justo más allá del violeta, con mayor energía y menor longitud de onda."
+        },
+        {
+          "label": "Rayos infrarrojos",
+          "correct": false,
+          "message": "Los rayos infrarrojos tienen longitudes de onda más largas y frecuencias más bajas que la luz roja."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-21",
+      "question": "¿Qué ocurre con la polaridad de un enlace entre dos átomos idénticos, como Cl₂?",
+      "answers": [
+        {
+          "label": "Muy iónico",
+          "correct": false,
+          "message": "Los enlaces iónicos requieren una gran diferencia de electronegatividad."
+        },
+        {
+          "label": "Covalente polar",
+          "correct": false,
+          "message": "Los enlaces covalentes polares requieren compartición desigual entre elementos distintos."
+        },
+        {
+          "label": "Covalente apolar",
+          "correct": true,
+          "message": "¡Correcto! Átomos idénticos tienen igual electronegatividad y comparten electrones de forma uniforme."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-22",
+      "question": "¿Qué sustancia actúa como aceptor final de electrones al término de la cadena de transporte de electrones mitocondrial?",
+      "answers": [
+        {
+          "label": "Oxígeno",
+          "correct": true,
+          "message": "¡Sí! El oxígeno acepta electrones y se combina con H⁺ para formar agua."
+        },
+        {
+          "label": "Glucosa",
+          "correct": false,
+          "message": "La glucosa es el combustible inicial descompuesto durante la glucólisis."
+        },
+        {
+          "label": "Ácido láctico",
+          "correct": false,
+          "message": "El ácido láctico se forma durante la fermentación anaeróbica en células musculares."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-23",
+      "question": "¿Qué tipo de división celular produce cuatro gametos haploides genéticamente distintos?",
+      "answers": [
+        {
+          "label": "Mitosis",
+          "correct": false,
+          "message": "La mitosis produce dos células hijas diploides genéticamente idénticas."
+        },
+        {
+          "label": "Meiosis",
+          "correct": true,
+          "message": "¡Exacto! La meiosis reduce a la mitad el número de cromosomas y mezcla alelos por entrecruzamiento."
+        },
+        {
+          "label": "Fisión binaria",
+          "correct": false,
+          "message": "La fisión binaria es reproducción asexual en procariotas como las bacterias."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l4-24",
+      "question": "¿Por qué la primera energía de ionización aumenta en general al subir por un grupo en la tabla periódica?",
+      "answers": [
+        {
+          "label": "Más capas",
+          "correct": false,
+          "message": "Los elementos más arriba en un grupo tienen menos capas de electrones, no más."
+        },
+        {
+          "label": "Mayor radio",
+          "correct": false,
+          "message": "El radio atómico se hace más pequeño al subir por un grupo."
+        },
+        {
+          "label": "Electrones más cerca",
+          "correct": true,
+          "message": "¡Correcto! Con menos capas internas, los electrones de valencia están más cerca del núcleo y cuesta más arrancarlos."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-25",
+      "statement": "En una reacción química cerrada, la masa total de los productos es igual a la masa total de los reactivos.",
+      "truth": true,
+      "explanation": "Por conservación de la masa, los átomos se reordenan en las reacciones químicas pero no se crean ni se destruyen."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-26",
+      "statement": "Las ondas sonoras son ondas electromagnéticas que pueden viajar por el vacío del espacio exterior.",
+      "truth": false,
+      "explanation": "El sonido es una onda mecánica que requiere un medio como aire, agua o roca sólida para propagarse."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-27",
+      "statement": "Las hebras del ADN corren de forma antiparalela entre sí en una doble hélice.",
+      "truth": true,
+      "explanation": "Una hebra va de 5' a 3' mientras su hebra complementaria va de 3' a 5'."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l4-28",
+      "statement": "Un objeto que se mueve a velocidad constante en línea recta debe tener una fuerza neta distinta de cero actuando sobre él.",
+      "truth": false,
+      "explanation": "Velocidad constante significa aceleración cero, así que por F = ma la fuerza neta es cero."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-29",
+      "question": "Clasifica cada compuesto según su tipo principal de enlace.",
+      "categories": [
+        "Iónico",
+        "Covalente"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-29-a",
+          "label": "Óxido de magnesio",
+          "category": "Iónico",
+          "explanation": "El MgO se forma entre un metal (Mg) y un no metal (O) mediante transferencia de electrones."
+        },
+        {
+          "id": "sci-l4-29-b",
+          "label": "Metano",
+          "category": "Covalente",
+          "explanation": "El CH₄ consta de no metales (C y H) que comparten electrones de forma covalente."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l4-30",
+      "question": "Clasifica cada onda como transversal o longitudinal.",
+      "categories": [
+        "Transversal",
+        "Longitudinal"
+      ],
+      "items": [
+        {
+          "id": "sci-l4-30-a",
+          "label": "Luz visible",
+          "category": "Transversal",
+          "explanation": "Las ondas de luz oscilan campos eléctricos y magnéticos perpendicularmente a su dirección de viaje."
+        },
+        {
+          "id": "sci-l4-30-b",
+          "label": "Sonido en aire",
+          "category": "Longitudinal",
+          "explanation": "El sonido viaja como compresiones y rarefacciones paralelas a la dirección de la onda."
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-01",
+      "question": "A temperatura y presión constantes, ¿cuándo es termodinámicamente espontáneo un proceso químico?",
+      "answers": [
+        {
+          "label": "ΔG < 0",
+          "correct": true,
+          "message": "¡Correcto! Un cambio negativo en la energía libre de Gibbs (ΔG = ΔH − TΔS < 0) indica espontaneidad."
+        },
+        {
+          "label": "ΔG > 0",
+          "correct": false,
+          "message": "Un ΔG positivo significa que el proceso directo no es espontáneo en esas condiciones."
+        },
+        {
+          "label": "ΔS = 0",
+          "correct": false,
+          "message": "Un cambio de entropía nulo por sí solo no determina la espontaneidad."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-02",
+      "question": "¿Qué grupo funcional contiene un carbono con doble enlace al oxígeno y unido a un grupo hidroxilo (–COOH)?",
+      "answers": [
+        {
+          "label": "Aldehído",
+          "correct": false,
+          "message": "Un aldehído tiene un grupo carbonilo terminal (–CHO) sin el grupo –OH."
+        },
+        {
+          "label": "Ácido carboxílico",
+          "correct": true,
+          "message": "¡Sí! El grupo –COOH caracteriza a los ácidos carboxílicos como el ácido acético."
+        },
+        {
+          "label": "Cetona",
+          "correct": false,
+          "message": "Una cetona tiene un carbono carbonílico interno unido a otros dos grupos de carbono."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-03",
+      "question": "En mecánica cuántica, ¿cuántos orbitales degenerados existen en una subcapa 3d?",
+      "answers": [
+        {
+          "label": "3 orbitales",
+          "correct": false,
+          "message": "Tres orbitales pertenecen a una subcapa p (ml = −1, 0, +1)."
+        },
+        {
+          "label": "7 orbitales",
+          "correct": false,
+          "message": "Siete orbitales pertenecen a una subcapa f (l = 3)."
+        },
+        {
+          "label": "5 orbitales",
+          "correct": true,
+          "message": "¡Justo en el blanco! Para l = 2, ml toma 5 valores (−2, −1, 0, +1, +2), dando cinco orbitales 3d."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-04",
+      "question": "Durante el procesamiento del ARNm eucariota, ¿qué segmentos se eliminan por empalme antes de la traducción?",
+      "answers": [
+        {
+          "label": "Intrones",
+          "correct": true,
+          "message": "¡Correcto! Los espliceosomas eliminan los intrones no codificantes y unen los exones."
+        },
+        {
+          "label": "Exones",
+          "correct": false,
+          "message": "Los exones son las secuencias codificantes conservadas que se unen en el ARNm maduro."
+        },
+        {
+          "label": "Codones",
+          "correct": false,
+          "message": "Los codones son tripletes de tres nucleótidos leídos por el ARNt durante la traducción."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-05",
+      "question": "¿Qué ley establece que una fuerza electromotriz inducida se opone al cambio de flujo magnético que la produjo?",
+      "answers": [
+        {
+          "label": "Ley de Gauss",
+          "correct": false,
+          "message": "La ley de Gauss relaciona el flujo eléctrico a través de una superficie cerrada con la carga encerrada."
+        },
+        {
+          "label": "Ley de Lenz",
+          "correct": true,
+          "message": "¡Sí! La ley de Lenz aporta el signo menos en la ley de Faraday, conservando la energía."
+        },
+        {
+          "label": "Ley de Coulomb",
+          "correct": false,
+          "message": "La ley de Coulomb da la fuerza electrostática entre cargas puntuales estacionarias."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-06",
+      "question": "Para el equilibrio exotérmico N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ¿qué aumenta el rendimiento en equilibrio de NH₃?",
+      "answers": [
+        {
+          "label": "Mayor temperatura",
+          "correct": false,
+          "message": "Agregar calor a una reacción exotérmica desplaza el equilibrio hacia los reactivos."
+        },
+        {
+          "label": "Agregar catalizador",
+          "correct": false,
+          "message": "Un catalizador acelera alcanzar el equilibrio sin desplazar su posición."
+        },
+        {
+          "label": "Mayor presión",
+          "correct": true,
+          "message": "¡Exacto! Aumentar la presión desplaza el equilibrio de 4 moles de gas hacia 2 moles de gas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-07",
+      "question": "En la primera ley de la termodinámica (ΔU = Q − W), ¿qué representa Q?",
+      "answers": [
+        {
+          "label": "Calor añadido",
+          "correct": true,
+          "message": "¡Correcto! La energía interna aumenta con el calor transferido al sistema y disminuye con el trabajo realizado por él."
+        },
+        {
+          "label": "Cambio de entropía",
+          "correct": false,
+          "message": "El cambio de entropía se denota por ΔS."
+        },
+        {
+          "label": "Entalpía",
+          "correct": false,
+          "message": "La entalpía se denota por H = U + PV."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-08",
+      "question": "¿Cuál es la hibridación de cada átomo de carbono en el eteno (H₂C=CH₂)?",
+      "answers": [
+        {
+          "label": "sp³",
+          "correct": false,
+          "message": "La hibridación sp³ corresponde a carbonos tetraédricos de enlace simple como en el etano."
+        },
+        {
+          "label": "sp²",
+          "correct": true,
+          "message": "¡Sí! Cada carbono del alqueno forma tres enlaces sigma en geometría trigonal plana más un enlace pi."
+        },
+        {
+          "label": "sp",
+          "correct": false,
+          "message": "La hibridación sp se observa en carbonos lineales de triple enlace como el etino."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-09",
+      "question": "¿Qué principio prohíbe que dos electrones de un mismo átomo compartan los cuatro números cuánticos?",
+      "answers": [
+        {
+          "label": "Regla de Hund",
+          "correct": false,
+          "message": "La regla de Hund indica que los electrones ocupan primero orbitales degenerados de uno en uno con espines paralelos."
+        },
+        {
+          "label": "Principio de Aufbau",
+          "correct": false,
+          "message": "El principio de Aufbau describe el llenado de orbitales de menor energía antes que los mayores."
+        },
+        {
+          "label": "Exclusión de Pauli",
+          "correct": true,
+          "message": "¡Correcto! Por el principio de exclusión de Pauli, un orbital alberga como máximo dos electrones de espín opuesto."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-10",
+      "question": "¿Qué enzima sintetiza la nueva hebra de ADN en dirección 5'→3' durante la replicación?",
+      "answers": [
+        {
+          "label": "ADN polimerasa",
+          "correct": true,
+          "message": "¡Sí! La ADN polimerasa añade dNTPs al extremo 3'-OH libre de la hebra en crecimiento."
+        },
+        {
+          "label": "Helicasa",
+          "correct": false,
+          "message": "La helicasa desenrolla la doble hélice en la horquilla de replicación."
+        },
+        {
+          "label": "Topoisomerasa",
+          "correct": false,
+          "message": "La topoisomerasa alivia la tensión torsional por delante de la horquilla de replicación."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-11",
+      "question": "¿Cuál es la eficiencia teórica máxima de una máquina de Carnot que opera entre 600 K y 300 K?",
+      "answers": [
+        {
+          "label": "25%",
+          "correct": false,
+          "message": "Revisa la razón: 1 − (300 / 600) = 0.50."
+        },
+        {
+          "label": "50%",
+          "correct": true,
+          "message": "¡Justo en el blanco! η = 1 − Tc/Th = 1 − 300/600 = 0.50 (50%)."
+        },
+        {
+          "label": "75%",
+          "correct": false,
+          "message": "75% requeriría Tc/Th = 0.25, como 150 K y 600 K."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-12",
+      "question": "Según las leyes de Biot-Savart y Ampère, ¿qué crea un campo magnético circular alrededor de un cable recto?",
+      "answers": [
+        {
+          "label": "Carga estática",
+          "correct": false,
+          "message": "Las cargas eléctricas estacionarias producen solo un campo eléctrico, no magnético."
+        },
+        {
+          "label": "Gravedad",
+          "correct": false,
+          "message": "Los campos gravitacionales no generan campos magnéticos alrededor de cables."
+        },
+        {
+          "label": "Corriente constante",
+          "correct": true,
+          "message": "¡Correcto! Las cargas eléctricas en movimiento (corriente) generan líneas de campo magnético concéntricas."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-13",
+      "question": "Cuando el cociente de reacción Q es mayor que la constante de equilibrio K (Q > K), ¿hacia dónde avanza la reacción?",
+      "answers": [
+        {
+          "label": "Hacia reactivos",
+          "correct": true,
+          "message": "¡Sí! Hay demasiados productos respecto a K, por lo que predomina la reacción inversa."
+        },
+        {
+          "label": "Hacia productos",
+          "correct": false,
+          "message": "La reacción directa predomina cuando Q < K."
+        },
+        {
+          "label": "Sin cambio neto",
+          "correct": false,
+          "message": "El cambio neto nulo ocurre solo en equilibrio cuando Q = K."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-14",
+      "question": "¿Qué grupo funcional consiste en un átomo de oxígeno que une dos grupos carbonados alquilo o arilo (R–O–R')?",
+      "answers": [
+        {
+          "label": "Éster",
+          "correct": false,
+          "message": "Un éster tiene un grupo carbonilo adyacente al oxígeno puente (R–COO–R')."
+        },
+        {
+          "label": "Éter",
+          "correct": true,
+          "message": "¡Exacto! Los éteres tienen un enlace R–O–R' sin un carbonilo adyacente."
+        },
+        {
+          "label": "Amida",
+          "correct": false,
+          "message": "Una amida une un carbono carbonílico a un átomo de nitrógeno."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-15",
+      "question": "Para un número cuántico principal n = 3, ¿qué números cuánticos de momento angular orbital (l) están permitidos?",
+      "answers": [
+        {
+          "label": "1, 2, 3",
+          "correct": false,
+          "message": "l comienza en 0 y solo llega hasta n − 1."
+        },
+        {
+          "label": "Solo 0, 1",
+          "correct": false,
+          "message": "n = 3 también permite l = 2 (la subcapa 3d)."
+        },
+        {
+          "label": "0, 1, 2",
+          "correct": true,
+          "message": "¡Correcto! Como 0 ≤ l ≤ n − 1, n = 3 permite las subcapas s (0), p (1) y d (2)."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-16",
+      "question": "En el operón lac de E. coli, ¿qué se une a la secuencia operadora para bloquear la transcripción cuando falta lactosa?",
+      "answers": [
+        {
+          "label": "Represor lac",
+          "correct": true,
+          "message": "¡Sí! Sin el inductor alolactosa, el represor lac permanece unido al operador."
+        },
+        {
+          "label": "ARN helicasa",
+          "correct": false,
+          "message": "La ARN helicasa desenrolla dúplex de ARN en lugar de actuar como interruptor del operador lac."
+        },
+        {
+          "label": "Factor sigma",
+          "correct": false,
+          "message": "El factor sigma ayuda a la ARN polimerasa a reconocer promotores para iniciar la transcripción."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-17",
+      "question": "¿Qué ecuación de Maxwell implica que no existen monopolos magnéticos aislados?",
+      "answers": [
+        {
+          "label": "Ley de Faraday",
+          "correct": false,
+          "message": "La ley de Faraday vincula el flujo magnético cambiante con el rotacional del campo eléctrico."
+        },
+        {
+          "label": "Gauss magnético",
+          "correct": true,
+          "message": "¡Justo en el blanco! ∇·B = 0 significa que el flujo magnético neto a través de toda superficie cerrada es cero."
+        },
+        {
+          "label": "Ampère-Maxwell",
+          "correct": false,
+          "message": "La ley de Ampère-Maxwell relaciona el rotacional magnético con la corriente y la corriente de desplazamiento."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-18",
+      "question": "Para una solución amortiguadora de ácido débil HA y base conjugada A⁻, ¿cuándo es pH igual a pKa?",
+      "answers": [
+        {
+          "label": "[HA] = 0",
+          "correct": false,
+          "message": "Sin el ácido débil HA, la solución deja de ser un amortiguador conjugado."
+        },
+        {
+          "label": "[A⁻] = 2[HA]",
+          "correct": false,
+          "message": "Por Henderson-Hasselbalch, eso da pH = pKa + log(2)."
+        },
+        {
+          "label": "[A⁻] = [HA]",
+          "correct": true,
+          "message": "¡Correcto! Como log([A⁻]/[HA]) = log(1) = 0, el pH es igual al pKa."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-19",
+      "question": "¿Qué ocurre con la entropía de un gas ideal que experimenta una expansión isotérmica reversible?",
+      "answers": [
+        {
+          "label": "Aumenta",
+          "correct": true,
+          "message": "¡Sí! ΔS = nR ln(V₂/V₁) > 0 porque quedan accesibles más microestados de volumen."
+        },
+        {
+          "label": "Disminuye",
+          "correct": false,
+          "message": "La entropía del gas disminuye durante una compresión isotérmica, no una expansión."
+        },
+        {
+          "label": "Queda en cero",
+          "correct": false,
+          "message": "La entropía absoluta es positiva y cambia con el volumen."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-20",
+      "question": "¿Qué clase de reacción orgánica une un ácido carboxílico y un alcohol eliminando agua?",
+      "answers": [
+        {
+          "label": "Hidrogenación",
+          "correct": false,
+          "message": "La hidrogenación añade H₂ a través de enlaces múltiples."
+        },
+        {
+          "label": "Esterificación",
+          "correct": true,
+          "message": "¡Exacto! La esterificación de Fischer forma un éster más agua a partir de un ácido y un alcohol."
+        },
+        {
+          "label": "Ozonólisis",
+          "correct": false,
+          "message": "La ozonólisis escinde alquenos o alquinos usando ozono."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-21",
+      "question": "¿Cuál es la longitud de onda de De Broglie λ de una partícula con momento p?",
+      "answers": [
+        {
+          "label": "λ = h·p",
+          "correct": false,
+          "message": "Un mayor momento produce una longitud de onda más corta, no más larga."
+        },
+        {
+          "label": "λ = p/h",
+          "correct": false,
+          "message": "Esa expresión tiene unidades invertidas y escala inversamente con h."
+        },
+        {
+          "label": "λ = h/p",
+          "correct": true,
+          "message": "¡Correcto! La constante de Planck dividida entre el momento da la longitud de onda de materia."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-22",
+      "question": "En la edición genética CRISPR-Cas9, ¿qué guía a la endonucleasa Cas9 hacia un objetivo específico de ADN?",
+      "answers": [
+        {
+          "label": "ARN guía",
+          "correct": true,
+          "message": "¡Sí! Un ARN guía complementario se empareja con la secuencia de ADN diana junto a un sitio PAM."
+        },
+        {
+          "label": "ADN ligasa",
+          "correct": false,
+          "message": "La ADN ligasa sella muescas en el esqueleto azúcar-fosfato."
+        },
+        {
+          "label": "Chaperonina",
+          "correct": false,
+          "message": "Las chaperoninas ayudan al plegamiento de proteínas, no a localizar secuencias de ADN."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-23",
+      "question": "Una carga puntual positiva +q se mueve con velocidad v perpendicular a un campo magnético uniforme B. ¿Cuánto trabajo realiza B sobre la carga?",
+      "answers": [
+        {
+          "label": "qvB",
+          "correct": false,
+          "message": "qvB es la magnitud de la fuerza magnética, no el trabajo realizado."
+        },
+        {
+          "label": "Cero trabajo",
+          "correct": true,
+          "message": "¡Justo en el blanco! La fuerza magnética de Lorentz q(v × B) es siempre perpendicular a la velocidad, así que realiza trabajo nulo."
+        },
+        {
+          "label": "½mv²",
+          "correct": false,
+          "message": "½mv² es energía cinética, que permanece constante en un campo magnético puro."
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "sci-l5-24",
+      "question": "Si la constante de equilibrio K de una reacción a 298 K es 10⁻⁸, ¿qué enunciado se cumple en el equilibrio?",
+      "answers": [
+        {
+          "label": "Predominan productos",
+          "correct": false,
+          "message": "Los productos predominan cuando K >> 1."
+        },
+        {
+          "label": "ΔG° es negativo",
+          "correct": false,
+          "message": "Como ΔG° = −RT ln K y K < 1, ΔG° es positivo."
+        },
+        {
+          "label": "Predominan reactivos",
+          "correct": true,
+          "message": "¡Correcto! Un K muy pequeño (<< 1) significa que los reactivos predominan ampliamente en el equilibrio."
+        }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-25",
+      "statement": "Según la segunda ley de la termodinámica, la entropía total de un sistema aislado nunca disminuye en un proceso espontáneo.",
+      "truth": true,
+      "explanation": "Los procesos espontáneos en un sistema aislado aumentan la entropía total (ΔS_total > 0), llegando a cambio cero solo en el límite reversible."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-26",
+      "statement": "Un orbital atómico s tiene un nodo plano que pasa por el núcleo.",
+      "truth": false,
+      "explanation": "Un orbital s (l = 0) es esféricamente simétrico y tiene cero nodos angulares; los orbitales p tienen un plano nodal a través del núcleo."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-27",
+      "statement": "Aumentar la temperatura de una reacción endotérmica aumenta su constante de equilibrio K.",
+      "truth": true,
+      "explanation": "Según la ecuación de van 't Hoff, elevar la temperatura favorece la dirección endotérmica y aumenta K."
+    },
+    {
+      "type": "true-false",
+      "id": "sci-l5-28",
+      "statement": "En un inductor puro conectado a una fuente de CA, la corriente adelanta al voltaje por 90 grados.",
+      "truth": false,
+      "explanation": "En un inductor puro, el voltaje adelanta a la corriente por 90 grados (la corriente se atrasa); la corriente adelanta al voltaje en un capacitor."
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-29",
+      "question": "Clasifica cada molécula orgánica según su grupo funcional característico.",
+      "categories": [
+        "Cetona",
+        "Amina"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-29-a",
+          "label": "Propanona",
+          "category": "Cetona",
+          "explanation": "La propanona (acetona) tiene un carbono carbonílico interno unido a dos grupos metilo."
+        },
+        {
+          "id": "sci-l5-29-b",
+          "label": "Metilamina",
+          "category": "Amina",
+          "explanation": "La metilamina (CH₃NH₂) contiene un átomo de nitrógeno básico unido a un grupo carbonado."
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "sci-l5-30",
+      "question": "Clasifica cada función termodinámica como función de estado o función de trayectoria.",
+      "categories": [
+        "Función de estado",
+        "Función de trayectoria"
+      ],
+      "items": [
+        {
+          "id": "sci-l5-30-a",
+          "label": "Entalpía",
+          "category": "Función de estado",
+          "explanation": "La entalpía (H) depende solo del estado actual del sistema, no del camino seguido."
+        },
+        {
+          "id": "sci-l5-30-b",
+          "label": "Trabajo",
+          "category": "Función de trayectoria",
+          "explanation": "El trabajo mecánico depende de la trayectoria termodinámica específica entre estados."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1552 @@
+{
+  "1": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-01",
+      "question": "コンピュータの部品のうち、文字や数字のキーを使って入力するものはどれですか？",
+      "answers": [
+        { "label": "キーボード", "correct": true, "message": "正解！キーボードのキーを押して文字や数字を入力します。" },
+        { "label": "マウス", "correct": false, "message": "マウスは文字を打つのではなく、画面上のポインターを動かす部品です。" },
+        { "label": "スピーカー", "correct": false, "message": "スピーカーは音を出す部品で、入力をするのはキーボードです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-02",
+      "question": "画面上で指し示したりクリックしたりするために、手で動かして操作するものは何ですか？",
+      "answers": [
+        { "label": "プリンター", "correct": false, "message": "プリンターは絵や文字を紙に印刷する機械です。" },
+        { "label": "マウス", "correct": true, "message": "正解！マウスを動かすと、画面上の小さな矢印も動きます。" },
+        { "label": "ウェブカメラ", "correct": false, "message": "ウェブカメラは映像を撮る部品で、ポインターを動かすのはマウスです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-03",
+      "question": "絵やゲームや文字が見られるように映し出される場所はどこですか？",
+      "answers": [
+        { "label": "画面", "correct": true, "message": "よくできました！画面（ディスプレイ）にはコンピュータが表示しているものが映ります。" },
+        { "label": "キーボード", "correct": false, "message": "キーボードは文字を打つところで、見るのは画面です。" },
+        { "label": "マイク", "correct": false, "message": "マイクは絵を映すのではなく、あなたの声を聞き取る部品です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-04",
+      "question": "指で画面をタップして操作する平らなコンピュータは何といいますか？",
+      "answers": [
+        { "label": "マウスパッド", "correct": false, "message": "マウスパッドはマウスをすべらせるためのやわらかい敷物です。" },
+        { "label": "キーボード", "correct": false, "message": "キーボードはガラス面へのタップではなくボタンを使います。" },
+        { "label": "タブレット", "correct": true, "message": "正解！タブレットにはタップやスワイプができるタッチ画面があります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-05",
+      "question": "タブレットでアプリアイコンをタップするとどうなりますか？",
+      "answers": [
+        { "label": "アプリが開く", "correct": true, "message": "その通り！アイコンをタップするとそのアプリやゲームが開きます。" },
+        { "label": "印刷される", "correct": false, "message": "アプリアイコンをタップすると、印刷ではなく画面上に開きます。" },
+        { "label": "充電される", "correct": false, "message": "充電はケーブルをつなぐことで行われ、タップするとアプリが開きます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-06",
+      "question": "知らない人からオンラインでメッセージが届いたら、すぐに誰に伝えるべきですか？",
+      "answers": [
+        { "label": "誰にも言わない", "correct": false, "message": "こわかったり変だったりするメッセージは、絶対に秘密にしてはいけません。" },
+        { "label": "信頼できる大人", "correct": true, "message": "賢い選択！保護者や先生など信頼できる大人に必ず伝えましょう。" },
+        { "label": "その知らない人", "correct": false, "message": "知らない人に返信せず、信頼できる大人に助けを求めましょう。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-07",
+      "question": "描いた絵を消さずに残しておくため、アプリを閉じる前に何をすべきですか？",
+      "answers": [
+        { "label": "保存する", "correct": true, "message": "正解！保存すれば作品が残り、あとからまた開くことができます。" },
+        { "label": "プラグを抜く", "correct": false, "message": "電源プラグを抜くと、描いた絵が消えてしまうおそれがあります。" },
+        { "label": "隠す", "correct": false, "message": "コンピュータに覚えておいてもらうには保存が必要です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-08",
+      "question": "ロボットが何をすればよいか理解するためには何が必要ですか？",
+      "answers": [
+        { "label": "明確な手順", "correct": true, "message": "その通り！ロボットは一歩ずつの明確な指示に従って動きます。" },
+        { "label": "幸運", "correct": false, "message": "ロボットは推測できないので、人からの正確な手順が必要です。" },
+        { "label": "魔法の杖", "correct": false, "message": "ロボットは魔法ではなく、順番どおりの指示で動きます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-09",
+      "question": "コンピュータで音楽やゲームの音を鳴らす部品はどれですか？",
+      "answers": [
+        { "label": "スキャナー", "correct": false, "message": "スキャナーは紙の絵をコンピュータに取り込む機械です。" },
+        { "label": "スピーカー", "correct": true, "message": "正解！スピーカーは音楽や声や効果音を再生します。" },
+        { "label": "マウス", "correct": false, "message": "マウスはポインターを動かすもので、音を出すのはスピーカーです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-10",
+      "question": "キーボードで2つの単語のあいだに空白を入れるキーはどれですか？",
+      "answers": [
+        { "label": "スペースキー", "correct": true, "message": "よくできました！長いスペースキーを押すと単語のあいだに空白が入ります。" },
+        { "label": "Escキー", "correct": false, "message": "Escキーはふつうメニューやゲーム画面を閉じるのに使います。" },
+        { "label": "数字の1", "correct": false, "message": "1を押すと空白ではなく数字の1が入力されます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-11",
+      "question": "文字入力中に Backspace（バックスペース）キーを押すとどうなりますか？",
+      "answers": [
+        { "label": "色がつく", "correct": false, "message": "Backspaceキーは色を変えるのではなく、文字を消します。" },
+        { "label": "1文字消える", "correct": true, "message": "正解！Backspaceはカーソルのすぐ左にある文字を消します。" },
+        { "label": "電源が切れる", "correct": false, "message": "コンピュータの電源を切るのは電源ボタンだけです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-12",
+      "question": "インターネット上の知らない人に「絶対に」教えてはいけない情報はどれですか？",
+      "answers": [
+        { "label": "自宅の住所", "correct": true, "message": "正解！自宅の住所などの個人情報は必ず秘密にしましょう。" },
+        { "label": "好きな色", "correct": false, "message": "自宅の住所は大切な個人情報なので、ずっと強く守る必要があります。" },
+        { "label": "晴れの天気", "correct": false, "message": "晴れていると言うだけでは住んでいる場所はわかりません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-13",
+      "question": "タブレットやノートパソコンを別の机へ運ぶとき、どう持つのが正しいですか？",
+      "answers": [
+        { "label": "指1本で持つ", "correct": false, "message": "指1本で持つと落としやすくて危険です。" },
+        { "label": "コードを持つ", "correct": false, "message": "コードを持って運ぶと線が切れたり本体が落ちたりします。" },
+        { "label": "両手で持つ", "correct": true, "message": "大正解！タブレットやノートパソコンは必ず両手でしっかり持ちましょう。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-14",
+      "question": "おもちゃのロボットが2歩先の星にたどり着くには、どの手順が正しいですか？",
+      "answers": [
+        { "label": "前へ、前へ", "correct": true, "message": "いいね！2回前へ進むと、ロボットは2歩先の星に着きます。" },
+        { "label": "ジャンプ、回転", "correct": false, "message": "その場でジャンプして回転しても、2歩先には進めません。" },
+        { "label": "後ろへ、後ろへ", "correct": false, "message": "2回後ろへ下がると、星から遠ざかってしまいます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-15",
+      "question": "何かを選ぶとき、ふつうマウスのどのボタンを1回押しますか？",
+      "answers": [
+        { "label": "スクロールホイール", "correct": false, "message": "スクロールホイールは画面を上下に動かすものです。" },
+        { "label": "左ボタン", "correct": true, "message": "正解！左ボタンを1回クリックするとボタンや項目を選べます。" },
+        { "label": "底面のパッド", "correct": false, "message": "マウスの底面は机の上をすべる部分です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-16",
+      "question": "保存アイコン（小さなディスクの形など）をクリックするとどうなりますか？",
+      "answers": [
+        { "label": "ファイルが消える", "correct": false, "message": "物を消すのはゴミ箱アイコンで、保存はデータを残す機能です。" },
+        { "label": "作業が残る", "correct": true, "message": "その通り！保存するとプロジェクトが安全にしまわれます。" },
+        { "label": "音楽が鳴る", "correct": false, "message": "保存は音楽を鳴らすのではなく、作品を記憶しておく機能です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-17",
+      "question": "食べ物や飲み物をキーボードから離しておくほうがよいのはなぜですか？",
+      "answers": [
+        { "label": "こぼすと壊れる", "correct": true, "message": "正解！食べかすやこぼれた飲み物はキーボードを故障させます。" },
+        { "label": "キーが食べる", "correct": false, "message": "キーボードは食べませんが、こぼれた液体で壊れてしまいます。" },
+        { "label": "重くなる", "correct": false, "message": "本当の危険は、液体や食べかすが電子部品を傷めることです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-18",
+      "question": "「無料の景品に当選しました」というポップアップが画面に出たら、どうすべきですか？",
+      "answers": [
+        { "label": "すぐクリックする", "correct": false, "message": "突然の当選ポップアップはわなであることが多く、クリックしてはいけません。" },
+        { "label": "名前を入力する", "correct": false, "message": "あやしいポップアップ画面に名前を入力してはいけません。" },
+        { "label": "大人に聞く", "correct": true, "message": "よい判断！ポップアップをクリックする前に保護者や先生に聞きましょう。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-19",
+      "question": "マウスが今どこを指しているかを画面上で示す小さなマークは何ですか？",
+      "answers": [
+        { "label": "ポインター", "correct": true, "message": "正解！矢印や手の形のポインターがマウスに合わせて動きます。" },
+        { "label": "バッテリー", "correct": false, "message": "バッテリーアイコンは電池の残量を表示します。" },
+        { "label": "時計", "correct": false, "message": "時計はマウスの位置ではなく現在の時刻を知らせます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-20",
+      "question": "ノートパソコンが壁のコンセントにつながずに持ち運べるのは何がついているからですか？",
+      "answers": [
+        { "label": "車輪", "correct": false, "message": "ノートパソコンは車輪で走るのではなく、バッテリーで動きます。" },
+        { "label": "バッテリー", "correct": true, "message": "正解！充電式のバッテリーが持ち運び中の電力を供給します。" },
+        { "label": "ガソリンタンク", "correct": false, "message": "コンピュータはガソリンではなくバッテリーの電気で動きます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-21",
+      "question": "ロボットのように順番に歯をみがくとしたら、「最初」にくる手順はどれですか？",
+      "answers": [
+        { "label": "口をゆすぐ", "correct": false, "message": "口をゆすぐのは歯をみがいたあとの最後の手順です。" },
+        { "label": "歯ブラシを持つ", "correct": true, "message": "その通り！歯みがき粉をつける前に、まず歯ブラシを手に取る必要があります。" },
+        { "label": "片づける", "correct": false, "message": "歯ブラシを片づけるのはいちばん最後のステップです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-22",
+      "question": "まわりの人の邪魔をせずに、静かに動画の音を聞きたいときに使うものはどれですか？",
+      "answers": [
+        { "label": "ヘッドホン", "correct": true, "message": "正解！ヘッドホンは音を自分の耳だけに届けてくれます。" },
+        { "label": "マイク", "correct": false, "message": "マイクは声を録音するもので、音を聞くのはヘッドホンです。" },
+        { "label": "キーボード", "correct": false, "message": "キーボードは文字入力用で、音を聞くものではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-23",
+      "question": "タブレットの画面で、ページを上下に動かすには指でどうしますか？",
+      "answers": [
+        { "label": "強く振る", "correct": false, "message": "タブレットを振ると落としてしまうおそれがあります。" },
+        { "label": "画面をスワイプ", "correct": true, "message": "正解！指をすべらせる（スワイプする）と画面がスクロールします。" },
+        { "label": "息を吹きかける", "correct": false, "message": "タッチ画面は息ではなく指の動きに反応します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l1-24",
+      "question": "学校の共用コンピュータを使い終わったあと、よい習慣はどれですか？",
+      "answers": [
+        { "label": "保存して閉じる", "correct": true, "message": "すばらしい！次の人のために作品を保存し、アプリを閉じましょう。" },
+        { "label": "モニターを抜く", "correct": false, "message": "コードは抜かずに、きちんと保存して閉じるだけで大丈夫です。" },
+        { "label": "適当にキーを押す", "correct": false, "message": "適当にキーを押すと、他の人の設定を変えてしまうかもしれません。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-25",
+      "statement": "ロボットは、手順をまちがった順番で教えても、こちらの言いたいことをくみ取って動くことができる。",
+      "truth": false,
+      "explanation": "ロボットは与えられたとおりの順番でしか指示を実行できないため、手順の順番がとても大切です。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-26",
+      "statement": "作品を保存しておけば、描いた絵や書いたお話を明日また開くことができる。",
+      "truth": true,
+      "explanation": "ファイルを保存するとコンピュータが記憶するため、アプリを閉じても消えません。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-27",
+      "statement": "オンラインゲームの中で、誰にでも本名や学校名を教えても安全である。",
+      "truth": false,
+      "explanation": "オンライン上の知らない人には、本名・学校名・住所などの個人情報を絶対に教えてはいけません。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l1-28",
+      "statement": "タブレットの画面を指でタップするのは、デスクトップパソコンでマウスをクリックするのと同じ働きをする。",
+      "truth": true,
+      "explanation": "タッチスクリーンのタブレットでは、指でタップすることでマウスクリックと同じようにボタンを選んだりアプリを開いたりできます。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-29",
+      "question": "それぞれを「パソコンの部品」か「安全ルール」に分類してください。",
+      "categories": ["パソコンの部品", "安全ルール"],
+      "items": [
+        {
+          "id": "cmp-l1-29-1",
+          "label": "キーボード",
+          "category": "パソコンの部品",
+          "explanation": "キーボードは文字入力に使うコンピュータの物理的な部品です。"
+        },
+        {
+          "id": "cmp-l1-29-2",
+          "label": "大人に聞く",
+          "category": "安全ルール",
+          "explanation": "あやしいリンクをクリックする前に信頼できる大人に聞くことで、オンラインで安全を守れます。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l1-30",
+      "question": "それぞれの行動を「作業を保存する」か「作業が消えるおそれ」に分類してください。",
+      "categories": ["作業を保存", "作業が消える"],
+      "items": [
+        {
+          "id": "cmp-l1-30-1",
+          "label": "保存をクリック",
+          "category": "作業を保存",
+          "explanation": "保存をクリックすると、絵や文章が端末に安全に記録されます。"
+        },
+        {
+          "id": "cmp-l1-30-2",
+          "label": "プラグを抜く",
+          "category": "作業が消える",
+          "explanation": "保存する前に電源プラグを抜くと、保存していない作業が消えてしまうことがあります。"
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-01",
+      "question": "手で触ることができるコンピュータの物理的な部品を表す言葉は何ですか？",
+      "answers": [
+        { "label": "ハードウェア", "correct": true, "message": "正解！ハードウェアにはモニターやキーボードなど触れる部品が含まれます。" },
+        { "label": "ソフトウェア", "correct": false, "message": "ソフトウェアはコンピュータ内部のプログラムやアプリで、物理的な部品ではありません。" },
+        { "label": "ブラウザ", "correct": false, "message": "ブラウザはウェブサイトを見るためのソフトウェアプログラムです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-02",
+      "question": "次のうち、「ソフトウェア」の例はどれですか？",
+      "answers": [
+        { "label": "お絵かきアプリ", "correct": true, "message": "正解！アプリやプログラムはハードウェア上で動くソフトウェアです。" },
+        { "label": "USBケーブル", "correct": false, "message": "USBケーブルは手で持てる物理的なハードウェアです。" },
+        { "label": "マウス", "correct": false, "message": "マウスはハードウェアの入力装置です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-03",
+      "question": "コンピュータの「中へ」情報を送る装置はどれですか？",
+      "answers": [
+        { "label": "プリンター", "correct": false, "message": "プリンターは紙を外へ出す出力装置です。" },
+        { "label": "マイク", "correct": true, "message": "いいね！マイクはあなたの声を入力としてコンピュータに取り込みます。" },
+        { "label": "スピーカー", "correct": false, "message": "スピーカーは音を外へ出す出力装置です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-04",
+      "question": "コンピュータからあなたへ情報を「外に出す」装置はどれですか？",
+      "answers": [
+        { "label": "モニター", "correct": true, "message": "その通り！モニターはあなたの目に向けて映像を外に表示します。" },
+        { "label": "キーボード", "correct": false, "message": "キーボードはデータを打ち込んで中へ送る入力装置です。" },
+        { "label": "ウェブカメラ", "correct": false, "message": "ウェブカメラは映像をコンピュータへの入力として取り込みます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-05",
+      "question": "インターネット上のウェブサイトを見るために開くプログラムは何ですか？",
+      "answers": [
+        { "label": "電卓", "correct": false, "message": "電卓は計算をするためのもので、ウェブページを開くものではありません。" },
+        { "label": "ウェブブラウザ", "correct": true, "message": "正解！Chrome、Safari、Firefoxなどのブラウザでウェブサイトを開きます。" },
+        { "label": "メモ帳", "correct": false, "message": "メモ帳はテキストファイルを編集するもので、ウェブ閲覧用ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-06",
+      "question": "最も強固で、他人に推測されにくいパスワードはどれですか？",
+      "answers": [
+        { "label": "123456", "correct": false, "message": "単純な数字の並びは、攻撃者が最初に試すパスワードです。" },
+        { "label": "password", "correct": false, "message": "「password」のようなありふれた単語はとても簡単に推測されます。" },
+        { "label": "Blue!Frog92", "correct": true, "message": "よい選択！英字・数字・記号を組み合わせると強いパスワードになります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-07",
+      "question": "プログラミングで、同じ手順を何度もくり返す命令を何と呼びますか？",
+      "answers": [
+        { "label": "ループ", "correct": true, "message": "その通り！ループを使うと、何度も書き直さずに指示をくり返せます。" },
+        { "label": "フォルダー", "correct": false, "message": "フォルダーはファイルを整理するもので、コードをくり返すのはループです。" },
+        { "label": "ピクセル", "correct": false, "message": "ピクセルは画面上の小さな点のことです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-08",
+      "question": "たくさんの学校のレポートや写真をきちんと整理して見つけやすくするにはどうすればよいですか？",
+      "answers": [
+        { "label": "削除する", "correct": false, "message": "削除すると整理するのではなくファイルが消えてしまいます。" },
+        { "label": "フォルダーを使う", "correct": true, "message": "正解！フォルダーを使うと関連するファイルをきれいにまとめられます。" },
+        { "label": "全部名前を変える", "correct": false, "message": "わかりやすい名前も大切ですが、ファイルをグループごとに整理するにはフォルダーが役立ちます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-09",
+      "question": "ブラウザのウェブサイトアドレスの横にある「鍵（南京錠）マーク」は何を意味していますか？",
+      "answers": [
+        { "label": "サイト故障", "correct": false, "message": "鍵マークは故障ではなく、安全な接続を示しています。" },
+        { "label": "安全な接続", "correct": true, "message": "正解！鍵マークは、そのサイトに送られるデータが保護されていることを意味します。" },
+        { "label": "ネット未接続", "correct": false, "message": "鍵マークはサイトに安全に接続されているときに表示されます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-10",
+      "question": "「4回くり返す：ジャンプ」というループがあったとき、キャラクターは何回ジャンプしますか？",
+      "answers": [
+        { "label": "4回", "correct": true, "message": "大正解！ループはジャンプの手順を4回実行します。" },
+        { "label": "1回", "correct": false, "message": "くり返し回数4により、1回ではなく4回実行されます。" },
+        { "label": "8回", "correct": false, "message": "4回くり返しの中にジャンプは1つだけなので、合計4回になります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-11",
+      "question": "コンピュータに保存された1つの文書・写真・曲などを何と呼びますか？",
+      "answers": [
+        { "label": "ケーブル", "correct": false, "message": "ケーブルはハードウェアをつなぐもので、保存されたデータはファイルです。" },
+        { "label": "ファイル", "correct": true, "message": "正解！保存された文書・写真・音楽の1つ1つがファイルです。" },
+        { "label": "カーソル", "correct": false, "message": "カーソルはマウスや文字入力の位置を示すものです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-12",
+      "question": "プログラミングにおける「順次処理（シーケンス）」とは何ですか？",
+      "answers": [
+        { "label": "順番どおりの手順", "correct": true, "message": "正解！シーケンスとは決まった順番で実行される一連のステップのことです。" },
+        { "label": "壊れた画面", "correct": false, "message": "シーケンスは指示のステップの順番を意味します。" },
+        { "label": "秘密の暗号", "correct": false, "message": "シーケンスは単に命令が1つずつ順番に実行されることを指します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-13",
+      "question": "本物で安全な検索サイトのURLに最も近いものはどれですか？",
+      "answers": [
+        { "label": "kiddle.co", "correct": true, "message": "正解！kiddle.co のように短くつづりが正しいウェブアドレスは本物らしい見た目です。" },
+        { "label": "free-win-xyz.ru", "correct": false, "message": "あやしい無料景品系のアドレスは危険なことが多いです。" },
+        { "label": "g00gle-prize.biz", "correct": false, "message": "「o」の代わりに数字の「0」を使うのは偽リンクのよくある手口です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-14",
+      "question": "ファイルをコピーして別のフォルダーに貼り付ける（ペーストする）とどうなりますか？",
+      "answers": [
+        { "label": "元が消える", "correct": false, "message": "元が消えるのは「切り取り（移動）」のときで、コピーでは両方残ります。" },
+        { "label": "複製ができる", "correct": true, "message": "正解！コピー＆ペーストで新しいフォルダーにもう1つの複製が作られます。" },
+        { "label": "紙に印刷される", "correct": false, "message": "コピー＆ペーストはプリンターではなくフォルダーの内部で行われます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-15",
+      "question": "コンピュータプログラムの中のミス（誤り）を何と呼びますか？",
+      "answers": [
+        { "label": "バグ", "correct": true, "message": "正解！プログラマーはコードの誤りを「バグ」と呼びます。" },
+        { "label": "リーフ", "correct": false, "message": "コードのエラーはリーフではなくバグと呼ばれます。" },
+        { "label": "クリック", "correct": false, "message": "クリックはマウスボタンを押すことで、エラーはバグです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-16",
+      "question": "プログラムを書くときの「デバッグ」とはどういう意味ですか？",
+      "answers": [
+        { "label": "PCを消去する", "correct": false, "message": "デバッグはすべてを消すことではなく、コードを直すことです。" },
+        { "label": "誤りを直すこと", "correct": true, "message": "いいね！デバッグとはプログラム内のバグを見つけて修正することです。" },
+        { "label": "ソフトを買うこと", "correct": false, "message": "デバッグはコードのエラーを見つけて修復する作業のことです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-17",
+      "question": "デスクトップパソコンでファイルを削除すると、最初は通常どこへ行きますか？",
+      "answers": [
+        { "label": "ゴミ箱", "correct": true, "message": "その通り！削除されたファイルは空にするまでゴミ箱に残ります。" },
+        { "label": "インターネット", "correct": false, "message": "ファイルを削除してもインターネットにはアップロードされません。" },
+        { "label": "プリンター", "correct": false, "message": "削除されたファイルはプリンターではなくゴミ箱に入ります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-18",
+      "question": "ゲームや学校のすべてのアカウントで、まったく同じパスワードを使い回してもよいですか？",
+      "answers": [
+        { "label": "はい、楽だから", "correct": false, "message": "1つのサイトから漏れると、すべてのアカウントが危険にさらされます。" },
+        { "label": "いいえ、危険", "correct": true, "message": "賢明です！異なるパスワードを使えば、1つ漏れても他のアカウントを守れます。" },
+        { "label": "数字だけならOK", "correct": false, "message": "数字だけのパスワードは弱く、使い回しも危険です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-19",
+      "question": "入力装置と出力装置の「両方」として働くハードウェアはどれですか？",
+      "answers": [
+        { "label": "タッチパネル", "correct": true, "message": "正解！タッチパネルは映像を外に出力し、指のタップを入力として受け取ります。" },
+        { "label": "マウス", "correct": false, "message": "通常のマウスはクリックや動きの入力のみを行います。" },
+        { "label": "スピーカー", "correct": false, "message": "スピーカーは音声の出力のみを行います。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-20",
+      "question": "検索エンジンでオンラインの情報を探すとき、何を入力しますか？",
+      "answers": [
+        { "label": "暗証番号", "correct": false, "message": "検索バーに個人的な暗証番号を入力してはいけません。" },
+        { "label": "キーワード", "correct": true, "message": "正解！明確なキーワードを入力すると、検索エンジンが答えを見つけやすくなります。" },
+        { "label": "空白だけ", "correct": false, "message": "検索エンジンは何を探すか知るためにキーワードを必要とします。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-21",
+      "question": "世界中の何百万台ものコンピュータをつなぎ、データをやり取りできるようにしているものは何ですか？",
+      "answers": [
+        { "label": "インターネット", "correct": true, "message": "正解！インターネットは世界中のコンピュータを結ぶ巨大なネットワークです。" },
+        { "label": "キーボード", "correct": false, "message": "キーボードは世界全体ではなく1台のコンピュータに接続します。" },
+        { "label": "フォルダー", "correct": false, "message": "フォルダーはコンピュータ同士をつなぐのではなく、1台の端末内でファイルを保管します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-22",
+      "question": "ブラウザの「戻る（←）」ボタンを押すとどうなりますか？",
+      "answers": [
+        { "label": "アプリを閉じる", "correct": false, "message": "ウィンドウを閉じるのは×ボタンで、戻るボタンは直前のページへ戻ります。" },
+        { "label": "前のページへ", "correct": true, "message": "その通り！戻るをクリックすると、直前に見ていたページへ戻ります。" },
+        { "label": "画像を保存", "correct": false, "message": "戻るボタンは画像を保存するのではなくページを切り替えます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-23",
+      "question": "あとで見たときに内容が最もわかりやすいファイル名はどれですか？",
+      "answers": [
+        { "label": "SpaceReport.pdf", "correct": true, "message": "正解！わかりやすいファイル名なら、開かなくても中身がわかります。" },
+        { "label": "asdfgh123.pdf", "correct": false, "message": "適当な文字列だと、何のファイルなのかわかりにくくなります。" },
+        { "label": "NewDoc(9).pdf", "correct": false, "message": "NewDoc(9) のようなありふれた名前はすぐにどれがどれかわからなくなります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l2-24",
+      "question": "キャラクターが「4回くり返す（10進む、90度回る）」で正方形を描きます。ここでループが役立つ理由は？",
+      "answers": [
+        { "label": "コードが短くなる", "correct": true, "message": "その通り！ループを使うと同じ行をくり返し書くより短くすっきり書けます。" },
+        { "label": "音がつく", "correct": false, "message": "ループは動作をくり返すものであり、それ自体で音を追加するわけではありません。" },
+        { "label": "電池を充電する", "correct": false, "message": "ループはバッテリーを充電するのではなく、コードを整理します。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-25",
+      "statement": "ソフトウェアはキーボードやモニターと同じように手で直接触ることができる。",
+      "truth": false,
+      "explanation": "物理的に触れるのがハードウェアであり、ソフトウェアはプログラムやコードのことです。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-26",
+      "statement": "プリンターは、コンピュータから文字や絵を紙の上に出力するため「出力装置」である。",
+      "truth": true,
+      "explanation": "データがコンピュータの外の紙へと流れ出るため、プリンターは出力装置です。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-27",
+      "statement": "親友になら自分のパスワードを教えても完全に安全である。",
+      "truth": false,
+      "explanation": "仲のよい友達であってもパスワードを教えるべきではありません。保護者以外には秘密にしましょう。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l2-28",
+      "statement": "フォルダーの中に別のフォルダーを入れると、大きなプロジェクトを整理しやすくなる。",
+      "truth": true,
+      "explanation": "入れ子のフォルダー（サブフォルダー）を使うと、教科・日付・プロジェクトごとにファイルを分類できます。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-29",
+      "question": "それぞれを「ハードウェア」か「ソフトウェア」に分類してください。",
+      "categories": ["ハードウェア", "ソフトウェア"],
+      "items": [
+        {
+          "id": "cmp-l2-29-1",
+          "label": "モニター",
+          "category": "ハードウェア",
+          "explanation": "モニターは手で触ることができる物理的な画面なのでハードウェアです。"
+        },
+        {
+          "id": "cmp-l2-29-2",
+          "label": "ウェブブラウザ",
+          "category": "ソフトウェア",
+          "explanation": "ウェブブラウザはコンピュータのプログラムなのでソフトウェアです。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l2-30",
+      "question": "それぞれの機器を「入力装置」か「出力装置」に分類してください。",
+      "categories": ["入力装置", "出力装置"],
+      "items": [
+        {
+          "id": "cmp-l2-30-1",
+          "label": "キーボード",
+          "category": "入力装置",
+          "explanation": "キーボードはキー入力をコンピュータの中へ送る入力装置です。"
+        },
+        {
+          "id": "cmp-l2-30-2",
+          "label": "スピーカー",
+          "category": "出力装置",
+          "explanation": "スピーカーはコンピュータから外へ音を出して耳に届ける出力装置です。"
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-01",
+      "question": "二進法（バイナリ）で使われる2つの数字は何ですか？",
+      "answers": [
+        { "label": "0 と 1", "correct": true, "message": "正解！コンピュータは0と1の二進法ですべてのデータを表現します。" },
+        { "label": "1 と 2", "correct": false, "message": "二進法は0から始まり、0と1だけを使います。" },
+        { "label": "0 から 9", "correct": false, "message": "0から9は十進法であり、二進法ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-02",
+      "question": "1バイト（byte）は何ビット（bit）でできていますか？",
+      "answers": [
+        { "label": "4ビット", "correct": false, "message": "4ビットはニブルと呼ばれ、1バイトは8ビットです。" },
+        { "label": "8ビット", "correct": true, "message": "正解！1バイトは8ビットに等しいです。" },
+        { "label": "16ビット", "correct": false, "message": "16ビットは2バイトに相当します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-03",
+      "question": "二進数「0101」を十進数（ふだんの数字）に直すといくつですか？",
+      "answers": [
+        { "label": "3", "correct": false, "message": "十進数の3は二進数で 0011（2 + 1）です。" },
+        { "label": "5", "correct": true, "message": "よい計算！0101 では 4の位 と 1の位 が立っているので、4 + 1 = 5 です。" },
+        { "label": "10", "correct": false, "message": "十進数の10は二進数で 1010（8 + 2）です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-04",
+      "question": "命令を読み取って実行する、コンピュータの「頭脳」のような役割を持つ部品はどれですか？",
+      "answers": [
+        { "label": "CPU", "correct": true, "message": "その通り！中央演算処理装置（CPU）がプログラムの命令を実行します。" },
+        { "label": "SSD", "correct": false, "message": "SSDはファイルを長期保存する装置で、命令を処理するのはCPUです。" },
+        { "label": "ルーター", "correct": false, "message": "ルーターはネットワークの通信経路を振り分ける機器で、ローカルのCPU命令を実行するものではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-05",
+      "question": "コンピュータで RAM（ラム）は何のために使われますか？",
+      "answers": [
+        { "label": "冷却ファン", "correct": false, "message": "部品を冷やすのはファンで、RAMは高速な一時記憶メモリです。" },
+        { "label": "作業用メモリ", "correct": true, "message": "正解！RAMは電源が入っているあいだ、現在動いているアプリやデータを保持します。" },
+        { "label": "印刷インク", "correct": false, "message": "RAMはコンピュータ内部の Random Access Memory の略です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-06",
+      "question": "ウェブページの構造や見出しを定義する言語はどれですか？",
+      "answers": [
+        { "label": "HTML", "correct": true, "message": "正解！HTMLは <h1> や <p> などのタグを使ってウェブの内容を構造化します。" },
+        { "label": "SQL", "correct": false, "message": "SQLはウェブページを構造化するのではなく、データベースに問い合わせる言語です。" },
+        { "label": "PNG", "correct": false, "message": "PNGは画像ファイル形式であり、ウェブページのマークアップ言語ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-07",
+      "question": "ウェブページの色・フォント・レイアウトを制御する言語はどれですか？",
+      "answers": [
+        { "label": "HTML", "correct": false, "message": "HTMLは構造を作り、CSSが視覚的なスタイルを加えます。" },
+        { "label": "CSS", "correct": true, "message": "大正解！カスケーディングスタイルシート（CSS）が HTML の見た目を整えます。" },
+        { "label": "BIOS", "correct": false, "message": "BIOSはPCの電源を入れたときにハードウェアを起動する仕組みです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-08",
+      "question": "HTMLで、最も大きなメインの見出しを作るタグはどれですか？",
+      "answers": [
+        { "label": "<h1>", "correct": true, "message": "正解！<h1> は最上位で最も大きい標準の見出しタグです。" },
+        { "label": "<h6>", "correct": false, "message": "<h6> は最も小さい見出しレベルであり、最大ではありません。" },
+        { "label": "<p>", "correct": false, "message": "<p> は通常の段落（パラグラフ）を作ります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-09",
+      "question": "プログラミングで、変わる可能性のある値をしまっておく名前付きの入れ物を何と呼びますか？",
+      "answers": [
+        { "label": "定数", "correct": false, "message": "定数は固定されたままですが、変数は値を変更できます。" },
+        { "label": "変数", "correct": true, "message": "その通り！変数はスコアやライフなど、プログラム実行中に更新されるデータを保存します。" },
+        { "label": "コメント", "correct": false, "message": "コメントはコンピュータが無視する人間向けのメモです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-10",
+      "question": "「if / else」の条件分岐文を使うと、プログラムは何ができるようになりますか？",
+      "answers": [
+        { "label": "条件判断", "correct": true, "message": "正解！条件が真か偽かに応じて、異なる処理を選び分けることができます。" },
+        { "label": "急速充電", "correct": false, "message": "コードの条件分岐はバッテリー充電ではなく論理を制御します。" },
+        { "label": "枠線の描画", "correct": false, "message": "枠線を描くのは CSS であり、if/else はコードの経路を選びます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-11",
+      "question": "score = 12 のとき、「if score >= 10 then print('Win') else print('Try again')」では何が表示されますか？",
+      "answers": [
+        { "label": "Try again を表示", "correct": false, "message": "12は10以上なので、'if' 側の処理が実行されます。" },
+        { "label": "Win を表示", "correct": true, "message": "正解！12 >= 10 は真なので、プログラムは 'Win' を出力します。" },
+        { "label": "両方を表示", "correct": false, "message": "if/else では1回につき片方の分岐だけが実行されます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-12",
+      "question": "問題を解決するために作られた、手順を追ったルール（計算手順）を何と呼びますか？",
+      "answers": [
+        { "label": "アルゴリズム", "correct": true, "message": "正解！アルゴリズムは課題を解決するための明確な手順です。" },
+        { "label": "ブラウザ", "correct": false, "message": "ブラウザはウェブサイトを見るソフトであり、問題解決の一般的手順ではありません。" },
+        { "label": "フィッシング", "correct": false, "message": "フィッシングはオンラインの詐欺であり、問題解決手法ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-13",
+      "question": "サイバーセキュリティにおける「フィッシング」とは何ですか？",
+      "answers": [
+        { "label": "速度テスト", "correct": false, "message": "フィッシングは回線速度テストではなく詐欺のことです。" },
+        { "label": "偽装詐欺", "correct": true, "message": "正解！フィッシングは偽のメールやメッセージでだまし、パスワードなどを盗もうとする手口です。" },
+        { "label": "ハードドライブ", "correct": false, "message": "ハードドライブはデータを保存する装置で、フィッシングはデータを盗もうとする行為です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-14",
+      "question": "フィッシングメールを見分ける手がかりになりやすいものはどれですか？",
+      "answers": [
+        { "label": "緊急の脅し", "correct": true, "message": "正解！詐欺師は「10分以内に対応しないとアカウントが消えます！」のように偽の緊急性を演出します。" },
+        { "label": "知り合いの先生", "correct": false, "message": "確認済みの学校のアドレスから届く先生の本物の連絡は通常のことです。" },
+        { "label": "リンクなし", "correct": false, "message": "フィッシングメールはふつう怪しいリンクをクリックさせようとします。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-15",
+      "question": "コンピュータをシャットダウンしたあとも、写真やアプリを保持し続ける記憶装置はどれですか？",
+      "answers": [
+        { "label": "RAM", "correct": false, "message": "RAMは電源を切ると中身が消えます。" },
+        { "label": "SSDドライブ", "correct": true, "message": "その通り！SSDのような補助記憶装置（ストレージ）は電源がなくてもファイルを保持します。" },
+        { "label": "CPUキャッシュ", "correct": false, "message": "CPUキャッシュはプロセッサ内部の非常に小さな一時メモリです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-16",
+      "question": "CSS のルール「color: blue;」は何を変更しますか？",
+      "answers": [
+        { "label": "文字の色", "correct": true, "message": "正解！CSSの 'color' プロパティは前景の文字色を設定します。" },
+        { "label": "文字の大きさ", "correct": false, "message": "文字の大きさは 'color' ではなく 'font-size' で設定します。" },
+        { "label": "ページタイトル", "correct": false, "message": "ブラウザタブのタイトルを設定するのは HTML の <title> タグです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-17",
+      "question": "十進数の「8」を二進数で表すとどれになりますか？",
+      "answers": [
+        { "label": "0100", "correct": false, "message": "0100 は十進数で 4 です。" },
+        { "label": "1000", "correct": true, "message": "正解！4ビット二進数では最も左のビットが8の位なので 1000 になります。" },
+        { "label": "1010", "correct": false, "message": "1010 は 8 + 2 = 10 です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-18",
+      "question": "二要素認証（2FA）を有効にするとアカウントが守られるのはなぜですか？",
+      "answers": [
+        { "label": "2段階目の確認", "correct": true, "message": "正解！パスワードが漏れても、2つ目の確認コードがなければログインできません。" },
+        { "label": "履歴を削除する", "correct": false, "message": "2FAは本人確認を行うもので、ブラウザ履歴を削除するわけではありません。" },
+        { "label": "Wi-Fiを速くする", "correct": false, "message": "2FAはログインの安全性を高める仕組みで、Wi-Fiを増幅するものではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-19",
+      "question": "別のウェブページへ移動するクリック可能なハイパーリンクを作る HTML タグはどれですか？",
+      "answers": [
+        { "label": "<img>", "correct": false, "message": "<img> はページに画像を埋め込むタグです。" },
+        { "label": "<a>", "correct": true, "message": "正解！href属性をつけたアンカータグ <a> でリンクを作ります。" },
+        { "label": "<br>", "correct": false, "message": "<br> は1行の改行を挿入するタグです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-20",
+      "question": "RAM にだけ保存されていたデータは、突然停電するとどうなりますか？",
+      "answers": [
+        { "label": "失われる", "correct": true, "message": "正解！RAMは揮発性メモリなので、電源が切れると未保存のデータは消えてしまいます。" },
+        { "label": "印刷される", "correct": false, "message": "電源が切れたときに印刷されることはありません。" },
+        { "label": "ROMへ移る", "correct": false, "message": "ROMは読み取り専用の固定ファームウェアであり、RAMのデータが保存される場所ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-21",
+      "question": "「1キロバイト（KB）」は1バイトと比べておよそどれくらいの大きさですか？",
+      "answers": [
+        { "label": "約10バイト", "correct": false, "message": "接頭辞のキロ（kilo-）は10ではなく1,000を意味します。" },
+        { "label": "約1,000バイト", "correct": true, "message": "その通り！1キロバイトは1,000バイト（二進単位では1,024バイト）です。" },
+        { "label": "1ビット", "correct": false, "message": "1ビットは1バイトよりも小さい単位です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-22",
+      "question": "順番に並んだ辞書の中から単語をすばやく見つけたいとき、より賢い探し方はどれですか？",
+      "answers": [
+        { "label": "真ん中を開く", "correct": true, "message": "正解！真ん中を調べる（二分探索）と、1回ごとに探す範囲を半分に絞れます。" },
+        { "label": "1ページ目から", "correct": false, "message": "1ページ目から順に読むのは、真ん中へ飛ぶよりずっと時間がかかります。" },
+        { "label": "後ろから読む", "correct": false, "message": "後ろから1ページずつ探しても、ほとんどの単語で時間がかかります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-23",
+      "question": "x = 5 とした後、x = x + 3 を実行すると、x の新しい値はいくつになりますか？",
+      "answers": [
+        { "label": "5", "correct": false, "message": "x は元の値に3を足して更新されました。" },
+        { "label": "3", "correct": false, "message": "5を3に置き換えたのではなく、5に3を足しています。" },
+        { "label": "8", "correct": true, "message": "正解！元の値5に3を足した8が、新しく x に代入されます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l3-24",
+      "question": "SSD が従来の回転式ハードディスク（HDD）よりも高速なのはなぜですか？",
+      "answers": [
+        { "label": "可動部がない", "correct": true, "message": "正解！SSDは回転ディスクの代わりにフラッシュメモリチップを使っています。" },
+        { "label": "ディスクが大きい", "correct": false, "message": "SSDの内部にはそもそも回転するディスクがありません。" },
+        { "label": "紙を使っている", "correct": false, "message": "SSDはフラッシュメモリチップに電子的にデータを保存します。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-25",
+      "statement": "1ビット（bit）だけで、同時に8種類の異なる数値を保持することができる。",
+      "truth": false,
+      "explanation": "1ビットが保持できるのは、0か1かのどちらか1つの二進値だけです。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-26",
+      "statement": "ウェブ開発では、HTMLがページの構造を作り、CSSが視覚的な見た目を制御する。",
+      "truth": true,
+      "explanation": "HTMLが見出しや段落などの要素を組み立て、CSSが色・余白・フォントなどを整えます。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-27",
+      "statement": "フィッシングサイトのリンクは、本物の企業のウェブサイトとそっくりに見えることがある。",
+      "truth": true,
+      "explanation": "攻撃者は本物のロゴをまねたり似たドメイン名を使ったりするため、正確なURLを必ず確認しましょう。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l3-28",
+      "statement": "コンピュータの電源プラグを抜いたあとも、RAMにはすべてのファイルが永久に保存され続ける。",
+      "truth": false,
+      "explanation": "RAMは電源が切れると消える一時的な作業用メモリであり、長期保存のファイルはSSDやハードディスクに置かれます。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-29",
+      "question": "それぞれを「ウェブ言語」か「ハードウェア」に分類してください。",
+      "categories": ["ウェブ言語", "ハードウェア"],
+      "items": [
+        {
+          "id": "cmp-l3-29-1",
+          "label": "CSS",
+          "category": "ウェブ言語",
+          "explanation": "CSSはウェブページの見た目を整えるスタイルシート言語です。"
+        },
+        {
+          "id": "cmp-l3-29-2",
+          "label": "CPU",
+          "category": "ハードウェア",
+          "explanation": "CPUはコンピュータ内部にある物理的な演算処理チップです。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l3-30",
+      "question": "それぞれのメモリを「一時記憶（揮発性）」か「長期保存」に分類してください。",
+      "categories": ["一時記憶", "長期保存"],
+      "items": [
+        {
+          "id": "cmp-l3-30-1",
+          "label": "RAM",
+          "category": "一時記憶",
+          "explanation": "RAMはコンピュータの電源が入っているあいだだけ実行中のプログラムのデータを保持します。"
+        },
+        {
+          "id": "cmp-l3-30-2",
+          "label": "SSD",
+          "category": "長期保存",
+          "explanation": "SSDは機器の電源を切ったあともファイルを保存し続けます。"
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-01",
+      "question": "後入れ先出し（LIFO: Last-In, First-Out）の原則に従うデータ構造はどれですか？",
+      "answers": [
+        { "label": "スタック", "correct": true, "message": "正解！積み重ねたお皿のように、最後に積んだ（push）要素が最初に取り出され（pop）ます。" },
+        { "label": "キュー", "correct": false, "message": "キューはレジの待ち行列と同じく先入れ先出し（FIFO）です。" },
+        { "label": "ハッシュマップ", "correct": false, "message": "ハッシュマップはLIFO順ではなく高速検索のためにキーと値の組を格納します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-02",
+      "question": "最初に送った文書から順番に印刷される印刷ジョブの待ち行列に適したデータ構造はどれですか？",
+      "answers": [
+        { "label": "スタック", "correct": false, "message": "スタックでは最新の文書が最初に印刷されてしまいます（LIFO）。" },
+        { "label": "キュー", "correct": true, "message": "正解！キューは先入れ先出し（FIFO）の順序を使います。" },
+        { "label": "二分木", "correct": false, "message": "二分木はFIFOの待ち行列ではなく階層的なデータを整理する構造です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-03",
+      "question": "PythonやJavaScriptなど多くの言語で、配列の最初の要素のインデックス（添字）は何番ですか？",
+      "answers": [
+        { "label": "0", "correct": true, "message": "その通り！0始まりのインデックスにより、最初の要素はインデックス 0 になります。" },
+        { "label": "1", "correct": false, "message": "0始まりの配列では、インデックス 1 は2番目の要素を指します。" },
+        { "label": "-1", "correct": false, "message": "インデックス -1 は無効になるか、（Pythonのように）最後の要素を指します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-04",
+      "question": "2入力の AND 論理ゲートにおいて、出力が 1（真）になるのはどのようなときですか？",
+      "answers": [
+        { "label": "片方が 1", "correct": false, "message": "それは AND ゲートではなく OR ゲートの動作です。" },
+        { "label": "両方が 1", "correct": true, "message": "正解！AND ゲートはすべての入力が 1 のときにだけ 1 を出力します。" },
+        { "label": "両方が 0", "correct": false, "message": "AND ゲートに両方 0 を入力すると出力は 0 になります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-05",
+      "question": "NOT ゲートは、ブール値の入力「1」に対してどのような出力を返しますか？",
+      "answers": [
+        { "label": "0 を出力", "correct": true, "message": "正解！NOT ゲート（インバータ）は 1 を 0 に、0 を 1 に反転させます。" },
+        { "label": "1 を出力", "correct": false, "message": "NOT ゲートは入力をそのままにするのではなく反転させます。" },
+        { "label": "2 を出力", "correct": false, "message": "ブール論理にある状態は 0 と 1 の2つだけです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-06",
+      "question": "ブール式「(1 OR 0) AND (NOT 0)」を評価した結果はどれですか？",
+      "answers": [
+        { "label": "0（偽）", "correct": false, "message": "1 OR 0 は 1、NOT 0 も 1 なので、1 AND 1 は 1 になります。" },
+        { "label": "1（真）", "correct": true, "message": "よくできました！(1 OR 0) = 1 かつ (NOT 0) = 1 なので、1 AND 1 = 1 です。" },
+        { "label": "未定義", "correct": false, "message": "すべての論理ゲートに有効な入力が与えられており、明確に 1 となります。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-07",
+      "question": "example.com のような人間が読みやすいドメイン名を IP アドレスに変換するインターネットの仕組みはどれですか？",
+      "answers": [
+        { "label": "DNS", "correct": true, "message": "正解！Domain Name System（DNS）はインターネットの電話帳のような役割を果たします。" },
+        { "label": "HTML", "correct": false, "message": "HTMLはアドレス解決ではなくウェブページの内容を作る言語です。" },
+        { "label": "SQL", "correct": false, "message": "SQLはリレーショナルデータベースに問い合わせる言語です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-08",
+      "question": "HTTP ステータスコード「404」は、ブラウザに何を伝えていますか？",
+      "answers": [
+        { "label": "リクエスト成功", "correct": false, "message": "リクエストが成功したことを意味するのは 200 OK です。" },
+        { "label": "見つからない", "correct": true, "message": "正解！404（Not Found）は、サーバーが要求されたリソースを見つけられなかったことを意味します。" },
+        { "label": "サーバー異常", "correct": false, "message": "サーバーエラーを示すのは 500 番台のコードで、404 は Not Found です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-09",
+      "question": "HTTP と HTTPS の主な違いは何ですか？",
+      "answers": [
+        { "label": "HTTPSは暗号化", "correct": true, "message": "正解！HTTPS は TLS 暗号化を用いてブラウザとサーバー間の通信を保護します。" },
+        { "label": "HTTPSは画像用", "correct": false, "message": "HTTP と HTTPS のどちらも画像・文字・動画を転送できます。" },
+        { "label": "HTTPが高速", "correct": false, "message": "重要な違いは HTTPS における TLS のセキュリティと暗号化です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-10",
+      "question": "データベースのテーブルから取得する列（カラム）を指定する SQL のキーワードはどれですか？",
+      "answers": [
+        { "label": "INSERT", "correct": false, "message": "INSERT はテーブルに新しい行を追加します。" },
+        { "label": "SELECT", "correct": true, "message": "正解！SELECT はテーブルから読み取る列を指定します。" },
+        { "label": "DELETE", "correct": false, "message": "DELETE はテーブルから既存の行を削除します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-11",
+      "question": "SQL で、条件に一致するレコードだけが返されるように行を絞り込む句はどれですか？",
+      "answers": [
+        { "label": "WHERE", "correct": true, "message": "正解！WHERE は WHERE age >= 14 のような条件に基づいて行を絞り込みます。" },
+        { "label": "ORDER BY", "correct": false, "message": "ORDER BY は行を除外するのではなく結果を並べ替えます。" },
+        { "label": "CREATE", "correct": false, "message": "CREATE は新しいテーブルやデータベースを定義します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-12",
+      "question": "暗号化と復号の両方にまったく同じ秘密鍵を使う暗号方式はどれですか？",
+      "answers": [
+        { "label": "非対称暗号", "correct": false, "message": "非対称暗号（公開鍵暗号）は、公開鍵と秘密鍵というペアを使います。" },
+        { "label": "対称暗号", "correct": true, "message": "その通り！対称暗号（共通鍵暗号）は両方の処理に1つの共有秘密鍵を使います。" },
+        { "label": "平文", "correct": false, "message": "平文は暗号化されていないそのままの読めるデータです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-13",
+      "question": "公開鍵暗号（非対称暗号）で、アリスがボブに秘密のメッセージを送りたいとき、暗号化に使うのはどの鍵ですか？",
+      "answers": [
+        { "label": "ボブの公開鍵", "correct": true, "message": "正解！誰でもボブの公開鍵で暗号化でき、ボブの秘密鍵だけで復号できます。" },
+        { "label": "ボブの秘密鍵", "correct": false, "message": "ボブは自分の秘密鍵を決して他人に共有しません。" },
+        { "label": "アリスの秘密鍵", "correct": false, "message": "ボブだけが読めるようにするにはボブの公開鍵で暗号化します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-14",
+      "question": "Git で、ステージングした変更をリポジトリの履歴に記録するコマンドはどれですか？",
+      "answers": [
+        { "label": "git clone", "correct": false, "message": "git clone は既存のリモートリポジトリをダウンロードします。" },
+        { "label": "git commit", "correct": true, "message": "正解！git commit はステージされた変更のスナップショットをメッセージ付きで保存します。" },
+        { "label": "git status", "correct": false, "message": "git status は変更されたファイルやステージされたファイルを確認するだけです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-15",
+      "question": "開発者が新機能を作る前に Git で新しいブランチを作成する理由はどれですか？",
+      "answers": [
+        { "label": "変更を分離", "correct": true, "message": "正解！ブランチを使うと、メインのコードを壊さずに機能の開発とテストができます。" },
+        { "label": "履歴を削除", "correct": false, "message": "ブランチは履歴を削除するのではなくきれいに保ちます。" },
+        { "label": "コンパイル高速化", "correct": false, "message": "Gitブランチはコード履歴を整理するもので、コンパイラ速度は変えません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-16",
+      "question": "追跡ブランチ上で `git pull` を実行すると何が起きますか？",
+      "answers": [
+        { "label": "コミットを送信", "correct": false, "message": "ローカルのコミットをアップロードするのは git push で、git pull はリモートの変更を取り込みます。" },
+        { "label": "取得して統合", "correct": true, "message": "その通り！git pull はリモートの更新をフェッチし、現在のブランチにマージして取り込みます。" },
+        { "label": "ブランチ削除", "correct": false, "message": "ブランチを削除するのは git branch -d で、git pull は更新を同期します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-17",
+      "question": "フォーム送信などの新しいデータをサーバーへ送るために設計された HTTP メソッドはどれですか？",
+      "answers": [
+        { "label": "GET", "correct": false, "message": "GET はリソース作成のためのリクエストボディを送らずにデータを取得します。" },
+        { "label": "POST", "correct": true, "message": "正解！POST は何かを作成・処理するためにリクエストボディでデータを送信します。" },
+        { "label": "HEAD", "correct": false, "message": "HEAD はボディを含めずレスポンスヘッダだけを要求します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-18",
+      "question": "ネットワーク上で IP アドレスは何を識別していますか？",
+      "answers": [
+        { "label": "機器の位置", "correct": true, "message": "正解！IP アドレスはネットワーク上の機器のインターフェースを一意に識別し、パケットを届けます。" },
+        { "label": "CPU周波数", "correct": false, "message": "クロック周波数は GHz で測られ、IP アドレスは通信の経路制御に使われます。" },
+        { "label": "画面サイズ", "correct": false, "message": "IP アドレスはネットワーク上の識別子であり、画面サイズとは無関係です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-19",
+      "question": "192.168.1.10 のような IPv4 アドレス全体は何ビットで構成されていますか？",
+      "answers": [
+        { "label": "16ビット", "correct": false, "message": "4つの数値それぞれが8ビットなので、合計は16より大きくなります。" },
+        { "label": "32ビット", "correct": true, "message": "大正解！8ビットのオクテットが4つあるので合計32ビットです。" },
+        { "label": "128ビット", "correct": false, "message": "128ビットは IPv4 ではなく IPv6 アドレスのサイズです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-20",
+      "question": "ブラウザのどの機能が「スタック」のデータ構造を直接利用していますか？",
+      "answers": [
+        { "label": "戻るボタン", "correct": true, "message": "正解！戻るをクリックすると、履歴スタックから最も最近訪れたページがポップされます。" },
+        { "label": "フォントサイズ", "correct": false, "message": "フォントサイズはスタックではなく CSS スタイルで制御されます。" },
+        { "label": "DNSキャッシュ", "correct": false, "message": "DNSキャッシュは有効期限付きのルックアップテーブル／マップを使います。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-21",
+      "question": "2つの入力が異なるとき（一方が 0 で他方が 1 のとき）に「だけ」1 を出力する論理ゲートはどれですか？",
+      "answers": [
+        { "label": "AND", "correct": false, "message": "AND は両方の入力が 1 のときにだけ 1 を出力します。" },
+        { "label": "XOR", "correct": true, "message": "正解！排他的論理和（XOR）はちょうど1つの入力が 1 のときに真になります。" },
+        { "label": "OR", "correct": false, "message": "OR は両方の入力が 1 のときも 1 を出力します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-22",
+      "question": "`SELECT COUNT(*) FROM students;` は何を返しますか？",
+      "answers": [
+        { "label": "総行数", "correct": true, "message": "正解！COUNT(*) は students テーブルの総行数を数えて返します。" },
+        { "label": "列名の一覧", "correct": false, "message": "COUNT(*) が返すのはスキーマの列名ではなく数値です。" },
+        { "label": "最初の生徒", "correct": false, "message": "生徒のレコードを返すのではなく、1つの件数を計算して返します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-23",
+      "question": "リレーショナルデータベースのテーブルで「主キー（プライマリキー）」はどのように使われますか？",
+      "answers": [
+        { "label": "パスワード暗号化", "correct": false, "message": "パスワードを守るのはハッシュ化であり、主キーは行を識別します。" },
+        { "label": "一意な行ID", "correct": true, "message": "正解！すべての行が一意で NULL ではない主キーを持ちます。" },
+        { "label": "五十音順ソート", "correct": false, "message": "並べ替えを担うのは ORDER BY で、主キーはレコードを一意に識別します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l4-24",
+      "question": "配列でインデックスを指定して要素にアクセスする（例：`arr[5]`）のが高速なのはなぜですか？",
+      "answers": [
+        { "label": "連続したメモリ", "correct": true, "message": "正解！要素がメモリ上に連続して並んでいるため、アドレスを直接計算できます。" },
+        { "label": "常に整列済み", "correct": false, "message": "配列はインデックスでの直接参照のためにソートされている必要はありません。" },
+        { "label": "文字専用だから", "correct": false, "message": "配列は数値・オブジェクト・文字列も格納でき、高速なのはメモリ配置のおかげです。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-25",
+      "statement": "キューでは、要素の追加（enqueue）と要素の取り出し（dequeue）が反対側の端で行われる。",
+      "truth": true,
+      "explanation": "新しい要素は末尾（リア）から入り、先頭（フロント）から取り出されるため、FIFO 順が保たれます。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-26",
+      "statement": "OR ゲートは、入力の少なくとも1つが 1 であるときに 0 を出力する。",
+      "truth": false,
+      "explanation": "OR ゲートは少なくとも1つの入力が 1 なら 1 を出力し、すべての入力が 0 のときにだけ 0 を出力します。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-27",
+      "statement": "Git では、`git add` によって変更をステージングし、次のコミットに含められる状態にする。",
+      "truth": true,
+      "explanation": "`git commit` でスナップショットを記録する前に、`git add` で編集したファイルをステージングします。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l4-28",
+      "statement": "非対称暗号（公開鍵暗号）では、公開鍵も誰にも知られないよう完全に秘密にしておかなければならない。",
+      "truth": false,
+      "explanation": "公開鍵は広く共有することを前提としており、秘密に保たなければならないのは秘密鍵だけです。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-29",
+      "question": "それぞれのプロトコルや仕組みを役割ごとに分類してください。",
+      "categories": ["ウェブ・名前解決", "データベース"],
+      "items": [
+        {
+          "id": "cmp-l4-29-1",
+          "label": "DNS",
+          "category": "ウェブ・名前解決",
+          "explanation": "DNSはインターネット上でドメイン名を IP アドレスに変換します。"
+        },
+        {
+          "id": "cmp-l4-29-2",
+          "label": "SQL SELECT",
+          "category": "データベース",
+          "explanation": "SQL SELECT はリレーショナルデータベースのテーブルからレコードを取得します。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l4-30",
+      "question": "それぞれのデータ構造を処理順（LIFO と FIFO）で分類してください。",
+      "categories": ["LIFO", "FIFO"],
+      "items": [
+        {
+          "id": "cmp-l4-30-1",
+          "label": "スタック",
+          "category": "LIFO",
+          "explanation": "スタックは最も新しく積まれた要素を最初に取り出します（後入れ先出し）。"
+        },
+        {
+          "id": "cmp-l4-30-2",
+          "label": "キュー",
+          "category": "FIFO",
+          "explanation": "キューは最も古く追加された要素を最初に取り出します（先入れ先出し）。"
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-01",
+      "question": "要素数 n の整列済み配列に対する二分探索の最悪計算量（時間計算量）はどれですか？",
+      "answers": [
+        { "label": "O(log n)", "correct": true, "message": "正解！比較のたびに残りの探索範囲が半分になるため、対数時間になります。" },
+        { "label": "O(n)", "correct": false, "message": "O(n) は線形探索であり、二分探索は全要素を走査しません。" },
+        { "label": "O(n^2)", "correct": false, "message": "O(n^2) はバブルソートのような二重ループに典型的な計算量であり、二分探索ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-02",
+      "question": "配列要素のインデックス参照のように、定数時間でのアクセスを表すビッグオー記法はどれですか？",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "O(n) は入力サイズに比例して線形に増加します。" },
+        { "label": "O(1)", "correct": true, "message": "正解！O(1) は n の大きさに関わらず同じステップ数で完了することを意味します。" },
+        { "label": "O(log n)", "correct": false, "message": "O(log n) は n が増えるにつれてわずかに増加します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-03",
+      "question": "n 個の要素に対するマージソートの平均時間計算量はどれですか？",
+      "answers": [
+        { "label": "O(n log n)", "correct": true, "message": "大正解！分割が log n 段あり、各段のマージに O(n) の処理がかかります。" },
+        { "label": "O(n)", "correct": false, "message": "比較に基づくソートは一般的な場合、少なくとも O(n log n) を必要とします。" },
+        { "label": "O(2^n)", "correct": false, "message": "マージソートは指数時間ではなく効率的な多項式時間で動作します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-04",
+      "question": "再帰関数が無限に呼び出され続けてスタックオーバーフローを起こすのを防ぐ、不可欠な要素は何ですか？",
+      "answers": [
+        { "label": "グローバルループ", "correct": false, "message": "再帰の終了はグローバルループに依存するものではありません。" },
+        { "label": "ベースケース", "correct": true, "message": "正解！ベースケース（基底条件）はさらなる再帰呼び出しを行わずに直接結果を返します。" },
+        { "label": "ポインタキャスト", "correct": false, "message": "型キャストは無限再帰を止めるものではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-05",
+      "question": "ある問題が動的計画法（DP）に適していることを示す2つの性質はどれですか？",
+      "answers": [
+        { "label": "部分問題重複と最適部分構造", "correct": true, "message": "正解！重複する部分問題と最適部分構造があることでメモ化や表引き（タビュレーション）が可能になります。" },
+        { "label": "貪欲性と乱数性", "correct": false, "message": "乱数性は動的計画法の要件ではありません。" },
+        { "label": "整列と線形性", "correct": false, "message": "DP は整列済み配列だけでなくグラフ・系列・最適化など多くの問題に適用できます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-06",
+      "question": "メモ化（メモイゼーション）が単純な再帰フィボナッチを O(2^n) から O(n) へ高速化できるのはなぜですか？",
+      "answers": [
+        { "label": "ベースケース省略", "correct": false, "message": "キャッシュを埋め始めるためにベースケースは引き続き必要です。" },
+        { "label": "部分結果を記録", "correct": true, "message": "その通り！計算済みの fib(k) を保存しておくことで、同じ部分木の再計算を避けられます。" },
+        { "label": "UDPを使用", "correct": false, "message": "UDP は再帰のキャッシュとは無関係なネットワークプロトコルです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-07",
+      "question": "OSにおいて、同じプロセス内のスレッドは別々のプロセスとどのように異なりますか？",
+      "answers": [
+        { "label": "メモリを共有", "correct": true, "message": "正解！1つのプロセス内のスレッドは同じアドレス空間とヒープを共有します。" },
+        { "label": "CPU時間なし", "correct": false, "message": "スレッドもプロセスと同様に CPU コア上でスケジューリングされます。" },
+        { "label": "別々のディスク", "correct": false, "message": "プロセスとスレッドは実行の抽象概念であり、別々のディスクではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-08",
+      "question": "スレッドAがロック1を保持してロック2を待ち、スレッドBがロック2を保持してロック1を待っている状態は何ですか？",
+      "answers": [
+        { "label": "スターベーション", "correct": false, "message": "スターベーションは実行可能なスレッドにCPU時間が割り当てられない現象で、相互待ちはデッドロックです。" },
+        { "label": "デッドロック", "correct": true, "message": "正解！互いに保持するロックを循環して待ち合うことで、両スレッドが永久に停止します。" },
+        { "label": "スラッシング", "correct": false, "message": "スラッシングはロック競合ではなく仮想メモリの過度なページング現象です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-09",
+      "question": "すべてのスレッドが厳格なグローバル順序（番号順など）でロックを取得しなければならない場合、破られるコフマンの条件はどれですか？",
+      "answers": [
+        { "label": "循環待ち", "correct": true, "message": "その通り！ロック取得に順序をつけると、リソース割り当てグラフの閉路がなくなります。" },
+        { "label": "相互排除", "correct": false, "message": "ロックが一度に1つの保持者しか許さない点は変わりません。" },
+        { "label": "コンテキストスイッチ", "correct": false, "message": "コンテキストスイッチは通常のOSスケジューリングであり、コフマンの4条件ではありません。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-10",
+      "question": "TCP がアプリケーションデータを送信する前に3ウェイハンドシェイク（SYN, SYN-ACK, ACK）を行うのはなぜですか？",
+      "answers": [
+        { "label": "ペイロード暗号化", "correct": false, "message": "暗号化を担うのは TCP 接続確立後の TLS です。" },
+        { "label": "信頼性ある接続確立", "correct": true, "message": "正解！ハンドシェイクによりシーケンス番号を同期し、信頼性のある接続を確立します。" },
+        { "label": "バイト圧縮", "correct": false, "message": "TCP が保証するのはデータ圧縮ではなく順序どおりの配送です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-11",
+      "question": "リアルタイムのマルチプレイゲームや音声通話で、TCP より UDP が好まれることが多い理由はどれですか？",
+      "answers": [
+        { "label": "低遅延", "correct": true, "message": "その通り！UDP は接続確立や再送による待ち時間を省くため、遅延を低く抑えられます。" },
+        { "label": "パケット損失ゼロ", "correct": false, "message": "UDP は配送保証を行わず、パケット損失を防ぎません。" },
+        { "label": "組み込みSQL", "correct": false, "message": "UDP はトランスポート層プロトコルであり、SQL とは無関係です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-12",
+      "question": "リレーショナルデータベースの正規化において、第1正規形（1NF）が要求することは何ですか？",
+      "answers": [
+        { "label": "原子値（単一値）", "correct": true, "message": "正解！1NF ではすべての列の値がそれ以上分割できない単一の値であり、繰り返しグループがないことが求められます。" },
+        { "label": "外部キーなし", "correct": false, "message": "外部キーは正規化されたリレーショナルテーブルに不可欠です。" },
+        { "label": "単一テーブル", "correct": false, "message": "正規化はデータを関連する複数のテーブルに分割する手法です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-13",
+      "question": "推移的関数従属を排除し、非キー属性が主キーのみに依存するようにする正規形はどれですか？",
+      "answers": [
+        { "label": "1NF", "correct": false, "message": "1NF が保証するのは原子値と一意な行のみです。" },
+        { "label": "3NF", "correct": true, "message": "正解！第3正規形（3NF）では非キー列間の推移的関数従属が取り除かれます。" },
+        { "label": "非正規形", "correct": false, "message": "非正規形のテーブルは重複や入れ子のデータを含みます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-14",
+      "question": "SHA-256 のような暗号学的ハッシュ関数が「一方向性（原像計算困難性）」を持つと言われるのはなぜですか？",
+      "answers": [
+        { "label": "逆算できない", "correct": true, "message": "正解！ハッシュ値だけから元の入力を復元することは計算量的に不可能です。" },
+        { "label": "出力が毎回変わる", "correct": false, "message": "ハッシュは決定的であり、同じ入力は常にまったく同じダイジェストを出力します。" },
+        { "label": "秘密鍵を使う", "correct": false, "message": "通常の暗号学的ハッシュには鍵が使われません（HMAC や署名とは異なります）。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-15",
+      "question": "サーバーがユーザーのパスワードをハッシュ化する前に、ユーザーごとにランダムな「ソルト」を付加すべき理由は？",
+      "answers": [
+        { "label": "レインボーテーブル対策", "correct": true, "message": "正解！ソルトにより同じパスワードでも異なるハッシュ値になるため、事前計算表による攻撃を防げます。" },
+        { "label": "復号を可能にする", "correct": false, "message": "ハッシュは復号されるものではなく、ソルトは各ハッシュを一意にするためのものです。" },
+        { "label": "ハッシュを短くする", "correct": false, "message": "SHA-256 の出力長は入力長に関わらず 256 ビットのままです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-16",
+      "question": "公開鍵暗号において、アリスが「本人から送られた」ことを誰でも検証できるデジタル署名を作るにはどうしますか？",
+      "answers": [
+        { "label": "公開鍵で署名", "correct": false, "message": "アリスの公開鍵は誰でも持っているため、それで署名しても本人証明になりません。" },
+        { "label": "秘密鍵で署名", "correct": true, "message": "正解！アリスが自分の秘密鍵でハッシュに署名し、他の人がアリスの公開鍵でそれを検証します。" },
+        { "label": "平文を送る", "correct": false, "message": "暗号学的署名がなければ平文は簡単に偽造できます。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-17",
+      "question": "時間計算量 O(n^2) のアルゴリズムで入力サイズ n を 2 倍（2n）にすると、実行時間はおおよそどう変わりますか？",
+      "answers": [
+        { "label": "2倍遅くなる", "correct": false, "message": "2倍になるのは線形の O(n) アルゴリズムです。" },
+        { "label": "4倍遅くなる", "correct": true, "message": "その通り！(2n)^2 = 4n^2 なので、入力が2倍になると処理量は4倍になります。" },
+        { "label": "同じ速さ", "correct": false, "message": "実行時間が一定なのは O(1) の場合だけです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-18",
+      "question": "あるスレッドのレジスタなどを保存し、別のスレッドの状態を CPU コアに読み込む OS の仕組みはどれですか？",
+      "answers": [
+        { "label": "コンテキストスイッチ", "correct": true, "message": "正解！コンテキストスイッチはスレッドやプロセス間で CPU の実行状態を切り替えます。" },
+        { "label": "ガベージコレクション", "correct": false, "message": "ガベージコレクションは到達不能になったヒープメモリを解放する仕組みです。" },
+        { "label": "分岐予測", "correct": false, "message": "分岐予測はハードウェアパイプライン内で条件分岐の行き先を予測する機構です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-19",
+      "question": "TLS（HTTPS）で、ハンドシェイク時に非対称暗号を使い、その後の通信に対称暗号を使う理由はどれですか？",
+      "answers": [
+        { "label": "対称暗号が高速", "correct": true, "message": "正解！非対称暗号で安全にセッション鍵を共有したあと、高速な対称暗号（AESなど）で大量データを暗号化します。" },
+        { "label": "AESが安全でない", "correct": false, "message": "AESは非常に安全であり、1バイトあたりの処理速度も RSA や ECDHE よりはるかに高速です。" },
+        { "label": "TCPがRSAを禁止", "correct": false, "message": "TCP は任意のバイト列を運べるため、このハイブリッド設計の理由は性能差です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-20",
+      "question": "ハッシュ関数 h(x) における「ハッシュ衝突」とは何を意味しますか？",
+      "answers": [
+        { "label": "h(a) == h(b)", "correct": true, "message": "正解！異なる2つの入力 a と b が同じハッシュ出力を生成する現象を衝突と呼びます。" },
+        { "label": "出力がゼロ", "correct": false, "message": "衝突はゼロを出力することではなく、2つの入力が同じダイジェストを共有することです。" },
+        { "label": "メモリリーク", "correct": false, "message": "衝突は広い入力空間を固定長の値へ写像する際の数学的性質です。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-21",
+      "question": "非正規化テーブルで、ある科目の唯一の履修生を削除すると科目名まで消えてしまう問題を何と呼びますか？",
+      "answers": [
+        { "label": "削除異常", "correct": true, "message": "正解！無関係な実体を1つのテーブルにまとめると、挿入・更新・削除異常が起こります。" },
+        { "label": "競合状態", "correct": false, "message": "競合状態（レースコンディション）は並行処理のタイミングのバグであり、正規化の不備ではありません。" },
+        { "label": "スタックアンダーフロー", "correct": false, "message": "スタックアンダーフローは空のスタックから要素を取り出そうとすることです。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-22",
+      "question": "ビッグオー記法において、`3n^2 + 50n + 100` を簡略化した計算量はどれですか？",
+      "answers": [
+        { "label": "O(n)", "correct": false, "message": "n が大きくなると二次の n^2 の項が線形の n を圧倒します。" },
+        { "label": "O(n^2)", "correct": true, "message": "正解！ビッグオー記法では定数係数と低次の項を取り除くため O(n^2) になります。" },
+        { "label": "O(3n^2)", "correct": false, "message": "漸近的なビッグオー記法では 3 のような先頭の定数係数は省略します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-23",
+      "question": "動的計画法におけるボトムアップの「タビュレーション」は、トップダウンの「メモ化」とどう異なりますか？",
+      "answers": [
+        { "label": "反復で表を埋める", "correct": true, "message": "その通り！タビュレーションは最小の部分問題から順にループで表を埋め、再帰のオーバーヘッドを避けます。" },
+        { "label": "乱数を使う", "correct": false, "message": "メモ化もタビュレーションもどちらも決定的な手法です。" },
+        { "label": "指数時間になる", "correct": false, "message": "どちらも重複する部分問題の再計算を避け、通常は多項式時間で動作します。" }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "id": "cmp-l5-24",
+      "question": "送信側が高速に送りすぎて受信側のバッファがあふれるのを防ぐ TCP の機構はどれですか？",
+      "answers": [
+        { "label": "フロー制御", "correct": true, "message": "正解！受信側が受信ウィンドウ（rwnd）を通知して送信側のペースを調整します。" },
+        { "label": "DNSルックアップ", "correct": false, "message": "DNS はトランスポートの速度調整ではなく、通信前後にドメイン名を解決する仕組みです。" },
+        { "label": "ポートノッキング", "correct": false, "message": "ポートノッキングはファイアウォールの手法であり、TCP バッファの制御ではありません。" }
+      ]
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-25",
+      "statement": "スレッドは同じプロセスのアドレス空間を共有しているため、2つのスレッドが同期なしに同じ変数へ書き込むとデータ競合が起きうる。",
+      "truth": true,
+      "explanation": "共有メモリでは同時書き込みによる競合を防ぐため、ミューテックスやアトミック操作などの同期機構が必要です。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-26",
+      "statement": "UDP はパケットが送信されたときと常にまったく同じ順番で到着することを保証する。",
+      "truth": false,
+      "explanation": "UDP はコネクションレスで信頼性保証がないため、パケットの順序入れ替わり・重複・損失が起こりえます。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-27",
+      "statement": "ビッグオー解析において、O(n log n) のソートアルゴリズムは十分大きな n に対して常に O(n^2) より優れたスケーリングを示す。",
+      "truth": true,
+      "explanation": "n が非常に大きくなると、n^2 は n log n よりも漸近的にずっと速く増加します。"
+    },
+    {
+      "type": "true-false",
+      "id": "cmp-l5-28",
+      "statement": "SHA-256 暗号化では、正しいハッシュ鍵を持っていれば元のメッセージを復号して取り出すことができる。",
+      "truth": false,
+      "explanation": "SHA-256 は可逆的な暗号化ではなく一方向性の暗号学的ハッシュ関数であり、鍵も使用しません。"
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-29",
+      "question": "それぞれの通信特性を「TCP」か「UDP」に分類してください。",
+      "categories": ["TCP", "UDP"],
+      "items": [
+        {
+          "id": "cmp-l5-29-1",
+          "label": "順序保証配送",
+          "category": "TCP",
+          "explanation": "TCPはシーケンス番号と確認応答を使い、順序どおりの信頼性の高いバイト配送を保証します。"
+        },
+        {
+          "id": "cmp-l5-29-2",
+          "label": "コネクションレス",
+          "category": "UDP",
+          "explanation": "UDPはハンドシェイクや接続状態を持たずにデータグラムを送り、オーバーヘッドを最小限にします。"
+        }
+      ]
+    },
+    {
+      "type": "sorting",
+      "id": "cmp-l5-30",
+      "question": "それぞれの暗号技術が「可逆な暗号化」か「一方向ハッシュ」かを分類してください。",
+      "categories": ["暗号化", "一方向ハッシュ"],
+      "items": [
+        {
+          "id": "cmp-l5-30-1",
+          "label": "AES-256",
+          "category": "暗号化",
+          "explanation": "AES-256は秘密鍵を使ってデータを暗号化および復号する対称暗号です。"
+        },
+        {
+          "id": "cmp-l5-30-2",
+          "label": "SHA-256",
+          "category": "一方向ハッシュ",
+          "explanation": "SHA-256は任意の入力を固定長256ビットのダイジェストに変換し、元に戻すことはできません。"
+        }
+      ]
+    }
+  ]
+}
