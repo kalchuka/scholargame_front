@@ -170,7 +170,7 @@ export function updateShield(this: WorldScene, dt: number, defending: boolean) {
         this.points -= 0.5;
         this.recordMistake(shield.id, shield.prompt, shield.explanation);
         pickNextShot();
-        shield.message.setText(`Ouch! "${shot.label}" is wrong — block wrong answers with K / DEF! -0.5 pts`);
+        shield.message.setText(`Ouch! "${shot.label}" is wrong — block wrong answers with S / DEF! -0.5 pts`);
         this.shieldKnockbackUntil = this.time.now + SHIELD_KNOCKBACK_MS;
         this.p.setVelocityX(-SHIELD_KNOCKBACK_SPEED);
         this.playSkid(true);

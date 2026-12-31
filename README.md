@@ -1,6 +1,10 @@
-# Floresta
+# videnforge
 
 Run the game with `npm install` and `npm run dev`. The game builds with `npm run build`.
+
+The build includes `public/robots.txt` to opt out of GPTBot and Google-Extended.
+Deploy it at the domain root (`/robots.txt`), even if the game is hosted in a
+subdirectory. These rules rely on crawler compliance and do not prevent copying.
 
 Use the sound button or **M** to mute the woodland soundtrack and ambient sounds.
 
@@ -8,6 +12,7 @@ Music: “Bamboo Forest” by [Marcelo Fernandez](https://soundcloud.com/marcelo
 from [OpenGameArt](https://opengameart.org/content/bamboo-forest), licensed under
 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The distributed MP3 is the site's transcoded preview.
 Forest ambience: “Autumn Forest Morasko”, from [AustralWaves' field recordings](https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings-%C2%B7-52-min), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+Bag lift sound: “EFFORT SOUNDS (Male) - Audio Pack” by [VoiceBosch](https://opengameart.org/content/effort-sounds-male-audio-pack), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Question data
 

@@ -1,1 +1,7 @@
-export default { base: "./", build: { assetsInlineLimit: 1e8 } };
+export default {
+  base: './',
+  build: {
+    assetsInlineLimit: 4096,
+    sourcemap: false
+  }
+};

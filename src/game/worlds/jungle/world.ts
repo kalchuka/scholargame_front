@@ -32,6 +32,7 @@ import bambooTray from './assets/bamboo-tray.png';
 import bambooBridge from './assets/bamboo-bridge.png';
 import forestMusic from './assets/bamboo-forest.mp3?no-inline';
 import forestAmbience from './assets/forest-ambience.mp3?no-inline';
+import bagLift from './assets/bag-lift.wav?no-inline';
 
 export { questions };
 export const jungleAssets = {
@@ -39,6 +40,6 @@ export const jungleAssets = {
   carrySack, sortingChest, answerBricks, answerBugMoving, answerBugCorrect, answerBugOther, bugBurrow,
   hudScorePanel, hudSquareBoard, goldCoin, answerRope, ropeTie, plainRope, answerVine, answerSign,
   jungleStream, lilyPad, steppingStone, junglePit, junglePitFront, bambooPulley, bambooBeamPulley, bambooTray, bambooBridge,
-  forestMusic, forestAmbience
+  forestMusic, forestAmbience, bagLift
 };
 export const BUG_SPEED = 75;

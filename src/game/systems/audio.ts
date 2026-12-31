@@ -13,18 +13,24 @@ export function createAudioControls(this: WorldScene) {
   }
   this.soundButton.setInteractive({ useHandCursor: true }).on('pointerup', () => this.toggleSound());
   this.updateSoundButton();
-  if (!this.cache.audio.exists('forest-music') || !this.cache.audio.exists('forest-ambience')) {
-    throw new Error('Could not load the forest audio');
+  if (!this.cache.audio.exists('forest-music') || !this.cache.audio.exists('forest-ambience') ||
+      !this.cache.audio.exists('bag-lift')) {
+    throw new Error('Could not load the game audio');
   }
   const music = sound.add('forest-music', { loop: true, volume: 0.12 });
   const ambience = sound.add('forest-ambience', { loop: true, volume: 0.06 });
+  const carrySound = sound.add('bag-lift', { volume: 0.3 });
+  this.carrySound = carrySound;
   if (!music.play() || !ambience.play()) {
-    music.destroy(); ambience.destroy();
+    music.destroy(); ambience.destroy(); carrySound.destroy();
+    this.carrySound = undefined;
     throw new Error('Could not start the forest audio');
   }
   this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
     music.destroy();
     ambience.destroy();
+    carrySound.destroy();
+    this.carrySound = undefined;
   });
 }
 

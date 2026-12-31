@@ -94,6 +94,7 @@ export class WorldScene extends Phaser.Scene {
   points = 0;
   coyote = 0; buffer = 0; wasJump = false; wasAttack = false; wasDrop = false;
   footstepBuffers: AudioBuffer[] = []; footstepIndex = 0;
+  carrySound?: Phaser.Sound.BaseSound;
   swordBuffer?: AudioBuffer;
   woodBreakBuffer?: AudioBuffer;
   skidBuffer?: AudioBuffer; skidding = false;
@@ -180,6 +181,7 @@ export class WorldScene extends Phaser.Scene {
     this.load.image('bg', worldAssets.forest);
     this.load.audio('forest-music', worldAssets.forestMusic);
     this.load.audio('forest-ambience', worldAssets.forestAmbience);
+    this.load.audio('bag-lift', worldAssets.bagLift);
     this.load.spritesheet('character', charSprites.run, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
     this.load.spritesheet('character-idle', charSprites.idle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
     this.load.spritesheet('character-attack', charSprites.attack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
@@ -437,7 +439,7 @@ export class WorldScene extends Phaser.Scene {
     this.finalBoard = createFinalBoard(this, this.endSection);
     this.updateResult();
     this.syncQuestionHud(true);
-    this.keys = this.input.keyboard!.addKeys('LEFT,RIGHT,UP,SPACE,A,D,J,K,E,F');
+    this.keys = this.input.keyboard!.addKeys('LEFT,RIGHT,UP,SPACE,A,S,D');
     this.keys.M = this.input.keyboard!.addKey(Phaser.Input.Keyboard.KeyCodes.M);
     this.createAudioControls();
     this.menuButton = this.add.text(this.scale.width - 16, 106, `☰ ${t('mainMenu')}`, {

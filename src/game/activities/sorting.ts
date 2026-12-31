@@ -62,7 +62,10 @@ export function pickFood(this: WorldScene) {
   food.pickupBlocked = false;
   food.view.setVisible(false);
   food.message.setText(t('carryingItem', { item: food.name }));
-  this.tone(520, 0);
+  if (this.carrySound) {
+    if (this.carrySound.isPlaying) this.carrySound.stop();
+    if (!this.carrySound.play()) throw new Error('Could not start the bag lifting sound');
+  }
 }
 
 export function dropFood(this: WorldScene) {

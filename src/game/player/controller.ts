@@ -40,7 +40,7 @@ export function updatePlayer(this: WorldScene, dt: number) {
     }
   }
   const k = this.keys, b = this.p.body as Phaser.Physics.Arcade.Body;
-  const interact = held.drop || k.F.isDown;
+  const interact = held.drop || k.D.isDown;
   const pressedInteract = interact && !this.wasDrop;
   if (pressedInteract) {
     if (this.carriedFood) this.dropFood();
@@ -81,12 +81,12 @@ export function updatePlayer(this: WorldScene, dt: number) {
     this.dropButton.setVisible(!!this.carriedFood || canPick);
     this.dropButtonLabel?.setText(this.carriedFood ? t('btnDrop') : t('btnPick'));
   }
-  const keyLeft = k.LEFT.isDown || k.A.isDown, keyRight = k.RIGHT.isDown || k.D.isDown;
+  const keyLeft = k.LEFT.isDown, keyRight = k.RIGHT.isDown;
   const moveX = keyLeft !== keyRight ? (keyLeft ? -1 : 1) : stickX;
   const left = moveX < -0.15, right = moveX > 0.15;
   const jump = held.j || k.UP.isDown || k.SPACE.isDown;
-  const attack = held.a || k.J.isDown;
-  const defending = held.s || k.K.isDown;
+  const attack = held.a || k.A.isDown;
+  const defending = held.s || k.S.isDown;
   this.updateShield(dt, defending);
   const knockedBack = this.time.now < this.shieldKnockbackUntil;
   if (knockedBack) this.p.setAccelerationX(0).setVelocityX(-SHIELD_KNOCKBACK_SPEED);
