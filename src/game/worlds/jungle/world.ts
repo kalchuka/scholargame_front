@@ -30,6 +30,7 @@ import bambooPulley from './assets/bamboo-pulley.png';
 import bambooBeamPulley from './assets/bamboo-beam-pulley.png';
 import bambooTray from './assets/bamboo-tray.png';
 import bambooBridge from './assets/bamboo-bridge.png';
+import bambooGuardian from './assets/bamboo-guardian.png';
 import forestMusic from './assets/bamboo-forest.mp3?no-inline';
 import forestAmbience from './assets/forest-ambience.mp3?no-inline';
 import bagLift from './assets/bag-lift.wav?no-inline';
@@ -39,7 +40,7 @@ export const jungleAssets = {
   forest, fallenLog, logStep, dragonForward, dragonBackward, dragonIdle, dragonFire,
   carrySack, sortingChest, answerBricks, answerBugMoving, answerBugCorrect, answerBugOther, bugBurrow,
   hudScorePanel, hudSquareBoard, goldCoin, answerRope, ropeTie, plainRope, answerVine, answerSign,
-  jungleStream, lilyPad, steppingStone, junglePit, junglePitFront, bambooPulley, bambooBeamPulley, bambooTray, bambooBridge,
+  jungleStream, lilyPad, steppingStone, junglePit, junglePitFront, bambooPulley, bambooBeamPulley, bambooTray, bambooBridge, bambooGuardian,
   forestMusic, forestAmbience, bagLift
 };
 export const BUG_SPEED = 75;

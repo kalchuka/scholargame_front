@@ -155,14 +155,14 @@ export function createBugQuestion(this: WorldScene, question: ChoiceQuestion, in
   const state = { resolved: false };
   const group: { sprite: Phaser.Physics.Arcade.Sprite; label: Phaser.GameObjects.Text }[] = [];
   const explanation = question.answers.find(answer => answer.correct)!.message;
-  const bugScale = this.isMobile ? 0.26 : 0.2;
+  const bugScale = this.isMobile ? 0.52 : 0.4;
   const bugLabelY = C.floorY - (this.isMobile ? 64 : 54);
   question.answers.forEach((answer, i) => {
     const x = offset + (i + 1) * 960 / (question.answers.length + 1);
     const sprite = this.physics.add.sprite(x, C.floorY + 12, 'answer-bug-moving')
       .setOrigin(0.5, 1).setScale(bugScale).setDepth(1).setImmovable(true).setVelocityX(-BUG_SPEED).play('answer-bug-walk');
     sprite.setMask(groundMask);
-    (sprite.body as Phaser.Physics.Arcade.Body).setAllowGravity(false).setSize(250, 120).setOffset(45, 160);
+    (sprite.body as Phaser.Physics.Arcade.Body).setAllowGravity(false).setSize(125, 60).setOffset(22.5, 80);
     const shadow = this.add.image(x, C.floorY + 3, 'contact-shadow')
       .setDisplaySize(this.isMobile ? 66 : 52, this.isMobile ? 14 : 11).setDepth(0.6);
     const label = this.add.text(sprite.x, bugLabelY, answer.label,

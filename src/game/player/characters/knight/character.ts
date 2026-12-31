@@ -9,6 +9,6 @@ import shield from './sprites/character-shield.png';
 
 export const knight = {
   run, idle, attack, carry, carryIdle, carryAttack, carryShield, shield,
-  frameWidth: 352,
-  frameHeight: 352
+  frameWidth: 176,
+  frameHeight: 176
 };

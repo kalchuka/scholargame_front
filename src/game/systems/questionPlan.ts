@@ -7,7 +7,7 @@ export type SortingQuestion = {
 };
 export type Question = ChoiceQuestion | TrueFalseQuestion | SortingQuestion;
 export type Activity =
-  | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms' | 'mushrooms' | 'bridge' | 'stream'; question: ChoiceQuestion }
+  | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms' | 'mushrooms' | 'bridge' | 'stream' | 'vines'; question: ChoiceQuestion }
   | { kind: 'guardian'; questions: ChoiceQuestion[] }
   | { kind: 'shield'; question: TrueFalseQuestion | ChoiceQuestion }
   | { kind: 'sorting'; question: SortingQuestion };
@@ -81,7 +81,7 @@ export function shuffle<T>(values: readonly T[], random: () => number = Math.ran
 export function createQuestionPlan(questions: Question[], random: () => number = Math.random): Activity[] {
   const remaining = shuffle(questions, random);
   const result: Activity[] = [];
-  const choiceKinds = ['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge', 'stream'] as const;
+  const choiceKinds = ['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge', 'stream', 'vines'] as const;
   const prepare = (question: ChoiceQuestion): ChoiceQuestion =>
     ({ ...question, answers: shuffle(question.answers, random) });
   while (remaining.length) {

@@ -96,6 +96,7 @@ export class WorldScene extends Phaser.Scene {
   points = 0;
   coyote = 0; buffer = 0; wasJump = false; wasAttack = false; wasDrop = false;
   footstepBuffers: AudioBuffer[] = []; footstepIndex = 0;
+  streamedTracks: HTMLAudioElement[] = [];
   carrySound?: Phaser.Sound.BaseSound;
   swordBuffer?: AudioBuffer;
   woodBreakBuffer?: AudioBuffer;
@@ -183,57 +184,11 @@ export class WorldScene extends Phaser.Scene {
   }
   preload() {
     this.load.on('progress', (value: number) => this.onLoadProgress?.(value));
-    const worldAssets = this.selectedWorld.assets;
-    const charSprites = this.selectedCharacter.sprites;
-    this.load.image('bg', worldAssets.forest);
-    this.load.audio('forest-music', worldAssets.forestMusic);
-    this.load.audio('forest-ambience', worldAssets.forestAmbience);
-    this.load.audio('bag-lift', worldAssets.bagLift);
-    this.load.spritesheet('character', charSprites.run, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-idle', charSprites.idle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-attack', charSprites.attack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-carry', charSprites.carry, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-carry-idle', charSprites.carryIdle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-carry-attack', charSprites.carryAttack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-carry-shield', charSprites.carryShield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.spritesheet('character-shield', charSprites.shield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
-    this.load.image('carry-sack', worldAssets.carrySack);
-    this.load.image('fallen-log', worldAssets.fallenLog);
-    this.load.image('log-step', worldAssets.logStep);
-    this.load.spritesheet('dragon-forward', worldAssets.dragonForward, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('dragon-backward', worldAssets.dragonBackward, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('dragon-idle', worldAssets.dragonIdle, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('dragon-fire', worldAssets.dragonFire, { frameWidth: 512, frameHeight: 512 });
-    this.load.spritesheet('sorting-chest', worldAssets.sortingChest, { frameWidth: 704, frameHeight: 704 });
-    this.load.spritesheet('answer-bricks', worldAssets.answerBricks, { frameWidth: 520, frameHeight: 520 });
-    this.load.spritesheet('answer-bug-moving', worldAssets.answerBugMoving, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('answer-bug-correct', worldAssets.answerBugCorrect, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('answer-bug-other', worldAssets.answerBugOther, { frameWidth: 352, frameHeight: 352 });
-    this.load.spritesheet('bug-burrow', worldAssets.bugBurrow, { frameWidth: 280, frameHeight: 100 });
-    this.load.image('hud-score-panel', worldAssets.hudScorePanel);
-    this.load.image('hud-square-board', worldAssets.hudSquareBoard);
-    this.load.image('gold-coin', worldAssets.goldCoin);
-    this.load.image('answer-rope', worldAssets.answerRope);
-    this.load.image('rope-tie', worldAssets.ropeTie);
-    this.load.image('answer-vine', worldAssets.answerVine);
-    this.load.image('answer-sign', worldAssets.answerSign);
-    this.load.image('jungle-stream', worldAssets.jungleStream);
-    this.load.image('lily-pad', worldAssets.lilyPad);
-    this.load.image('stepping-stone', worldAssets.steppingStone);
-    this.load.image('jungle-pit', worldAssets.junglePit);
-    this.load.image('jungle-pit-front', worldAssets.junglePitFront);
-    this.load.image('plain-rope', worldAssets.plainRope);
-    this.load.image('bamboo-pulley', worldAssets.bambooPulley);
-    this.load.image('bamboo-beam-pulley', worldAssets.bambooBeamPulley);
-    this.load.image('bamboo-tray', worldAssets.bambooTray);
-    this.load.image('bamboo-bridge', worldAssets.bambooBridge);
-  }
-  create() {
     const bank = this.selectedQuestions?.length
       ? this.selectedQuestions
       : parseQuestionBank(this.selectedWorld.questions);
     this.activityPlan = createQuestionPlan(bank);
-    // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) for easy testing.
+    // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) when available.
     const streamIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
     if (streamIdx !== -1) {
       const picked = this.activityPlan[streamIdx];
@@ -251,6 +206,79 @@ export class WorldScene extends Phaser.Scene {
       }
     }
     this.totalQuestions = countQuestions(bank);
+
+    // Load only the assets actually needed by the active mechanics in this run (saves RAM & download time).
+    const kinds = new Set(this.activityPlan.map(a => a.kind));
+    const needsCarry = kinds.has('sorting') || kinds.has('bridge');
+    const worldAssets = this.selectedWorld.assets;
+    const charSprites = this.selectedCharacter.sprites;
+
+    if (!this.textures.exists('bg-seamless')) {
+      this.load.image('bg', worldAssets.forest);
+    }
+    if (needsCarry) this.load.audio('bag-lift', worldAssets.bagLift);
+    this.load.spritesheet('character', charSprites.run, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-idle', charSprites.idle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-attack', charSprites.attack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    this.load.spritesheet('character-shield', charSprites.shield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    if (needsCarry) {
+      this.load.spritesheet('character-carry', charSprites.carry, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+      this.load.spritesheet('character-carry-idle', charSprites.carryIdle, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+      this.load.spritesheet('character-carry-attack', charSprites.carryAttack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+      this.load.spritesheet('character-carry-shield', charSprites.carryShield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+      this.load.image('carry-sack', worldAssets.carrySack);
+    }
+    this.load.image('fallen-log', worldAssets.fallenLog);
+    this.load.image('hud-score-panel', worldAssets.hudScorePanel);
+    this.load.image('hud-square-board', worldAssets.hudSquareBoard);
+    this.load.image('gold-coin', worldAssets.goldCoin);
+
+    if (kinds.has('platforms') || kinds.has('stream')) {
+      this.load.image('log-step', worldAssets.logStep);
+    }
+    if (kinds.has('shield')) {
+      this.load.spritesheet('dragon-forward', worldAssets.dragonForward, { frameWidth: 256, frameHeight: 256 });
+      this.load.spritesheet('dragon-backward', worldAssets.dragonBackward, { frameWidth: 256, frameHeight: 256 });
+      this.load.spritesheet('dragon-idle', worldAssets.dragonIdle, { frameWidth: 256, frameHeight: 256 });
+      this.load.spritesheet('dragon-fire', worldAssets.dragonFire, { frameWidth: 192, frameHeight: 192 });
+    }
+    if (kinds.has('sorting')) {
+      this.load.spritesheet('sorting-chest', worldAssets.sortingChest, { frameWidth: 256, frameHeight: 256 });
+    }
+    if (kinds.has('bricks') || kinds.has('guardian')) {
+      this.load.spritesheet('answer-bricks', worldAssets.answerBricks, { frameWidth: 128, frameHeight: 128 });
+    }
+    if (kinds.has('bugs')) {
+      this.load.spritesheet('answer-bug-moving', worldAssets.answerBugMoving, { frameWidth: 176, frameHeight: 176 });
+      this.load.spritesheet('answer-bug-correct', worldAssets.answerBugCorrect, { frameWidth: 176, frameHeight: 176 });
+      this.load.spritesheet('answer-bug-other', worldAssets.answerBugOther, { frameWidth: 176, frameHeight: 176 });
+      this.load.spritesheet('bug-burrow', worldAssets.bugBurrow, { frameWidth: 280, frameHeight: 100 });
+    }
+    if (kinds.has('ropes') || kinds.has('stream') || kinds.has('vines')) {
+      this.load.image('answer-rope', worldAssets.answerRope);
+      this.load.image('rope-tie', worldAssets.ropeTie);
+      this.load.image('answer-vine', worldAssets.answerVine);
+      this.load.image('answer-sign', worldAssets.answerSign);
+    }
+    if (kinds.has('stream')) {
+      this.load.image('jungle-stream', worldAssets.jungleStream);
+      this.load.image('lily-pad', worldAssets.lilyPad);
+      this.load.image('stepping-stone', worldAssets.steppingStone);
+    }
+    if (kinds.has('bridge')) {
+      this.load.image('jungle-pit', worldAssets.junglePit);
+      this.load.image('jungle-pit-front', worldAssets.junglePitFront);
+      this.load.image('plain-rope', worldAssets.plainRope);
+      this.load.image('bamboo-pulley', worldAssets.bambooPulley);
+      this.load.image('bamboo-beam-pulley', worldAssets.bambooBeamPulley);
+      this.load.image('bamboo-tray', worldAssets.bambooTray);
+      this.load.image('bamboo-bridge', worldAssets.bambooBridge);
+    }
+    if (kinds.has('vines')) {
+      this.load.image('bamboo-guardian', worldAssets.bambooGuardian);
+    }
+  }
+  create() {
     this.activityAnswers.clear(); this.mistakes.clear();
     this.sectionHeaders.clear(); this.activeSection = -1;
     this.streak = this.bestStreak = this.coins = 0;
@@ -264,7 +292,7 @@ export class WorldScene extends Phaser.Scene {
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
     this.coyote = this.buffer = 0; this.wasJump = this.wasAttack = this.wasDrop = false;
     this.lastRunFrame = null; this.footstepIndex = 0; this.skidding = false;
-    this.endSection = this.activityPlan.length + 1;
+    this.endSection = this.activityPlan.length;
     const worldWidth = (this.endSection + 1) * 960;
     if (!this.textures.exists('bg-seamless')) {
       const source = this.textures.get('bg').getSourceImage();
@@ -284,6 +312,8 @@ export class WorldScene extends Phaser.Scene {
       ctx.fillStyle = 'rgba(255, 252, 240, 0.28)';
       ctx.fillRect(0, 0, 1920, 540);
       seamless.refresh();
+      // Free the raw 3.8 MB background texture now that bg-seamless is baked.
+      this.textures.remove('bg');
     }
     this.isMobile = this.sys.game.device.input.touch || window.innerWidth <= 900;
     this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'bg-seamless').setDepth(-10);
@@ -348,7 +378,7 @@ export class WorldScene extends Phaser.Scene {
     if (!this.anims.exists('character-attack')) {
       this.anims.create({ key: 'character-attack', frames: this.anims.generateFrameNumbers('character-attack', { start: 0, end: 7 }), frameRate: 12, repeat: 0 });
     }
-    if (!this.anims.exists('answer-bug-walk')) {
+    if (this.textures.exists('answer-bug-moving') && !this.anims.exists('answer-bug-walk')) {
       this.anims.create({ key: 'answer-bug-walk', frames: this.anims.generateFrameNumbers('answer-bug-moving', { start: 0, end: 7 }), frameRate: 10, repeat: -1 });
     }
     this.physics.world.setBounds(0, -200, worldWidth, C.floorY + 200);
@@ -381,7 +411,8 @@ export class WorldScene extends Phaser.Scene {
     const playerHeight = this.isMobile ? 110 : 82;
     const scale = playerHeight / this.p.height;
     this.p.setScale(scale);
-    this.carryingSprite = this.add.sprite(this.p.x, this.p.y, 'character-carry', 0)
+    const carryKey = this.textures.exists('character-carry') ? 'character-carry' : 'character-idle';
+    this.carryingSprite = this.add.sprite(this.p.x, this.p.y, carryKey, 0)
       .setScale(scale).setDepth(2).setVisible(false);
     this.defendingSprite = this.add.sprite(this.p.x, this.p.y, 'character-shield', 0)
       .setScale(scale).setDepth(2).setVisible(false);
@@ -399,8 +430,8 @@ export class WorldScene extends Phaser.Scene {
     this.events.on(Phaser.Scenes.Events.POST_UPDATE, syncCharacterPositions);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () =>
       this.events.off(Phaser.Scenes.Events.POST_UPDATE, syncCharacterPositions));
-    // Anchor the 30x66 physics body at the knight's boots so mobile scaling keeps identical jump/hit physics.
-    const footPadding = 17;
+    // Anchor the 30x66 physics body at the knight's boots (scaled 0.5x to match 176x176 sprite frames).
+    const footPadding = 8.5;
     (this.p.body as Phaser.Physics.Arcade.Body).setSize(30 / scale, 66 / scale)
       .setOffset((this.p.width - 30 / scale) / 2, this.p.height - footPadding - 66 / scale).setGravityY(C.gravity)
       .setMaxVelocityX(C.speed).setDragX(C.drag);
@@ -415,12 +446,12 @@ export class WorldScene extends Phaser.Scene {
         case 'mushrooms': this.createMushrooms(activity.question, index); break;
         case 'bridge': this.createBridge(activity.question, index); break;
         case 'stream': this.createStream(activity.question, index); break;
+        case 'vines': this.createVines(activity.question, index); break;
         case 'guardian': this.createGuardian(activity.questions, index); break;
         case 'shield': this.createShield(activity.question, index); break;
         case 'sorting': this.createSorting(activity.question, index); break;
       }
     });
-    this.createVines();
     this.scoreGlow = this.add.image(0, 0, 'reward-glow')
       .setDisplaySize(400, 110).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
     this.scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(380, 62);

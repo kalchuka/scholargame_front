@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { CONFIG as C } from '../../../config';
 import { style } from '../../ui/style';
 import { t } from '../../i18n';
+import type { ChoiceQuestion } from '../../systems/questionPlan';
 import type { WorldScene } from '../../scenes/WorldScene';
 
 const LOG_HITS = 5;
@@ -49,7 +50,7 @@ export function createObstacles(this: WorldScene) {
     ctx.beginPath(); ctx.moveTo(32, 35); ctx.lineTo(39, 32); ctx.stroke();
     texture.refresh();
   }
-  const obstacles = Array.from({ length: Math.floor((this.activityPlan.length + 1) / 2) }, (_, i) =>
+  const obstacles = Array.from({ length: Math.floor(this.activityPlan.length / 2) }, (_, i) =>
     i % 2 === 0
       ? { x: (i * 2 + 1) * 960 - 40, key: 'fallen-log', width: LOG_WIDTH, height: LOG_HEIGHT }
       : { x: (i * 2 + 1) * 960 - 40, key: 'jungle-rock', width: 60, height: 40 });
@@ -108,79 +109,158 @@ export function hitLogs(this: WorldScene) {
   }
 }
 
-type VineQuestion = { id: string; question: string; answers: { label: string; correct: boolean }[]; explanation: string };
+const BAMBOO_STALKS = 6;
 
-// Every question the student has met that fits on 2-3 vines.
-function vineQuestions(scene: WorldScene): VineQuestion[] {
-  return scene.activityPlan.flatMap((activity): VineQuestion[] => {
-    if (activity.kind === 'sorting') return [];
-    if (activity.kind === 'shield') {
-      const q = activity.question;
-      if (q.type === 'true-false') {
-        return [{ id: q.id, question: q.statement, explanation: q.explanation,
-          answers: [{ label: 'True', correct: q.truth }, { label: 'False', correct: !q.truth }] }];
-      }
-      return [{ id: q.id, question: q.question, answers: q.answers,
-        explanation: q.answers.find(a => a.correct)!.message }];
-    }
-    const list = activity.kind === 'guardian' ? activity.questions : [activity.question];
-    return list.map(q => ({ id: q.id, question: q.question, answers: q.answers,
-      explanation: q.answers.find(a => a.correct)!.message }));
-  });
+function ensureBambooStalkTextures(scene: WorldScene) {
+  if (scene.textures.exists('bamboo-stalk-0')) return;
+  const source = scene.textures.get('bamboo-guardian').getSourceImage();
+  if (!(source instanceof HTMLImageElement || source instanceof HTMLCanvasElement)) return;
+  const srcW = source.width;
+  const srcH = source.height;
+  // Crop the inner 6 stalks cleanly (skipping outer leaf margin so each stalk pivots cleanly on its own culm)
+  const leftPad = Math.round(srcW * 0.14);
+  const rightPad = Math.round(srcW * 0.14);
+  const innerW = srcW - leftPad - rightPad;
+  const sliceW = innerW / BAMBOO_STALKS;
+  for (let i = 0; i < BAMBOO_STALKS; i++) {
+    const sx = Math.round(leftPad + i * sliceW);
+    const sw = Math.max(8, Math.round(sliceW + 4));
+    const tex = scene.textures.createCanvas(`bamboo-stalk-${i}`, sw, srcH);
+    if (!tex) continue;
+    tex.getContext().drawImage(source, sx, 0, sw, srcH, 0, 0, sw, srcH);
+    tex.refresh();
+  }
 }
 
-// A curtain of vines blocks the path to the end of the journey. Each hanging vine carries an answer to a
-// question the student missed earlier (or any earlier one if they made no mistakes).
-// Cut the right vine to open the curtain; wrong vines just fall away.
-export function createVines(this: WorldScene) {
-  const index = this.activityPlan.length;
+// Realistic bundled Bamboo Guardian barrier blocking the path until the player slashes the right hanging answer.
+// Uses its own unique question and appears at a random position in the run (never repeating earlier questions).
+export function createVines(this: WorldScene, question: ChoiceQuestion, index: number) {
   const offset = index * 960;
-  const msg = this.questionHeader(t('vinesTitle'), index, t('hintVines'));
+  const msg = this.questionHeader(question.question, index, t('hintVines'));
+  const explanation = question.answers.find(a => a.correct)!.message;
 
-  // The leafy wall itself.
-  const wallX = offset + 880;
-  const curtain = this.add.graphics().setDepth(1);
-  for (let x = -40; x <= 40; x += 16) {
-    curtain.lineStyle(10, 0x285e2d).lineBetween(x, 0, x + (x % 32 ? 4 : -4), C.floorY);
-    curtain.fillStyle(x % 32 ? 0x519b45 : 0x3f7a35);
-    for (let y = 20 + (x & 31); y < C.floorY; y += 48) curtain.fillEllipse(x + (y % 96 < 48 ? -9 : 9), y, 26, 12);
-  }
-  curtain.setPosition(wallX, 0);
-  const wall = this.add.zone(wallX, C.floorY / 2, 90, C.floorY).setName('vine-curtain');
+  const wallX = offset + 868;
+  const displayW = 230;
+  const displayH = 464;
+  const guardian = this.add.image(wallX, C.floorY + 24, 'bamboo-guardian')
+    .setOrigin(0.5, 1).setDisplaySize(displayW, displayH).setDepth(1.05);
+
+  const wall = this.add.zone(wallX, C.floorY / 2, 118, C.floorY + 200).setName('bamboo-guardian');
   this.physics.add.existing(wall, true);
   const wallCollider = this.physics.add.collider(this.p, wall);
+
   const open = () => {
-    wallCollider.destroy(); wall.destroy();
-    this.tweens.add({ targets: curtain, scaleY: 0.15, alpha: 0, duration: 600, ease: 'Quad.easeIn', onComplete: () => curtain.destroy() });
-    this.tone(523, 0); this.tone(784, 0.08);
+    wallCollider.destroy();
+    wall.destroy();
+    ensureBambooStalkTextures(this);
+    this.playWoodBreak();
+    this.playGateCreak();
+    this.tone(523, 0);
+    this.tone(784, 0.08);
+    guardian.destroy();
+
+    // Snapped hemp rope bits flying outward from the three lashings
+    for (const ry of [C.floorY - 75, C.floorY - 210, C.floorY - 340]) {
+      for (let r = 0; r < 3; r++) {
+        const bit = this.add.rectangle(wallX + Phaser.Math.Between(-45, 45), ry, Phaser.Math.Between(10, 18), 4, 0xa87d43)
+          .setAngle(Phaser.Math.Between(-45, 45)).setDepth(1.45);
+        this.tweens.add({
+          targets: bit,
+          x: bit.x + Phaser.Math.Between(-75, 75),
+          y: C.floorY + Phaser.Math.Between(2, 16),
+          angle: bit.angle + Phaser.Math.Between(-240, 240),
+          alpha: 0,
+          duration: Phaser.Math.Between(420, 640),
+          ease: 'Quad.easeIn',
+          onComplete: () => bit.destroy()
+        });
+      }
+    }
+
+    // Fluttering bamboo leaves shaking loose from the joints
+    for (let i = 0; i < 10; i++) {
+      const leaf = this.add.ellipse(
+        wallX + Phaser.Math.Between(-80, 80),
+        C.floorY - Phaser.Math.Between(40, 360),
+        13, 5, i % 2 ? 0x5c8f38 : 0x8db854, 0.92
+      ).setAngle(Phaser.Math.Between(-40, 40)).setDepth(1.4);
+      this.tweens.add({
+        targets: leaf,
+        x: leaf.x + Phaser.Math.Between(-70, 70),
+        y: C.floorY + 14,
+        angle: leaf.angle + Phaser.Math.Between(-200, 200),
+        alpha: 0,
+        duration: Phaser.Math.Between(650, 1100),
+        ease: 'Sine.easeInOut',
+        onComplete: () => leaf.destroy()
+      });
+    }
+
+    // Unbundle into 6 individual bamboo stalks that topple apart and settle flat on the jungle floor!
+    const innerSpan = displayW * 0.72;
+    const stalkDisplayW = innerSpan / BAMBOO_STALKS + 4;
+    const stalkDisplayH = displayH * 0.92;
+    for (let i = 0; i < BAMBOO_STALKS; i++) {
+      const frac = (i + 0.5) / BAMBOO_STALKS - 0.5;
+      const startX = wallX + frac * innerSpan;
+      const baseY = C.floorY + 14 + (i % 2) * 5;
+      const stalk = this.add.image(startX, baseY, `bamboo-stalk-${i}`)
+        .setOrigin(0.5, 0.94)
+        .setDisplaySize(stalkDisplayW, stalkDisplayH)
+        .setDepth(0.72 + i * 0.01);
+
+      // Left 3 stalks fall leftward, right 3 stalks fall rightward, spreading naturally along the dirt floor.
+      const dir = i < BAMBOO_STALKS / 2 ? -1 : 1;
+      const rank = dir < 0 ? (BAMBOO_STALKS / 2 - 1 - i) : (i - BAMBOO_STALKS / 2);
+      const targetAngle = dir * Phaser.Math.FloatBetween(83, 93);
+      const spreadX = startX + dir * (16 + rank * 22 + Phaser.Math.Between(-6, 8));
+      const settleY = C.floorY + 16 + rank * 4;
+      const delay = rank * 65 + Phaser.Math.Between(0, 35);
+
+      this.tweens.add({
+        targets: stalk,
+        angle: targetAngle,
+        x: spreadX,
+        y: settleY,
+        delay,
+        duration: 540 + rank * 55,
+        ease: 'Bounce.easeOut',
+        onComplete: () => {
+          // Kick up a small dirt puff where the fallen bamboo stalk hits the path.
+          const tipX = spreadX + dir * (stalkDisplayH * 0.45);
+          for (let d = 0; d < 3; d++) {
+            const dust = this.add.circle(tipX + Phaser.Math.Between(-28, 28), C.floorY + 4, Phaser.Math.Between(3, 6), 0xb89b72, 0.75).setDepth(1.3);
+            this.tweens.add({
+              targets: dust,
+              x: dust.x + dir * Phaser.Math.Between(8, 26),
+              y: C.floorY - Phaser.Math.Between(10, 26),
+              alpha: 0,
+              duration: Phaser.Math.Between(280, 440),
+              ease: 'Quad.easeOut',
+              onComplete: () => dust.destroy()
+            });
+          }
+        }
+      });
+    }
   };
 
-  // The question is picked when the player arrives, so it can use mistakes made on the way.
-  this.vineCurtain = { startX: offset + 40, armed: false, arm: () => {
-    const pool = vineQuestions(this);
-    const missed = pool.filter(q => this.mistakes.has(q.id));
-    const choices = missed.length ? missed : pool;
-    if (!choices.length) { msg.setQuestion(t('vinesTitle')); msg.setHint(t('hintVinesEmpty')); open(); return; }
-    const q = Phaser.Utils.Array.GetRandom(choices);
-    const fromMistake = missed.length > 0;
-    msg.setQuestion(q.question);
-    if (fromMistake) msg.setHint(t('hintVinesMissed'));
-    let firstTry = true, solved = false;
-    const xs = q.answers.length === 2 ? [360, 600] : [300, 480, 660];
-    q.answers.forEach((answer, i) => {
-      this.createAnswerTarget(offset + xs[i], answer.label, () => {
-        if (solved) return;
-        if (answer.correct) {
-          solved = true; open();
-          if (firstTry) { this.coins++; this.updateResult(); this.flyCoinToHud(this.p.x, this.p.y - 40); }
-          msg.setText(firstTry
-            ? `${fromMistake ? 'You remembered it!' : 'Correct!'} +1 coin. ${q.explanation}`
-            : `Correct! ${q.explanation}`).setVisible(true);
-        } else {
-          firstTry = false; this.tone(180, 0);
-          msg.setText(t('wrongVine')).setVisible(true);
-        }
-      }, 'vine');
-    });
-  } };
+  let solved = false;
+  const xs = question.answers.length === 2 ? [340, 580] : [260, 450, 640];
+  question.answers.forEach((answer, i) => {
+    this.createAnswerTarget(offset + xs[i], answer.label, () => {
+      if (solved) return;
+      if (answer.correct) {
+        solved = true;
+        this.completeActivity(question.id);
+        open();
+        msg.setText(`${t('correctPrefix')} ${answer.message}`).setVisible(true);
+      } else {
+        this.recordMistake(question.id, question.question, explanation);
+        this.tone(180, 0);
+        this.tweens.add({ targets: guardian, x: wallX + 6, duration: 55, yoyo: true, repeat: 2 });
+        msg.setText(t('wrongVine')).setVisible(true);
+      }
+    }, 'vine');
+  });
 }

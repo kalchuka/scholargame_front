@@ -13,23 +13,45 @@ export function createAudioControls(this: WorldScene) {
   }
   this.soundButton.setInteractive({ useHandCursor: true }).on('pointerup', () => this.toggleSound());
   this.updateSoundButton();
-  if (!this.cache.audio.exists('forest-music') || !this.cache.audio.exists('forest-ambience') ||
-      !this.cache.audio.exists('bag-lift')) {
-    throw new Error('Could not load the game audio');
-  }
-  const music = sound.add('forest-music', { loop: true, volume: 0.12 });
-  const ambience = sound.add('forest-ambience', { loop: true, volume: 0.06 });
-  const carrySound = sound.add('bag-lift', { volume: 0.3 });
+
+  const carrySound = this.cache.audio.exists('bag-lift')
+    ? sound.add('bag-lift', { volume: 0.3 })
+    : undefined;
   this.carrySound = carrySound;
-  if (!music.play() || !ambience.play()) {
-    music.destroy(); ambience.destroy(); carrySound.destroy();
-    this.carrySound = undefined;
-    throw new Error('Could not start the forest audio');
-  }
+
+  // Stream long looping music/ambience via HTML5 <audio> instead of decoding ~120 MB of Web Audio PCM into RAM.
+  const worldAssets = this.selectedWorld.assets;
+  const makeTrack = (url: string, volume: number) => {
+    const el = new Audio(url);
+    el.loop = true;
+    el.volume = volume;
+    el.muted = this.sound.mute;
+    el.preload = 'auto';
+    return el;
+  };
+  const music = makeTrack(worldAssets.forestMusic, 0.12);
+  const ambience = makeTrack(worldAssets.forestAmbience, 0.06);
+  this.streamedTracks = [music, ambience];
+
+  const startTracks = () => {
+    for (const track of this.streamedTracks) {
+      if (track.paused) void track.play().catch(() => {});
+    }
+  };
+  startTracks();
+  const unlock = () => startTracks();
+  window.addEventListener('pointerdown', unlock, { passive: true });
+  window.addEventListener('keydown', unlock, { passive: true });
+
   this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
-    music.destroy();
-    ambience.destroy();
-    carrySound.destroy();
+    window.removeEventListener('pointerdown', unlock);
+    window.removeEventListener('keydown', unlock);
+    for (const track of this.streamedTracks) {
+      track.pause();
+      track.src = '';
+    }
+    this.streamedTracks = [];
+    carrySound?.destroy();
     this.carrySound = undefined;
   });
 }
@@ -43,6 +65,7 @@ export function toggleSound(this: WorldScene) {
   if (!('context' in this.sound)) return;
   const muted = !this.sound.mute;
   this.sound.setMute(muted);
+  for (const track of this.streamedTracks) track.muted = muted;
   this.updateSoundButton(muted);
 }
 
