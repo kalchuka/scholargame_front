@@ -4,7 +4,9 @@ import { mountAppPages } from './ui/pages';
 import type { LaunchPayload } from './ui/pages';
 import { loadLevelQuestions } from './game/content/registry';
 import { pickQuestionsForRun } from './game/systems/progress';
-import { getLanguage } from './game/i18n';
+import { getLanguage, t } from './game/i18n';
+import { getWorld } from './game/worlds/registry';
+import { getCharacter } from './game/player/characters/registry';
 
 const BASE_HEIGHT = 540;
 const isMobileDevice = () =>
@@ -19,13 +21,50 @@ const viewportWidth = () => {
 
 let game: Phaser.Game | null = null;
 const rotateOverlay = document.getElementById('rotate-overlay');
+const loadingOverlay = document.getElementById('loading-overlay');
+const loadingHero = document.getElementById('loading-hero');
+const loadingWorld = document.getElementById('loading-world');
+const loadingFill = document.getElementById('loading-fill');
+const loadingLabel = document.getElementById('loading-label');
+let loadingHideTimer: number | null = null;
 let pausedForPortrait = false;
+
+function showLoading(worldId: string, characterId: string) {
+  if (loadingHideTimer !== null) {
+    window.clearTimeout(loadingHideTimer);
+    loadingHideTimer = null;
+  }
+  const world = getWorld(worldId);
+  const character = getCharacter(characterId);
+  if (loadingHero) loadingHero.style.backgroundImage = `url('${character.sprites.idle}')`;
+  if (loadingWorld) loadingWorld.textContent = t(world.nameKey);
+  setLoadingProgress(0.06);
+  loadingOverlay?.classList.remove('hidden', 'fading');
+}
+
+function setLoadingProgress(progress: number) {
+  const pct = Math.max(0, Math.min(100, Math.round(progress * 100)));
+  if (loadingFill) loadingFill.style.width = `${pct}%`;
+  if (loadingLabel) loadingLabel.textContent = `${t('loadingQuestions')} ${pct}%`;
+}
+
+function hideLoading() {
+  if (!loadingOverlay || loadingOverlay.classList.contains('hidden')) return;
+  setLoadingProgress(1);
+  loadingOverlay.classList.add('fading');
+  loadingHideTimer = window.setTimeout(() => {
+    loadingOverlay.classList.add('hidden');
+    loadingOverlay.classList.remove('fading');
+    loadingHideTimer = null;
+  }, 280);
+}
 
 const pages = mountAppPages(async (payload: LaunchPayload) => {
   await launchWorld(payload);
 });
 
 function exitToMenu() {
+  hideLoading();
   if (game) {
     game.destroy(true);
     game = null;
@@ -36,8 +75,10 @@ function exitToMenu() {
 }
 
 async function launchWorld(payload: LaunchPayload) {
+  showLoading(payload.worldId, payload.characterId);
   const pool = await loadLevelQuestions(payload.subjectId, payload.level, getLanguage());
   const sampledQuestions = pickQuestionsForRun(payload.subjectId, payload.level, pool, payload.questionCount);
+  setLoadingProgress(0.12);
 
   if (game) {
     game.destroy(true);
@@ -61,6 +102,8 @@ async function launchWorld(payload: LaunchPayload) {
     level: payload.level,
     questions: sampledQuestions,
     poolSize: pool.length,
+    onLoadProgress: (value: number) => setLoadingProgress(0.12 + value * 0.86),
+    onWorldReady: hideLoading,
     onExitToMenu: exitToMenu,
     onRestartRun: () => { void launchWorld(payload); }
   });

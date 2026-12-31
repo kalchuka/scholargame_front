@@ -45,6 +45,8 @@ export class WorldScene extends Phaser.Scene {
   selectedLevel: DifficultyLevel = 1;
   selectedQuestions?: Question[];
   selectedPoolSize = 30;
+  onLoadProgress?: (value: number) => void;
+  onWorldReady?: () => void;
   onExitToMenu?: () => void;
   onRestartRun?: () => void;
   menuButton?: Phaser.GameObjects.Text;
@@ -156,6 +158,8 @@ export class WorldScene extends Phaser.Scene {
     level?: DifficultyLevel;
     questions?: Question[];
     poolSize?: number;
+    onLoadProgress?: (value: number) => void;
+    onWorldReady?: () => void;
     onExitToMenu?: () => void;
     onRestartRun?: () => void;
   }) {
@@ -165,6 +169,8 @@ export class WorldScene extends Phaser.Scene {
     this.selectedLevel = data?.level ?? 1;
     this.selectedQuestions = data?.questions;
     this.selectedPoolSize = data?.poolSize ?? 30;
+    if (data?.onLoadProgress) this.onLoadProgress = data.onLoadProgress;
+    if (data?.onWorldReady) this.onWorldReady = data.onWorldReady;
     if (data?.onExitToMenu) this.onExitToMenu = data.onExitToMenu;
     if (data?.onRestartRun) this.onRestartRun = data.onRestartRun;
   }
@@ -176,6 +182,7 @@ export class WorldScene extends Phaser.Scene {
     else this.scene.restart();
   }
   preload() {
+    this.load.on('progress', (value: number) => this.onLoadProgress?.(value));
     const worldAssets = this.selectedWorld.assets;
     const charSprites = this.selectedCharacter.sprites;
     this.load.image('bg', worldAssets.forest);
@@ -496,6 +503,7 @@ export class WorldScene extends Phaser.Scene {
       this.scale.off(Phaser.Scale.Events.RESIZE, onResize);
       this.finalBoard?.destroy();
     });
+    this.onWorldReady?.();
   }
   syncQuestionHud(force = false) {
     if (!this.questionHud) return;
