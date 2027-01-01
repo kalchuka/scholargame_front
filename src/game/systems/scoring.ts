@@ -27,12 +27,12 @@ export function recordMistake(this: WorldScene, id: string, question: string, ex
 
 export function flyCoinToHud(this: WorldScene, x = this.p.x, y = this.p.y - 40) {
   const camera = this.cameras.main;
-  const startX = x - camera.scrollX;
-  const startY = y - camera.scrollY;
+  const startX = (x - camera.worldView.x) * camera.zoom;
+  const startY = (y - camera.worldView.y) * camera.zoom;
   const targetX = this.scoreHud.x + this.scoreCoin.x;
   const targetY = this.scoreHud.y + this.scoreCoin.y;
-  const coin = this.add.image(startX, startY, 'gold-coin')
-    .setDisplaySize(32, 32).setScrollFactor(0).setDepth(5);
+  const coin = this.add.image(startX, startY, 'gold-coin').setDisplaySize(32, 32);
+  this.hudCanvas.add(coin);
   const baseScale = coin.scaleX;
   // Fast spin + flight straight to the coin icon on the points plaque.
   this.tweens.addCounter({

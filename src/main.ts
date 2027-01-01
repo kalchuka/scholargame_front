@@ -75,6 +75,7 @@ function exitToMenu() {
 }
 
 async function launchWorld(payload: LaunchPayload) {
+  requestMobileFullscreen();
   showLoading(payload.worldId, payload.characterId);
   const pool = await loadLevelQuestions(payload.subjectId, payload.level, getLanguage());
   const sampledQuestions = pickQuestionsForRun(payload.subjectId, payload.level, pool, payload.questionCount);
@@ -116,6 +117,33 @@ const tryLockLandscape = () => {
   orientation?.lock?.('landscape').catch(() => {});
 };
 
+const requestMobileFullscreen = () => {
+  if (!isMobileDevice()) return;
+  const doc = document as Document & {
+    webkitFullscreenElement?: Element | null;
+  };
+  const root = document.documentElement as HTMLElement & {
+    webkitRequestFullscreen?: () => Promise<void> | void;
+  };
+  const isFullscreen = Boolean(document.fullscreenElement || doc.webkitFullscreenElement);
+  if (!isFullscreen) {
+    try {
+      const req = root.requestFullscreen
+        ? root.requestFullscreen({ navigationUI: 'hide' })
+        : root.webkitRequestFullscreen?.();
+      if (req && typeof (req as Promise<void>).then === 'function') {
+        (req as Promise<void>).then(() => tryLockLandscape()).catch(() => tryLockLandscape());
+      } else {
+        tryLockLandscape();
+      }
+    } catch {
+      tryLockLandscape();
+    }
+  } else {
+    tryLockLandscape();
+  }
+};
+
 const syncOrientationAndSize = () => {
   const portraitOnMobile = isMobileDevice() && window.innerHeight > window.innerWidth;
   rotateOverlay?.classList.toggle('visible', portraitOnMobile);
@@ -139,5 +167,8 @@ const syncOrientationAndSize = () => {
 
 window.addEventListener('resize', syncOrientationAndSize);
 window.addEventListener('orientationchange', () => setTimeout(syncOrientationAndSize, 150));
-window.addEventListener('pointerdown', tryLockLandscape, { passive: true });
+document.addEventListener('fullscreenchange', () => setTimeout(syncOrientationAndSize, 80));
+window.addEventListener('pointerdown', requestMobileFullscreen, { passive: true });
+window.addEventListener('touchstart', requestMobileFullscreen, { passive: true });
+requestMobileFullscreen();
 syncOrientationAndSize();

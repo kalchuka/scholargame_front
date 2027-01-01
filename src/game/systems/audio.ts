@@ -1,6 +1,7 @@
 import { style } from '../ui/style';
 import { t } from '../i18n';
 import { createCityMusic } from '../worlds/city/music';
+import { createJungleMusic } from '../worlds/jungle/music';
 import type { WorldScene } from '../scenes/WorldScene';
 
 export function createAudioControls(this: WorldScene) {
@@ -20,30 +21,26 @@ export function createAudioControls(this: WorldScene) {
     : undefined;
   this.carrySound = carrySound;
 
-  // Stream jungle music/ambience for Emerald Jungle, or synthesize the upbeat city groove for Metro City!
+  // Synthesize world-specific music (woodland adventure harp/flute for Jungle, Lo-Fi Jazz-Funk for Metro City)
+  // and stream gentle woodland bird ambience underneath Emerald Jungle.
   const worldAssets = this.selectedWorld.assets;
   const isCity = this.selectedWorld.id === 'city';
-  const cityMusic = isCity ? createCityMusic(this) : undefined;
-  this.cityMusic = cityMusic;
+  const worldMusic = isCity ? createCityMusic(this) : createJungleMusic(this);
+  this.cityMusic = worldMusic;
 
   if (!isCity) {
-    const makeTrack = (url: string, volume: number) => {
-      const el = new Audio(url);
-      el.loop = true;
-      el.volume = volume;
-      el.muted = this.sound.mute;
-      el.preload = 'auto';
-      return el;
-    };
-    const music = makeTrack(worldAssets.forestMusic, 0.12);
-    const ambience = makeTrack(worldAssets.forestAmbience, 0.06);
-    this.streamedTracks = [music, ambience];
+    const ambience = new Audio(worldAssets.forestAmbience);
+    ambience.loop = true;
+    ambience.volume = 0.055;
+    ambience.muted = this.sound.mute;
+    ambience.preload = 'auto';
+    this.streamedTracks = [ambience];
   } else {
     this.streamedTracks = [];
   }
 
   const startTracks = () => {
-    cityMusic?.start();
+    worldMusic.start();
     for (const track of this.streamedTracks) {
       if (track.paused) void track.play().catch(() => {});
     }
@@ -56,7 +53,7 @@ export function createAudioControls(this: WorldScene) {
   this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
     window.removeEventListener('pointerdown', unlock);
     window.removeEventListener('keydown', unlock);
-    cityMusic?.stop();
+    worldMusic.stop();
     this.cityMusic = undefined;
     for (const track of this.streamedTracks) {
       track.pause();

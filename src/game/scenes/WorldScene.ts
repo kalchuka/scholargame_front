@@ -11,6 +11,7 @@ import { createFinalBoard } from '../ui/finalBoard';
 import type { FinalBoardController } from '../ui/finalBoard';
 import { questionHeader, createQuestion, createBrickQuestion, createBugQuestion, burrowPuff } from '../activities/questions';
 import { createObstacles, hitLogs, createVines } from '../worlds/jungle/obstacles';
+import { createJungleWildlife } from '../worlds/jungle/wildlife';
 import { createCityObstacles } from '../worlds/city/obstacles';
 import { createCityStreetLife } from '../worlds/city/streetLife';
 import { createSorting, findNearbyFood, pickFood, dropFood, updateSorting } from '../activities/sorting';
@@ -71,6 +72,8 @@ export class WorldScene extends Phaser.Scene {
   onRestartRun?: () => void;
   menuButton?: Phaser.GameObjects.Text;
   soundButton!: Phaser.GameObjects.Text;
+  hudRoot!: Phaser.GameObjects.Container;
+  hudCanvas!: Phaser.GameObjects.Container;
   scorePlaque!: Phaser.GameObjects.Image;
   scorePointsText!: Phaser.GameObjects.Text;
   scoreText!: Phaser.GameObjects.Text;
@@ -141,6 +144,7 @@ export class WorldScene extends Phaser.Scene {
   createBugQuestion = createBugQuestion;
   burrowPuff = burrowPuff;
   createObstacles = createObstacles;
+  createJungleWildlife = createJungleWildlife;
   createCityObstacles = createCityObstacles;
   createCityStreetLife = createCityStreetLife;
   hitLogs = hitLogs;
@@ -525,8 +529,18 @@ export class WorldScene extends Phaser.Scene {
     (this.p.body as Phaser.Physics.Arcade.Body).setSize(30 / scale, 66 / scale)
       .setOffset((this.p.width - 30 / scale) / 2, this.p.height - footPadding - 66 / scale).setGravityY(C.gravity)
       .setMaxVelocityX(C.speed).setDragX(C.drag);
+    const mobileZoom = this.isMobile ? (this.selectedWorld.id === 'city' ? 1.32 : 1.22) : 1;
+    this.cameras.main.setZoom(mobileZoom);
     this.cameras.main.setBounds(0, 0, worldWidth, 540).startFollow(this.p);
+    if (this.isMobile) this.cameras.main.setFollowOffset(0, 46);
+    // Screen-space HUD root counter-scaled by 1/zoom so HUD & touch controls stay exact 1:1 on mobile while the world zooms in!
+    this.hudCanvas = this.add.container(-this.scale.width / 2, -270);
+    this.hudRoot = this.add.container(this.scale.width / 2, 270, [this.hudCanvas])
+      .setScrollFactor(0).setDepth(4).setScale(1 / mobileZoom);
+    vignette.setScrollFactor(1).setDepth(0);
+    this.hudCanvas.add(vignette);
     if (isJungle) {
+      this.createJungleWildlife();
       this.createObstacles();
     } else {
       this.createCityStreetLife();
@@ -557,8 +571,7 @@ export class WorldScene extends Phaser.Scene {
     this.scorePointsText = this.add.text(0, 0, '', { ...style(14, '#3b2412') }).setOrigin(0, 0.5);
     this.scoreCoin = this.add.image(0, 0, 'gold-coin').setDisplaySize(22, 22);
     this.scoreText = this.add.text(0, 0, '', { ...style(14, '#3b2412') }).setOrigin(0, 0.5);
-    this.scoreHud = this.add.container(760, 32, [this.scoreGlow, this.scorePlaque, this.scorePointsText, this.scoreCoin, this.scoreText])
-      .setScrollFactor(0).setDepth(3.5);
+    this.scoreHud = this.add.container(760, 32, [this.scoreGlow, this.scorePlaque, this.scorePointsText, this.scoreCoin, this.scoreText]);
     // Fixed top-left Question HUD matching the carved wooden points plaque; auto-sizes for generous bottom padding.
     this.questionPlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(590, 108);
     this.questionHudTitle = this.add.text(0, -14, '', {
@@ -568,21 +581,25 @@ export class WorldScene extends Phaser.Scene {
       ...style(13, '#6b4726'), wordWrap: { width: 500 }, align: 'center'
     }).setOrigin(0.5);
     this.questionHud = this.add.container(306, 62, [this.questionPlaque, this.questionHudTitle, this.questionHudHint])
-      .setScrollFactor(0).setDepth(3.5).setVisible(false);
+      .setVisible(false);
     this.questionHudFeedback = this.add.text(306, 132, '', {
       ...style(16, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 12, y: 5 },
       wordWrap: { width: 530 }, align: 'center'
-    }).setOrigin(0.5).setScrollFactor(0).setDepth(3.5).setVisible(false);
+    }).setOrigin(0.5).setVisible(false);
+    this.hudCanvas.add([this.scoreHud, this.questionHud, this.questionHudFeedback]);
     this.finalBoard = createFinalBoard(this, this.endSection);
     this.updateResult();
     this.syncQuestionHud(true);
     this.keys = this.input.keyboard!.addKeys('LEFT,RIGHT,UP,SPACE,A,S,D');
     this.keys.M = this.input.keyboard!.addKey(Phaser.Input.Keyboard.KeyCodes.M);
     this.createAudioControls();
+    this.soundButton.setScrollFactor(1);
+    this.hudCanvas.add(this.soundButton);
     this.menuButton = this.add.text(this.scale.width - 16, 106, `☰ ${t('mainMenu')}`, {
       ...style(13, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 }
-    }).setOrigin(1, 0.5).setScrollFactor(0).setDepth(5)
+    }).setOrigin(1, 0.5)
       .setInteractive({ useHandCursor: true }).on('pointerup', () => this.exitToMenu());
+    this.hudCanvas.add(this.menuButton);
     if (this.input.manager.pointers.length < 4) this.input.addPointer(4 - this.input.manager.pointers.length);
     const rightPadOffsets: Record<(typeof this.pads)[number]['k'], number> = { drop: 172, s: 258, a: 172, j: 82 };
     const padViews: { pad: (typeof this.pads)[number]; rightOffset: number; objects: Phaser.GameObjects.Components.Transform[] }[] = [];
@@ -590,10 +607,11 @@ export class WorldScene extends Phaser.Scene {
     if (this.sys.game.device.input.touch) {
       // Large round analog knob for comfortable thumb control on mobile.
       const baseX = 112, baseY = 452, radius = 70;
-      this.add.circle(baseX, baseY, radius, 0xfff4d6, 0.35).setStrokeStyle(5, INK, 0.8).setScrollFactor(0).setDepth(3);
-      this.add.text(baseX - 48, baseY, '◀', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55).setScrollFactor(0).setDepth(3);
-      this.add.text(baseX + 48, baseY, '▶', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55).setScrollFactor(0).setDepth(3);
-      const knob = this.add.circle(baseX, baseY, 36, 0xfff4d6, 0.92).setStrokeStyle(5, INK).setScrollFactor(0).setDepth(3.1);
+      const stickBase = this.add.circle(baseX, baseY, radius, 0xfff4d6, 0.35).setStrokeStyle(5, INK, 0.8);
+      const stickL = this.add.text(baseX - 48, baseY, '◀', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55);
+      const stickR = this.add.text(baseX + 48, baseY, '▶', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55);
+      const knob = this.add.circle(baseX, baseY, 36, 0xfff4d6, 0.92).setStrokeStyle(5, INK);
+      this.hudCanvas.add([stickBase, stickL, stickR, knob]);
       this.stick = { baseX, baseY, radius: radius - 16, pointerId: null, valueX: 0, knob };
 
       this.pads.forEach(b => {
@@ -602,19 +620,24 @@ export class WorldScene extends Phaser.Scene {
           const circle = this.add.circle(0, 0, 36, 0xfff4d6, 0.78).setStrokeStyle(4, INK);
           const text = this.add.text(0, 0, t('btnPick'), style(15)).setOrigin(0.5);
           this.dropButtonLabel = text;
-          this.dropButton = this.add.container(b.x, b.y, [circle, text]).setScrollFactor(0).setDepth(3).setVisible(false);
+          this.dropButton = this.add.container(b.x, b.y, [circle, text]).setVisible(false);
+          this.hudCanvas.add(this.dropButton);
           padViews.push({ pad: b, rightOffset, objects: [this.dropButton] });
           return;
         }
-        const circle = this.add.circle(b.x, b.y, 40, 0xfff4d6, 0.78).setStrokeStyle(4, INK).setScrollFactor(0).setDepth(3);
+        const circle = this.add.circle(b.x, b.y, 40, 0xfff4d6, 0.78).setStrokeStyle(4, INK);
         const label = this.add.text(b.x, b.y, { j: '▲', a: t('btnAttack'), s: t('btnDefend') }[b.k], style(b.k === 'j' ? 30 : 17))
-          .setOrigin(0.5).setScrollFactor(0).setDepth(3);
+          .setOrigin(0.5);
+        this.hudCanvas.add([circle, label]);
         padViews.push({ pad: b, rightOffset, objects: [circle, label] });
       });
     } else {
-      controlsHint = this.add.text(940, 520, t('controlsDesktop'), style(16, '#ffffff')).setOrigin(1).setScrollFactor(0).setDepth(3);
+      controlsHint = this.add.text(940, 520, t('controlsDesktop'), style(16, '#ffffff')).setOrigin(1);
+      this.hudCanvas.add(controlsHint);
     }
     const layoutHud = (width: number) => {
+      this.hudRoot.setPosition(width / 2, 270);
+      this.hudCanvas.setPosition(-width / 2, -270);
       vignette.setPosition(width / 2, 270).setDisplaySize(width, 540);
       this.updateResult();
       this.soundButton?.setPosition(width - 16, 76);
