@@ -25,13 +25,15 @@ import { createClaw } from '../worlds/city/activities/claw';
 import { createBasketball } from '../worlds/city/activities/basketball';
 import { createSkateboard } from '../worlds/city/activities/skateboard';
 import { createMural } from '../worlds/city/activities/mural';
+import { createFoodTruck } from '../worlds/city/activities/foodtruck';
+import { createAwningParkour } from '../worlds/city/activities/awning';
 import { createShield, updateShield } from '../activities/shield';
 import type { ShieldEncounter } from '../activities/shield';
 import { createGuardian } from '../activities/guardian';
 import { createAnswerTarget, hitSlashTargets } from '../activities/slash';
 import type { SlashTarget } from '../systems/slashTargets';
 import { recordMistake, reward, flyCoinToHud, completeActivity, updateResult } from '../systems/scoring';
-import { parseQuestionBank, createQuestionPlan, createCityQuestionPlan, countQuestions } from '../systems/questionPlan';
+import { parseQuestionBank, createQuestionPlan, createCityQuestionPlan, countQuestions, dedupeQuestions } from '../systems/questionPlan';
 import { bugBurrowPosition, BURROW_DEPTH } from '../systems/bugBurrows';
 import type { Activity, Question } from '../systems/questionPlan';
 import type { DifficultyLevel, SubjectId } from '../content/registry';
@@ -54,7 +56,9 @@ export class WorldScene extends Phaser.Scene {
   skateRollDist = 0;
   cityInteractMode: 'pick' | 'drop' | null = null;
   cityInteractPressed = false;
+  cityInteractHeld = false;
   cityShootHeld = false;
+  cityBackFacing = false;
   rewardGlow!: Phaser.GameObjects.Image;
   playerAura!: Phaser.GameObjects.Image;
   playerShadow!: Phaser.GameObjects.Image;
@@ -74,7 +78,8 @@ export class WorldScene extends Phaser.Scene {
   soundButton!: Phaser.GameObjects.Text;
   hudRoot!: Phaser.GameObjects.Container;
   hudCanvas!: Phaser.GameObjects.Container;
-  scorePlaque!: Phaser.GameObjects.Image;
+  scorePlaque?: Phaser.GameObjects.Image;
+  scorePillG?: Phaser.GameObjects.Graphics;
   scorePointsText!: Phaser.GameObjects.Text;
   scoreText!: Phaser.GameObjects.Text;
   scoreHud!: Phaser.GameObjects.Container;
@@ -85,7 +90,8 @@ export class WorldScene extends Phaser.Scene {
   runTimerStopped = false;
   lastTimerSec = -1;
   questionHud!: Phaser.GameObjects.Container;
-  questionPlaque!: Phaser.GameObjects.Image;
+  questionPillG!: Phaser.GameObjects.Graphics;
+  questionHudTag!: Phaser.GameObjects.Text;
   questionHudTitle!: Phaser.GameObjects.Text;
   questionHudHint!: Phaser.GameObjects.Text;
   questionHudFeedback!: Phaser.GameObjects.Text;
@@ -93,6 +99,7 @@ export class WorldScene extends Phaser.Scene {
   finalBoard?: FinalBoardController;
   sectionHeaders = new Map<number, { question: string; hint: string; feedback: string }>();
   activeSection = -1;
+  activeHudPreviewNext = false;
   endSection = 0;
   activityPlan: Activity[] = []; totalQuestions = 0;
   activityAnswers = new Set<string>();
@@ -134,9 +141,14 @@ export class WorldScene extends Phaser.Scene {
     { x: 878, y: 466, k: 'j' }
   ];
   stick?: {
-    baseX: number; baseY: number; radius: number;
+    restX: number; restY: number;
+    anchorX: number; anchorY: number;
     pointerId: number | null; valueX: number;
-    knob: Phaser.GameObjects.Arc;
+    container: Phaser.GameObjects.Container;
+    leftBg: Phaser.GameObjects.Graphics;
+    rightBg: Phaser.GameObjects.Graphics;
+    leftArrow: Phaser.GameObjects.Text;
+    rightArrow: Phaser.GameObjects.Text;
   };
   questionHeader = questionHeader;
   createQuestion = createQuestion;
@@ -163,6 +175,8 @@ export class WorldScene extends Phaser.Scene {
   createBasketball = createBasketball;
   createSkateboard = createSkateboard;
   createMural = createMural;
+  createFoodTruck = createFoodTruck;
+  createAwningParkour = createAwningParkour;
   createShield = createShield;
   updateShield = updateShield;
   createGuardian = createGuardian;
@@ -226,10 +240,12 @@ export class WorldScene extends Phaser.Scene {
   preload() {
     this.load.on('progress', (value: number) => this.onLoadProgress?.(value));
     const isJungle = this.selectedWorld.id === 'jungle';
-    this.floorY = isJungle ? C.floorY : 488;
-    const bank = this.selectedQuestions?.length
-      ? this.selectedQuestions
-      : parseQuestionBank(this.selectedWorld.questions);
+    this.floorY = isJungle ? C.floorY : 490;
+    const bank = dedupeQuestions(
+      this.selectedQuestions?.length
+        ? this.selectedQuestions
+        : parseQuestionBank(this.selectedWorld.questions)
+    );
     this.activityPlan = isJungle ? createQuestionPlan(bank) : createCityQuestionPlan(bank);
     if (isJungle) {
       // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) when available.
@@ -247,6 +263,17 @@ export class WorldScene extends Phaser.Scene {
         if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
           this.activityPlan.splice(bridgeIdx, 1);
           this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'bridge', question: picked.question });
+        }
+      }
+      // Ensure pinning stream/bridge never leaves two identical mechanics adjacent
+      for (let i = 1; i < this.activityPlan.length; i++) {
+        if (this.activityPlan[i].kind === this.activityPlan[i - 1].kind) {
+          const cur = this.activityPlan[i];
+          if (cur.kind !== 'guardian' && cur.kind !== 'sorting' && cur.kind !== 'shield' && cur.question.type === 'multiple-choice') {
+            const alts = (['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'vines'] as const)
+              .filter(k => k !== this.activityPlan[i - 1].kind && k !== this.activityPlan[i + 1]?.kind);
+            if (alts.length) this.activityPlan[i] = { kind: alts[0], question: cur.question };
+          }
         }
       }
     }
@@ -343,10 +370,22 @@ export class WorldScene extends Phaser.Scene {
     if (kinds.has('basketball') && worldAssets.basketballHoop) {
       this.load.image('basketball-hoop', worldAssets.basketballHoop);
     }
+    if (kinds.has('mural') && charSprites.sprayHold) {
+      this.load.spritesheet('character-spray-hold', charSprites.sprayHold, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    }
+    if (kinds.has('mural') && charSprites.sprayBack) {
+      this.load.spritesheet('character-spray-back', charSprites.sprayBack, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    }
+    if (kinds.has('foodtruck') && charSprites.foodTake) {
+      this.load.spritesheet('character-food-take', charSprites.foodTake, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    }
+    if (kinds.has('awning') && charSprites.push) {
+      this.load.spritesheet('character-push', charSprites.push, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    }
   }
   create() {
     this.activityAnswers.clear(); this.mistakes.clear();
-    this.sectionHeaders.clear(); this.activeSection = -1;
+    this.sectionHeaders.clear(); this.activeSection = -1; this.activeHudPreviewNext = false;
     this.streak = this.bestStreak = this.coins = 0;
     this.runStartTime = this.time.now;
     this.runElapsedMs = 0;
@@ -358,8 +397,9 @@ export class WorldScene extends Phaser.Scene {
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
     this.coyote = this.buffer = 0; this.wasJump = this.wasAttack = this.wasDrop = false;
     this.lastRunFrame = null; this.lastDribbleFrame = null; this.footstepIndex = 0; this.skidding = false;
+    this.cityBackFacing = false;
     const isJungle = this.selectedWorld.id === 'jungle';
-    this.floorY = isJungle ? C.floorY : 488;
+    this.floorY = isJungle ? C.floorY : 490;
     this.endSection = this.activityPlan.length;
     const worldWidth = (this.endSection + 1) * 960;
     const bgKey = `bg-seamless-${this.selectedWorld.id}`;
@@ -388,25 +428,27 @@ export class WorldScene extends Phaser.Scene {
     }
     this.isMobile = this.sys.game.device.input.touch || window.innerWidth <= 900;
     this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, bgKey).setDepth(-10);
-    if (!this.textures.exists('forest-sunbeams')) {
-      const texture = this.textures.createCanvas('forest-sunbeams', 960, 540);
-      if (!texture) throw new Error('Could not create the sunbeams texture');
-      const ctx = texture.getContext();
-      for (const [x, w, alpha] of [[150, 150, 0.14], [470, 190, 0.16], [790, 140, 0.12]] as const) {
-        const grad = ctx.createLinearGradient(x, 0, x + 150, 500);
-        grad.addColorStop(0, `rgba(255, 245, 200, ${alpha})`);
-        grad.addColorStop(0.65, `rgba(255, 245, 200, ${alpha * 0.45})`);
-        grad.addColorStop(1, 'rgba(255, 245, 200, 0)');
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.moveTo(x, 0); ctx.lineTo(x + w, 0);
-        ctx.lineTo(x + w + 170, 540); ctx.lineTo(x + 120, 540);
-        ctx.closePath(); ctx.fill();
+    if (isJungle) {
+      if (!this.textures.exists('forest-sunbeams')) {
+        const texture = this.textures.createCanvas('forest-sunbeams', 960, 540);
+        if (!texture) throw new Error('Could not create the sunbeams texture');
+        const ctx = texture.getContext();
+        for (const [x, w, alpha] of [[150, 150, 0.14], [470, 190, 0.16], [790, 140, 0.12]] as const) {
+          const grad = ctx.createLinearGradient(x, 0, x + 150, 500);
+          grad.addColorStop(0, `rgba(255, 245, 200, ${alpha})`);
+          grad.addColorStop(0.65, `rgba(255, 245, 200, ${alpha * 0.45})`);
+          grad.addColorStop(1, 'rgba(255, 245, 200, 0)');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.moveTo(x, 0); ctx.lineTo(x + w, 0);
+          ctx.lineTo(x + w + 170, 540); ctx.lineTo(x + 120, 540);
+          ctx.closePath(); ctx.fill();
+        }
+        texture.refresh();
       }
-      texture.refresh();
+      this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'forest-sunbeams')
+        .setBlendMode(Phaser.BlendModes.ADD).setDepth(-8);
     }
-    this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'forest-sunbeams')
-      .setBlendMode(Phaser.BlendModes.ADD).setDepth(-8);
     if (!this.textures.exists('contact-shadow')) {
       const texture = this.textures.createCanvas('contact-shadow', 96, 28);
       if (!texture) throw new Error('Could not create the contact shadow texture');
@@ -496,6 +538,7 @@ export class WorldScene extends Phaser.Scene {
     this.skateRollDist = 0;
     this.cityInteractMode = null;
     this.cityInteractPressed = false;
+    this.cityInteractHeld = false;
     this.cityShootHeld = false;
     if (this.textures.exists('character-dribble')) {
       if (!this.anims.exists('character-dribble')) {
@@ -508,6 +551,48 @@ export class WorldScene extends Phaser.Scene {
         .setScale(scale).setDepth(2).setVisible(false);
     } else {
       this.dribbleSprite = undefined;
+    }
+    if (this.textures.exists('character-spray-hold') && !this.anims.exists('character-spray-walk')) {
+      this.anims.create({
+        key: 'character-spray-walk',
+        frames: [1, 2, 3, 2].map(frame => ({ key: 'character-spray-hold', frame })),
+        frameRate: 8,
+        repeat: -1
+      });
+    }
+    if (this.textures.exists('character-spray-back') && !this.anims.exists('character-spray-back')) {
+      this.anims.create({
+        key: 'character-spray-back',
+        frames: [0, 1, 2, 3, 2, 1].map(frame => ({ key: 'character-spray-back', frame })),
+        frameRate: 9,
+        repeat: -1
+      });
+    }
+    if (this.textures.exists('character-food-take')) {
+      if (!this.anims.exists('character-food-turn')) {
+        this.anims.create({
+          key: 'character-food-turn',
+          frames: [0, 1].map(frame => ({ key: 'character-food-take', frame })),
+          frameRate: 10,
+          repeat: 0
+        });
+      }
+      if (!this.anims.exists('character-food-grab')) {
+        this.anims.create({
+          key: 'character-food-grab',
+          frames: [1, 2, 3].map(frame => ({ key: 'character-food-take', frame })),
+          frameRate: 9,
+          repeat: 0
+        });
+      }
+    }
+    if (this.textures.exists('character-push') && !this.anims.exists('character-push')) {
+      this.anims.create({
+        key: 'character-push',
+        frames: [0, 1, 2, 3].map(frame => ({ key: 'character-push', frame })),
+        frameRate: 9,
+        repeat: -1
+      });
     }
     const syncCharacterPositions = () => {
       this.carryingSprite.setPosition(this.p.x, this.p.y);
@@ -529,10 +614,10 @@ export class WorldScene extends Phaser.Scene {
     (this.p.body as Phaser.Physics.Arcade.Body).setSize(30 / scale, 66 / scale)
       .setOffset((this.p.width - 30 / scale) / 2, this.p.height - footPadding - 66 / scale).setGravityY(C.gravity)
       .setMaxVelocityX(C.speed).setDragX(C.drag);
-    const mobileZoom = this.isMobile ? (this.selectedWorld.id === 'city' ? 1.32 : 1.22) : 1;
+    const mobileZoom = this.isMobile ? (this.selectedWorld.id === 'city' ? 1.42 : 1.36) : 1;
     this.cameras.main.setZoom(mobileZoom);
     this.cameras.main.setBounds(0, 0, worldWidth, 540).startFollow(this.p);
-    if (this.isMobile) this.cameras.main.setFollowOffset(0, 46);
+    if (this.isMobile) this.cameras.main.setFollowOffset(0, 36);
     // Screen-space HUD root counter-scaled by 1/zoom so HUD & touch controls stay exact 1:1 on mobile while the world zooms in!
     this.hudCanvas = this.add.container(-this.scale.width / 2, -270);
     this.hudRoot = this.add.container(this.scale.width / 2, 270, [this.hudCanvas])
@@ -560,6 +645,8 @@ export class WorldScene extends Phaser.Scene {
         case 'basketball': this.createBasketball(activity.question, index); break;
         case 'skateboard': this.createSkateboard(activity.question, index); break;
         case 'mural': this.createMural(activity.question, index); break;
+        case 'foodtruck': this.createFoodTruck(activity.question, index); break;
+        case 'awning': this.createAwningParkour(activity.question, index); break;
         case 'guardian': this.createGuardian(activity.questions, index); break;
         case 'shield': this.createShield(activity.question, index); break;
         case 'sorting': this.createSorting(activity.question, index); break;
@@ -567,24 +654,58 @@ export class WorldScene extends Phaser.Scene {
     });
     this.scoreGlow = this.add.image(0, 0, 'reward-glow')
       .setDisplaySize(400, 110).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0);
-    this.scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(380, 62);
-    this.scorePointsText = this.add.text(0, 0, '', { ...style(14, '#3b2412') }).setOrigin(0, 0.5);
-    this.scoreCoin = this.add.image(0, 0, 'gold-coin').setDisplaySize(22, 22);
-    this.scoreText = this.add.text(0, 0, '', { ...style(14, '#3b2412') }).setOrigin(0, 0.5);
-    this.scoreHud = this.add.container(760, 32, [this.scoreGlow, this.scorePlaque, this.scorePointsText, this.scoreCoin, this.scoreText]);
-    // Fixed top-left Question HUD matching the carved wooden points plaque; auto-sizes for generous bottom padding.
-    this.questionPlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(590, 108);
-    this.questionHudTitle = this.add.text(0, -14, '', {
-      ...style(19, '#3b2412'), wordWrap: { width: 510 }, align: 'center'
+    if (isJungle) {
+      this.scorePlaque = this.add.image(0, 0, 'hud-score-panel').setDisplaySize(380, 62);
+      this.scorePillG = undefined;
+    } else {
+      this.scorePlaque = undefined;
+      this.scorePillG = this.add.graphics();
+    }
+    const scoreTextStyle = isJungle
+      ? { ...style(14, '#3b2412') }
+      : { fontFamily: 'system-ui, -apple-system, sans-serif', fontSize: '13px', fontStyle: 'bold', color: '#ffffff' };
+    this.scorePointsText = this.add.text(0, 0, '', scoreTextStyle).setOrigin(0, 0.5);
+    this.scoreCoin = this.add.image(0, 0, 'gold-coin').setDisplaySize(20, 20);
+    this.scoreText = this.add.text(0, 0, '', scoreTextStyle).setOrigin(0, 0.5);
+    const scoreBg = this.scorePlaque ?? this.scorePillG!;
+    this.scoreHud = this.add.container(760, isJungle ? 32 : 30, [this.scoreGlow, scoreBg, this.scorePointsText, this.scoreCoin, this.scoreText]);
+    // Sleek, auto-fitting translucent world-blended Question Pill so the sky, trees & skyline breathe behind it.
+    this.questionPillG = this.add.graphics();
+    this.questionHudTag = this.add.text(0, 0, 'CURRENT', {
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      fontSize: '10px',
+      fontStyle: 'bold',
+      color: '#ffffff',
+      backgroundColor: '#2d7a47',
+      padding: { x: 8, y: 2 }
     }).setOrigin(0.5);
-    this.questionHudHint = this.add.text(0, 18, '', {
-      ...style(13, '#6b4726'), wordWrap: { width: 500 }, align: 'center'
+    this.questionHudTitle = this.add.text(0, 0, '', {
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      fontSize: '17px',
+      fontStyle: 'bold',
+      color: isJungle ? '#24361c' : '#ffffff',
+      wordWrap: { width: 470 },
+      align: 'center'
     }).setOrigin(0.5);
-    this.questionHud = this.add.container(306, 62, [this.questionPlaque, this.questionHudTitle, this.questionHudHint])
+    this.questionHudHint = this.add.text(0, 0, '', {
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      fontSize: '12px',
+      fontStyle: 'italic',
+      color: isJungle ? '#4d613f' : '#cfe3f5',
+      wordWrap: { width: 460 },
+      align: 'center'
+    }).setOrigin(0.5);
+    this.questionHud = this.add.container(290, 50, [this.questionPillG, this.questionHudTag, this.questionHudTitle, this.questionHudHint])
       .setVisible(false);
-    this.questionHudFeedback = this.add.text(306, 132, '', {
-      ...style(16, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 12, y: 5 },
-      wordWrap: { width: 530 }, align: 'center'
+    this.questionHudFeedback = this.add.text(290, 118, '', {
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      fontSize: '14px',
+      fontStyle: 'bold',
+      color: isJungle ? '#24361c' : '#ffffff',
+      backgroundColor: isJungle ? 'rgba(255, 249, 232, 0.88)' : 'rgba(22, 34, 48, 0.86)',
+      padding: { x: 12, y: 5 },
+      wordWrap: { width: 480 },
+      align: 'center'
     }).setOrigin(0.5).setVisible(false);
     this.hudCanvas.add([this.scoreHud, this.questionHud, this.questionHudFeedback]);
     this.finalBoard = createFinalBoard(this, this.endSection);
@@ -594,10 +715,28 @@ export class WorldScene extends Phaser.Scene {
     this.keys.M = this.input.keyboard!.addKey(Phaser.Input.Keyboard.KeyCodes.M);
     this.createAudioControls();
     this.soundButton.setScrollFactor(1);
+    if (!isJungle) {
+      this.soundButton.setStyle({
+        fontFamily: 'system-ui, -apple-system, sans-serif',
+        fontSize: '12px',
+        fontStyle: 'bold',
+        color: '#ffffff',
+        backgroundColor: 'rgba(22, 34, 48, 0.78)',
+        padding: { x: 9, y: 4 }
+      });
+    }
     this.hudCanvas.add(this.soundButton);
-    this.menuButton = this.add.text(this.scale.width - 16, 106, `☰ ${t('mainMenu')}`, {
-      ...style(13, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 }
-    }).setOrigin(1, 0.5)
+    this.menuButton = this.add.text(this.scale.width - 16, 106, `☰ ${t('mainMenu')}`, isJungle
+      ? { ...style(13, '#3b2412'), backgroundColor: '#fff4d6', padding: { x: 8, y: 4 } }
+      : {
+          fontFamily: 'system-ui, -apple-system, sans-serif',
+          fontSize: '12px',
+          fontStyle: 'bold',
+          color: '#ffffff',
+          backgroundColor: 'rgba(22, 34, 48, 0.78)',
+          padding: { x: 9, y: 4 }
+        }
+    ).setOrigin(1, 0.5)
       .setInteractive({ useHandCursor: true }).on('pointerup', () => this.exitToMenu());
     this.hudCanvas.add(this.menuButton);
     if (this.input.manager.pointers.length < 4) this.input.addPointer(4 - this.input.manager.pointers.length);
@@ -605,14 +744,33 @@ export class WorldScene extends Phaser.Scene {
     const padViews: { pad: (typeof this.pads)[number]; rightOffset: number; objects: Phaser.GameObjects.Components.Transform[] }[] = [];
     let controlsHint: Phaser.GameObjects.Text | undefined;
     if (this.sys.game.device.input.touch) {
-      // Large round analog knob for comfortable thumb control on mobile.
-      const baseX = 112, baseY = 452, radius = 70;
-      const stickBase = this.add.circle(baseX, baseY, radius, 0xfff4d6, 0.35).setStrokeStyle(5, INK, 0.8);
-      const stickL = this.add.text(baseX - 48, baseY, '◀', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55);
-      const stickR = this.add.text(baseX + 48, baseY, '▶', style(20, '#3b2412')).setOrigin(0.5).setAlpha(0.55);
-      const knob = this.add.circle(baseX, baseY, 36, 0xfff4d6, 0.92).setStrokeStyle(5, INK);
-      this.hudCanvas.add([stickBase, stickL, stickR, knob]);
-      this.stick = { baseX, baseY, radius: radius - 16, pointerId: null, valueX: 0, knob };
+      // Dynamic floating large split Left/Right pad: touch anywhere on the left half of the screen
+      // to anchor the split ◀ | ▶ pad right under your thumb (or tap either side directly at rest).
+      const restX = 136, restY = 456;
+      const halfW = 84, padH = 74;
+      const leftBg = this.add.graphics();
+      const rightBg = this.add.graphics();
+      const drawHalf = (g: Phaser.GameObjects.Graphics, isLeft: boolean, active: boolean) => {
+        g.clear();
+        const x = isLeft ? -halfW - 3 : 3;
+        g.fillStyle(active ? 0xf5c842 : 0xfff4d6, active ? 0.92 : 0.62)
+          .fillRoundedRect(x, -padH / 2, halfW, padH, isLeft ? { tl: 22, bl: 22, tr: 8, br: 8 } : { tl: 8, bl: 8, tr: 22, br: 22 });
+        g.lineStyle(4, INK, active ? 1 : 0.8)
+          .strokeRoundedRect(x, -padH / 2, halfW, padH, isLeft ? { tl: 22, bl: 22, tr: 8, br: 8 } : { tl: 8, bl: 8, tr: 22, br: 22 });
+      };
+      drawHalf(leftBg, true, false);
+      drawHalf(rightBg, false, false);
+      const leftArrow = this.add.text(-halfW / 2 - 3, 0, '◀', style(28, '#3b2412')).setOrigin(0.5);
+      const rightArrow = this.add.text(halfW / 2 + 3, 0, '▶', style(28, '#3b2412')).setOrigin(0.5);
+      const stickContainer = this.add.container(restX, restY, [leftBg, rightBg, leftArrow, rightArrow]).setAlpha(0.52);
+      this.hudCanvas.add(stickContainer);
+      this.stick = {
+        restX, restY,
+        anchorX: restX, anchorY: restY,
+        pointerId: null, valueX: 0,
+        container: stickContainer,
+        leftBg, rightBg, leftArrow, rightArrow
+      };
 
       this.pads.forEach(b => {
         const rightOffset = rightPadOffsets[b.k];
@@ -660,35 +818,95 @@ export class WorldScene extends Phaser.Scene {
     });
     this.onWorldReady?.();
   }
+  isSectionSolved(section: number): boolean {
+    const act = this.activityPlan[section];
+    if (!act) return false;
+    if (act.kind === 'guardian') return act.questions.every(q => this.activityAnswers.has(q.id));
+    if (act.kind === 'sorting' || (act.kind === 'basketball' && act.question.type === 'sorting')) {
+      return act.question.items.every(item => this.activityAnswers.has(`${act.question.id}/${item.id}`));
+    }
+    return this.activityAnswers.has(act.question.id);
+  }
   syncQuestionHud(force = false) {
     if (!this.questionHud) return;
-    const section = Math.floor(this.p.x / 960);
-    const changed = section !== this.activeSection;
-    if (!force && !changed) return;
-    this.activeSection = section;
-    const entry = this.sectionHeaders.get(section);
+    const rawSection = Math.floor(this.p.x / 960);
+    const localX = this.p.x - rawSection * 960;
+    // Hysteresis around the exit zone (enter at 580, exit below 540) so walking near the threshold never flickers!
+    const previewThreshold = this.activeHudPreviewNext && this.activeSection === rawSection + 1 ? 540 : 580;
+    const previewNext =
+      this.isSectionSolved(rawSection) &&
+      localX >= previewThreshold &&
+      this.sectionHeaders.has(rawSection + 1);
+    const targetSection = previewNext ? rawSection + 1 : rawSection;
+    const sectionChanged = targetSection !== this.activeSection;
+    const tagChanged = previewNext !== this.activeHudPreviewNext;
+    if (!force && !sectionChanged && !tagChanged) return;
+
+    this.activeSection = targetSection;
+    this.activeHudPreviewNext = previewNext;
+    const entry = this.sectionHeaders.get(targetSection);
     if (!entry) {
       this.questionHud.setVisible(false);
       this.questionHudFeedback.setVisible(false);
       return;
     }
+
+    // Always update the tag pill cleanly; if only the tag flipped from NEXT QUESTION -> CURRENT
+    // for the exact same question, skip redrawing & scale-popping the pill so there is ZERO flicker!
+    this.questionHudTag
+      .setText(previewNext ? 'NEXT QUESTION' : 'CURRENT')
+      .setBackgroundColor(previewNext ? '#1f76b5' : '#2d7a47');
+
+    if (!force && !sectionChanged) {
+      if (!previewNext && entry.feedback) this.questionHudFeedback.setText(entry.feedback).setVisible(true);
+      else this.questionHudFeedback.setVisible(false);
+      return;
+    }
+
     this.questionHud.setVisible(true);
     this.questionHudTitle.setText(entry.question);
     this.questionHudHint.setText(entry.hint).setVisible(!!entry.hint);
+
+    const isJungle = this.selectedWorld.id === 'jungle';
     const titleH = this.questionHudTitle.height;
     const hintH = entry.hint ? this.questionHudHint.height : 0;
-    const gap = hintH > 0 ? 6 : 0;
-    const totalTextH = titleH + gap + hintH;
-    // Extra top & bottom padding (24px each side) so wrapped instructions stay cleanly inside the wooden frame.
-    const plaqueH = Math.max(104, totalTextH + 48);
-    this.questionPlaque.setDisplaySize(590, plaqueH);
-    this.questionHudTitle.setY(-totalTextH / 2 + titleH / 2 - 2);
-    this.questionHudHint.setY(totalTextH / 2 - hintH / 2 - 2);
-    this.questionHud.setY(8 + plaqueH / 2);
-    this.questionHudFeedback.setY(8 + plaqueH + 18);
-    if (entry.feedback) this.questionHudFeedback.setText(entry.feedback).setVisible(true);
+    const tagH = 16;
+    const gap1 = 5;
+    const gap2 = hintH > 0 ? 4 : 0;
+    const contentH = tagH + gap1 + titleH + gap2 + hintH;
+    const maxTextW = Math.max(this.questionHudTitle.width, entry.hint ? this.questionHudHint.width : 0, 160);
+    const pillW = Math.max(250, Math.min(520, Math.ceil(maxTextW + 40)));
+    const pillH = Math.max(66, Math.ceil(contentH + 20));
+    const radius = 16;
+
+    // Draw sleek translucent world-blended frosted glass pill
+    this.questionPillG.clear();
+    // Soft ambient shadow halo
+    this.questionPillG.fillStyle(0x0b1218, isJungle ? 0.14 : 0.24)
+      .fillRoundedRect(-pillW / 2, -pillH / 2 + 3, pillW, pillH, radius);
+    // Frosted translucent backdrop
+    this.questionPillG.fillStyle(isJungle ? 0xfff9ea : 0x162230, isJungle ? 0.78 : 0.74)
+      .fillRoundedRect(-pillW / 2, -pillH / 2, pillW, pillH, radius);
+    // Subtle top sheen / NYC yellow accent bar
+    this.questionPillG.fillStyle(isJungle ? 0xffffff : 0xf5be18, isJungle ? 0.32 : 0.8)
+      .fillRoundedRect(-pillW / 2 + 16, -pillH / 2 + 1.5, pillW - 32, 2.5, 2);
+    // Crisp hairline border
+    this.questionPillG.lineStyle(1.6, isJungle ? 0x4e7a38 : 0xd8ecff, isJungle ? 0.52 : 0.34)
+      .strokeRoundedRect(-pillW / 2, -pillH / 2, pillW, pillH, radius);
+
+    // Vertically stack: compact CURRENT / NEXT QUESTION pill -> Question Title -> Subtle Hint
+    const topY = -contentH / 2;
+    this.questionHudTag.setPosition(0, topY + tagH / 2);
+    this.questionHudTitle.setPosition(0, topY + tagH + gap1 + titleH / 2);
+    this.questionHudHint.setPosition(0, topY + tagH + gap1 + titleH + gap2 + hintH / 2);
+
+    // Center neatly in the open sky left of the score plaque
+    const hudX = Math.max(pillW / 2 + 14, Math.min(300, (this.scale.width - 390) / 2 + 10));
+    this.questionHud.setPosition(hudX, 10 + pillH / 2);
+    this.questionHudFeedback.setPosition(hudX, 10 + pillH + 16);
+    if (!previewNext && entry.feedback) this.questionHudFeedback.setText(entry.feedback).setVisible(true);
     else this.questionHudFeedback.setVisible(false);
-    if (changed) {
+    if (sectionChanged) {
       this.tweens.killTweensOf(this.questionHud);
       this.questionHud.setScale(0.95);
       this.tweens.add({ targets: this.questionHud, scaleX: 1, scaleY: 1, duration: 180, ease: 'Back.easeOut' });

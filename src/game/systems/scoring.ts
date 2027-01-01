@@ -255,14 +255,31 @@ export function updateResult(this: WorldScene) {
   this.scorePointsText.setText(ptsStr);
   this.scoreText.setText(restStr);
 
-  // Dynamically position Points -> [coin icon] -> Coins | Streak | Time centered on the wooden plaque.
-  const coinW = 22;
+  // Dynamically position Points -> [coin icon] -> Coins | Streak | Time centered on the score HUD.
+  const coinW = 20;
   const gap = 6;
   const totalW = this.scorePointsText.width + gap + coinW + gap + this.scoreText.width;
-  const plaqueW = Math.max(360, totalW + 58);
-  this.scorePlaque.setDisplaySize(plaqueW, 62);
-  this.scoreGlow.setDisplaySize(plaqueW + 24, 110);
-  this.scoreHud.setX(this.scale.width - plaqueW / 2 - 12);
+  if (this.scorePlaque) {
+    const plaqueW = Math.max(360, totalW + 58);
+    this.scorePlaque.setDisplaySize(plaqueW, 62);
+    this.scoreGlow.setDisplaySize(plaqueW + 24, 110);
+    this.scoreHud.setX(this.scale.width - plaqueW / 2 - 12);
+  } else if (this.scorePillG) {
+    const pillW = Math.max(310, Math.ceil(totalW + 34));
+    const pillH = 40;
+    const radius = 14;
+    this.scorePillG.clear();
+    this.scorePillG.fillStyle(0x0b1218, 0.24)
+      .fillRoundedRect(-pillW / 2, -pillH / 2 + 3, pillW, pillH, radius);
+    this.scorePillG.fillStyle(0x162230, 0.78)
+      .fillRoundedRect(-pillW / 2, -pillH / 2, pillW, pillH, radius);
+    this.scorePillG.fillStyle(0xf5be18, 0.85)
+      .fillRoundedRect(-pillW / 2 + 14, -pillH / 2 + 1.5, pillW - 28, 2.5, 2);
+    this.scorePillG.lineStyle(1.6, 0xd8ecff, 0.34)
+      .strokeRoundedRect(-pillW / 2, -pillH / 2, pillW, pillH, radius);
+    this.scoreGlow.setDisplaySize(pillW + 24, 84);
+    this.scoreHud.setX(this.scale.width - pillW / 2 - 12);
+  }
 
   const startX = -totalW / 2;
   this.scorePointsText.setX(startX);

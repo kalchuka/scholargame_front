@@ -8,28 +8,57 @@ export function updatePlayer(this: WorldScene, dt: number) {
   if (this.burrowTrapped) return;
   const held = { j: false, a: false, s: false, drop: false };
   const activePointers = this.input.manager.pointers.filter(p => p.isDown);
-  // Update left-hand analog knob if present.
+  // Update floating left-half split Left/Right pad if present.
   let stickX = 0;
   if (this.stick) {
     const stick = this.stick;
+    const halfW = 84, padH = 74;
+    const drawHalf = (g: Phaser.GameObjects.Graphics, isLeft: boolean, active: boolean) => {
+      g.clear();
+      const x = isLeft ? -halfW - 3 : 3;
+      g.fillStyle(active ? 0xf5c842 : 0xfff4d6, active ? 0.94 : 0.62)
+        .fillRoundedRect(x, -padH / 2, halfW, padH, isLeft ? { tl: 22, bl: 22, tr: 8, br: 8 } : { tl: 8, bl: 8, tr: 22, br: 22 });
+      g.lineStyle(4, 0x3b2412, active ? 1 : 0.8)
+        .strokeRoundedRect(x, -padH / 2, halfW, padH, isLeft ? { tl: 22, bl: 22, tr: 8, br: 8 } : { tl: 8, bl: 8, tr: 22, br: 22 });
+    };
+
     let pointer = stick.pointerId !== null ? activePointers.find(p => p.id === stick.pointerId) : undefined;
     if (!pointer) {
-      pointer = activePointers.find(p => Phaser.Math.Distance.Between(p.x, p.y, stick.baseX, stick.baseY) <= stick.radius + 64);
-      stick.pointerId = pointer ? pointer.id : null;
+      // Touch anywhere on the left half of the screen (below the top Question HUD) to anchor the large split pad!
+      const leftZoneMaxX = this.scale.width * 0.48;
+      pointer = activePointers.find(p => p.x < leftZoneMaxX && p.y > 115);
+      if (pointer) {
+        stick.pointerId = pointer.id;
+        // If tapping directly on the resting split pad halves, keep rest anchor so instant tap-to-move works immediately!
+        const hitRestPad = Math.abs(pointer.x - stick.restX) <= halfW + 18 && Math.abs(pointer.y - stick.restY) <= padH / 2 + 24;
+        if (hitRestPad) {
+          stick.anchorX = stick.restX;
+          stick.anchorY = stick.restY;
+        } else {
+          stick.anchorX = Phaser.Math.Clamp(pointer.x, halfW + 12, leftZoneMaxX - halfW * 0.4);
+          stick.anchorY = Phaser.Math.Clamp(pointer.y, 170, 540 - padH / 2 - 14);
+        }
+        stick.container.setPosition(stick.anchorX, stick.anchorY).setAlpha(0.95);
+      } else {
+        stick.pointerId = null;
+      }
     }
+
+    const prevVal = stick.valueX;
     if (pointer) {
-      const dx = pointer.x - stick.baseX;
-      const dy = pointer.y - stick.baseY;
-      const dist = Math.hypot(dx, dy);
-      const clamped = Math.min(dist, stick.radius);
-      const angle = Math.atan2(dy, dx);
-      stick.knob.setPosition(stick.baseX + Math.cos(angle) * clamped, stick.baseY + Math.sin(angle) * clamped);
-      const rawX = Phaser.Math.Clamp(dx / (stick.radius * 0.65), -1, 1);
-      stick.valueX = Math.abs(rawX) < 0.16 ? 0 : rawX;
+      const dx = pointer.x - stick.anchorX;
+      // Crisp digital-feel split left/right with 14px center deadzone — zero analog jitter or speed wobble!
+      stick.valueX = dx < -14 ? -1 : dx > 14 ? 1 : 0;
     } else {
-      stick.pointerId = null;
       stick.valueX = 0;
-      stick.knob.setPosition(stick.baseX, stick.baseY);
+      stick.anchorX = stick.restX;
+      stick.anchorY = stick.restY;
+      stick.container.setPosition(stick.restX, stick.restY).setAlpha(0.52);
+    }
+
+    if (stick.valueX !== prevVal) {
+      drawHalf(stick.leftBg, true, stick.valueX < 0);
+      drawHalf(stick.rightBg, false, stick.valueX > 0);
     }
     stickX = stick.valueX;
   }
@@ -43,6 +72,7 @@ export function updatePlayer(this: WorldScene, dt: number) {
   const interact = held.drop || k.D.isDown;
   const pressedInteract = interact && !this.wasDrop;
   this.cityInteractPressed = pressedInteract;
+  this.cityInteractHeld = interact;
   this.cityShootHeld = held.a || k.A.isDown;
   if (pressedInteract) {
     if (this.carriedFood) this.dropFood();
@@ -100,10 +130,11 @@ export function updatePlayer(this: WorldScene, dt: number) {
       this.p.setVelocityX(0);
     }
     const baseSpeed = this.isMobile ? Math.round(C.speed * 1.35) : C.speed;
-    const baseAccel = this.isMobile ? Math.round(C.accel * 1.4) : C.accel;
+    const baseAccel = this.isMobile ? Math.round(C.accel * 1.55) : C.accel;
     const maxSpeed = this.skateRiding ? Math.round(baseSpeed * 1.28) : baseSpeed;
     const accel = this.skateRiding ? Math.round(baseAccel * 0.72) : baseAccel;
-    b.setDragX(this.skateRiding ? Math.round(C.drag * 0.22) : C.drag);
+    const normalDrag = this.isMobile ? Math.round(C.drag * 1.5) : C.drag;
+    b.setDragX(this.skateRiding ? Math.round(C.drag * 0.22) : normalDrag);
     this.p.setAccelerationX(moveX === 0 ? 0 : moveX * accel);
     b.setMaxVelocityX(Math.max(this.skateRiding ? 80 : 40, Math.abs(moveX) * maxSpeed));
   }
@@ -161,8 +192,9 @@ export function updatePlayer(this: WorldScene, dt: number) {
   }
   this.wasJump = jump;
   const airborne = !ground || b.velocity.y < -1;
+  const skidThreshold = this.isMobile ? C.speed * 1.05 : C.speed * 0.6;
   const skid = !knockedBack && ground && b.velocity.y >= 0 && left !== right &&
-    (left ? b.velocity.x : -b.velocity.x) > C.speed * 0.6;
+    (left ? b.velocity.x : -b.velocity.x) > skidThreshold;
   if (skid && !this.skidding) this.playSkid();
   this.skidding = skid;
   const attacking = this.p.anims.isPlaying && this.p.anims.currentAnim?.key === 'character-attack';
@@ -208,11 +240,12 @@ export function updatePlayer(this: WorldScene, dt: number) {
   const activeKey = this.p.anims.isPlaying ? this.p.anims.currentAnim?.key : undefined;
   const activeFrame = Number(this.p.anims.currentFrame?.textureFrame ?? 0);
   const holdingBallVisual = (this.basketballHolding || this.basketballDribbling) && !!this.dribbleSprite && !carrying && !defending && !attacking;
-  this.p.setVisible(!carrying && !defending && !holdingBallVisual);
-  this.carryingSprite.setVisible(carrying && !defending && !holdingBallVisual).setFlipX(this.p.flipX).setAngle(lean);
-  this.defendingSprite.setVisible(defending && !holdingBallVisual).setFlipX(this.p.flipX).setAngle(lean);
+  const hideForBack = this.cityBackFacing && !defending && !carrying;
+  this.p.setVisible(!carrying && !defending && !holdingBallVisual && !hideForBack);
+  this.carryingSprite.setVisible(carrying && !defending && !holdingBallVisual && !hideForBack).setFlipX(this.p.flipX).setAngle(lean);
+  this.defendingSprite.setVisible(defending && !holdingBallVisual && !hideForBack).setFlipX(this.p.flipX).setAngle(lean);
   if (this.dribbleSprite) {
-    this.dribbleSprite.setVisible(holdingBallVisual).setFlipX(this.p.flipX).setAngle(lean);
+    this.dribbleSprite.setVisible(holdingBallVisual && !hideForBack).setFlipX(this.p.flipX).setAngle(lean);
     if (holdingBallVisual) {
       const runningWithBall = (Math.abs(b.velocity.x) > 18 || airborne) && this.anims.exists('character-dribble-run');
       this.dribbleSprite.play(runningWithBall ? 'character-dribble-run' : 'character-dribble', true);

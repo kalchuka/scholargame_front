@@ -2,7 +2,14 @@ import { knight } from './knight/character';
 import { cityboy } from './cityboy/character';
 import type { UiStrings } from '../../i18n';
 
-export type CharacterSprites = typeof knight & { dribble?: string; dribbleRun?: string };
+export type CharacterSprites = typeof knight & {
+  dribble?: string;
+  dribbleRun?: string;
+  sprayHold?: string;
+  sprayBack?: string;
+  foodTake?: string;
+  push?: string;
+};
 
 export type CharacterDef = {
   id: string;

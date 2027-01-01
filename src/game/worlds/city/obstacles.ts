@@ -96,7 +96,9 @@ export function createCityObstacles(this: WorldScene) {
 
   for (let i = 0; i < count; i++) {
     if (!selected.has(i)) continue;
-    const bx = (i + 1) * 960 - 16;
+    // Leave generous usable pushing space in front of any Awning section's pushable wooden crate!
+    const nextIsAwning = this.activityPlan[i + 1]?.kind === 'awning';
+    const bx = nextIsAwning ? (i + 1) * 960 - 125 : (i + 1) * 960 - 16;
     const pattern = Phaser.Math.Between(0, 2);
     if (pattern === 0) {
       // Shipping crate pyramid spanning the road + foreground traffic cones

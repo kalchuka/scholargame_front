@@ -71,19 +71,26 @@ export function mountAppPages(onLaunchWorld: (payload: LaunchPayload) => Promise
     </div>`;
 
   const renderWorlds = () => `
-    <div class="screen">
-      <div class="topline">${backLink('setup')}${languagePicker()}</div>
-      <div class="heading">
-        <h1>${esc(t('selectWorldTitle'))}</h1>
-        <p>${esc(t('selectWorldSubtitle'))}</p>
+    <div class="screen worlds-screen">
+      <div class="worlds-overlay-top">
+        <div class="topline">${backLink('setup')}${languagePicker()}</div>
+        <div class="heading worlds-heading">
+          <h1>${esc(t('selectWorldTitle'))}</h1>
+          <p>${esc(t('selectWorldSubtitle'))}</p>
+        </div>
       </div>
-      <div class="shelf">
-        ${WORLDS.map(w => `
-          <button type="button" class="pinned" data-world="${w.id}">
-            <div class="frame"><div class="picture" style="background-image:url('${w.previewImage}')"></div></div>
-            <div class="caption">
-              <strong>${esc(t(w.nameKey))}</strong>
-              <span>${esc(t(w.descKey))}</span>
+      <div class="world-strip">
+        ${WORLDS.map((w, idx) => `
+          <button type="button" class="world-blade" data-world="${w.id}" style="--i:${idx}">
+            <div class="world-blade-inner">
+              <div class="world-blade-bg" style="background-image:url('${w.previewImage}')"></div>
+              <div class="world-blade-vignette"></div>
+              <div class="world-blade-copy">
+                <span class="world-blade-num">0${idx + 1}</span>
+                <strong>${esc(t(w.nameKey))}</strong>
+                <span>${esc(t(w.descKey))}</span>
+                <em class="world-blade-cta">${esc(t('playWorld'))} ${isRtl() ? '←' : '→'}</em>
+              </div>
             </div>
           </button>`).join('')}
       </div>

@@ -225,7 +225,7 @@
   color: var(--ink-soft);
 }
 
-/* ---------- Pinned picture cards (worlds & characters) ---------- */
+/* ---------- Pinned picture cards (characters) ---------- */
 .shelf {
   flex: 1;
   display: flex;
@@ -233,6 +233,187 @@
   align-items: center;
   justify-content: center;
   gap: clamp(18px, 4vw, 48px);
+}
+
+/* ---------- Full-height slanted world blades ---------- */
+.worlds-screen {
+  position: relative;
+  height: 100dvh;
+  min-height: 100dvh;
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+
+.worlds-overlay-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  padding: clamp(10px, 2.6vh, 22px) clamp(16px, 4vw, 40px) clamp(14px, 3vh, 28px);
+  background: linear-gradient(180deg, rgba(234, 220, 188, 0.94) 0%, rgba(234, 220, 188, 0.72) 62%, rgba(234, 220, 188, 0) 100%);
+  pointer-events: none;
+}
+.worlds-overlay-top .topline {
+  pointer-events: auto;
+}
+.worlds-heading {
+  margin-top: clamp(2px, 0.8vh, 8px);
+  text-shadow: 0 2px 10px rgba(234, 220, 188, 0.95);
+}
+
+.world-strip {
+  flex: 1;
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 24px);
+  padding: 0 clamp(28px, 6vw, 84px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+.world-strip::-webkit-scrollbar { display: none; }
+
+.world-blade {
+  --slant: -10deg;
+  position: relative;
+  flex: 0 0 clamp(220px, 34vw, 420px);
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: #1b222a;
+  cursor: pointer;
+  overflow: hidden;
+  transform: skewX(var(--slant));
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 244, 214, 0.82),
+    0 12px 32px rgba(26, 16, 8, 0.42);
+  opacity: 0;
+  animation: blade-enter .48s cubic-bezier(.22, 1, .36, 1) forwards;
+  animation-delay: calc(var(--i, 0) * 130ms);
+  transition:
+    flex-basis .28s cubic-bezier(.22, 1, .36, 1),
+    box-shadow .24s ease,
+    filter .24s ease;
+}
+
+.world-blade:hover,
+.world-blade:focus-visible {
+  flex-basis: clamp(255px, 39vw, 480px);
+  box-shadow:
+    inset 0 0 0 4px #ffe169,
+    0 18px 42px rgba(20, 12, 6, 0.55);
+  z-index: 3;
+  outline: none;
+}
+
+@keyframes blade-enter {
+  from {
+    opacity: 0;
+    transform: skewX(var(--slant)) translateY(28px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: skewX(var(--slant)) translateY(0) scale(1);
+  }
+}
+
+.world-blade-inner {
+  position: absolute;
+  inset: 0 -22%;
+  transform: skewX(calc(var(--slant) * -1));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.world-blade-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 58%;
+  transition: transform .42s cubic-bezier(.22, 1, .36, 1), filter .28s ease;
+  filter: saturate(1.04) brightness(0.94);
+}
+.world-blade:hover .world-blade-bg,
+.world-blade:focus-visible .world-blade-bg {
+  transform: scale(1.06);
+  filter: saturate(1.14) brightness(1.04);
+}
+
+.world-blade-vignette {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 14, 8, 0.14) 0%,
+    rgba(20, 14, 8, 0.04) 44%,
+    rgba(16, 11, 7, 0.62) 74%,
+    rgba(12, 8, 5, 0.9) 100%
+  );
+  pointer-events: none;
+}
+
+.world-blade-copy {
+  position: relative;
+  z-index: 2;
+  padding: clamp(18px, 3.6vh, 36px) clamp(26%, 28%, 30%) clamp(20px, 4.2vh, 40px);
+  text-align: center;
+  color: #fff7e4;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.72);
+}
+
+.world-blade-num {
+  display: inline-block;
+  font-size: clamp(11px, 1.3vw, 13px);
+  letter-spacing: .24em;
+  font-weight: 700;
+  color: #ffe169;
+  margin-bottom: 4px;
+}
+
+.world-blade-copy strong {
+  display: block;
+  font-size: clamp(20px, 3vw, 32px);
+  line-height: 1.08;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.world-blade-copy span {
+  display: block;
+  margin-top: 6px;
+  font-size: clamp(12px, 1.45vw, 14.5px);
+  line-height: 1.35;
+  font-style: italic;
+  color: rgba(255, 244, 218, 0.9);
+}
+
+.world-blade-cta {
+  display: inline-block;
+  margin-top: clamp(10px, 1.8vh, 16px);
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-style: normal;
+  font-weight: 700;
+  font-size: clamp(11px, 1.3vw, 13px);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #2b1d12;
+  background: #ffe169;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  transition: transform .18s ease, background-color .18s ease;
+}
+.world-blade:hover .world-blade-cta,
+.world-blade:focus-visible .world-blade-cta {
+  background: #fff2a6;
+  transform: translateY(-2px);
 }
 
 .pinned {

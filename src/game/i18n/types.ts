@@ -87,6 +87,8 @@ export type UiStrings = {
   hintBasketball: string;
   hintSkateboard: string;
   hintMural: string;
+  hintFoodTruck: string;
+  hintAwning: string;
   vinesTitle: string;
   carryingItem: string;
   droppedItem: string;

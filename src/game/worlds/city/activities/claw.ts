@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { style } from '../../../ui/style';
 import { t } from '../../../i18n';
+import { createActionSpot } from '../cues';
 import type { ChoiceQuestion } from '../../../systems/questionPlan';
 import type { WorldScene } from '../../../scenes/WorldScene';
 
@@ -324,9 +325,9 @@ export function createClaw(this: WorldScene, question: ChoiceQuestion, index: nu
   const msg = this.questionHeader(question.question, index, t('hintClaw'));
   const explanation = question.answers.find(a => a.correct)!.message;
 
-  // Positioned pushed up on the far sidewalk/curb (floorY - 32) behind the road, NOT in the center of the road!
+  // Positioned cleanly near the back of the interlocking-tile walkway behind the player
   const machineX = offset + 520;
-  const baseY = this.floorY - 32;
+  const baseY = this.floorY - 40;
   const railY = baseY + RAIL_Y_OFFSET;
   const capsuleRestY = baseY + FLOOR_Y_OFFSET;
   const minClawX = machineX - CABINET_W / 2 + 46;
@@ -339,6 +340,9 @@ export function createClaw(this: WorldScene, question: ChoiceQuestion, index: nu
     .setOrigin(0.5, 1)
     .setDisplaySize(CABINET_W, CABINET_H)
     .setDepth(0.65);
+
+  // Pulsing glowing ground circle on the road directly in front of the claw machine
+  const clawSpot = createActionSpot(this, machineX, this.floorY + 3, 0xf5be18, 44, 11);
 
   // Backlit LED marquee header (changes color on win/miss)
   const marqueeBg = this.add.graphics().setDepth(0.7);
@@ -427,11 +431,26 @@ export function createClaw(this: WorldScene, question: ChoiceQuestion, index: nu
   glassFront.lineStyle(5, 0xffffff, 0.11);
   glassFront.lineBetween(left + CABINET_W - 76, top + 64, left + CABINET_W - 30, top + 128);
 
+  let state: 'gliding' | 'dropping' | 'solved' = 'gliding';
+  let glideDir = 1;
+  let wasTrigger = false;
+
+  const aimGuideG = this.add.graphics().setDepth(0.84);
   const redrawCable = () => {
     trolley.setX(clawHead.x);
     cableG.clear();
     cableG.lineStyle(3.5, 0x182028).lineBetween(clawHead.x, railY + 7, clawHead.x, clawHead.y - 9);
     cableG.lineStyle(1.5, 0x9eb0bf).lineBetween(clawHead.x - 0.5, railY + 7, clawHead.x - 0.5, clawHead.y - 9);
+
+    // Subtle precision alignment guide beam inside the glass while gliding
+    aimGuideG.clear();
+    if (state === 'gliding') {
+      const aligned = capsules.some(c => Math.abs(c.x - clawHead.x) <= 18);
+      aimGuideG.lineStyle(aligned ? 2 : 1.2, aligned ? 0xffe46b : 0xb8e4ff, aligned ? 0.65 : 0.24);
+      for (let gy = clawHead.y + 18; gy < capsuleRestY - 12; gy += 10) {
+        aimGuideG.lineBetween(clawHead.x, gy, clawHead.x, Math.min(gy + 5, capsuleRestY - 12));
+      }
+    }
   };
   redrawCable();
 
@@ -443,10 +462,6 @@ export function createClaw(this: WorldScene, question: ChoiceQuestion, index: nu
   // Tapping directly on the claw machine also drops the claw (great for mobile & mouse!)
   const tapZone = this.add.zone(machineX, baseY - CABINET_H / 2, CABINET_W, CABINET_H)
     .setInteractive({ useHandCursor: true }).setDepth(1.15);
-
-  let state: 'gliding' | 'dropping' | 'solved' = 'gliding';
-  let glideDir = 1;
-  let wasTrigger = false;
 
   const triggerDrop = () => {
     if (state !== 'gliding') return;
@@ -463,7 +478,16 @@ export function createClaw(this: WorldScene, question: ChoiceQuestion, index: nu
       ease: 'Quad.easeIn',
       onUpdate: redrawCable,
       onComplete: () => {
-        const caught = capsules.find(c => Math.abs(c.x - clawHead.x) < 38);
+        // Precise claw drop: prongs must align directly over a capsule's crown (<= 18px)
+        let caught: (typeof capsules)[number] | undefined;
+        let bestDist = 18;
+        for (const c of capsules) {
+          const dist = Math.abs(c.x - clawHead.x);
+          if (dist <= bestDist) {
+            bestDist = dist;
+            caught = c;
+          }
+        }
         drawClaw(0.15);
         this.tone(caught ? 520 : 240, 0);
 
@@ -484,6 +508,7 @@ export function createClaw(this: WorldScene, question: ChoiceQuestion, index: nu
 
         if (caught.correct) {
           state = 'solved';
+          clawSpot.setVisible(false);
           this.completeActivity(question.id);
           drawMarquee(0x36c759);
           msg.setText(`${t('correctPrefix')} ${caught.message}`).setVisible(true);

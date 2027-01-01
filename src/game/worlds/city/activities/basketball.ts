@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { style } from '../../../ui/style';
 import { t } from '../../../i18n';
+import { createActionSpot } from '../cues';
 import type { ChoiceQuestion, SortingQuestion } from '../../../systems/questionPlan';
 import type { WorldScene } from '../../../scenes/WorldScene';
 
@@ -26,27 +27,38 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
   const shooterX = offset + 300;
   const shootY = this.floorY - 46;
 
-  // Painted street-court free-throw line & half-circle mark on the asphalt
+  // Painted street-court free-throw line + pulsing glowing action circle showing where to stand and shoot
   const courtG = this.add.graphics().setDepth(0.45);
   courtG.lineStyle(4, 0xfff4d6, 0.85);
   courtG.lineBetween(shooterX - 24, this.floorY + 3, shooterX + 24, this.floorY + 3);
-  courtG.fillStyle(0xf2b705, 0.35).fillEllipse(shooterX, this.floorY + 3, 56, 12);
+  const shootSpot = createActionSpot(this, shooterX, this.floorY + 3, 0xf5be18, 40, 11);
 
   // Build 2 or 3 street basketball hoops tightly framed within [offset + 475 .. offset + 715]
   const hoopData = isSorting
     ? question.categories.map(cat => ({ label: cat, correct: false, message: '', category: cat }))
     : question.answers.map(a => ({ label: a.label, correct: a.correct, message: a.message, category: '' }));
 
-  const hoopLayouts = hoopData.length === 2
-    ? [
-        { x: offset + 505, y: this.floorY - 142, idealPower: 0.36 },
-        { x: offset + 685, y: this.floorY - 214, idealPower: 0.78 }
-      ]
-    : [
-        { x: offset + 475, y: this.floorY - 122, idealPower: 0.28 },
-        { x: offset + 595, y: this.floorY - 180, idealPower: 0.58 },
-        { x: offset + 715, y: this.floorY - 236, idealPower: 0.88 }
-      ];
+  const hoopLayouts = this.isMobile
+    ? (hoopData.length === 2
+        ? [
+            { x: offset + 465, y: this.floorY - 150, idealPower: 0.36 },
+            { x: offset + 605, y: this.floorY - 166, idealPower: 0.78 }
+          ]
+        : [
+            { x: offset + 430, y: this.floorY - 146, idealPower: 0.28 },
+            { x: offset + 538, y: this.floorY - 158, idealPower: 0.58 },
+            { x: offset + 646, y: this.floorY - 170, idealPower: 0.88 }
+          ])
+    : (hoopData.length === 2
+        ? [
+            { x: offset + 510, y: this.floorY - 194, idealPower: 0.36 },
+            { x: offset + 685, y: this.floorY - 216, idealPower: 0.78 }
+          ]
+        : [
+            { x: offset + 465, y: this.floorY - 186, idealPower: 0.28 },
+            { x: offset + 597, y: this.floorY - 204, idealPower: 0.58 },
+            { x: offset + 729, y: this.floorY - 222, idealPower: 0.88 }
+          ]);
 
   const hoops: {
     x: number;
@@ -59,10 +71,11 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
     hoopSprite: Phaser.GameObjects.Image;
   }[] = [];
 
+  const signW = this.isMobile ? 98 : 116;
   const drawSign = (g: Phaser.GameObjects.Graphics, fill: number, border: number) => {
     g.clear();
-    g.fillStyle(fill).fillRoundedRect(-58, -19, 116, 38, 6);
-    g.lineStyle(2.5, border).strokeRoundedRect(-58, -19, 116, 38, 6);
+    g.fillStyle(fill).fillRoundedRect(-signW / 2, -19, signW, 38, 6);
+    g.lineStyle(2.5, border).strokeRoundedRect(-signW / 2, -19, signW, 38, 6);
   };
 
   // Hoop sprite dimensions (237x240 native): scaled so rim opening (~38px) is commensurate with the basketball (~21-26px)
@@ -80,11 +93,11 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
     const spriteTop = rimY - HOOP_H * RIM_NORM_Y;
     const poleX = spriteLeft + HOOP_W * POLE_NORM_X;
     const poleTopY = spriteTop + HOOP_H - 6;
-    // Plant the hoop's base behind the road on the far sidewalk curb (y = floorY - 30) so it never sits in front of the player
-    const poleBottomY = this.floorY - 30;
+    // Plant the hoop's steel pole right in the center of the interlocking-tile walkway behind the player
+    const poleBottomY = this.floorY;
     const poleW = 6.5;
 
-    // Shaded metallic steel support pole extending smoothly from the gooseneck stub down to a bolted curb base
+    // Shaded metallic steel support pole extending smoothly from the gooseneck stub down to a bolted base
     const poleG = this.add.graphics().setDepth(0.55);
     if (poleBottomY > poleTopY) {
       poleG.fillStyle(0x4c5864).fillRect(poleX - poleW / 2, poleTopY, poleW, poleBottomY - poleTopY);
@@ -92,8 +105,8 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
       poleG.fillStyle(0x28323c, 0.65).fillRect(poleX + poleW / 2 - 2, poleTopY, 2, poleBottomY - poleTopY);
       poleG.lineStyle(1.5, 0x1b232c).strokeRect(poleX - poleW / 2, poleTopY, poleW, poleBottomY - poleTopY);
     }
-    // Far-curb ground shadow + bolted steel base flange
-    poleG.fillStyle(0x0c1118, 0.32).fillEllipse(poleX, poleBottomY + 2, 26, 7);
+    // Walkway ground shadow + bolted steel base flange
+    poleG.fillStyle(0x0c1118, 0.34).fillEllipse(poleX, poleBottomY + 2, 26, 7);
     poleG.fillStyle(0x3a4652).fillRoundedRect(poleX - 9, poleBottomY - 4, 18, 6, 2);
     poleG.lineStyle(1.5, 0x1b232c).strokeRoundedRect(poleX - 9, poleBottomY - 4, 18, 6, 2);
 
@@ -103,14 +116,18 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
       .setDisplaySize(HOOP_W, HOOP_H)
       .setDepth(0.75);
 
-    // Answer signboard cleanly mounted above the top of the backboard
+    // Answer signboard cleanly bolted above the center of the backboard
+    const signCenterX = spriteLeft + HOOP_W * 0.56;
+    const signCenterY = spriteTop - 10;
+    poleG.fillStyle(0x3a4652).fillRect(signCenterX - 18, signCenterY + 14, 4, 14);
+    poleG.fillStyle(0x3a4652).fillRect(signCenterX + 14, signCenterY + 14, 4, 14);
     const boardBg = this.add.graphics();
     drawSign(boardBg, 0xfff4d6, 0x1b232c);
     const label = this.add.text(0, 0, entry.label, {
-      ...style(13, '#1b232c'), wordWrap: { width: 106 }, align: 'center'
+      ...style(this.isMobile ? 12 : 13, '#1b232c'), wordWrap: { width: signW - 10 }, align: 'center'
     }).setOrigin(0.5);
-    const hit = this.add.zone(0, 26, 124, 102).setInteractive({ useHandCursor: true });
-    this.add.container(spriteLeft + HOOP_W * 0.52, spriteTop - 20, [boardBg, label, hit]).setDepth(0.95);
+    const hit = this.add.zone(0, 26, signW + 8, 102).setInteractive({ useHandCursor: true });
+    this.add.container(signCenterX, signCenterY, [boardBg, label, hit]).setDepth(0.95);
 
     hit.on('pointerup', () => {
       if (!activeBall || state !== 'ready' || solved) return;
@@ -192,11 +209,11 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
 
   // Map normalized power [0..1] to target landing point along the hoop arc
   const shotTarget = (p: number) => {
-    const minX = offset + 405;
-    const maxX = offset + 760;
+    const minX = this.isMobile ? offset + 375 : offset + 395;
+    const maxX = this.isMobile ? offset + 680 : offset + 770;
     const tx = Phaser.Math.Linear(minX, maxX, p);
-    const ty = Phaser.Math.Linear(this.floorY - 90, this.floorY - 255, p);
-    const peakY = Math.min(shootY, ty) - (86 + p * 64);
+    const ty = Phaser.Math.Linear(this.floorY - (this.isMobile ? 136 : 194), this.floorY - (this.isMobile ? 176 : 238), p);
+    const peakY = Math.min(shootY, ty) - (this.isMobile ? 46 + p * 26 : 54 + p * 34);
     return { tx, ty, peakY };
   };
 
@@ -245,6 +262,7 @@ export function createBasketball(this: WorldScene, question: ChoiceQuestion | So
 
   const finishCourt = () => {
     solved = true;
+    shootSpot.setVisible(false);
   };
 
   const fireBall = (shotPower: number) => {

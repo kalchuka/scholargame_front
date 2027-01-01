@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { style } from '../../../ui/style';
 import { t } from '../../../i18n';
+import { createActionSpot, createPickupArrow } from '../cues';
 import type { ChoiceQuestion } from '../../../systems/questionPlan';
 import type { WorldScene } from '../../../scenes/WorldScene';
 
@@ -448,10 +449,12 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
     .setDepth(0.82);
 
   // Weathered steel street utility poles & braided steel suspension cable supporting the overhead signboards
-  const leftPoleX = offset + 432;
-  const rightPoleX = offset + 798;
-  const wireTopY = this.floorY - 294;
-  const poleBaseY = this.floorY - 30; // Planted cleanly on the far sidewalk curb behind the road
+  const bannerW = this.isMobile ? 104 : 124;
+  const bannerH = this.isMobile ? 52 : 56;
+  const leftPoleX = this.isMobile ? offset + 382 : offset + 404;
+  const rightPoleX = this.isMobile ? offset + 726 : offset + 816;
+  const wireTopY = this.isMobile ? 228 : 172;
+  const poleBaseY = this.floorY - 12; // Planted in the center of the interlocking-tile walkway behind the player
 
   const polesG = this.add.graphics().setDepth(0.54);
   for (const px of [leftPoleX, rightPoleX]) {
@@ -471,7 +474,7 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
   // Double-braided sagging steel suspension cable with specular wire sheen
   const wirePath = new Phaser.Curves.QuadraticBezier(
     new Phaser.Math.Vector2(leftPoleX, wireTopY),
-    new Phaser.Math.Vector2((leftPoleX + rightPoleX) / 2, wireTopY + 18),
+    new Phaser.Math.Vector2((leftPoleX + rightPoleX) / 2, wireTopY + 10),
     new Phaser.Math.Vector2(rightPoleX, wireTopY)
   );
   polesG.lineStyle(3.2, 0x182028);
@@ -479,17 +482,28 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
   polesG.lineStyle(1.2, 0x8fa1b2);
   wirePath.draw(polesG, 28);
 
-  // 2 or 3 realistic aluminum-framed overhead neon street signboards staggered across the launch arc
-  const bannerLayouts = question.answers.length === 2
-    ? [
-        { x: offset + 528, y: this.floorY - 150, idealPower: 0.36, idleKey: 'skate-banner-0' },
-        { x: offset + 704, y: this.floorY - 210, idealPower: 0.80, idleKey: 'skate-banner-1' }
-      ]
-    : [
-        { x: offset + 488, y: this.floorY - 134, idealPower: 0.28, idleKey: 'skate-banner-0' },
-        { x: offset + 612, y: this.floorY - 186, idealPower: 0.58, idleKey: 'skate-banner-1' },
-        { x: offset + 736, y: this.floorY - 234, idealPower: 0.88, idleKey: 'skate-banner-2' }
-      ];
+  // 2 or 3 realistic aluminum-framed overhead neon street signboards hung high above the street in a rising jump arc
+  const bannerLayouts = this.isMobile
+    ? (question.answers.length === 2
+        ? [
+            { x: offset + 486, y: this.floorY - 178, idealPower: 0.36, idleKey: 'skate-banner-0' },
+            { x: offset + 622, y: this.floorY - 200, idealPower: 0.80, idleKey: 'skate-banner-1' }
+          ]
+        : [
+            { x: offset + 440, y: this.floorY - 172, idealPower: 0.28, idleKey: 'skate-banner-0' },
+            { x: offset + 554, y: this.floorY - 190, idealPower: 0.58, idleKey: 'skate-banner-1' },
+            { x: offset + 668, y: this.floorY - 208, idealPower: 0.88, idleKey: 'skate-banner-2' }
+          ])
+    : (question.answers.length === 2
+        ? [
+            { x: offset + 522, y: this.floorY - 226, idealPower: 0.36, idleKey: 'skate-banner-0' },
+            { x: offset + 698, y: this.floorY - 252, idealPower: 0.80, idleKey: 'skate-banner-1' }
+          ]
+        : [
+            { x: offset + 474, y: this.floorY - 216, idealPower: 0.28, idleKey: 'skate-banner-0' },
+            { x: offset + 610, y: this.floorY - 236, idealPower: 0.58, idleKey: 'skate-banner-1' },
+            { x: offset + 746, y: this.floorY - 256, idealPower: 0.88, idleKey: 'skate-banner-2' }
+          ]);
 
   const banners: {
     x: number;
@@ -504,26 +518,26 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
 
   question.answers.forEach((answer, i) => {
     const pos = bannerLayouts[i];
-    const tWire = Phaser.Math.Clamp((pos.x - leftPoleX) / (rightPoleX - leftPoleX), 0, 1);
-    const wirePt = wirePath.getPoint(tWire);
 
-    // Braided steel hanger cables + turnbuckle clamps from overhead wire to signboard shackles
+    // Braided steel hanger cables + turnbuckle clamps sampled accurately at each cable's exact X on the wire
     const hangG = this.add.graphics().setDepth(0.68);
-    const shackleOffsetX = BANNER_W / 2 - 22;
-    const shackleY = pos.y - BANNER_H / 2 + 5;
+    const shackleOffsetX = bannerW / 2 - 18;
+    const shackleY = pos.y - bannerH / 2 + 5;
     for (const sx of [pos.x - shackleOffsetX, pos.x + shackleOffsetX]) {
-      hangG.lineStyle(2.6, 0x1b232c).lineBetween(sx, wirePt.y, sx, shackleY);
-      hangG.lineStyle(1, 0x9aaab8).lineBetween(sx - 0.5, wirePt.y, sx - 0.5, shackleY);
+      const tCable = Phaser.Math.Clamp((sx - leftPoleX) / (rightPoleX - leftPoleX), 0, 1);
+      const cablePt = wirePath.getPoint(tCable);
+      hangG.lineStyle(2.6, 0x1b232c).lineBetween(sx, cablePt.y, sx, shackleY);
+      hangG.lineStyle(1, 0x9aaab8).lineBetween(sx - 0.5, cablePt.y, sx - 0.5, shackleY);
       // Small steel clamp on the overhead wire
-      hangG.fillStyle(0x6b7c8c).fillRect(sx - 3, wirePt.y - 3, 6, 6);
-      hangG.lineStyle(1.2, 0x151c24).strokeRect(sx - 3, wirePt.y - 3, 6, 6);
+      hangG.fillStyle(0x6b7c8c).fillRect(sx - 3, cablePt.y - 3, 6, 6);
+      hangG.lineStyle(1.2, 0x151c24).strokeRect(sx - 3, cablePt.y - 3, 6, 6);
     }
 
-    const boardImg = this.add.image(0, 0, pos.idleKey).setDisplaySize(BANNER_W, BANNER_H);
-    const label = this.add.text(0, 6, answer.label, {
-      ...style(13, '#ffffff'), wordWrap: { width: 112 }, align: 'center'
+    const boardImg = this.add.image(0, 0, pos.idleKey).setDisplaySize(bannerW, bannerH);
+    const label = this.add.text(0, 5, answer.label, {
+      ...style(this.isMobile ? 12 : 13, '#ffffff'), wordWrap: { width: bannerW - 18 }, align: 'center'
     }).setOrigin(0.5);
-    const hit = this.add.zone(0, 2, BANNER_W + 6, BANNER_H + 6).setInteractive({ useHandCursor: true });
+    const hit = this.add.zone(0, 2, bannerW + 6, bannerH + 6).setInteractive({ useHandCursor: true });
     const container = this.add.container(pos.x, pos.y, [boardImg, label, hit]).setDepth(0.92);
 
     hit.on('pointerup', () => {
@@ -543,12 +557,14 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
     });
   });
 
-  // Waiting realistic street skateboard on the asphalt run-up
+  // Waiting realistic street skateboard on the walkway run-up + glowing pickup arrow & ramp launch circle
   const boardShadow = this.add.ellipse(boardRestX, this.floorY + 3, 62, 10, 0x0c1118, 0.36).setDepth(1.42);
   const boardSprite = this.add.image(boardRestX, this.floorY - 9, 'skate-board')
     .setDisplaySize(64, 22)
-    .setDepth(1.92)
+    .setDepth(1.98)
     .setInteractive({ useHandCursor: true });
+  const boardArrow = createPickupArrow(this, boardRestX, this.floorY - 46, 0xffe14d);
+  const launchSpot = createActionSpot(this, rampX - 66, this.floorY + 3, 0x38d9f5, 42, 11);
 
   // Stunt launch power meter + dotted arc preview
   const arcDotsG = this.add.graphics().setDepth(1.1);
@@ -577,9 +593,11 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
   };
 
   const stuntTarget = (p: number) => {
-    const tx = Phaser.Math.Linear(offset + 435, offset + 780, p);
-    const ty = Phaser.Math.Linear(this.floorY - 102, this.floorY - 252, p);
-    const peakY = Math.min(rampLipY, ty) - (58 + p * 44);
+    const minX = this.isMobile ? offset + 396 : offset + 422;
+    const maxX = this.isMobile ? offset + 696 : offset + 784;
+    const tx = Phaser.Math.Linear(minX, maxX, p);
+    const ty = Phaser.Math.Linear(this.floorY - (this.isMobile ? 160 : 204), this.floorY - (this.isMobile ? 216 : 264), p);
+    const peakY = Math.min(rampLipY, ty) - (this.isMobile ? 32 + p * 20 : 40 + p * 26);
     return { tx, ty, peakY };
   };
 
@@ -618,14 +636,34 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
     }
   };
 
+  let deckLiftApplied = false;
+  let baseBodyOffsetY = 0;
+  const applyDeckLift = (active: boolean) => {
+    const body = this.p.body as Phaser.Physics.Arcade.Body;
+    if (active && !deckLiftApplied) {
+      baseBodyOffsetY = body.offset.y;
+      const liftWorldPx = this.isMobile ? 14 : 12;
+      body.setOffset(body.offset.x, baseBodyOffsetY + liftWorldPx / this.p.scaleY);
+      this.p.y -= liftWorldPx;
+      deckLiftApplied = true;
+    } else if (!active && deckLiftApplied) {
+      const liftWorldPx = this.isMobile ? 14 : 12;
+      body.setOffset(body.offset.x, baseBodyOffsetY);
+      this.p.y += liftWorldPx;
+      deckLiftApplied = false;
+    }
+  };
+
   const mountBoard = () => {
     if (riding || state === 'stunt') return;
     if (this.activeSkateboard) this.dismountSkateboard(this.p.x);
     if (this.basketballHolding) return;
     riding = true;
     this.skateRiding = true;
+    applyDeckLift(true);
     this.activeSkateboard = { dismount: dismountBoard };
     boardShadow.setVisible(false);
+    boardArrow.setVisible(false);
     this.tone(420, 0);
     this.tone(560, 0.05);
   };
@@ -635,6 +673,7 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
     riding = false;
     this.citySuppressAttack = false;
     this.skateRiding = false;
+    applyDeckLift(false);
     if (this.activeSkateboard?.dismount === dismountBoard) this.activeSkateboard = undefined;
     state = 'ready';
     power = 0;
@@ -646,6 +685,8 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
     const clampedX = Phaser.Math.Clamp(dropX, 40, maxWorldX);
     boardSprite.setPosition(clampedX, this.floorY - 9).setAngle(0).setVisible(true);
     boardShadow.setPosition(clampedX, this.floorY + 3).setVisible(true);
+    boardArrow.setAnchor(clampedX, this.floorY - 46);
+    boardArrow.setVisible(!solved);
   };
 
   boardSprite.on('pointerup', () => {
@@ -689,8 +730,8 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
         const bx = Phaser.Math.Linear(startX, rampLipX, u);
         const by = rampStartY - (rampStartY - rampLipY) * (u * u);
         const tilt = -u * 34;
-        this.p.setPosition(bx, by + playerOffsetY - 6).setAngle(tilt);
-        boardSprite.setPosition(bx, by - 5).setAngle(tilt);
+        this.p.setPosition(bx, by + playerOffsetY).setAngle(tilt);
+        boardSprite.setPosition(bx, by - 9).setAngle(tilt);
       },
       onComplete: () => {
         // Wheels leave the ramp lip — cut rolling sound immediately as skater goes airborne!
@@ -708,8 +749,8 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
             const u = tw.getValue() ?? 0;
             const pt = sampleArc(u, rampLipX, rampLipY, tx, ty, peakY);
             const spinAngle = -34 + u * 394;
-            this.p.setPosition(pt.x, pt.y + playerOffsetY - 6).setAngle(Phaser.Math.Linear(-22, 16, u));
-            boardSprite.setPosition(pt.x, pt.y - 4).setAngle(spinAngle);
+            this.p.setPosition(pt.x, pt.y + playerOffsetY).setAngle(Phaser.Math.Linear(-22, 16, u));
+            boardSprite.setPosition(pt.x, pt.y - 8).setAngle(spinAngle);
           },
           onComplete: () => {
             const landX = Phaser.Math.Clamp(tx + 44, offset + 410, offset + 805);
@@ -727,6 +768,8 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
 
               if (hitBanner.correct) {
                 solved = true;
+                launchSpot.setVisible(false);
+                boardArrow.setVisible(false);
                 this.completeActivity(question.id);
                 hitBanner.boardImg.setTexture('skate-banner-ok');
                 emitSparks(hitBanner.x, hitBanner.y, 0x52ff88, 16);
@@ -756,8 +799,8 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
                 const u = tw.getValue() ?? 0;
                 const lx = Phaser.Math.Linear(dropStartX, landX, u);
                 const ly = Phaser.Math.Linear(dropStartY, this.floorY, u * u);
-                this.p.setPosition(lx, ly + playerOffsetY - 6).setAngle(Phaser.Math.Linear(14, 0, u));
-                boardSprite.setPosition(lx, ly - 5).setAngle(0);
+                this.p.setPosition(lx, ly + playerOffsetY).setAngle(Phaser.Math.Linear(14, 0, u));
+                boardSprite.setPosition(lx, ly - 9).setAngle(0);
               },
               onComplete: () => {
                 this.playBallBounce(0.6); // crisp deck-landing clack
@@ -830,7 +873,7 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
 
     // Player is riding the skateboard continuously across Metro City!
     const body = this.p.body as Phaser.Physics.Arcade.Body;
-    boardSprite.setPosition(this.p.x, body.bottom - 7).setFlipX(this.p.flipX).setAngle(this.p.angle * 0.55);
+    boardSprite.setPosition(this.p.x, body.bottom - 9).setFlipX(this.p.flipX).setAngle(this.p.angle * 0.55);
 
     const nearRamp = !solved && this.p.x >= offset + 110 && this.p.x <= rampX + 20 && body.bottom >= this.floorY - 16;
     this.citySuppressAttack = nearRamp;
@@ -873,6 +916,7 @@ export function createSkateboard(this: WorldScene, question: ChoiceQuestion, ind
   this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
     this.skateRampRollSpeed = 0;
     if (riding) {
+      applyDeckLift(false);
       this.citySuppressAttack = false;
       this.skateRiding = false;
       if (this.activeSkateboard?.dismount === dismountBoard) this.activeSkateboard = undefined;

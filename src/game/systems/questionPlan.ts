@@ -7,7 +7,7 @@ export type SortingQuestion = {
 };
 export type Question = ChoiceQuestion | TrueFalseQuestion | SortingQuestion;
 export type Activity =
-  | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms' | 'mushrooms' | 'bridge' | 'stream' | 'vines' | 'claw' | 'skateboard' | 'mural'; question: ChoiceQuestion }
+  | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms' | 'mushrooms' | 'bridge' | 'stream' | 'vines' | 'claw' | 'skateboard' | 'mural' | 'foodtruck' | 'awning'; question: ChoiceQuestion }
   | { kind: 'basketball'; question: ChoiceQuestion | SortingQuestion }
   | { kind: 'guardian'; questions: ChoiceQuestion[] }
   | { kind: 'shield'; question: TrueFalseQuestion | ChoiceQuestion }
@@ -79,26 +79,63 @@ export function shuffle<T>(values: readonly T[], random: () => number = Math.ran
   return result;
 }
 
+function questionPromptKey(q: Question): string {
+  const raw = q.type === 'true-false' ? q.statement : q.question;
+  return raw.trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+/**
+ * Guarantees every question in a run is strictly unique by both ID and normalized prompt text.
+ */
+export function dedupeQuestions(questions: readonly Question[]): Question[] {
+  const seenIds = new Set<string>();
+  const seenPrompts = new Set<string>();
+  const unique: Question[] = [];
+  for (const q of questions) {
+    const promptKey = questionPromptKey(q);
+    if (seenIds.has(q.id) || seenPrompts.has(promptKey)) continue;
+    seenIds.add(q.id);
+    seenPrompts.add(promptKey);
+    unique.push(q);
+  }
+  return unique;
+}
+
 export function createQuestionPlan(questions: Question[], random: () => number = Math.random): Activity[] {
-  const remaining = shuffle(questions, random);
+  const remaining = shuffle(dedupeQuestions(questions), random);
+  const usedIds = new Set<string>();
   const result: Activity[] = [];
   const choiceKinds = ['bricks', 'ropes', 'bugs', 'platforms', 'mushrooms', 'bridge', 'stream', 'vines'] as const;
   const prepare = (question: ChoiceQuestion): ChoiceQuestion =>
     ({ ...question, answers: shuffle(question.answers, random) });
+
   while (remaining.length) {
-    const question = remaining.shift()!;
+    const lastKind = result[result.length - 1]?.kind ?? null;
+    // Avoid two consecutive sorting sections whenever a non-sorting question is available
+    let pickIdx = 0;
+    if (lastKind === 'sorting' && remaining[0].type === 'sorting') {
+      const altIdx = remaining.findIndex(q => q.type !== 'sorting');
+      if (altIdx !== -1) pickIdx = altIdx;
+    }
+    const [question] = remaining.splice(pickIdx, 1);
+    if (usedIds.has(question.id)) continue;
+    usedIds.add(question.id);
+
     if (question.type === 'sorting') {
       result.push({ kind: 'sorting', question: {
         ...question, categories: shuffle(question.categories, random), items: shuffle(question.items, random)
       } });
       continue;
     }
+
+    const allowedChoiceKinds = choiceKinds.filter(k => k !== lastKind);
     if (question.type === 'true-false') {
-      const kind = Math.floor(random() * (choiceKinds.length + 1));
-      if (kind === choiceKinds.length) {
+      const allowShield = lastKind !== 'shield';
+      const roll = Math.floor(random() * (allowedChoiceKinds.length + (allowShield ? 1 : 0)));
+      if (allowShield && roll === allowedChoiceKinds.length) {
         result.push({ kind: 'shield', question });
       } else {
-        result.push({ kind: choiceKinds[kind], question: prepare({
+        result.push({ kind: allowedChoiceKinds[roll], question: prepare({
           type: 'multiple-choice', id: question.id, question: `True or false? ${question.statement}`,
           answers: [
             { label: 'True', correct: question.truth, message: question.explanation },
@@ -108,40 +145,59 @@ export function createQuestionPlan(questions: Question[], random: () => number =
       }
       continue;
     }
+
     const otherChoices = remaining.filter((item): item is ChoiceQuestion =>
-      item.type === 'multiple-choice' && item.answers.length === 3);
-    const kind = Math.floor(random() * (question.answers.length === 3 && otherChoices.length >= 2 ? choiceKinds.length + 1 : choiceKinds.length));
-    if (kind === choiceKinds.length) {
+      !usedIds.has(item.id) && item.type === 'multiple-choice' && item.answers.length === 3);
+    const allowGuardian = lastKind !== 'guardian' && question.answers.length === 3 && otherChoices.length >= 2;
+    const roll = Math.floor(random() * (allowedChoiceKinds.length + (allowGuardian ? 1 : 0)));
+    if (allowGuardian && roll === allowedChoiceKinds.length) {
       const group = [question];
       for (let i = 0; i < 2; i++) {
-        const index = remaining.findIndex(item => item.type === 'multiple-choice' && item.answers.length === 3);
+        const index = remaining.findIndex(item => !usedIds.has(item.id) && item.type === 'multiple-choice' && item.answers.length === 3);
         const [next] = remaining.splice(index, 1);
         if (next.type !== 'multiple-choice') throw new Error('Guardian requires multiple-choice questions');
+        usedIds.add(next.id);
         group.push(next);
       }
       result.push({ kind: 'guardian', questions: group.map(prepare) });
     } else {
-      result.push({ kind: choiceKinds[kind], question: prepare(question) });
+      result.push({ kind: allowedChoiceKinds[roll], question: prepare(question) });
     }
   }
   return result;
 }
 
 export function createCityQuestionPlan(questions: Question[], random: () => number = Math.random): Activity[] {
-  const remaining = shuffle(questions, random);
+  const remaining = shuffle(dedupeQuestions(questions), random);
+  const usedIds = new Set<string>();
   const result: Activity[] = [];
-  const cityKinds = ['basketball', 'skateboard', 'mural', 'claw'] as const;
+  const cityKinds = ['basketball', 'foodtruck', 'awning', 'skateboard', 'mural', 'claw'] as const;
   const prepare = (question: ChoiceQuestion): ChoiceQuestion =>
     ({ ...question, answers: shuffle(question.answers, random) });
-  const pickKind = (idx: number): 'basketball' | 'skateboard' | 'mural' | 'claw' =>
-    idx < cityKinds.length ? cityKinds[idx] : cityKinds[Math.floor(random() * cityKinds.length)];
 
-  for (const question of remaining) {
+  const pickNonRepeatingKind = (idx: number, lastKind: Activity['kind'] | null): typeof cityKinds[number] => {
+    if (idx < cityKinds.length && cityKinds[idx] !== lastKind) return cityKinds[idx];
+    const pool = cityKinds.filter(k => k !== lastKind);
+    return pool[Math.floor(random() * pool.length)];
+  };
+
+  while (remaining.length) {
+    const lastKind = result[result.length - 1]?.kind ?? null;
+    // Sorting questions use 'basketball' in Metro City — avoid placing one right after another 'basketball' section
+    let pickIdx = 0;
+    if (lastKind === 'basketball' && remaining[0].type === 'sorting') {
+      const altIdx = remaining.findIndex(q => q.type !== 'sorting');
+      if (altIdx !== -1) pickIdx = altIdx;
+    }
+    const [question] = remaining.splice(pickIdx, 1);
+    if (usedIds.has(question.id)) continue;
+    usedIds.add(question.id);
+
     if (question.type === 'multiple-choice') {
-      result.push({ kind: pickKind(result.length), question: prepare(question) });
+      result.push({ kind: pickNonRepeatingKind(result.length, lastKind), question: prepare(question) });
     } else if (question.type === 'true-false') {
       result.push({
-        kind: pickKind(result.length),
+        kind: pickNonRepeatingKind(result.length, lastKind),
         question: prepare({
           type: 'multiple-choice',
           id: question.id,
@@ -153,7 +209,7 @@ export function createCityQuestionPlan(questions: Question[], random: () => numb
         })
       });
     } else if (question.type === 'sorting') {
-      // Sorting questions in Metro City spawn as multi-ball Basketball Sorting (labeled balls -> category hoops)!
+      // Sorting questions in Metro City spawn as multi-ball Basketball Sorting!
       result.push({
         kind: 'basketball',
         question: {

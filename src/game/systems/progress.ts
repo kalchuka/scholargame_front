@@ -1,4 +1,4 @@
-import { shuffle } from './questionPlan';
+import { dedupeQuestions, shuffle } from './questionPlan';
 import type { Question } from './questionPlan';
 import type { DifficultyLevel, SubjectId } from '../content/registry';
 
@@ -54,23 +54,25 @@ export function pickQuestionsForRun(
   pool: readonly Question[],
   count: number
 ): Question[] {
-  const target = Math.min(count, pool.length);
+  const uniquePool = dedupeQuestions(pool);
+  const target = Math.min(count, uniquePool.length);
   const rec = readStore()[keyOf(subjectId, level)];
   const seenSet = new Set(rec?.seen ?? []);
   const missedSet = new Set(rec?.missed ?? []);
 
-  const missed = shuffle(pool.filter(q => missedSet.has(q.id)));
-  const unseen = shuffle(pool.filter(q => !seenSet.has(q.id) && !missedSet.has(q.id)));
-  const seen = shuffle(pool.filter(q => seenSet.has(q.id) && !missedSet.has(q.id)));
+  const missed = shuffle(uniquePool.filter(q => missedSet.has(q.id)));
+  const unseen = shuffle(uniquePool.filter(q => !seenSet.has(q.id) && !missedSet.has(q.id)));
+  const seen = shuffle(uniquePool.filter(q => seenSet.has(q.id) && !missedSet.has(q.id)));
 
-  // Cap missed review to at most 40% of the run so fresh questions always dominate.
+  // Cap missed review to at most 40% of the run so fresh questions always dominate,
+  // and guarantee zero repeated questions within the sampled run.
   const missedCap = Math.max(1, Math.floor(target * 0.4));
-  const picked: Question[] = [
+  const picked = dedupeQuestions([
     ...missed.slice(0, missedCap),
     ...unseen,
     ...missed.slice(missedCap),
     ...seen
-  ];
+  ]);
   return shuffle(picked.slice(0, target));
 }
 
