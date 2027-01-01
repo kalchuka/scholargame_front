@@ -1,6 +1,8 @@
 import questions from './questions.json';
-import forest from './assets/forest.png';
+import forest from './assets/forest.jpg';
+import forestPreview from './assets/forest-preview.jpg';
 import fallenLog from './assets/fallen-log.png';
+import jungleRock from './assets/jungle-rock.png';
 import logStep from './assets/log-step.png';
 import dragonForward from './assets/dragon-forward.png';
 import dragonBackward from './assets/dragon-backward.png';
@@ -37,7 +39,7 @@ import bagLift from './assets/bag-lift.wav?no-inline';
 
 export { questions };
 export const jungleAssets = {
-  forest, fallenLog, logStep, dragonForward, dragonBackward, dragonIdle, dragonFire,
+  forest, forestPreview, fallenLog, jungleRock, logStep, dragonForward, dragonBackward, dragonIdle, dragonFire,
   carrySack, sortingChest, answerBricks, answerBugMoving, answerBugCorrect, answerBugOther, bugBurrow,
   hudScorePanel, hudSquareBoard, goldCoin, answerRope, ropeTie, plainRope, answerVine, answerSign,
   jungleStream, lilyPad, steppingStone, junglePit, junglePitFront, bambooPulley, bambooBeamPulley, bambooTray, bambooBridge, bambooGuardian,

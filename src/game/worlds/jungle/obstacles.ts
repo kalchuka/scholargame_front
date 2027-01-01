@@ -26,37 +26,36 @@ export function createObstacles(this: WorldScene) {
       fragment.refresh();
     }
   }
-  if (!this.textures.exists('jungle-rock')) {
-    const texture = this.textures.createCanvas('jungle-rock', 200, 192);
-    if (!texture) throw new Error('Could not create jungle rock texture');
-    const ctx = texture.getContext();
-    ctx.scale(2, 2);
-    ctx.fillStyle = 'rgba(27,28,21,0.3)';
-    ctx.beginPath(); ctx.ellipse(51, 72, 39, 23, 0, 0, Math.PI * 2); ctx.fill();
-    const stone = ctx.createLinearGradient(25, 27, 75, 87);
-    stone.addColorStop(0, '#a5aa95'); stone.addColorStop(0.45, '#7b8270'); stone.addColorStop(1, '#4c584a');
-    ctx.fillStyle = stone; ctx.strokeStyle = '#495446'; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(17, 74); ctx.lineTo(20, 55); ctx.lineTo(29, 34);
-    ctx.lineTo(42, 25); ctx.lineTo(62, 24); ctx.lineTo(78, 37); ctx.lineTo(85, 57);
-    ctx.lineTo(82, 75); ctx.lineTo(70, 90); ctx.lineTo(34, 92); ctx.lineTo(17, 83);
-    ctx.closePath(); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = 'rgba(230,232,210,0.14)';
-    ctx.beginPath(); ctx.moveTo(29, 34); ctx.lineTo(42, 25); ctx.lineTo(62, 24);
-    ctx.lineTo(69, 40); ctx.lineTo(50, 51); ctx.lineTo(24, 50); ctx.closePath(); ctx.fill();
-    ctx.strokeStyle = 'rgba(50,61,49,0.45)'; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(60, 37); ctx.lineTo(55, 50); ctx.lineTo(61, 58); ctx.lineTo(54, 76); ctx.stroke();
-    ctx.strokeStyle = '#657d50'; ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(25, 43); ctx.quadraticCurveTo(32, 30, 43, 29); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(32, 35); ctx.lineTo(39, 32); ctx.stroke();
-    texture.refresh();
-  }
+  // Collect beetle burrow holes (+75 and +885) and bamboo guardians (+868) so obstacles never overlap them.
+  const isNearHazard = (x: number) =>
+    this.activityPlan.some((activity, secIdx) => {
+      const off = secIdx * 960;
+      if (activity.kind === 'bugs') {
+        return Math.abs(x - (off + 75)) < 140 || Math.abs(x - (off + 885)) < 140;
+      }
+      if (activity.kind === 'vines') {
+        return Math.abs(x - (off + 868)) < 115;
+      }
+      return false;
+    });
+
   const obstacles = Array.from({ length: Math.floor(this.activityPlan.length / 2) }, (_, i) =>
     i % 2 === 0
       ? { x: (i * 2 + 1) * 960 - 40, key: 'fallen-log', width: LOG_WIDTH, height: LOG_HEIGHT }
-      : { x: (i * 2 + 1) * 960 - 40, key: 'jungle-rock', width: 60, height: 40 });
+      : { x: (i * 2 + 1) * 960 - 40, key: 'jungle-rock', width: 84, height: 42 })
+    .filter(obstacle => !isNearHazard(obstacle.x));
+
   for (const obstacle of obstacles) {
-    const view = this.add.image(obstacle.x, C.floorY + 30, obstacle.key).setOrigin(0.5, 1)
-      .setScale(obstacle.key === 'fallen-log' ? LOG_SCALE : 0.5).setDepth(1);
+    let view: Phaser.GameObjects.Image;
+    if (obstacle.key === 'fallen-log') {
+      view = this.add.image(obstacle.x, C.floorY + 30, 'fallen-log').setOrigin(0.5, 1)
+        .setScale(LOG_SCALE).setDepth(1);
+    } else {
+      // Realistic mossy forest boulder with soft ground contact shadow on the sunlit dirt trail
+      this.add.ellipse(obstacle.x, C.floorY + 13, 108, 16, 0x261d12, 0.32).setDepth(0.95);
+      view = this.add.image(obstacle.x, C.floorY + 15, 'jungle-rock').setOrigin(0.5, 1)
+        .setDisplaySize(112, 54).setDepth(1.05);
+    }
     const hit = this.add.zone(obstacle.x, C.floorY - obstacle.height / 2, obstacle.width, obstacle.height)
       .setName('jungle-obstacle');
     this.physics.add.existing(hit, true);

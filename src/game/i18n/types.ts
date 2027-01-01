@@ -25,8 +25,12 @@ export type UiStrings = {
   // Characters & Worlds
   charKnightName: string;
   charKnightDesc: string;
+  charCityBoyName: string;
+  charCityBoyDesc: string;
   worldJungleName: string;
   worldJungleDesc: string;
+  worldCityName: string;
+  worldCityDesc: string;
 
   // Study Setup (Subject, Level + Age, Question Count)
   studySetupTitle: string;
@@ -79,6 +83,10 @@ export type UiStrings = {
   hintVines: string;
   hintVinesMissed: string;
   hintVinesEmpty: string;
+  hintClaw: string;
+  hintBasketball: string;
+  hintSkateboard: string;
+  hintMural: string;
   vinesTitle: string;
   carryingItem: string;
   droppedItem: string;

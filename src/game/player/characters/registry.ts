@@ -1,7 +1,8 @@
 import { knight } from './knight/character';
+import { cityboy } from './cityboy/character';
 import type { UiStrings } from '../../i18n';
 
-export type CharacterSprites = typeof knight;
+export type CharacterSprites = typeof knight & { dribble?: string; dribbleRun?: string };
 
 export type CharacterDef = {
   id: string;
@@ -16,6 +17,12 @@ export const CHARACTERS: readonly CharacterDef[] = [
     nameKey: 'charKnightName',
     descKey: 'charKnightDesc',
     sprites: knight
+  },
+  {
+    id: 'cityboy',
+    nameKey: 'charCityBoyName',
+    descKey: 'charCityBoyDesc',
+    sprites: cityboy
   }
 ];
 

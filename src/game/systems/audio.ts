@@ -1,5 +1,6 @@
 import { style } from '../ui/style';
 import { t } from '../i18n';
+import { createCityMusic } from '../worlds/city/music';
 import type { WorldScene } from '../scenes/WorldScene';
 
 export function createAudioControls(this: WorldScene) {
@@ -19,21 +20,30 @@ export function createAudioControls(this: WorldScene) {
     : undefined;
   this.carrySound = carrySound;
 
-  // Stream long looping music/ambience via HTML5 <audio> instead of decoding ~120 MB of Web Audio PCM into RAM.
+  // Stream jungle music/ambience for Emerald Jungle, or synthesize the upbeat city groove for Metro City!
   const worldAssets = this.selectedWorld.assets;
-  const makeTrack = (url: string, volume: number) => {
-    const el = new Audio(url);
-    el.loop = true;
-    el.volume = volume;
-    el.muted = this.sound.mute;
-    el.preload = 'auto';
-    return el;
-  };
-  const music = makeTrack(worldAssets.forestMusic, 0.12);
-  const ambience = makeTrack(worldAssets.forestAmbience, 0.06);
-  this.streamedTracks = [music, ambience];
+  const isCity = this.selectedWorld.id === 'city';
+  const cityMusic = isCity ? createCityMusic(this) : undefined;
+  this.cityMusic = cityMusic;
+
+  if (!isCity) {
+    const makeTrack = (url: string, volume: number) => {
+      const el = new Audio(url);
+      el.loop = true;
+      el.volume = volume;
+      el.muted = this.sound.mute;
+      el.preload = 'auto';
+      return el;
+    };
+    const music = makeTrack(worldAssets.forestMusic, 0.12);
+    const ambience = makeTrack(worldAssets.forestAmbience, 0.06);
+    this.streamedTracks = [music, ambience];
+  } else {
+    this.streamedTracks = [];
+  }
 
   const startTracks = () => {
+    cityMusic?.start();
     for (const track of this.streamedTracks) {
       if (track.paused) void track.play().catch(() => {});
     }
@@ -46,6 +56,8 @@ export function createAudioControls(this: WorldScene) {
   this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
     window.removeEventListener('pointerdown', unlock);
     window.removeEventListener('keydown', unlock);
+    cityMusic?.stop();
+    this.cityMusic = undefined;
     for (const track of this.streamedTracks) {
       track.pause();
       track.src = '';
@@ -65,6 +77,7 @@ export function toggleSound(this: WorldScene) {
   if (!('context' in this.sound)) return;
   const muted = !this.sound.mute;
   this.sound.setMute(muted);
+  this.cityMusic?.setMuted(muted);
   for (const track of this.streamedTracks) track.muted = muted;
   this.updateSoundButton(muted);
 }
@@ -246,4 +259,192 @@ export function playJackpot(this: WorldScene) {
   for (const freq of [1046.5, 1318.5, 1568.0, 2093.0]) {
     bell(freq, now + 0.42, 0.62, 0.075);
   }
+}
+
+export function playBallBounce(this: WorldScene, intensity = 1) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  const now = ctx.currentTime;
+  const vol = Math.max(0.05, Math.min(0.24, 0.17 * intensity));
+
+  // Hollow rubber basketball thump (quick downward pitch sweep 190 Hz -> 68 Hz)
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = 'sine';
+  osc.frequency.setValueAtTime(195, now);
+  osc.frequency.exponentialRampToValueAtTime(68, now + 0.085);
+  gain.gain.setValueAtTime(0.001, now);
+  gain.gain.linearRampToValueAtTime(vol, now + 0.006);
+  gain.gain.exponentialRampToValueAtTime(0.001, now + 0.11);
+  osc.connect(gain).connect(sound.destination);
+  osc.start(now);
+  osc.stop(now + 0.12);
+
+  // Subtle rubber slap overtone on the asphalt
+  const slap = ctx.createOscillator();
+  const slapGain = ctx.createGain();
+  slap.type = 'triangle';
+  slap.frequency.setValueAtTime(420, now);
+  slap.frequency.exponentialRampToValueAtTime(150, now + 0.025);
+  slapGain.gain.setValueAtTime(vol * 0.45, now);
+  slapGain.gain.exponentialRampToValueAtTime(0.001, now + 0.032);
+  slap.connect(slapGain).connect(sound.destination);
+  slap.start(now);
+  slap.stop(now + 0.04);
+}
+
+// Continuous urethane-wheels-on-asphalt skateboard rolling rumble + concrete seam ka-thunk taps.
+export function updateSkateRoll(this: WorldScene, speed: number, active: boolean, dt: number) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute || !active || speed < 14) {
+    if (this.skateRollNode) {
+      const ctx = ('context' in sound) ? sound.context : undefined;
+      if (ctx) this.skateRollNode.gain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.04);
+    }
+    return;
+  }
+
+  const ctx = sound.context;
+  const now = ctx.currentTime;
+
+  if (!this.skateRollNode) {
+    const length = Math.ceil(ctx.sampleRate * 1.5);
+    const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    let last = 0;
+    for (let i = 0; i < length; i++) {
+      const white = Math.random() * 2 - 1;
+      // Gritty asphalt rumble: warm low-pass + fine grit texture
+      last = last * 0.72 + white * 0.28;
+      data[i] = last * 0.75 + white * 0.25;
+    }
+    const source = ctx.createBufferSource();
+    source.buffer = buffer;
+    source.loop = true;
+
+    const filter = ctx.createBiquadFilter();
+    filter.type = 'bandpass';
+    filter.Q.value = 0.85;
+    filter.frequency.value = 320;
+
+    const gain = ctx.createGain();
+    gain.gain.value = 0.0001;
+
+    source.connect(filter).connect(gain).connect(sound.destination);
+    source.start(now);
+    this.skateRollNode = { source, filter, gain };
+  }
+
+  const norm = Math.min(1, speed / 340);
+  this.skateRollNode.filter.frequency.setTargetAtTime(250 + norm * 310, now, 0.05);
+  this.skateRollNode.gain.gain.setTargetAtTime(0.02 + norm * 0.085, now, 0.04);
+
+  // Subtle double-truck concrete seam click ("ka-thunk") every ~118px rolled
+  this.skateRollDist += speed * dt * 0.001;
+  if (this.skateRollDist >= 118) {
+    this.skateRollDist -= 118;
+    const tap = (delay: number, freq: number, vol: number) => {
+      const osc = ctx.createOscillator();
+      const g = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, now + delay);
+      osc.frequency.exponentialRampToValueAtTime(freq * 0.45, now + delay + 0.022);
+      g.gain.setValueAtTime(0.001, now + delay);
+      g.gain.linearRampToValueAtTime(vol, now + delay + 0.003);
+      g.gain.exponentialRampToValueAtTime(0.001, now + delay + 0.028);
+      osc.connect(g).connect(sound.destination);
+      osc.start(now + delay);
+      osc.stop(now + delay + 0.032);
+    };
+    const tapVol = 0.025 + norm * 0.045;
+    tap(0, 175, tapVol);
+    tap(0.055, 195, tapVol * 0.8);
+  }
+}
+
+export function stopSkateRoll(this: WorldScene) {
+  if (!this.skateRollNode) return;
+  try {
+    this.skateRollNode.source.stop();
+    this.skateRollNode.source.disconnect();
+    this.skateRollNode.filter.disconnect();
+    this.skateRollNode.gain.disconnect();
+  } catch { /* already stopped */ }
+  this.skateRollNode = undefined;
+  this.skateRollDist = 0;
+}
+
+// Metallic aerosol spray-can ball-bearing rattle ("shk-shk") when picking up the spray can.
+export function playCanRattle(this: WorldScene) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute) return;
+  const ctx = sound.context;
+  const now = ctx.currentTime;
+  const clink = (delay: number, freq: number) => {
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(freq, now + delay);
+    osc.frequency.exponentialRampToValueAtTime(freq * 0.7, now + delay + 0.035);
+    g.gain.setValueAtTime(0.001, now + delay);
+    g.gain.linearRampToValueAtTime(0.08, now + delay + 0.004);
+    g.gain.exponentialRampToValueAtTime(0.001, now + delay + 0.04);
+    osc.connect(g).connect(sound.destination);
+    osc.start(now + delay);
+    osc.stop(now + delay + 0.045);
+  };
+  clink(0, 1850);
+  clink(0.055, 2240);
+  clink(0.11, 1960);
+}
+
+// Continuous high-frequency aerosol spray-paint hiss while holding A to paint a mural stencil.
+export function updateSprayHiss(this: WorldScene, active: boolean) {
+  const sound = this.sound;
+  if (!('context' in sound) || sound.context.state !== 'running' || sound.mute || !active) {
+    if (this.sprayHissNode) {
+      const ctx = ('context' in sound) ? sound.context : undefined;
+      if (ctx) this.sprayHissNode.gain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.035);
+    }
+    return;
+  }
+
+  const ctx = sound.context;
+  const now = ctx.currentTime;
+  if (!this.sprayHissNode) {
+    const length = Math.ceil(ctx.sampleRate * 1.2);
+    const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < length; i++) data[i] = Math.random() * 2 - 1;
+
+    const source = ctx.createBufferSource();
+    source.buffer = buffer;
+    source.loop = true;
+
+    const filter = ctx.createBiquadFilter();
+    filter.type = 'bandpass';
+    filter.frequency.value = 5400;
+    filter.Q.value = 0.7;
+
+    const gain = ctx.createGain();
+    gain.gain.value = 0.0001;
+
+    source.connect(filter).connect(gain).connect(sound.destination);
+    source.start(now);
+    this.sprayHissNode = { source, filter, gain };
+  }
+
+  this.sprayHissNode.gain.gain.setTargetAtTime(0.085, now, 0.03);
+}
+
+export function stopSprayHiss(this: WorldScene) {
+  if (!this.sprayHissNode) return;
+  try {
+    this.sprayHissNode.source.stop();
+    this.sprayHissNode.source.disconnect();
+    this.sprayHissNode.filter.disconnect();
+    this.sprayHissNode.gain.disconnect();
+  } catch { /* already stopped */ }
+  this.sprayHissNode = undefined;
 }

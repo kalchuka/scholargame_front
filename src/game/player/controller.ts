@@ -42,6 +42,8 @@ export function updatePlayer(this: WorldScene, dt: number) {
   const k = this.keys, b = this.p.body as Phaser.Physics.Arcade.Body;
   const interact = held.drop || k.D.isDown;
   const pressedInteract = interact && !this.wasDrop;
+  this.cityInteractPressed = pressedInteract;
+  this.cityShootHeld = held.a || k.A.isDown;
   if (pressedInteract) {
     if (this.carriedFood) this.dropFood();
     else this.pickFood();
@@ -76,16 +78,18 @@ export function updatePlayer(this: WorldScene, dt: number) {
   } else {
     this.lastPickHintFoodId = undefined;
   }
-  const canPick = !!nearbyFood;
+  const canPick = !!nearbyFood || this.cityInteractMode === 'pick';
+  const showDrop = !!this.carriedFood || this.cityInteractMode === 'drop';
   if (this.dropButton) {
-    this.dropButton.setVisible(!!this.carriedFood || canPick);
-    this.dropButtonLabel?.setText(this.carriedFood ? t('btnDrop') : t('btnPick'));
+    this.dropButton.setVisible(showDrop || canPick);
+    this.dropButtonLabel?.setText(showDrop ? t('btnDrop') : t('btnPick'));
   }
   const keyLeft = k.LEFT.isDown, keyRight = k.RIGHT.isDown;
   const moveX = keyLeft !== keyRight ? (keyLeft ? -1 : 1) : stickX;
   const left = moveX < -0.15, right = moveX > 0.15;
   const jump = held.j || k.UP.isDown || k.SPACE.isDown;
-  const attack = held.a || k.A.isDown;
+  // While holding the basketball or riding the skateboard, A is strictly for charging/launching (never punching).
+  const attack = !this.basketballHolding && !this.citySuppressAttack && (held.a || k.A.isDown);
   const defending = held.s || k.S.isDown;
   this.updateShield(dt, defending);
   const knockedBack = this.time.now < this.shieldKnockbackUntil;
@@ -95,10 +99,13 @@ export function updatePlayer(this: WorldScene, dt: number) {
       this.shieldKnockbackUntil = 0;
       this.p.setVelocityX(0);
     }
-    const maxSpeed = this.isMobile ? Math.round(C.speed * 1.35) : C.speed;
-    const accel = this.isMobile ? Math.round(C.accel * 1.4) : C.accel;
+    const baseSpeed = this.isMobile ? Math.round(C.speed * 1.35) : C.speed;
+    const baseAccel = this.isMobile ? Math.round(C.accel * 1.4) : C.accel;
+    const maxSpeed = this.skateRiding ? Math.round(baseSpeed * 1.28) : baseSpeed;
+    const accel = this.skateRiding ? Math.round(baseAccel * 0.72) : baseAccel;
+    b.setDragX(this.skateRiding ? Math.round(C.drag * 0.22) : C.drag);
     this.p.setAccelerationX(moveX === 0 ? 0 : moveX * accel);
-    b.setMaxVelocityX(Math.max(40, Math.abs(moveX) * maxSpeed));
+    b.setMaxVelocityX(Math.max(this.skateRiding ? 80 : 40, Math.abs(moveX) * maxSpeed));
   }
   if (left !== right) this.p.setFlipX(left);
   const ground = b.blocked.down || b.touching.down;
@@ -143,7 +150,11 @@ export function updatePlayer(this: WorldScene, dt: number) {
   }
   this.coyote = ground ? C.coyoteMs : this.coyote - dt;
   this.buffer = jump && !this.wasJump ? C.bufferMs : this.buffer - dt;
-  if (this.buffer > 0 && this.coyote > 0) { this.p.setVelocityY(-C.jump); this.buffer = this.coyote = 0; }
+  if (this.buffer > 0 && this.coyote > 0) {
+    if (this.skateRiding) this.dismountSkateboard(this.p.x);
+    this.p.setVelocityY(-C.jump);
+    this.buffer = this.coyote = 0;
+  }
   // On touch devices, keep full jump arc when lifting off Jump so one thumb can smoothly tap Jump then ATQ to cut ropes.
   if (!jump && this.wasJump && b.velocity.y < 0 && !this.sys.game.device.input.touch) {
     this.p.setVelocityY(b.velocity.y * C.jumpCut);
@@ -169,6 +180,11 @@ export function updatePlayer(this: WorldScene, dt: number) {
     // Expressive velocity-driven jump pose: rising (frame 3, sword up), apex (frame 2), descending (frame 7, boots down).
     const jumpFrame = b.velocity.y < -120 ? 3 : b.velocity.y > 120 ? 7 : 2;
     this.p.setTexture('character', jumpFrame);
+  } else if (this.skateRiding) {
+    // Cruising stance on the skateboard — roll smoothly on wheels without walking or footsteps!
+    this.lastRunFrame = null;
+    this.p.anims.stop();
+    this.p.setTexture('character-idle', 0);
   } else if (Math.abs(b.velocity.x) > 10) {
     this.p.play('character-run', true);
     const frame = this.p.anims.currentFrame?.textureFrame ?? null;
@@ -179,14 +195,41 @@ export function updatePlayer(this: WorldScene, dt: number) {
     this.lastRunFrame = null;
     this.p.play('character-idle', true);
   }
-  const lean = airborne ? Phaser.Math.Clamp(b.velocity.y / 90, -6, 6) * (this.p.flipX ? -1 : 1) : 0;
+  const rollSpeed = this.skateRampRollSpeed > 0 ? this.skateRampRollSpeed : Math.abs(b.velocity.x);
+  const rollActive = this.skateRampRollSpeed > 0 || (this.skateRiding && ground && !knockedBack);
+  this.updateSkateRoll(rollSpeed, rollActive, dt);
+  const lean = airborne
+    ? Phaser.Math.Clamp(b.velocity.y / 90, -6, 6) * (this.p.flipX ? -1 : 1)
+    : this.skateRiding
+      ? Phaser.Math.Clamp(b.velocity.x / 48, -7, 7)
+      : 0;
   this.p.setAngle(lean);
   const carrying = !!this.carriedFood;
   const activeKey = this.p.anims.isPlaying ? this.p.anims.currentAnim?.key : undefined;
   const activeFrame = Number(this.p.anims.currentFrame?.textureFrame ?? 0);
-  this.p.setVisible(!carrying && !defending);
-  this.carryingSprite.setVisible(carrying && !defending).setFlipX(this.p.flipX).setAngle(lean);
-  this.defendingSprite.setVisible(defending).setFlipX(this.p.flipX).setAngle(lean);
+  const holdingBallVisual = (this.basketballHolding || this.basketballDribbling) && !!this.dribbleSprite && !carrying && !defending && !attacking;
+  this.p.setVisible(!carrying && !defending && !holdingBallVisual);
+  this.carryingSprite.setVisible(carrying && !defending && !holdingBallVisual).setFlipX(this.p.flipX).setAngle(lean);
+  this.defendingSprite.setVisible(defending && !holdingBallVisual).setFlipX(this.p.flipX).setAngle(lean);
+  if (this.dribbleSprite) {
+    this.dribbleSprite.setVisible(holdingBallVisual).setFlipX(this.p.flipX).setAngle(lean);
+    if (holdingBallVisual) {
+      const runningWithBall = (Math.abs(b.velocity.x) > 18 || airborne) && this.anims.exists('character-dribble-run');
+      this.dribbleSprite.play(runningWithBall ? 'character-dribble-run' : 'character-dribble', true);
+      if (ground) {
+        const dFrame = this.dribbleSprite.anims.currentFrame?.textureFrame ?? null;
+        // Frame 3 is ground bounce contact in character-dribble-run.png; frame 4 in character-dribble.png.
+        const bounceFrame = runningWithBall ? 3 : 4;
+        if (dFrame === bounceFrame && dFrame !== this.lastDribbleFrame) this.playBallBounce(runningWithBall ? 0.8 : 0.75);
+        this.lastDribbleFrame = dFrame;
+      } else {
+        this.lastDribbleFrame = null;
+      }
+    } else {
+      this.dribbleSprite.anims.stop();
+      this.lastDribbleFrame = null;
+    }
+  }
   if (defending) {
     const shieldTexture = carrying ? 'character-carry-shield' : 'character-shield';
     this.defendingSprite.setTexture(shieldTexture, activeKey === 'character-run' ? activeFrame : 0);

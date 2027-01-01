@@ -7,7 +7,8 @@ export type SortingQuestion = {
 };
 export type Question = ChoiceQuestion | TrueFalseQuestion | SortingQuestion;
 export type Activity =
-  | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms' | 'mushrooms' | 'bridge' | 'stream' | 'vines'; question: ChoiceQuestion }
+  | { kind: 'bricks' | 'ropes' | 'bugs' | 'platforms' | 'mushrooms' | 'bridge' | 'stream' | 'vines' | 'claw' | 'skateboard' | 'mural'; question: ChoiceQuestion }
+  | { kind: 'basketball'; question: ChoiceQuestion | SortingQuestion }
   | { kind: 'guardian'; questions: ChoiceQuestion[] }
   | { kind: 'shield'; question: TrueFalseQuestion | ChoiceQuestion }
   | { kind: 'sorting'; question: SortingQuestion };
@@ -121,6 +122,46 @@ export function createQuestionPlan(questions: Question[], random: () => number =
       result.push({ kind: 'guardian', questions: group.map(prepare) });
     } else {
       result.push({ kind: choiceKinds[kind], question: prepare(question) });
+    }
+  }
+  return result;
+}
+
+export function createCityQuestionPlan(questions: Question[], random: () => number = Math.random): Activity[] {
+  const remaining = shuffle(questions, random);
+  const result: Activity[] = [];
+  const cityKinds = ['basketball', 'skateboard', 'mural', 'claw'] as const;
+  const prepare = (question: ChoiceQuestion): ChoiceQuestion =>
+    ({ ...question, answers: shuffle(question.answers, random) });
+  const pickKind = (idx: number): 'basketball' | 'skateboard' | 'mural' | 'claw' =>
+    idx < cityKinds.length ? cityKinds[idx] : cityKinds[Math.floor(random() * cityKinds.length)];
+
+  for (const question of remaining) {
+    if (question.type === 'multiple-choice') {
+      result.push({ kind: pickKind(result.length), question: prepare(question) });
+    } else if (question.type === 'true-false') {
+      result.push({
+        kind: pickKind(result.length),
+        question: prepare({
+          type: 'multiple-choice',
+          id: question.id,
+          question: question.statement,
+          answers: [
+            { label: 'True', correct: question.truth, message: question.explanation },
+            { label: 'False', correct: !question.truth, message: question.explanation }
+          ]
+        })
+      });
+    } else if (question.type === 'sorting') {
+      // Sorting questions in Metro City spawn as multi-ball Basketball Sorting (labeled balls -> category hoops)!
+      result.push({
+        kind: 'basketball',
+        question: {
+          ...question,
+          categories: shuffle(question.categories, random),
+          items: shuffle(question.items, random)
+        }
+      });
     }
   }
   return result;

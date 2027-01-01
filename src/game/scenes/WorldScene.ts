@@ -11,6 +11,8 @@ import { createFinalBoard } from '../ui/finalBoard';
 import type { FinalBoardController } from '../ui/finalBoard';
 import { questionHeader, createQuestion, createBrickQuestion, createBugQuestion, burrowPuff } from '../activities/questions';
 import { createObstacles, hitLogs, createVines } from '../worlds/jungle/obstacles';
+import { createCityObstacles } from '../worlds/city/obstacles';
+import { createCityStreetLife } from '../worlds/city/streetLife';
 import { createSorting, findNearbyFood, pickFood, dropFood, updateSorting } from '../activities/sorting';
 import type { Food, Chest } from '../activities/sorting';
 import { createPlatforms } from '../activities/platforms';
@@ -18,27 +20,45 @@ import { createMushrooms } from '../activities/mushrooms';
 import { createBridge, updateBridge } from '../activities/bridge';
 import type { BridgeEncounter } from '../activities/bridge';
 import { createStream } from '../activities/stream';
+import { createClaw } from '../worlds/city/activities/claw';
+import { createBasketball } from '../worlds/city/activities/basketball';
+import { createSkateboard } from '../worlds/city/activities/skateboard';
+import { createMural } from '../worlds/city/activities/mural';
 import { createShield, updateShield } from '../activities/shield';
 import type { ShieldEncounter } from '../activities/shield';
 import { createGuardian } from '../activities/guardian';
 import { createAnswerTarget, hitSlashTargets } from '../activities/slash';
 import type { SlashTarget } from '../systems/slashTargets';
 import { recordMistake, reward, flyCoinToHud, completeActivity, updateResult } from '../systems/scoring';
-import { parseQuestionBank, createQuestionPlan, countQuestions } from '../systems/questionPlan';
+import { parseQuestionBank, createQuestionPlan, createCityQuestionPlan, countQuestions } from '../systems/questionPlan';
 import { bugBurrowPosition, BURROW_DEPTH } from '../systems/bugBurrows';
 import type { Activity, Question } from '../systems/questionPlan';
 import type { DifficultyLevel, SubjectId } from '../content/registry';
-import { createAudioControls, updateSoundButton, toggleSound, tone, playFootstep, playSwordSwish, playWoodBreak, playGateCreak, playSkid, playJackpot } from '../systems/audio';
+import { createAudioControls, updateSoundButton, toggleSound, tone, playFootstep, playSwordSwish, playWoodBreak, playGateCreak, playSkid, playJackpot, playBallBounce, updateSkateRoll, stopSkateRoll, playCanRattle, updateSprayHiss, stopSprayHiss } from '../systems/audio';
 import { updatePlayer } from '../player/controller';
 
 export class WorldScene extends Phaser.Scene {
   p!: Phaser.Physics.Arcade.Sprite; keys: any;
   carryingSprite!: Phaser.GameObjects.Sprite;
   defendingSprite!: Phaser.GameObjects.Sprite;
+  dribbleSprite?: Phaser.GameObjects.Sprite;
+  basketballDribbling = false;
+  basketballHolding = false;
+  citySuppressAttack = false;
+  skateRiding = false;
+  skateRampRollSpeed = 0;
+  activeSkateboard?: { dismount: (dropX: number) => void };
+  skateRollNode?: { source: AudioBufferSourceNode; filter: BiquadFilterNode; gain: GainNode };
+  sprayHissNode?: { source: AudioBufferSourceNode; filter: BiquadFilterNode; gain: GainNode };
+  skateRollDist = 0;
+  cityInteractMode: 'pick' | 'drop' | null = null;
+  cityInteractPressed = false;
+  cityShootHeld = false;
   rewardGlow!: Phaser.GameObjects.Image;
   playerAura!: Phaser.GameObjects.Image;
   playerShadow!: Phaser.GameObjects.Image;
   isMobile = false;
+  floorY = C.floorY;
   selectedWorld: WorldDef = getWorld();
   selectedCharacter: CharacterDef = getCharacter();
   selectedSubject: SubjectId = 'science';
@@ -97,11 +117,13 @@ export class WorldScene extends Phaser.Scene {
   coyote = 0; buffer = 0; wasJump = false; wasAttack = false; wasDrop = false;
   footstepBuffers: AudioBuffer[] = []; footstepIndex = 0;
   streamedTracks: HTMLAudioElement[] = [];
+  cityMusic?: { start: () => void; setMuted: (muted: boolean) => void; stop: () => void };
   carrySound?: Phaser.Sound.BaseSound;
   swordBuffer?: AudioBuffer;
   woodBreakBuffer?: AudioBuffer;
   skidBuffer?: AudioBuffer; skidding = false;
   lastRunFrame: string | number | null = null;
+  lastDribbleFrame: string | number | null = null;
   pads: { x: number; y: number; k: 'j' | 'a' | 's' | 'drop' }[] = [
     { x: 788, y: 396, k: 'drop' },
     { x: 702, y: 482, k: 's' },
@@ -119,6 +141,8 @@ export class WorldScene extends Phaser.Scene {
   createBugQuestion = createBugQuestion;
   burrowPuff = burrowPuff;
   createObstacles = createObstacles;
+  createCityObstacles = createCityObstacles;
+  createCityStreetLife = createCityStreetLife;
   hitLogs = hitLogs;
   createVines = createVines;
   createSorting = createSorting;
@@ -131,6 +155,10 @@ export class WorldScene extends Phaser.Scene {
   createBridge = createBridge;
   updateBridge = updateBridge;
   createStream = createStream;
+  createClaw = createClaw;
+  createBasketball = createBasketball;
+  createSkateboard = createSkateboard;
+  createMural = createMural;
   createShield = createShield;
   updateShield = updateShield;
   createGuardian = createGuardian;
@@ -151,6 +179,12 @@ export class WorldScene extends Phaser.Scene {
   playGateCreak = playGateCreak;
   playSkid = playSkid;
   playJackpot = playJackpot;
+  playBallBounce = playBallBounce;
+  updateSkateRoll = updateSkateRoll;
+  stopSkateRoll = stopSkateRoll;
+  playCanRattle = playCanRattle;
+  updateSprayHiss = updateSprayHiss;
+  stopSprayHiss = stopSprayHiss;
   updatePlayer = updatePlayer;
   init(data?: {
     worldId?: string;
@@ -182,38 +216,46 @@ export class WorldScene extends Phaser.Scene {
     if (this.onRestartRun) this.onRestartRun();
     else this.scene.restart();
   }
+  dismountSkateboard(dropX?: number) {
+    this.activeSkateboard?.dismount(dropX ?? this.p.x);
+  }
   preload() {
     this.load.on('progress', (value: number) => this.onLoadProgress?.(value));
+    const isJungle = this.selectedWorld.id === 'jungle';
+    this.floorY = isJungle ? C.floorY : 488;
     const bank = this.selectedQuestions?.length
       ? this.selectedQuestions
       : parseQuestionBank(this.selectedWorld.questions);
-    this.activityPlan = createQuestionPlan(bank);
-    // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) when available.
-    const streamIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
-    if (streamIdx !== -1) {
-      const picked = this.activityPlan[streamIdx];
-      if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
-        this.activityPlan.splice(streamIdx, 1);
-        this.activityPlan.unshift({ kind: 'stream', question: picked.question });
+    this.activityPlan = isJungle ? createQuestionPlan(bank) : createCityQuestionPlan(bank);
+    if (isJungle) {
+      // Pin jungle stream to section 1 (index 0) and rope-pulley bridge to section 2 (index 1) when available.
+      const streamIdx = this.activityPlan.findIndex(a => a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+      if (streamIdx !== -1) {
+        const picked = this.activityPlan[streamIdx];
+        if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
+          this.activityPlan.splice(streamIdx, 1);
+          this.activityPlan.unshift({ kind: 'stream', question: picked.question });
+        }
       }
-    }
-    const bridgeIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
-    if (bridgeIdx !== -1) {
-      const picked = this.activityPlan[bridgeIdx];
-      if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
-        this.activityPlan.splice(bridgeIdx, 1);
-        this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'bridge', question: picked.question });
+      const bridgeIdx = this.activityPlan.findIndex((a, i) => i > 0 && a.kind !== 'guardian' && a.kind !== 'sorting' && a.question.type === 'multiple-choice');
+      if (bridgeIdx !== -1) {
+        const picked = this.activityPlan[bridgeIdx];
+        if (picked.kind !== 'guardian' && picked.kind !== 'sorting' && picked.question.type === 'multiple-choice') {
+          this.activityPlan.splice(bridgeIdx, 1);
+          this.activityPlan.splice(Math.min(1, this.activityPlan.length), 0, { kind: 'bridge', question: picked.question });
+        }
       }
     }
     this.totalQuestions = countQuestions(bank);
 
-    // Load only the assets actually needed by the active mechanics in this run (saves RAM & download time).
+    // Load only the assets actually needed by the active mechanics in this world/run.
     const kinds = new Set(this.activityPlan.map(a => a.kind));
     const needsCarry = kinds.has('sorting') || kinds.has('bridge');
     const worldAssets = this.selectedWorld.assets;
     const charSprites = this.selectedCharacter.sprites;
 
-    if (!this.textures.exists('bg-seamless')) {
+    const bgKey = `bg-seamless-${this.selectedWorld.id}`;
+    if (!this.textures.exists(bgKey)) {
       this.load.image('bg', worldAssets.forest);
     }
     if (needsCarry) this.load.audio('bag-lift', worldAssets.bagLift);
@@ -228,7 +270,15 @@ export class WorldScene extends Phaser.Scene {
       this.load.spritesheet('character-carry-shield', charSprites.carryShield, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
       this.load.image('carry-sack', worldAssets.carrySack);
     }
-    this.load.image('fallen-log', worldAssets.fallenLog);
+    if (isJungle) {
+      this.load.image('fallen-log', worldAssets.fallenLog);
+      this.load.image('jungle-rock', worldAssets.jungleRock);
+    } else {
+      if (worldAssets.cityCrate) this.load.image('city-crate', worldAssets.cityCrate);
+      if (worldAssets.cityUtilityBox) this.load.image('city-utility-box', worldAssets.cityUtilityBox);
+      if (worldAssets.cityDumpster) this.load.image('city-dumpster', worldAssets.cityDumpster);
+      if (worldAssets.cityCone) this.load.image('city-cone', worldAssets.cityCone);
+    }
     this.load.image('hud-score-panel', worldAssets.hudScorePanel);
     this.load.image('hud-square-board', worldAssets.hudSquareBoard);
     this.load.image('gold-coin', worldAssets.goldCoin);
@@ -277,6 +327,18 @@ export class WorldScene extends Phaser.Scene {
     if (kinds.has('vines')) {
       this.load.image('bamboo-guardian', worldAssets.bambooGuardian);
     }
+    if (kinds.has('basketball') && charSprites.dribble) {
+      this.load.spritesheet('character-dribble', charSprites.dribble, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    }
+    if (kinds.has('basketball') && charSprites.dribbleRun) {
+      this.load.spritesheet('character-dribble-run', charSprites.dribbleRun, { frameWidth: charSprites.frameWidth, frameHeight: charSprites.frameHeight });
+    }
+    if (kinds.has('basketball') && worldAssets.basketballBall) {
+      this.load.image('basketball-ball', worldAssets.basketballBall);
+    }
+    if (kinds.has('basketball') && worldAssets.basketballHoop) {
+      this.load.image('basketball-hoop', worldAssets.basketballHoop);
+    }
   }
   create() {
     this.activityAnswers.clear(); this.mistakes.clear();
@@ -291,32 +353,37 @@ export class WorldScene extends Phaser.Scene {
     this.shieldKnockbackUntil = 0;
     this.bugs = []; this.bugBurrows = []; this.burrowTrapped = false; this.burrowSafeUntil = 0; this.slashTargets = []; this.points = 0;
     this.coyote = this.buffer = 0; this.wasJump = this.wasAttack = this.wasDrop = false;
-    this.lastRunFrame = null; this.footstepIndex = 0; this.skidding = false;
+    this.lastRunFrame = null; this.lastDribbleFrame = null; this.footstepIndex = 0; this.skidding = false;
+    const isJungle = this.selectedWorld.id === 'jungle';
+    this.floorY = isJungle ? C.floorY : 488;
     this.endSection = this.activityPlan.length;
     const worldWidth = (this.endSection + 1) * 960;
-    if (!this.textures.exists('bg-seamless')) {
+    const bgKey = `bg-seamless-${this.selectedWorld.id}`;
+    if (!this.textures.exists(bgKey)) {
       const source = this.textures.get('bg').getSourceImage();
       if (!(source instanceof HTMLImageElement || source instanceof HTMLCanvasElement)) {
         throw new Error('The bg texture must have an image or canvas source');
       }
-      const seamless = this.textures.createCanvas('bg-seamless', 1920, 540);
+      const seamless = this.textures.createCanvas(bgKey, 1920, 540);
       if (!seamless) throw new Error('Could not create the seamless background texture');
       const ctx = seamless.getContext();
-      ctx.drawImage(source, 0, 0, 960, 540);
-      ctx.save();
-      ctx.translate(1920, 0);
-      ctx.scale(-1, 1);
-      ctx.drawImage(source, 0, 0, 960, 540);
-      ctx.restore();
-      // Brighten ONLY the background texture itself so foreground game objects stay crisp and unwashed.
-      ctx.fillStyle = 'rgba(255, 252, 240, 0.28)';
-      ctx.fillRect(0, 0, 1920, 540);
+      if (source.width / source.height > 2.5) {
+        // Panoramic 2-screen strip already loops seamlessly without mirroring.
+        ctx.drawImage(source, 0, 0, 1920, 540);
+      } else {
+        ctx.drawImage(source, 0, 0, 960, 540);
+        ctx.save();
+        ctx.translate(1920, 0);
+        ctx.scale(-1, 1);
+        ctx.drawImage(source, 0, 0, 960, 540);
+        ctx.restore();
+      }
       seamless.refresh();
-      // Free the raw 3.8 MB background texture now that bg-seamless is baked.
+      // Free the raw background texture now that the seamless tile is baked.
       this.textures.remove('bg');
     }
     this.isMobile = this.sys.game.device.input.touch || window.innerWidth <= 900;
-    this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, 'bg-seamless').setDepth(-10);
+    this.add.tileSprite(worldWidth / 2, 270, worldWidth, 540, bgKey).setDepth(-10);
     if (!this.textures.exists('forest-sunbeams')) {
       const texture = this.textures.createCanvas('forest-sunbeams', 960, 540);
       if (!texture) throw new Error('Could not create the sunbeams texture');
@@ -381,8 +448,8 @@ export class WorldScene extends Phaser.Scene {
     if (this.textures.exists('answer-bug-moving') && !this.anims.exists('answer-bug-walk')) {
       this.anims.create({ key: 'answer-bug-walk', frames: this.anims.generateFrameNumbers('answer-bug-moving', { start: 0, end: 7 }), frameRate: 10, repeat: -1 });
     }
-    this.physics.world.setBounds(0, -200, worldWidth, C.floorY + 200);
-    this.p = this.physics.add.sprite(100, C.floorY - 37, 'character-idle', 0).setCollideWorldBounds(true).setDepth(2);
+    this.physics.world.setBounds(0, -200, worldWidth, this.floorY + 200);
+    this.p = this.physics.add.sprite(100, this.floorY - 37, 'character-idle', 0).setCollideWorldBounds(true).setDepth(2);
     if (!this.textures.exists('reward-glow')) {
       const texture = this.textures.createCanvas('reward-glow', 128, 128);
       if (!texture) throw new Error('Could not create the reward glow texture');
@@ -396,7 +463,7 @@ export class WorldScene extends Phaser.Scene {
       .setBlendMode(Phaser.BlendModes.ADD).setDepth(1.9).setVisible(false);
     this.playerAura = this.add.image(this.p.x, this.p.y - 6, 'player-aura')
       .setBlendMode(Phaser.BlendModes.ADD).setScale(this.isMobile ? 1.25 : 1).setDepth(-7);
-    this.playerShadow = this.add.image(this.p.x, C.floorY + 3, 'contact-shadow')
+    this.playerShadow = this.add.image(this.p.x, this.floorY + 3, 'contact-shadow')
       .setDisplaySize(this.isMobile ? 64 : 48, this.isMobile ? 16 : 13).setDepth(1.5);
     this.p.on(Phaser.Animations.Events.ANIMATION_UPDATE, (animation: Phaser.Animations.Animation, frame: Phaser.Animations.AnimationFrame) => {
       if (animation.key !== 'character-attack') return;
@@ -416,14 +483,37 @@ export class WorldScene extends Phaser.Scene {
       .setScale(scale).setDepth(2).setVisible(false);
     this.defendingSprite = this.add.sprite(this.p.x, this.p.y, 'character-shield', 0)
       .setScale(scale).setDepth(2).setVisible(false);
+    this.basketballDribbling = false;
+    this.basketballHolding = false;
+    this.citySuppressAttack = false;
+    this.skateRiding = false;
+    this.skateRampRollSpeed = 0;
+    this.activeSkateboard = undefined;
+    this.skateRollDist = 0;
+    this.cityInteractMode = null;
+    this.cityInteractPressed = false;
+    this.cityShootHeld = false;
+    if (this.textures.exists('character-dribble')) {
+      if (!this.anims.exists('character-dribble')) {
+        this.anims.create({ key: 'character-dribble', frames: this.anims.generateFrameNumbers('character-dribble', { start: 0, end: 7 }), frameRate: 11, repeat: -1 });
+      }
+      if (this.textures.exists('character-dribble-run') && !this.anims.exists('character-dribble-run')) {
+        this.anims.create({ key: 'character-dribble-run', frames: this.anims.generateFrameNumbers('character-dribble-run', { start: 0, end: 7 }), frameRate: 10, repeat: -1 });
+      }
+      this.dribbleSprite = this.add.sprite(this.p.x, this.p.y, 'character-dribble', 0)
+        .setScale(scale).setDepth(2).setVisible(false);
+    } else {
+      this.dribbleSprite = undefined;
+    }
     const syncCharacterPositions = () => {
       this.carryingSprite.setPosition(this.p.x, this.p.y);
       this.defendingSprite.setPosition(this.p.x, this.p.y);
+      this.dribbleSprite?.setPosition(this.p.x, this.p.y);
       this.playerAura.setPosition(this.p.x, this.p.y - 6).setVisible(!this.burrowTrapped);
       const body = this.p.body as Phaser.Physics.Arcade.Body;
-      const heightAboveFloor = Math.max(0, C.floorY - body.bottom);
+      const heightAboveFloor = Math.max(0, this.floorY - body.bottom);
       const shrink = Math.max(0.45, 1 - heightAboveFloor / 260);
-      this.playerShadow.setPosition(this.p.x, C.floorY + 3)
+      this.playerShadow.setPosition(this.p.x, this.floorY + 3)
         .setDisplaySize((this.isMobile ? 64 : 48) * shrink, (this.isMobile ? 16 : 13) * shrink)
         .setAlpha(shrink).setVisible(!this.burrowTrapped);
     };
@@ -436,7 +526,12 @@ export class WorldScene extends Phaser.Scene {
       .setOffset((this.p.width - 30 / scale) / 2, this.p.height - footPadding - 66 / scale).setGravityY(C.gravity)
       .setMaxVelocityX(C.speed).setDragX(C.drag);
     this.cameras.main.setBounds(0, 0, worldWidth, 540).startFollow(this.p);
-    this.createObstacles();
+    if (isJungle) {
+      this.createObstacles();
+    } else {
+      this.createCityStreetLife();
+      this.createCityObstacles();
+    }
     this.activityPlan.forEach((activity, index) => {
       switch (activity.kind) {
         case 'bricks': this.createBrickQuestion(activity.question, index); break;
@@ -447,6 +542,10 @@ export class WorldScene extends Phaser.Scene {
         case 'bridge': this.createBridge(activity.question, index); break;
         case 'stream': this.createStream(activity.question, index); break;
         case 'vines': this.createVines(activity.question, index); break;
+        case 'claw': this.createClaw(activity.question, index); break;
+        case 'basketball': this.createBasketball(activity.question, index); break;
+        case 'skateboard': this.createSkateboard(activity.question, index); break;
+        case 'mural': this.createMural(activity.question, index); break;
         case 'guardian': this.createGuardian(activity.questions, index); break;
         case 'shield': this.createShield(activity.question, index); break;
         case 'sorting': this.createSorting(activity.question, index); break;
@@ -531,6 +630,8 @@ export class WorldScene extends Phaser.Scene {
     const onResize = (size: Phaser.Structs.Size) => layoutHud(size.width);
     this.scale.on(Phaser.Scale.Events.RESIZE, onResize);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      this.stopSkateRoll();
+      this.stopSprayHiss();
       this.scale.off(Phaser.Scale.Events.RESIZE, onResize);
       this.finalBoard?.destroy();
     });
